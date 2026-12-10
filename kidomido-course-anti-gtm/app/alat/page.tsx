@@ -1,0 +1,18 @@
+import React from "react";
+import { CourseHeader } from "@/app/components/course/CourseHeader";
+import { AdaptiveToolsHub } from "./AdaptiveToolsHub";
+
+export const metadata = {
+  title: "Alat Praktik Harian — Kidomido Kelas Parenting",
+  description:
+    "Kotak alat praktik harian lintas kelas Kidomido yang otomatis menyesuaikan kelas yang Anda miliki dan dapat diaktifkan atau disembunyikan sesuai fase usia si kecil.",
+};
+
+export default function GlobalToolsPage() {
+  return (
+    <div className="min-h-screen bg-[#F6F7F4]">
+      <CourseHeader />
+      <AdaptiveToolsHub />
+    </div>
+  );
+}
