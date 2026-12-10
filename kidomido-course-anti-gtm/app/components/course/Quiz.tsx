@@ -155,12 +155,12 @@ export function Quiz({
           <div className="flex flex-wrap items-center justify-between gap-4 w-full rounded-2xl bg-[#1A2744] p-4 text-white">
             <div>
               <div className="font-display text-lg font-bold tabular-nums">
-                Skor Bun/Ayah: {score} dari {questions.length} ({pct}%)
+                Skor Bunda/Ayah: {score} dari {questions.length} ({pct}%)
               </div>
               <p className="text-xs text-[#D5F1E8] mb-0!">
                 {pct >= 75
                   ? "Mantap! Pemahaman materi inti sudah sangat baik."
-                  : "Nggak apa-apa, Bun/Ayah! Baca kembali pembahasannya lalu coba lagi ya."}
+                  : "Nggak apa-apa, Bunda/Ayah! Baca kembali pembahasannya lalu coba lagi ya."}
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-2.5">

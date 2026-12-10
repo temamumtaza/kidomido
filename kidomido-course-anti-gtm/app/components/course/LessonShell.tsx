@@ -556,7 +556,7 @@ export function LessonShell({
                   htmlFor="lesson-personal-note"
                   className="block font-display text-xs font-bold text-[#1A2744] mb-1.5"
                 >
-                  Catatan pribadi Bun/Ayah
+                  Catatan pribadi Bunda/Ayah
                 </label>
                 <textarea
                   id="lesson-personal-note"

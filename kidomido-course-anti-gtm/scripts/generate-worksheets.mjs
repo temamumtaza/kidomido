@@ -982,7 +982,7 @@ function buildRedFlagsHtml() {
         pillText: "SKRINING TANDA BAHAYA & TRIASE RUMAH",
         pillClass: "pill-danger",
         title: "Checklist Red Flags Pertumbuhan & Klinis Anak",
-        subtitle: "Kompas tenang Bun/Ayah untuk mengenali tanda bahaya pertumbuhan (PMK No. 2/2020 & NICE NG75) dan 2 kelompok klinis Kerzner (2015).",
+        subtitle: "Kompas tenang Bunda/Ayah untuk mengenali tanda bahaya pertumbuhan (PMK No. 2/2020 & NICE NG75) dan 2 kelompok klinis Kerzner (2015).",
       })}
 
       <div class="card-tinted-bg" style="padding:5.5px 10px;display:flex;align-items:center;justify-content:space-between;gap:10px;">
@@ -1199,7 +1199,7 @@ function buildRedFlagsHtml() {
 
         <div class="check-item" style="background:var(--bg);border-radius:8px;padding:5px 8px;margin-bottom:8px;">
           <span class="chk chk-teal"></span>
-          <span style="font-size:8px;"><strong>Tips Praktis:</strong> Bila memungkinkan, hadir berdua (Bun &amp; Ayah/pendamping) agar satu orang menenangkan si kecil sementara satu orang menyimak dan mencatat arahan dokter.</span>
+          <span style="font-size:8px;"><strong>Tips Praktis:</strong> Bila memungkinkan, hadir berdua (Bunda &amp; Ayah/pendamping) agar satu orang menenangkan si kecil sementara satu orang menyimak dan mencatat arahan dokter.</span>
         </div>
 
         <!-- Ruang Tulis 4 Pertanyaan Prioritas -->
@@ -1905,7 +1905,7 @@ function buildRencanaAksiHtml() {
       </div>
 
       <div class="card-tinted-bg" style="padding:6.5px 9px;flex:1;display:flex;flex-direction:column;justify-content:space-between;">
-        <div class="font-display" style="font-size:9.5px;font-weight:700;color:var(--navy);">Catatan Refleksi Bun &amp; Ayah (Hari ke-14)</div>
+        <div class="font-display" style="font-size:9.5px;font-weight:700;color:var(--navy);">Catatan Refleksi Bunda &amp; Ayah (Hari ke-14)</div>
         <div style="display:flex;align-items:baseline;gap:6px;font-size:8px;"><strong>BB Hari ke-14 (kg) &amp; Kemenangan Kecil:</strong><div class="write-row" style="height:13px;"></div></div>
         <div style="display:flex;align-items:baseline;gap:6px;font-size:8px;"><strong>Hal yang masih perlu bantuan/dukungan:</strong><div class="write-row" style="height:13px;"></div></div>
         <div style="display:flex;align-items:baseline;gap:6px;font-size:8px;"><strong>Komitmen keluarga 2 minggu ke depan:</strong><div class="write-row" style="height:13px;"></div></div>

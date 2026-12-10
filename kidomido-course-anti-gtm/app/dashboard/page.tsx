@@ -56,7 +56,7 @@ export default function DashboardPage() {
               KELASKU · KIDOMIDO
             </span>
             <h1 className="font-display text-2xl sm:text-3xl font-bold text-[#1A2744] mt-0.5">
-              Halo Bun & Ayah, siap lanjut belajar pelan-pelan hari ini?
+              Halo Bunda & Ayah, siap lanjut belajar pelan-pelan hari ini?
             </h1>
             <p className="text-xs sm:text-sm text-[#4A546B] mt-1">
               Progres belajar Anda tersimpan otomatis di perangkat ini. Pilih kelas yang sudah dimiliki untuk melihat daftar modul dan melanjutkan belajar.

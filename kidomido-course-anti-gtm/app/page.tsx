@@ -43,7 +43,7 @@ const PLATFORM_PILLARS = [
   },
   {
     title: "Hangat tanpa menghakimi",
-    body: "Bahasa tenang untuk Bun & Ayah: mengutamakan keselamatan medis, kejujuran bukti, dan langkah kecil yang realistis.",
+    body: "Bahasa tenang untuk Bunda & Ayah: mengutamakan keselamatan medis, kejujuran bukti, dan langkah kecil yang realistis.",
     Icon: ShieldCheck,
     chip: "bg-[#FFE4E0] text-[#E5483F]",
   },
@@ -62,7 +62,7 @@ const GUIDELINES = [
 const PLATFORM_FAQS = [
   {
     q: "Apakah saya harus membeli semua kelas sekaligus atau berlangganan bulanan?",
-    a: "Tidak. Di Kidomido, setiap kelas dibeli terpisah satu per satu sesuai fase usia dan tantangan si kecil saat ini. Sekali membeli satu kelas, Bun/Ayah mendapatkan akses selamanya untuk kelas tersebut.",
+    a: "Tidak. Di Kidomido, setiap kelas dibeli terpisah satu per satu sesuai fase usia dan tantangan si kecil saat ini. Sekali membeli satu kelas, Bunda/Ayah mendapatkan akses selamanya untuk kelas tersebut.",
   },
   {
     q: "Kelas apa saja yang sudah bisa langsung diikuti hari ini?",
@@ -70,11 +70,11 @@ const PLATFORM_FAQS = [
   },
   {
     q: "Bisakah saya mencoba materi dulu sebelum membeli kelas?",
-    a: "Bisa. Pada setiap kelas yang sudah rilis, tersedia unit Preview Gratis (seperti Lesson 0 Trailer & Lesson 1.1 pada Kursus Anti-GTM) agar Bun/Ayah bisa merasakan gaya belajar dan kedalaman materinya terlebih dahulu.",
+    a: "Bisa. Pada setiap kelas yang sudah rilis, tersedia unit Preview Gratis (seperti Lesson 0 Trailer & Lesson 1.1 pada Kursus Anti-GTM) agar Bunda/Ayah bisa merasakan gaya belajar dan kedalaman materinya terlebih dahulu.",
   },
   {
     q: "Apakah kelas di Kidomido menggantikan konsultasi dokter anak?",
-    a: "Tidak. Seluruh kelas bersifat edukatif berbasis bukti ilmiah dan dilengkapi panduan Red Flags serta catatan terstruktur (seperti Food Journal) untuk membantu Bun/Ayah berkolaborasi lebih efektif dengan Dokter Spesialis Anak.",
+    a: "Tidak. Seluruh kelas bersifat edukatif berbasis bukti ilmiah dan dilengkapi panduan Red Flags serta catatan terstruktur (seperti Food Journal) untuk membantu Bunda/Ayah berkolaborasi lebih efektif dengan Dokter Spesialis Anak.",
   },
 ];
 
@@ -109,7 +109,7 @@ export default function HomePage() {
             </h1>
 
             <p className="text-base sm:text-lg text-[#4A546B] leading-relaxed mb-7 max-w-xl">
-              Tenang, Bun dan Ayah — setiap fase tumbuh kembang ada petanya. Pilih kelas yang paling dibutuhkan hari ini tanpa langganan bulanan, dimulai dari kelas perdana kami: <strong>Kursus Anti-GTM</strong>.
+              Tenang, Bunda dan Ayah — setiap fase tumbuh kembang ada petanya. Pilih kelas yang paling dibutuhkan hari ini tanpa langganan bulanan, dimulai dari kelas perdana kami: <strong>Kursus Anti-GTM</strong>.
             </p>
 
             <div className="flex flex-wrap items-center gap-3.5 mb-7">
