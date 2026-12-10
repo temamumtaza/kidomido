@@ -37,7 +37,7 @@ export const CATALOG_COURSES: CatalogCourse[] = [
     shortTitle: "Kursus Anti-GTM",
     subtitle: "Dari akar medis & non-medis hingga praktik meja makan tanpa paksaan",
     description:
-      "Panduan terpadu berbasis 106 sumber ilmiah WHO, IDAI, AAP, ESPGHAN, & AAPD untuk membantu Bun/Ayah mengurai penyebab GTM, menata jadwal & tekstur, mempraktikkan sDOR, hingga mengenali Red Flags sejak dini.",
+      "Panduan terpadu berbasis 106 sumber ilmiah WHO, IDAI, AAP, ESPGHAN, & AAPD untuk membantu Bunda/Ayah mengurai penyebab GTM, menata jadwal & tekstur, mempraktikkan sDOR, hingga mengenali Red Flags sejak dini.",
     category: "Makan & Gizi",
     ageRange: "6–36 Bulan",
     status: "available",
@@ -143,7 +143,7 @@ export const CATALOG_COURSES: CatalogCourse[] = [
     shortTitle: "Tidur Nyenyak",
     subtitle: "Pahami biologi tidur bayi-batita, safe sleep, dan rutinitas tidur lembut",
     description:
-      "Membantu Bun/Ayah menata jam tidur siang dan malam secara realistis sesuai perkembangan otak si kecil — tanpa metode keras yang mengabaikan kebutuhan kelekatan anak.",
+      "Membantu Bunda/Ayah menata jam tidur siang dan malam secara realistis sesuai perkembangan otak si kecil — tanpa metode keras yang mengabaikan kebutuhan kelekatan anak.",
     category: "Tidur & Rutinitas",
     ageRange: "0–24 Bulan",
     status: "coming_soon",
@@ -293,7 +293,7 @@ export const CATALOG_COURSES: CatalogCourse[] = [
     shortTitle: "Emosi & Disiplin Positif",
     subtitle: "Pahami perkembangan otak emosi balita, co-regulation, dan batas tegas tanpa teriak",
     description:
-      "Membekali Bun/Ayah kerangka konkret menghadapi ledakan emosi balita di rumah maupun tempat umum — tetap berempati namun konsisten menjaga aturan yang jelas.",
+      "Membekali Bunda/Ayah kerangka konkret menghadapi ledakan emosi balita di rumah maupun tempat umum — tetap berempati namun konsisten menjaga aturan yang jelas.",
     category: "Emosi & Perilaku",
     ageRange: "1–5 Tahun",
     status: "coming_soon",

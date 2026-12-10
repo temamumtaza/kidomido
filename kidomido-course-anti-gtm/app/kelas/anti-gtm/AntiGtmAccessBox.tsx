@@ -55,7 +55,7 @@ const BENEFITS = [
   },
   {
     title: "Hangat tanpa menghakimi",
-    body: "Dirancang khusus untuk Bun & Ayah yang lelah dengan drama makan — jelas, terstruktur, dan langsung bisa dipraktikkan di rumah.",
+    body: "Dirancang khusus untuk Bunda & Ayah yang lelah dengan drama makan — jelas, terstruktur, dan langsung bisa dipraktikkan di rumah.",
     Icon: ShieldCheck,
     chip: "bg-[#FFE4E0] text-[#E5483F]",
   },
@@ -78,11 +78,11 @@ const FAQS = [
   },
   {
     q: "Apakah pembelian kelas ini terpisah dari kelas Kidomido lainnya?",
-    a: "Ya. Kursus Anti-GTM dibeli satuan satu kali saja untuk akses selamanya tanpa biaya langganan bulanan. Jika nanti kelas lain rilis (seperti Tidur Nyenyak atau Stimulasi Bicara), Bun/Ayah bebas memilih hanya kelas yang dibutuhkan.",
+    a: "Ya. Kursus Anti-GTM dibeli satuan satu kali saja untuk akses selamanya tanpa biaya langganan bulanan. Jika nanti kelas lain rilis (seperti Tidur Nyenyak atau Stimulasi Bicara), Bunda/Ayah bebas memilih hanya kelas yang dibutuhkan.",
   },
   {
     q: "Apakah kelas ini menggantikan konsultasi dokter spesialis anak?",
-    a: "Tidak. Seluruh materi bersifat edukatif berbasis bukti ilmiah. Justru kelas ini membantu Bun/Ayah mengenali Red Flags lebih dini dan menyiapkan Food Journal sebagai bekal konsultasi 15 menit yang efektif ke Sp.A.",
+    a: "Tidak. Seluruh materi bersifat edukatif berbasis bukti ilmiah. Justru kelas ini membantu Bunda/Ayah mengenali Red Flags lebih dini dan menyiapkan Food Journal sebagai bekal konsultasi 15 menit yang efektif ke Sp.A.",
   },
   {
     q: "Berapa lama waktu belajar yang dibutuhkan per hari?",
@@ -410,7 +410,7 @@ export function AntiGtmCourseDetailClient() {
               </h1>
 
               <p className="text-base sm:text-lg text-[#4A546B] leading-relaxed mb-7 max-w-xl">
-                Tenang, Bun dan Ayah — kamu nggak sendirian. Pelajari pendekatan
+                Tenang, Bunda dan Ayah — kamu nggak sendirian. Pelajari pendekatan
                 terpadu berbasis 106 referensi pedoman WHO & IDAI: dari bedah
                 penyebab medis & non-medis, fondasi MPASI, hingga praktik meja
                 makan yang tenang tanpa paksaan.

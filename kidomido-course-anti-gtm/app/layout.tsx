@@ -13,7 +13,7 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   title: "KidoMido — Kursus Anti-GTM Berbasis Bukti Ilmiah",
   description:
-    "Panduan lengkap untuk Bun dan Ayah membedah akar GTM, membangun fondasi MPASI WHO & IDAI, menerapkan Feeding Rules, dan mengenali Red Flags — hangat, terstruktur, tanpa drama.",
+    "Panduan lengkap untuk Bunda dan Ayah membedah akar GTM, membangun fondasi MPASI WHO & IDAI, menerapkan Feeding Rules, dan mengenali Red Flags — hangat, terstruktur, tanpa drama.",
 };
 
 export default function RootLayout({
