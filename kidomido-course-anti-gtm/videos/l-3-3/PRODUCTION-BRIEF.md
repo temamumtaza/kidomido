@@ -60,12 +60,12 @@
 
 ## 2. Arahan Suara (TTS / Voice Talent) & Desain Audio
 
-- **Karakter Suara:** Hangat, terstruktur, jernih, penuh semangat yang tenang seperti dokter anak & edukator gizi yang meluruskan tren media sosial tanpa menghakimi **"Bun dan Ayah"**. Beri kontras tegas namun tetap ramah saat memisahkan **Mekanisme 1** (`s04`) dari **Mekanisme 2** (`s05`–`s06`), serta nada objektif-ilmiah saat menyebut hasil *mixed* pada tinjauan Tang (`s06`).
+- **Karakter Suara:** Hangat, terstruktur, jernih, penuh semangat yang tenang seperti dokter anak & edukator gizi yang meluruskan tren media sosial tanpa menghakimi **"Bunda dan Ayah"**. Beri kontras tegas namun tetap ramah saat memisahkan **Mekanisme 1** (`s04`) dari **Mekanisme 2** (`s05`–`s06`), serta nada objektif-ilmiah saat menyebut hasil *mixed* pada tinjauan Tang (`s06`).
 - **Target Mixing & Loudness:** VO **`-14 LUFS`** integrated (`true peak ≤ -1,0 dBTP`).
 - **Perintah CLI OpenRouter TTS (Siap Copy-Paste):**
 
 ```bash
-PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs --file videos/l-3-3/vo-script.txt --out videos/l-3-3/assets/vo.wav --instructions "Speak in warm, clear, calm, evidence-based Indonesian like a friendly pediatric nutrition educator talking with parents (Bun dan Ayah). Keep a crisp, steady pace around 130 words per minute with clean pauses between scenes and before statistical comparisons. Pronounce medical and English terms smoothly and accurately: double protein (DA-bel PRO-te-in), early satiety (ER-li sa-TAI-e-ti), ESPGHAN (ES-pe-gan), Gunther (GUN-ter), DONALD (DO-nald), dairy (DE-ri), Tang Hendricks Krebs, overweight (o-fer-WEIT), small eater (SMOL I-ter), heme (HE-me). Clearly separate Mechanism 1 (energy density physiology) from Mechanism 2 (cohort and RCT protein studies) using calm analytical clarity, celebrate affordable Indonesian local proteins warmly, and adopt a steady protective tone for the pediatrician and dietitian guidance."
+PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs --file videos/l-3-3/vo-script.txt --out videos/l-3-3/assets/vo.wav --instructions "Speak in warm, clear, calm, evidence-based Indonesian like a friendly pediatric nutrition educator talking with parents (Bunda dan Ayah). Keep a crisp, steady pace around 130 words per minute with clean pauses between scenes and before statistical comparisons. Pronounce medical and English terms smoothly and accurately: double protein (DA-bel PRO-te-in), early satiety (ER-li sa-TAI-e-ti), ESPGHAN (ES-pe-gan), Gunther (GUN-ter), DONALD (DO-nald), dairy (DE-ri), Tang Hendricks Krebs, overweight (o-fer-WEIT), small eater (SMOL I-ter), heme (HE-me). Clearly separate Mechanism 1 (energy density physiology) from Mechanism 2 (cohort and RCT protein studies) using calm analytical clarity, celebrate affordable Indonesian local proteins warmly, and adopt a steady protective tone for the pediatrician and dietitian guidance."
 ```
 
 - **Arahan Musik Bed:**
@@ -110,7 +110,7 @@ PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temam
 [analitis, akurat, jujur] **Uji acak terkontrol Tang, Hendricks, dan Krebs dua ribu delapan belas** di **American Journal of Clinical Nutrition** pada **enam puluh empat bayi formula** lima sampai dua belas bulan menguatkan ini: pada protein setara lima belas persen, **kelompok daging** menaikkan panjang badan **plus nol koma tiga tiga** tanpa menaikkan risiko overweight, sedangkan **dairy** menurunkan panjang badan **minus nol koma tiga nol** dan menaikkan **risiko overweight plus nol koma tujuh enam**. [jeda 0.3s] [jujur, proporsional] Di tinjauan naratifnya di **International Journal of Environmental Research and Public Health**, Tang jujur mencatat bukti observasional sumber protein masih **beragam** dan riset bayi ASI terus berkembang.
 
 ### [s07 · 3:41–4:00] Rumus Dapur Anti-Bingung *(41 kata)*
-[hangat, tegas-positif] Rumus dapurnya jelas, Bun dan Ayah: **protein hewani harian sejak enam bulan**, jaga proporsi **sepuluh sampai lima belas persen** bersama **karbohidrat tiga puluh lima sampai enam puluh persen** dan **lemak tiga puluh sampai empat puluh lima persen**, serta kendalikan **dairy** batita.
+[hangat, tegas-positif] Rumus dapurnya jelas, Bunda dan Ayah: **protein hewani harian sejak enam bulan**, jaga proporsi **sepuluh sampai lima belas persen** bersama **karbohidrat tiga puluh lima sampai enam puluh persen** dan **lemak tiga puluh sampai empat puluh lima persen**, serta kendalikan **dairy** batita.
 
 ### [s08 · 4:00–4:18] Simulasi *Small Eater* (10 Bulan · 6–8 Sendok) *(38 kata)*
 [praktis, membangkitkan optimisme] Untuk bayi sepuluh bulan **small eater** yang sanggup **enam sampai delapan sendok**, sajikan **nasi tim cincang bersantan**, **hati ayam atau ikan empuk**, **satu sendok teh minyak atau mentega**, plus sedikit labu agar tiap suapan padat kalori dan besi.
@@ -119,7 +119,7 @@ PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temam
 [serius, tenang, protektif] Bila **berat badan mendatar atau turun**, **jangan menaikkan protein ekstrem atau memberi suplemen kalori tanpa resep**; segera konsultasikan ke **dokter anak dan ahli gizi**.
 
 ### [s10 · 4:29–4:43] Ringkasan & Jembatan ke Lesson 3.4 *(30 kata)*
-[hangat, menyemangati] Kini **rumus kepadatan energi** di tangan Bun dan Ayah. Kerjakan studi kasus dan kuis di bawah, lalu di **Lesson tiga titik empat** kita tuntaskan Modul tiga dengan **pengenalan alergen dini**.
+[hangat, menyemangati] Kini **rumus kepadatan energi** di tangan Bunda dan Ayah. Kerjakan studi kasus dan kuis di bawah, lalu di **Lesson tiga titik empat** kita tuntaskan Modul tiga dengan **pengenalan alergen dini**.
 
 ---
 
@@ -369,7 +369,7 @@ PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temam
     - Kanan (`#0F1A30`, border keliling `2px` `#FCBF10`): **`Lanjut Lesson 3.4 (Penutup Modul 3) →`** — *Pengenalan Alergen Dini (LEAP, LEAP-On, EAT & Protokol Aman)*.
 - **Visual Hero:** 3 badge proporsi berkilau rapi, lalu kartu kanan membuka preview 6 ikon kelompok alergen.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"rumus kepadatan energi di tangan Bun dan Ayah"* → 3 badge angka proporsi menyala.
+  - Saat VO: *"rumus kepadatan energi di tangan Bunda dan Ayah"* → 3 badge angka proporsi menyala.
   - Saat VO: *"Kerjakan studi kasus dan kuis di bawah, lalu di Lesson tiga titik empat kita tuntaskan Modul tiga dengan pengenalan alergen dini"* → Kartu kiri lalu kartu kanan `Lesson 3.4` menyala terang.
 - **Sitasi Mikro (`source_on_screen`):** `—` *(ringkasan & jembatan ke Lesson 3.4)*
 - **Gerak Kamera & Transisi Morfik:** Hold bersih dengan *ambient glow breathing* hingga `4:43`.

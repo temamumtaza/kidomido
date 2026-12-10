@@ -60,12 +60,12 @@
 
 ## 2. Arahan Suara (TTS / Voice Talent) & Desain Audio
 
-- **Karakter Suara:** Hangat, terstruktur, praktis seperti konsultan gizi anak yang menemani **"Bun dan Ayah"** di dapur. Artikulasi angka (`dua ratus`, `tiga ratus`, `lima ratus lima puluh`, `seratus dua puluh lima mililiter`, `tujuh puluh persen`) wajib sangat bersih, tidak terburu-buru, dengan jeda kecil sebelum klarifikasi porsi `125 mL` (`s04`) dan peringatan rasio `70:30` (`s06`).
+- **Karakter Suara:** Hangat, terstruktur, praktis seperti konsultan gizi anak yang menemani **"Bunda dan Ayah"** di dapur. Artikulasi angka (`dua ratus`, `tiga ratus`, `lima ratus lima puluh`, `seratus dua puluh lima mililiter`, `tujuh puluh persen`) wajib sangat bersih, tidak terburu-buru, dengan jeda kecil sebelum klarifikasi porsi `125 mL` (`s04`) dan peringatan rasio `70:30` (`s06`).
 - **Target Mixing & Loudness:** VO **`-14 LUFS`** integrated (`true peak ≤ -1,0 dBTP`).
 - **Perintah CLI OpenRouter TTS (Siap Copy-Paste):**
 
 ```bash
-PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs --file videos/l-3-2/vo-script.txt --out videos/l-3-2/assets/vo.wav --instructions "Speak in warm, clear, practical, reassuring Indonesian like an approachable pediatrician guiding parents (Bun dan Ayah) step by step through complementary feeding texture stages and portions. Keep a steady, articulate pace around 130 words per minute so every number (200, 300, 550 kilokalori, 125 mililiter, 70 persen) lands cleanly. Pronounce English and medical terms accurately: PAHO (PA-ho), Dewey (DU-i), finger food (FING-ger fud), lumpy solids (LAM-pi SO-lids), ALSPAC (AL-spak), Coulthard (KUL-tard), ESPGHAN (ES-pe-gan), overfeeding (o-fer-FI-ding), gagging (GE-ging), choking (CO-king). Emphasize gently when clarifying the 125 mL official IDAI 9-11 month portion and the 70:30 ratio flip at 12 months, and shift to a calm protective tone during choking safety and pediatrician warning signs."
+PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs --file videos/l-3-2/vo-script.txt --out videos/l-3-2/assets/vo.wav --instructions "Speak in warm, clear, practical, reassuring Indonesian like an approachable pediatrician guiding parents (Bunda dan Ayah) step by step through complementary feeding texture stages and portions. Keep a steady, articulate pace around 130 words per minute so every number (200, 300, 550 kilokalori, 125 mililiter, 70 persen) lands cleanly. Pronounce English and medical terms accurately: PAHO (PA-ho), Dewey (DU-i), finger food (FING-ger fud), lumpy solids (LAM-pi SO-lids), ALSPAC (AL-spak), Coulthard (KUL-tard), ESPGHAN (ES-pe-gan), overfeeding (o-fer-FI-ding), gagging (GE-ging), choking (CO-king). Emphasize gently when clarifying the 125 mL official IDAI 9-11 month portion and the 70:30 ratio flip at 12 months, and shift to a calm protective tone during choking safety and pediatrician warning signs."
 ```
 
 - **Arahan Musik Bed:**
@@ -92,7 +92,7 @@ PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temam
 > **Catatan Sinkronisasi:** Seluruh kata yang diucapkan di bawah ini identik 100% (619 kata) dengan plain text di `videos/l-3-2/vo-script.txt`.
 
 ### [s01 · 0:00–0:24] Hook — Gigi Baru Dua, Takut Naik Tekstur? *(52 kata)*
-[hangat, menirukan curhatan orang tua] Anakku **sembilan bulan** masih bubur saring halus karena giginya baru dua, takut tersedak. Tapi kok sekarang malah melepeh dan cuma mau susu ya? [empatik, meyakinkan] Curhatan ini akrab sekali, Bun dan Ayah. Di **Lesson tiga titik dua**, kita kuasai **tangga tekstur, frekuensi, kalori, dan porsi** secara presisi agar si kecil naik kelas tanpa drama.
+[hangat, menirukan curhatan orang tua] Anakku **sembilan bulan** masih bubur saring halus karena giginya baru dua, takut tersedak. Tapi kok sekarang malah melepeh dan cuma mau susu ya? [empatik, meyakinkan] Curhatan ini akrab sekali, Bunda dan Ayah. Di **Lesson tiga titik dua**, kita kuasai **tangga tekstur, frekuensi, kalori, dan porsi** secara presisi agar si kecil naik kelas tanpa drama.
 
 ### [s02 · 0:24–0:53] Peta Besar 3 Anak Tangga Usia & Harmonisasi WHO 2023 *(63 kata)*
 [terstruktur, jernih] **IDAI** bersama kerangka teknis **PAHO WHO** dari **Dewey dan Brown** membagi MPASI ke **tiga tangga**: **enam sampai delapan bulan** target **dua ratus kilokalori per hari**, **sembilan sampai sebelas bulan** **tiga ratus kilokalori**, dan **dua belas sampai dua puluh tiga bulan** **lima ratus lima puluh kilokalori**. [penekanan menenangkan] Ini **selaras penuh** dengan **WHO dua ribu dua puluh tiga** yang tidak menerbitkan tabel kilokalori atau mililiter baru.
@@ -119,7 +119,7 @@ PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temam
 [serius, tenang, protektif] **Segera ke dokter spesialis anak** bila tiap makan padat lembut muncul **batuk hebat, suara basah, atau tersedak berulang**; **muntah terus atau tolak total tekstur** lewat **sepuluh sampai dua belas bulan**; atau berat badan melambat karena hanya mau cairan.
 
 ### [s10 · 4:29–4:47] Ringkasan & Jembatan ke Lesson 3.3 *(38 kata)*
-[hangat, menyemangati] Kini angka **dua ratus, tiga ratus, dan lima ratus lima puluh kilokalori** plus rasio **tujuh puluh persen padat** sudah di tangan Bun dan Ayah. Kerjakan kuis di bawah, lalu lanjut ke **Lesson tiga titik tiga** tentang **kepadatan energi**.
+[hangat, menyemangati] Kini angka **dua ratus, tiga ratus, dan lima ratus lima puluh kilokalori** plus rasio **tujuh puluh persen padat** sudah di tangan Bunda dan Ayah. Kerjakan kuis di bawah, lalu lanjut ke **Lesson tiga titik tiga** tentang **kepadatan energi**.
 
 ---
 

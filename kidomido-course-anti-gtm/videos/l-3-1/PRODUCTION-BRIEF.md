@@ -61,12 +61,12 @@
 
 ## 2. Arahan Suara (TTS / Voice Talent) & Desain Audio
 
-- **Karakter Suara:** Hangat, jernih, penuh semangat yang tenang seperti dokter anak sahabat keluarga yang membuka babak baru perjalanan MPASI bersama **"Bun dan Ayah"** dan **"si kecil"**. Nada empatik saat meredakan kebingungan saran sekitar (`s01`), analitis namun ramah saat membedakan pedoman WHO/IDAI (`s03`), tegas-protektif pada larangan madu `< 1 tahun` (`s05`), pengaman klinis `< 6 bulan` (`s07`), dan blok Sp.A (`s09`).
+- **Karakter Suara:** Hangat, jernih, penuh semangat yang tenang seperti dokter anak sahabat keluarga yang membuka babak baru perjalanan MPASI bersama **"Bunda dan Ayah"** dan **"si kecil"**. Nada empatik saat meredakan kebingungan saran sekitar (`s01`), analitis namun ramah saat membedakan pedoman WHO/IDAI (`s03`), tegas-protektif pada larangan madu `< 1 tahun` (`s05`), pengaman klinis `< 6 bulan` (`s07`), dan blok Sp.A (`s09`).
 - **Target Mixing & Loudness:** VO **`-14 LUFS`** integrated (`true peak ≤ -1,0 dBTP`).
 - **Perintah CLI OpenRouter TTS (Siap Copy-Paste):**
 
 ```bash
-PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs --file videos/l-3-1/vo-script.txt --out videos/l-3-1/assets/vo.wav --instructions "Speak in warm, clear, gently encouraging Indonesian like a trusted pediatrician welcoming parents (Bun dan Ayah) to Module 3 on infant complementary feeding (MPASI). Maintain a steady, unhurried pace around 130 words per minute with crisp natural pauses between scenes. Pronounce medical and English terms smoothly and accurately: MPASI (em-pe-a-si), Timely (TAIM-li), Adequate (E-di-kwet), Safe (SEIF), Properly Fed (PRO-per-li FED), WHO Complementary Feeding, GRADE (GREID), responsive feeding (res-PON-sif FI-ding), Dewey (DU-i), IDAI (i-da-i), botulisme (bo-tu-LIS-me). Sound reassuring and structured throughout, become clearly protective when stating the no-honey under 1 year rule, the under-6-months clinical safeguard, and when to consult a pediatrician."
+PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs --file videos/l-3-1/vo-script.txt --out videos/l-3-1/assets/vo.wav --instructions "Speak in warm, clear, gently encouraging Indonesian like a trusted pediatrician welcoming parents (Bunda dan Ayah) to Module 3 on infant complementary feeding (MPASI). Maintain a steady, unhurried pace around 130 words per minute with crisp natural pauses between scenes. Pronounce medical and English terms smoothly and accurately: MPASI (em-pe-a-si), Timely (TAIM-li), Adequate (E-di-kwet), Safe (SEIF), Properly Fed (PRO-per-li FED), WHO Complementary Feeding, GRADE (GREID), responsive feeding (res-PON-sif FI-ding), Dewey (DU-i), IDAI (i-da-i), botulisme (bo-tu-LIS-me). Sound reassuring and structured throughout, become clearly protective when stating the no-honey under 1 year rule, the under-6-months clinical safeguard, and when to consult a pediatrician."
 ```
 
 - **Arahan Musik Bed:**
@@ -93,7 +93,7 @@ PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temam
 > **Catatan Sinkronisasi:** Seluruh kata yang diucapkan di bawah ini identik 100% (570 kata) dengan plain text di `videos/l-3-1/vo-script.txt`.
 
 ### [s01 · 0:00–0:30] Hook Pembuka Modul 3 — Banjir Saran Dapur & Disclaimer *(64 kata)*
-[hangat, menyambut] Selamat datang di **Modul tiga**, Bun dan Ayah. Jelang si kecil **enam bulan**, meja dapur sering ramai oleh kukusan, saringan, dan banjir saran sekitar: mulai buah manis dua minggu dulu, atau pisang di empat bulan. [jernih, menenangkan] Yuk, tata **fondasi MPASI** paling jernih agar si kecil tumbuh optimal dan terlindungi dari GTM sejak suapan pertama. Materi ini **edukasi orang tua**, bukan pengganti evaluasi dokter spesialis anak.
+[hangat, menyambut] Selamat datang di **Modul tiga**, Bunda dan Ayah. Jelang si kecil **enam bulan**, meja dapur sering ramai oleh kukusan, saringan, dan banjir saran sekitar: mulai buah manis dua minggu dulu, atau pisang di empat bulan. [jernih, menenangkan] Yuk, tata **fondasi MPASI** paling jernih agar si kecil tumbuh optimal dan terlindungi dari GTM sejak suapan pertama. Materi ini **edukasi orang tua**, bukan pengganti evaluasi dokter spesialis anak.
 
 ### [s02 · 0:30–1:09] Mengapa 6 Bulan (180 Hari)? Celah Energi & Zat Besi ASI *(84 kata)*
 [terstruktur, analitis ringan] Mengapa MPASI dimulai tepat **enam bulan atau seratus delapan puluh hari**? Lewat enam bulan, ASI tetap dilanjutkan, tetapi **celah energi** mulai terbuka: **dua ratus kilokalori atau tiga puluh persen** di enam sampai delapan bulan, **tiga ratus kilokalori atau lima puluh persen** di sembilan sampai sebelas bulan, hingga **lima ratus lima puluh kilokalori atau tujuh puluh persen** di dua belas sampai dua puluh tiga bulan. [penekanan lembut] Menurut **Dewey dan Brown**, cadangan besi lahir pun menipis, sehingga MPASI wajib memasok **zat besi, seng, dan vitamin B enam**.
@@ -120,7 +120,7 @@ PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temam
 [tenang, serius, protektif] **Segera ke dokter spesialis anak** bila si kecil **prematur atau berat lahir rendah**, **berat badan melambat sebelum enam bulan**, atau di enam bulan **leher belum tegak** maupun ada gangguan menelan.
 
 ### [s10 · 4:12–4:24] Ringkasan 4 Pilar & Jembatan ke Lesson 3.2 *(27 kata)*
-[hangat, menyemangati] **Keempat pilar** kini terkunci kuat, Bun dan Ayah. Kerjakan kuis di bawah, lalu di **Lesson tiga titik dua** kita bedah **tangga tekstur, frekuensi, dan porsi** per usia.
+[hangat, menyemangati] **Keempat pilar** kini terkunci kuat, Bunda dan Ayah. Kerjakan kuis di bawah, lalu di **Lesson tiga titik dua** kita bedah **tangga tekstur, frekuensi, dan porsi** per usia.
 
 ---
 
@@ -372,7 +372,7 @@ PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temam
     - Kanan (`#0F1A30`, border keliling `2px` `#FCBF10`): **`Lanjut Lesson 3.2 →`** — *Tangga Tekstur, Frekuensi & Porsi (200 / 300 / 550 kkal/hari)*.
 - **Visual Hero:** 4 pilar berkilau serempak saat kunci fondasi terkunci, lalu kartu Lesson `3.2` menyala terang.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"Keempat pilar kini terkunci kuat, Bun dan Ayah"* → Keempat pilar menyala berurutan mengunci atap.
+  - Saat VO: *"Keempat pilar kini terkunci kuat, Bunda dan Ayah"* → Keempat pilar menyala berurutan mengunci atap.
   - Saat VO: *"Kerjakan kuis di bawah, lalu di Lesson tiga titik dua kita bedah tangga tekstur, frekuensi, dan porsi"* → Kartu kiri lalu kartu kanan `Lesson 3.2` menyala terang.
 - **Sitasi Mikro (`source_on_screen`):** `—` *(ringkasan & jembatan ke Lesson 3.2)*
 - **Gerak Kamera & Transisi Morfik:** Hold bersih dengan *ambient glow breathing* hingga `4:24`.

@@ -81,13 +81,13 @@
 
 ### Profil Vokal & Delivery
 - **Persona:** Dokter spesialis anak yang tenang, hangat, dan sangat dapat dipercaya — bertindak sebagai **kompas yang menenangkan**, bukan pembawa berita yang memicu panik.
-- **Sapaan Wajib:** **"Bun dan Ayah"** dan **"si kecil"**.
+- **Sapaan Wajib:** **"Bunda dan Ayah"** dan **"si kecil"**.
 - **Tempo Target:** **~130 WPM** — perlambat tipis (~122 WPM) pada deret angka gram `s03`, ambang ruang persentil `s04`, dan daftar kondisi IGD di `s09` agar orang tua bisa menyerap tanpa tergesa.
 - **Dinamika Emosi:**
   - `s01`: Empatik & menenangkan (*"bukan untuk menakut-nakuti, melainkan memberi kompas tenang"*).
   - `s02–s04`: Analitis jernih, presisi tinggi pada *"tahun dua ribu sembilan, bukan dua ribu enam"* dan *"turun satu ruang persentil saja"*.
   - `s05–s07`: Tegas-ilmiah namun tetap melindungi perasaan orang tua; intonasi mantap saat meluruskan 8 poin Pergeline vs 2 kelompok Kerzner.
-  - `s08`: Melegakan dan memberdayakan (*"keberhasilan Bun dan Ayah menangkap sinyal dini"*).
+  - `s08`: Melegakan dan memberdayakan (*"keberhasilan Bunda dan Ayah menangkap sinyal dini"*).
   - `s09`: Serius, sangat jernih, tegas-protektif namun tidak terdengar panik.
   - `s10`: Hangat dan mengarahkan mulus ke Lesson `5.2`.
 - **Target Mixing & Loudness:** VO **`-14 LUFS`** integrated (`true peak ≤ -1,0 dBTP`).
@@ -100,7 +100,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
   --file videos/l-5-1/vo-script.txt \
   --out videos/l-5-1/assets/vo.wav \
   --voice Zephyr \
-  --instructions "Speak in calm, reassuring, trustworthy Indonesian like a compassionate senior pediatrician guiding parents (Bun dan Ayah) through child growth curves and clinical red flags without inducing panic. Maintain a steady, unhurried pace around 130 words per minute, slowing slightly for weight increment gram numbers, centile space thresholds, and emergency IGD criteria. Pronounce medical and English terms cleanly: weight faltering (WEIT FOL-te-ring), weight increment (WEIT IN-kre-men), Z-score (ZET-skor), Permenkes RI (per-MEN-kes er-i), WHO Growth Velocity (we-ha-o GROUT ve-LO-si-ti), NICE NG tujuh puluh lima (NAIS en-ge tujuh puluh lima), Pergeline (per-zhe-LIN), Kerzner (KERZ-ner), red flags (red flegs), disfagia (dis-FA-gi-a), aspirasi (as-pi-RA-si), stridor (STRI-dor), kardiorespirasi (kar-di-o-res-pi-RA-si), Jung (Yung), Red Flag Checker (red fleg CE-ker), feeding rules (FI-ding ruls), sDOR (es-de-o-er), Food Journal (fud JUR-nal), IGD (i-ge-de), Dental Home (DEN-tal HOUM). Sound warmly grounded, analytical on numbers, and firmly protective yet calm on the emergency triage scene."
+  --instructions "Speak in calm, reassuring, trustworthy Indonesian like a compassionate senior pediatrician guiding parents (Bunda dan Ayah) through child growth curves and clinical red flags without inducing panic. Maintain a steady, unhurried pace around 130 words per minute, slowing slightly for weight increment gram numbers, centile space thresholds, and emergency IGD criteria. Pronounce medical and English terms cleanly: weight faltering (WEIT FOL-te-ring), weight increment (WEIT IN-kre-men), Z-score (ZET-skor), Permenkes RI (per-MEN-kes er-i), WHO Growth Velocity (we-ha-o GROUT ve-LO-si-ti), NICE NG tujuh puluh lima (NAIS en-ge tujuh puluh lima), Pergeline (per-zhe-LIN), Kerzner (KERZ-ner), red flags (red flegs), disfagia (dis-FA-gi-a), aspirasi (as-pi-RA-si), stridor (STRI-dor), kardiorespirasi (kar-di-o-res-pi-RA-si), Jung (Yung), Red Flag Checker (red fleg CE-ker), feeding rules (FI-ding ruls), sDOR (es-de-o-er), Food Journal (fud JUR-nal), IGD (i-ge-de), Dental Home (DEN-tal HOUM). Sound warmly grounded, analytical on numbers, and firmly protective yet calm on the emergency triage scene."
 ```
 
 ### Arahan Musik Bed (BGM) & Ducking
@@ -128,7 +128,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 > **Sinkronisasi 100%:** Seluruh kata lisan di bawah ini (setelah menghilangkan tag `[...]` dan penanda `**`) identik 100% karakter-demi-karakter (**607 kata**) dengan [vo-script.txt](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-5-1/vo-script.txt).
 
 ### [s01 · 0:00–0:26] Hook Pembuka Modul 5 — Dua Kutub Cemas & Disclaimer Medis *(57 kata)*
-[hangat, tenang, merangkul] Selamat datang di **Modul lima**, Bun dan Ayah. Selesai menimbang si kecil, banyak orang tua terjebak **dua kutub melelahkan**: **panik** saat anak makan sedikit dua hari, atau justru **menunda** meski berat badan dua bulan mendatar. [menenangkan, mantap] Modul ini bukan untuk menakut-nakuti, melainkan memberi **kompas tenang**. [jeda 0.4s] [jernih] Materi ini adalah **edukasi berbasis bukti**, bukan pengganti pemeriksaan langsung **Dokter Spesialis Anak**.
+[hangat, tenang, merangkul] Selamat datang di **Modul lima**, Bunda dan Ayah. Selesai menimbang si kecil, banyak orang tua terjebak **dua kutub melelahkan**: **panik** saat anak makan sedikit dua hari, atau justru **menunda** meski berat badan dua bulan mendatar. [menenangkan, mantap] Modul ini bukan untuk menakut-nakuti, melainkan memberi **kompas tenang**. [jeda 0.4s] [jernih] Materi ini adalah **edukasi berbasis bukti**, bukan pengganti pemeriksaan langsung **Dokter Spesialis Anak**.
 
 ### [s02 · 0:26–0:54] Weight Faltering = Alarm Dini Sebelum Garis Merah (−2 SD) & 3 Pola Buku KIA *(61 kata)*
 [jernih, membuka wawasan] Jangan tunggu berat badan si kecil jatuh ke **garis merah** atau gizi kurang di bawah **minus dua standar deviasi**. **Weight faltering** adalah **alarm dini** yang bisa terjadi bahkan saat status gizi masih tampak normal. [jeda 0.3s] Menurut **Permenkes RI Nomor dua Tahun dua ribu dua puluh**, waspadai **tiga pola grafik Buku KIA**: garis **memotong garis Z-score ke bawah**, **menurun tajam**, atau **terus mendatar**.
@@ -149,13 +149,13 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 [empatik namun tegas] Kelompok kedua, **lima red flags Perilaku**: **fiksasi makanan ekstrem**, praktik makan **memaksa atau berbahaya**, **berhenti makan mendadak pasca trauma** seperti tersedak hebat atau rawat inap, **refleks muntah antisipatif** sebelum makanan menyentuh mulut, dan **gagal tumbuh** di persimpangan keduanya. [jeda 0.3s] Studi **Jung tahun dua ribu enam belas** mencatat **enam puluh lima koma lima persen** anak dengan kondisi medis juga mengalami gangguan perilaku makan.
 
 ### [s08 · 3:26–3:49] Skrining Tenang di Rumah — Red Flag Checker *(50 kata)*
-[hangat, melegakan] Sekarang, ubah cemas menjadi **pengamatan objektif** lewat **Red Flag Checker** di halaman ini. Bila **nol tanda tercentang**, tarik napas lega: si kecil aman dioptimalkan di rumah dengan **feeding rules**, **sDOR**, dan **Food Journal**. [jeda 0.3s] Bila minimal **satu tanda tercentang**, jangan berkecil hati; itu justru **keberhasilan** Bun dan Ayah menangkap sinyal dini.
+[hangat, melegakan] Sekarang, ubah cemas menjadi **pengamatan objektif** lewat **Red Flag Checker** di halaman ini. Bila **nol tanda tercentang**, tarik napas lega: si kecil aman dioptimalkan di rumah dengan **feeding rules**, **sDOR**, dan **Food Journal**. [jeda 0.3s] Bila minimal **satu tanda tercentang**, jangan berkecil hati; itu justru **keberhasilan** Bunda dan Ayah menangkap sinyal dini.
 
 ### [s09 · 3:49–4:19] Kompas 2 Tingkat Urgensi — Kapan ke IGD vs Jadwalkan ke Sp.A *(65 kata)*
 [tenang, serius, tegas-protektif] Gunakan **dua tingkat urgensi** ini agar langkah selalu tepat. **Segera ke IGD** bila si kecil **sesak napas**, **tersedak akut atau membiru**, **muntah menyemprot berulang dengan tanda dehidrasi**, **buang air besar berdarah banyak**, atau **demam tinggi disertai sangat lemas**. [jeda 0.4s] **Jadwalkan segera ke Dokter Spesialis Anak** bila ada minimal satu red flag pertumbuhan, organik, atau perilaku, atau penolakan makan belum membaik setelah **dua minggu** feeding rules konsisten.
 
 ### [s10 · 4:19–4:40] Ringkasan & Jembatan ke Lesson 5.2 (Dental Home) *(45 kata)*
-[hangat, mantap, menyemangati] Kini Bun dan Ayah memegang **kompas pertumbuhan** dan **dua kelompok red flags** yang utuh. Kerjakan **Red Flag Checker** dan kuis di bawah, lalu di **Lesson lima titik dua** kita akan memeriksa area yang paling sering luput saat anak menolak mengunyah: **kesehatan gigi** dan **Dental Home**.
+[hangat, mantap, menyemangati] Kini Bunda dan Ayah memegang **kompas pertumbuhan** dan **dua kelompok red flags** yang utuh. Kerjakan **Red Flag Checker** dan kuis di bawah, lalu di **Lesson lima titik dua** kita akan memeriksa area yang paling sering luput saat anak menolak mengunyah: **kesehatan gigi** dan **Dental Home**.
 
 ---
 
@@ -180,7 +180,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
   - Bawah (`y: 865`): kartu disclaimer utuh `#1A2744` (`rx: 20px`, border keliling `1.8px` `#5B6B8F`, nol left-border stripe) + chip Lucide `Stethoscope` `#D5F1E8`: `"Panduan edukasi berbasis bukti — bukan pengganti pemeriksaan langsung Dokter Spesialis Anak (Sp.A)"`.
 - **Visual Hero:** `compass-balance-scale.svg` yang meredam ayunan dua kutub menjadi kompas tenang bercahaya Teal.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"Selamat datang di Modul lima, Bun dan Ayah"* → Pill `MODUL 5` & slab miring `Red Flags Pertumbuhan & Klinis` masuk lentur.
+  - Saat VO: *"Selamat datang di Modul lima, Bunda dan Ayah"* → Pill `MODUL 5` & slab miring `Red Flags Pertumbuhan & Klinis` masuk lentur.
   - Saat VO: *"panik saat anak makan sedikit dua hari"* → Palang kiri menukik, chip Coral `"2 Hari"` berdenyut.
   - Saat VO: *"menunda meski berat badan dua bulan mendatar"* → Palang kanan menukik, chip Slate `"2 Bulan Datar"` muncul.
   - Saat VO: *"memberi kompas tenang"* → Palang terkunci horizontal 0°, lingkaran kompas Teal mengembang mantap di tengah.
@@ -364,7 +364,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 - **Teks On-Screen & Kinetic Word-Sync:**
   - Saat VO: *"ubah cemas menjadi pengamatan objektif lewat Red Flag Checker"* → Antarmuka 2-tab di atas muncul bersih.
   - Saat VO: *"nol tanda tercentang, tarik napas lega... feeding rules, sDOR, dan Food Journal"* → Kartu kiri Teal menyala dengan 3 chip metode rumah.
-  - Saat VO: *"minimal satu tanda tercentang, jangan berkecil hati... keberhasilan Bun dan Ayah menangkap sinyal dini"* → Kartu kanan Star Yellow menyala hangat bersama `illo-heart.svg`.
+  - Saat VO: *"minimal satu tanda tercentang, jangan berkecil hati... keberhasilan Bunda dan Ayah menangkap sinyal dini"* → Kartu kanan Star Yellow menyala hangat bersama `illo-heart.svg`.
 - **Sitasi Mikro (`source_on_screen`):** `Tersedia sebagai komponen interaktif Red Flag Checker (2 kelompok Kerzner 2015) tepat di bawah video ini` (`Poppins 24px`, `#45557A`, `y: 1018`).
 - **Gerak Kamera & Transisi Morfik:** Drift tenang mendekat ke kartu kanan. **Transisi keluar (`3:48.2–3:49.0`):** panah `"Kompas Urgensi"` di kartu kanan membelah layar secara diagonal membuka panggung **Alert Crimson Deep** `s09`.
 - **Cue Musik & SFX:** `sfx_check_chime` pada Kartu Kiri; perkusi musik berhenti lembut masuk `s09`.

@@ -69,7 +69,7 @@
 
 ### Profil Vokal & Delivery
 - **Persona:** Mentor parenting ilmiah yang jernih, tenang, penuh empati, dan menumbuhkan rasa *"oh, masuk akal banget!"*.
-- **Sapaan Wajib:** **"Bun, Ayah"** / **"Bun dan Ayah"** dan **"si kecil"**.
+- **Sapaan Wajib:** **"Bunda, Ayah"** / **"Bunda dan Ayah"** dan **"si kecil"**.
 - **Tempo Target:** **~130 WPM** — jeda halus `0.3–0.5s` saat berpindah daftar 5 perilaku (`s03`) dan saat membandingkan Zona 2 vs Zona 3 (`s06`) agar mata penonton sempat memindai grafis.
 - **Dinamika Emosi:**
   - `s01`: Ringan, akrab, menyentuh pengalaman harian di meja makan.
@@ -115,7 +115,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 
 ### [s01 · 0:00–0:17] Pembuka — Sendok Mendekat, Mulut Tertutup *(38 kata)*
 `[akrab, ringan, empatik]`  
-Bun, Ayah, pernah nggak baru selesai menata **mangkuk makan** penuh harapan, eh begitu **sendok mendekat**, si kecil langsung menutup mulut rapat? `[jeda 0.4s]` Sebelum panik memberi label, yuk samakan dulu: **apa sebenarnya GTM itu**, dan kapan penolakan makan masih **normal**? `[jeda 0.4s]`
+Bunda, Ayah, pernah nggak baru selesai menata **mangkuk makan** penuh harapan, eh begitu **sendok mendekat**, si kecil langsung menutup mulut rapat? `[jeda 0.4s]` Sebelum panik memberi label, yuk samakan dulu: **apa sebenarnya GTM itu**, dan kapan penolakan makan masih **normal**? `[jeda 0.4s]`
 
 ### [s02 · 0:17–0:39] Analogi Demam — GTM Adalah Gejala, Bukan Nama Penyakit *(47 kata)*
 `[jernih, menenangkan]`  
@@ -131,7 +131,7 @@ Kabar yang cukup melegakan: penelitian multisenter IDAI mencatat **penyebab ters
 
 ### [s05 · 1:29–1:55] Food Neophobia — Sistem Keamanan Bawaan Otak Anak *(54 kata)*
 `[penuh rasa ingin tahu, menghangatkan]`  
-Nah, tidak semua penolakan makan itu tanda bahaya, Bun dan Ayah. Ada fase perkembangan normal bernama **food neophobia**, yaitu kehati-hatian alami terhadap **makanan baru** atau asing. `[jeda 0.3s]` Tinjauan sistematis atas **142 artikel ilmiah** menjelaskan ini adalah **mekanisme pelindung evolusioner** yang mulai menguat sejak usia **18 sampai 24 bulan**, tepat saat si kecil makin lancar berjalan. `[jeda 0.4s]`
+Nah, tidak semua penolakan makan itu tanda bahaya, Bunda dan Ayah. Ada fase perkembangan normal bernama **food neophobia**, yaitu kehati-hatian alami terhadap **makanan baru** atau asing. `[jeda 0.3s]` Tinjauan sistematis atas **142 artikel ilmiah** menjelaskan ini adalah **mekanisme pelindung evolusioner** yang mulai menguat sejak usia **18 sampai 24 bulan**, tepat saat si kecil makin lancar berjalan. `[jeda 0.4s]`
 
 ### [s06 · 1:55–2:25] Peta Spektrum 3 Zona — Fluktuasi, Neophobia, atau Bermasalah? *(67 kata)*
 `[jelas, kontras tenang antara normal vs bermasalah]`  

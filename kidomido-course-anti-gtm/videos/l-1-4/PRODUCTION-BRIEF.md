@@ -71,7 +71,7 @@
 
 ### Profil Vokal & Delivery
 - **Persona:** Teman seperjalanan parenting yang sangat paham betapa lelahnya sore hari mengurus batita, lembut namun jernih saat membongkar mekanisme *mindless eating*.
-- **Sapaan Wajib:** **"Bun, Ayah"** / **"Bun dan Ayah"** dan **"si kecil"**.
+- **Sapaan Wajib:** **"Bunda, Ayah"** / **"Bunda dan Ayah"** dan **"si kecil"**.
 - **Tempo Target:** **~128 WPM** — tempo sedikit lebih santai untuk memberi jeda pada angka besar (`61.674 anak`), batas usia WHO/AAP/IDAI (`s06`), dan 4 tonggak rencana sapih layar 7 hari (`s07`).
 - **Dinamika Emosi:**
   - `s01`: Akrab, melepaskan rasa bersalah (*"lahir dari niat baik, bukan karena orang tua malas"*).
@@ -114,7 +114,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 
 ### [s01 · 0:00–0:19] Pembuka — Saat Ponsel Dimatikan, Mulut Langsung Terkunci *(40 kata)*
 `[akrab, empatik, memahami rasa lelah sore hari]`  
-Lagi capek seharian, begitu **video di ponsel** dinyalakan, suapan mendadak lancar. Rasanya lega sebentar, sampai beberapa minggu kemudian, saat **layar dimatikan** mulut si kecil **langsung terkunci**. `[jeda 0.4s]` `[lembut, menenangkan]` Tenang Bun, Ayah. Menyalakan layar lahir dari **niat baik**, bukan karena orang tua malas. `[jeda 0.4s]`
+Lagi capek seharian, begitu **video di ponsel** dinyalakan, suapan mendadak lancar. Rasanya lega sebentar, sampai beberapa minggu kemudian, saat **layar dimatikan** mulut si kecil **langsung terkunci**. `[jeda 0.4s]` `[lembut, menenangkan]` Tenang Bunda, Ayah. Menyalakan layar lahir dari **niat baik**, bukan karena orang tua malas. `[jeda 0.4s]`
 
 ### [s02 · 0:19–0:43] Studi Lokal Sumedang — Korelasi Kuat r = 0,751, Baca Secara Jujur *(52 kata)*
 `[jernih, kritis-objektif]`  
@@ -138,7 +138,7 @@ Tiga pedoman resmi dunia dan Indonesia punya garis yang sejalan. **WHO 2019** ti
 
 ### [s07 · 2:21–2:45] Coba di Rumah — Rencana Sapih Layar 7 Hari Tanpa Drama *(52 kata)*
 `[hangat, praktis, mudah dibayangkan]`  
-Menyapih layar bukan lomba satu hari, Bun dan Ayah. Mulai pelan lewat **rencana tujuh hari**: **sepakati** dulu bersama pasangan dan pengasuh, buat **tempat parkir ponsel** jauh dari meja makan, **beri tahu** si kecil saat sedang ceria, ganti layar dengan **interaksi hangat** seperti memegang sendok sendiri, lalu **duduk makan bersama** sebagai teladan nyata. `[jeda 0.4s]`
+Menyapih layar bukan lomba satu hari, Bunda dan Ayah. Mulai pelan lewat **rencana tujuh hari**: **sepakati** dulu bersama pasangan dan pengasuh, buat **tempat parkir ponsel** jauh dari meja makan, **beri tahu** si kecil saat sedang ceria, ganti layar dengan **interaksi hangat** seperti memegang sendok sendiri, lalu **duduk makan bersama** sebagai teladan nyata. `[jeda 0.4s]`
 
 ### [s08 · 2:45–3:13] Kunci Emas 3–5 Hari Pertama Transisi *(60 kata)*
 `[menenangkan di awal, tegas-peduli di rujukan medis]`  

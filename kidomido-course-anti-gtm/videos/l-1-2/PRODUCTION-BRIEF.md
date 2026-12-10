@@ -75,7 +75,7 @@
 
 ### Profil Vokal & Delivery
 - **Persona:** Mentor parenting hangat yang jujur dan tajam pada bukti ilmiah — mampu memeluk emosi orang tua di awal (`s01`) lalu mengurai mitos dengan lugas tanpa nada menggurui.
-- **Sapaan Wajib:** **"Bun dan Ayah"** dan **"si kecil"**.
+- **Sapaan Wajib:** **"Bunda dan Ayah"** dan **"si kecil"**.
 - **Tempo Target:** **~130 WPM** — perlambat tipis (~122 WPM) saat menyebut rentang mililiter susu di `s07` dan pelurusan WHO 2023 vs WHO 2005 di `s08` agar penonton mudah mencerna angka.
 - **Dinamika Emosi:**
   - `s01`: Hangat, merangkul (*"peluk diri sendiri dulu. Semua lahir dari rasa sayang"*).
@@ -120,7 +120,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 
 ### [s01 · 0:00–0:20] Pembuka — Tiga Refleks yang Lahir dari Rasa Sayang *(43 kata)*
 `[hangat, merangkul, tidak menghakimi]`  
-Si kecil baru makan **tiga suap** lalu menutup mulut rapat. Refleks kita biasanya cepat: membujuk sambil **menekan**, menyalakan **video** atau menggendong keliling, atau langsung membuatkan **sebotol susu**. `[jeda 0.4s]` `[lembut, empatik]` Kalau Bun dan Ayah pernah melakukan ketiganya, **peluk diri sendiri dulu**. Semua lahir dari **rasa sayang**. `[jeda 0.5s]`
+Si kecil baru makan **tiga suap** lalu menutup mulut rapat. Refleks kita biasanya cepat: membujuk sambil **menekan**, menyalakan **video** atau menggendong keliling, atau langsung membuatkan **sebotol susu**. `[jeda 0.4s]` `[lembut, empatik]` Kalau Bunda dan Ayah pernah melakukan ketiganya, **peluk diri sendiri dulu**. Semua lahir dari **rasa sayang**. `[jeda 0.5s]`
 
 ### [s02 · 0:20–0:44] Jebakan #1 (Bagian A) — Suap Paksa & Fakta Jujur Lumeng 2018 *(51 kata)*
 `[jernih, informatif]`  
@@ -152,7 +152,7 @@ Satu pelurusan penting soal WHO: pedoman **WHO 2023** **tidak menetapkan batas m
 
 ### [s09 · 3:12–3:33] Coba di Rumah — 4 Langkah Audit Ringan Hari Ini *(45 kata)*
 `[praktis, ringan, mengajak mencoba]`  
-Mulai hari ini, Bun dan Ayah bisa coba **empat audit ringan**: **hitung total mililiter susu** si kecil selama 24 jam lewat **kalkulator di bawah**, tawarkan hanya **air putih** di sela jadwal makan, ganti kalimat paksaan menjadi **respons netral**, dan sepakati komitmen **bebas distraksi** bersama pengasuh. `[jeda 0.4s]`
+Mulai hari ini, Bunda dan Ayah bisa coba **empat audit ringan**: **hitung total mililiter susu** si kecil selama 24 jam lewat **kalkulator di bawah**, tawarkan hanya **air putih** di sela jadwal makan, ganti kalimat paksaan menjadi **respons netral**, dan sepakati komitmen **bebas distraksi** bersama pengasuh. `[jeda 0.4s]`
 
 ### [s10 · 3:33–3:51] Penutup & Jembatan ke Lesson 1.3 *(40 kata)*
 `[hangat, optimis, memberdayakan]`  

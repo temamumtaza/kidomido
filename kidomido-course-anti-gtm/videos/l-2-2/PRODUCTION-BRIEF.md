@@ -72,7 +72,7 @@ Dokumen ini adalah panduan produksi menyeluruh (*all-out*) siap eksekusi untuk M
 
 ### 2.1 Karakter Suara & Delivery
 - **Persona:** Hangat, akrab, teliti namun sangat menenangkan — khususnya saat meredakan kepanikan orang tua soal "jangan-jangan anakku alergi susu" (ESPGHAN 2024) dan mematahkan rasa bersalah orang tua yang sempat menyangka anak "sedang mengejan" saat *stool withholding*.
-- **Sapaan Wajib:** **"Bun, Ayah"** / **"Bun dan Ayah"** dan **"si kecil"**.
+- **Sapaan Wajib:** **"Bunda, Ayah"** / **"Bunda dan Ayah"** dan **"si kecil"**.
 - **Tempo:** **`~130 WPM`** (`~2,18 kata/detik`), dengan sedikit perlambatan empatik di `s04` (peringatan *overdiagnosis*), `s06` (bongkar salah paham *stool withholding*), dan `s10` (pemisahan tegas IGD vs kontrol Sp.A).
 
 ### 2.2 Perintah CLI TTS (Siap Copy-Paste — OpenRouter Gemini TTS)
@@ -98,11 +98,11 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 
 ### [s01 · 0:00–0:22] Pembuka — Empati Dua Teka-Teki Perut
 [hangat, mengajak berempati dengan ringan]
-Bun, Ayah, bayangkan kita sedang sakit perut melilit atau empat hari tidak buang air besar. [jeda 0.35s] Melihat makanan saja langsung **enek**, bukan? Hal serupa bisa dirasakan si kecil. [jeda 0.45s] [nada detektif ramah] Di **Lesson 2.2** kita menyelidiki dua tersangka saluran cerna pemicu GTM: **Alergi Protein Susu Sapi** dan **konstipasi fungsional**.
+Bunda, Ayah, bayangkan kita sedang sakit perut melilit atau empat hari tidak buang air besar. [jeda 0.35s] Melihat makanan saja langsung **enek**, bukan? Hal serupa bisa dirasakan si kecil. [jeda 0.45s] [nada detektif ramah] Di **Lesson 2.2** kita menyelidiki dua tersangka saluran cerna pemicu GTM: **Alergi Protein Susu Sapi** dan **konstipasi fungsional**.
 
 ### [s02 · 0:22–0:41] Catatan Medis Penting
 [tenang, jernih, penuh tanggung jawab]
-**Catatan medis penting** dulu. Materi ini bersifat **edukatif** agar Bun dan Ayah mencatat gejala secara objektif, **bukan mendiagnosis sendiri**. [jeda 0.4s] [penekanan lembut] Jangan menghentikan seluruh produk susu jangka panjang atau memberi **obat pencahar** pada bayi dan batita tanpa arahan Dokter Spesialis Anak.
+**Catatan medis penting** dulu. Materi ini bersifat **edukatif** agar Bunda dan Ayah mencatat gejala secara objektif, **bukan mendiagnosis sendiri**. [jeda 0.4s] [penekanan lembut] Jangan menghentikan seluruh produk susu jangka panjang atau memberi **obat pencahar** pada bayi dan batita tanpa arahan Dokter Spesialis Anak.
 
 ### [s03 · 0:41–1:16] APSS Saluran Cerna — Pola Lambat 48–72 Jam & 16% Tumpang Tindih GER
 [informatif, runtut, jelas pada angka waktu]

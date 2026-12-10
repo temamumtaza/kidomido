@@ -78,10 +78,10 @@
 
 ### Profil Vokal & Delivery
 - **Persona:** Hangat, tulus, merayakan dan sangat memberdayakan — seperti mentor sahabat keluarga yang memberi tepuk bahu bangga di garis akhir kursus sambil tetap menjaga pagar keselamatan klinis dengan tegas.
-- **Sapaan Wajib:** **"Bun dan Ayah"** dan **"si kecil"**.
+- **Sapaan Wajib:** **"Bunda dan Ayah"** dan **"si kecil"**.
 - **Tempo Target:** **~130 WPM** — antusias-hangat di `s01` dan `s08–s09`, serius-jernih-tenang di `s02` (pengaman Red Flags), dan ritmis-rapi di `s04–s05` (4 fase bertahap).
 - **Dinamika Emosi:**
-  - `s01`: Hangat, merayakan pencapaian 5 modul (*"Selamat sudah sampai di garis awal yang baru, Bun dan Ayah!"*).
+  - `s01`: Hangat, merayakan pencapaian 5 modul (*"Selamat sudah sampai di garis awal yang baru, Bunda dan Ayah!"*).
   - `s02`: Serius, tegas-protektif namun tidak membuat takut (*"jangan tunggu hari ke empat belas; segera bawa ke Dokter Spesialis Anak"*).
   - `s03–s05`: Ringan, terstruktur, bikin merasa "ini sangat mungkin aku lakukan di rumah!".
   - `s06`: Objektif, tenang, tegas pada data bukan tebak-tebakan.
@@ -97,7 +97,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
   --file videos/l-6-0/vo-script.txt \
   --out videos/l-6-0/assets/vo.wav \
   --voice Zephyr \
-  --instructions "Speak in warm, genuinely celebratory, empowering Indonesian like a trusted pediatric mentor congratulating parents (Bun dan Ayah) on completing all five modules and guiding them into their calm 14-day action plan. Keep a steady, uplifting pace around 130 words per minute with clear pauses between scenes. Pronounce terms cleanly: red flags (RED flegs), Pediatric Feeding Disorder (pe-di-A-trik FI-ding dis-OR-der), Goday (GO-dei), IDAI (i-da-i), sDOR (es-de-o-er), Food Journal (fud JUR-nal), mBSFS-C (em-be-es-ef-es-se), fluoride (FLU-o-raid), Food Chaining (fud CEI-ning), Buku KIA (buku ka-i-a), worksheet PDF (WERK-sit pe-de-ef), Post-test (POST-tes), Kidomido (ki-do-MI-do). Sound warmly celebratory at the opening, clearly serious and protective during the Red Flag safety rule before Day 14, structured and encouraging across the four phases, crisp on the Day-14 matrix and Post-test threshold, and deeply heartfelt on the closing farewell."
+  --instructions "Speak in warm, genuinely celebratory, empowering Indonesian like a trusted pediatric mentor congratulating parents (Bunda dan Ayah) on completing all five modules and guiding them into their calm 14-day action plan. Keep a steady, uplifting pace around 130 words per minute with clear pauses between scenes. Pronounce terms cleanly: red flags (RED flegs), Pediatric Feeding Disorder (pe-di-A-trik FI-ding dis-OR-der), Goday (GO-dei), IDAI (i-da-i), sDOR (es-de-o-er), Food Journal (fud JUR-nal), mBSFS-C (em-be-es-ef-es-se), fluoride (FLU-o-raid), Food Chaining (fud CEI-ning), Buku KIA (buku ka-i-a), worksheet PDF (WERK-sit pe-de-ef), Post-test (POST-tes), Kidomido (ki-do-MI-do). Sound warmly celebratory at the opening, clearly serious and protective during the Red Flag safety rule before Day 14, structured and encouraging across the four phases, crisp on the Day-14 matrix and Post-test threshold, and deeply heartfelt on the closing farewell."
 ```
 
 ### Arahan Musik Bed (BGM) & Ducking
@@ -123,7 +123,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 > **Sinkronisasi 100%:** Seluruh kata lisan di bawah ini (tanpa tag `[...]` dan `**`) identik 100% karakter-demi-karakter (**415 kata**) dengan [vo-script.txt](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-6-0/vo-script.txt).
 
 ### [s01 · 0:00–0:20] Pembuka Hangat — Merayakan 5 Modul & Prinsip Bertahap *(43 kata)*
-[hangat, merayakan, tulus] **Selamat sudah sampai di garis awal yang baru**, Bun dan Ayah! Menuntaskan **lima modul** di tengah rutinitas mengasuh si kecil bukan hal kecil. [tenang, mengajak] Daripada mengubah sepuluh hal sekaligus lalu kelelahan, mari kita susun **Rencana Aksi empat belas hari** yang **tenang, bertahap, dan terukur**.
+[hangat, merayakan, tulus] **Selamat sudah sampai di garis awal yang baru**, Bunda dan Ayah! Menuntaskan **lima modul** di tengah rutinitas mengasuh si kecil bukan hal kecil. [tenang, mengajak] Daripada mengubah sepuluh hal sekaligus lalu kelelahan, mari kita susun **Rencana Aksi empat belas hari** yang **tenang, bertahap, dan terukur**.
 
 ### [s02 · 0:20–0:46] Pengaman Klinis Utama — Syarat Aman Red Flags (Jangan Tunggu Hari ke-14!) *(56 kata)*
 [serius, jernih, tegas-protektif] Satu **syarat keselamatan** sebelum memulai: Rencana Aksi ini khusus untuk anak **tanpa tanda bahaya atau red flags**. [jeda 0.3s] Jika kapan saja **sebelum hari ke empat belas** berat badan mendatar atau turun, si kecil **sulit menelan**, **tersedak berulang**, **kesakitan saat makan**, atau tampak **lemas dan pucat**, **jangan tunggu hari ke empat belas**; segera bawa ke **Dokter Spesialis Anak**.
@@ -147,7 +147,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 [antusias, membanggakan] Selanjutnya, selesaikan **sepuluh soal Post-test** lintas **Modul satu sampai lima** di bawah ini. Skor minimal **tujuh puluh lima persen** atau **delapan dari sepuluh benar** langsung membuka **Sertifikat Kidomido** siap cetak.
 
 ### [s09 · 2:56–3:11] Penutup Hangat & Memberdayakan *(33 kata)*
-[hangat, menyentuh, penuh harapan] Ingat selalu, memperbaiki pola makan si kecil adalah **perjalanan bertumbuh bersama**, bukan perlombaan mengosongkan piring. Terima kasih sudah belajar penuh cinta bersama **Kidomido**. Selamat melangkah dengan **hati yang lebih tenang**, Bun dan Ayah!
+[hangat, menyentuh, penuh harapan] Ingat selalu, memperbaiki pola makan si kecil adalah **perjalanan bertumbuh bersama**, bukan perlombaan mengosongkan piring. Terima kasih sudah belajar penuh cinta bersama **Kidomido**. Selamat melangkah dengan **hati yang lebih tenang**, Bunda dan Ayah!
 
 ---
 
@@ -171,7 +171,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
   - Tengah (`y: 350–785`): `five-modules-ribbon.svg` — 5 lencana modul (`M1 ✓` · `M2 ✓` · `M3 ✓` · `M4 ✓` · `M5 ✓`) menyala berurutan seperti lampu garis start, disambut `illo-star.svg` di kanan dan pita Teal: **`Bukan Mengubah 10 Hal Sehari · 4 Fase Tenang & Terukur`**.
 - **Visual Hero:** 5 lencana modul yang menyala berurutan mengunci garis awal baru.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"Selamat sudah sampai di garis awal yang baru, Bun dan Ayah!"* → Slab judul & `illo-star.svg` memantul hangat.
+  - Saat VO: *"Selamat sudah sampai di garis awal yang baru, Bunda dan Ayah!"* → Slab judul & `illo-star.svg` memantul hangat.
   - Saat VO: *"Menuntaskan lima modul..."* → Lencana `M1` s.d. `M5` tercentang cepat satu per satu.
   - Saat VO: *"Rencana Aksi empat belas hari yang tenang, bertahap, dan terukur"* → Pita Teal bawah mengembang mantap.
 - **Sitasi Mikro (`source_on_screen`):** `—` *(pembuka Unit Penutup 6.0)*
@@ -380,7 +380,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 - **Visual Hero:** Komposisi penutup hangat dan hening-bermakna yang menanamkan ketenangan jangka panjang.
 - **Teks On-Screen & Kinetic Word-Sync:**
   - Saat VO: *"perjalanan bertumbuh bersama, bukan perlombaan mengosongkan piring"* → Triptik ikon & dua baris judul kinetik tampil penuh kehangatan.
-  - Saat VO: *"Terima kasih sudah belajar penuh cinta bersama Kidomido. Selamat melangkah dengan hati yang lebih tenang, Bun dan Ayah!"* → `logo-mark.svg` & pill CTA bawah bersinar lembut hingga fade-out audio bersih.
+  - Saat VO: *"Terima kasih sudah belajar penuh cinta bersama Kidomido. Selamat melangkah dengan hati yang lebih tenang, Bunda dan Ayah!"* → `logo-mark.svg` & pill CTA bawah bersinar lembut hingga fade-out audio bersih.
 - **Sitasi Mikro (`source_on_screen`):** `—` *(penutup Kursus Anti-GTM KidoMido)*
 - **Gerak Kamera & Transisi Morfik:** Hold damai dengan *ambient glow breathing* hingga `3:11`.
 - **Cue Musik & SFX:** *Warm G-Major orchestral resolve* mengembang `+4 dB` lalu meluruh bersih di `3:11`.

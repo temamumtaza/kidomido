@@ -72,7 +72,7 @@ Dokumen ini adalah panduan produksi menyeluruh (*all-out*) siap eksekusi untuk M
 
 ### 2.1 Karakter Suara & Delivery
 - **Persona:** Hangat, terukur, melegakan — meredakan kekhawatiran orang tua yang mengira semua gumoh adalah GERD, sekaligus tegas-empatik membantu orang tua melepas ketergantungan "yang penting anak minum 4–5 botol susu".
-- **Sapaan Wajib:** **"Bun, Ayah"** dan **"si kecil"**.
+- **Sapaan Wajib:** **"Bunda, Ayah"** dan **"si kecil"**.
 - **Tempo:** **`~130 WPM`** (`~2,18 kata/detik`), ritme melambat sedikit pada `s07` (angka-angka batas mililiter pedoman & klarifikasi WHO 2023 vs 2005) agar pendengar dapat mencerna tiap batas dengan tenang.
 
 ### 2.2 Perintah CLI TTS (Siap Copy-Paste — OpenRouter Gemini TTS)
@@ -98,7 +98,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 
 ### [s01 · 0:00–0:25] Pembuka — Dua Wajah Ketidaknyamanan Lambung
 [hangat, bercerita kontras dengan lembut]
-Bun, Ayah, ada bayi yang baru melihat sendok sudah melengkungkan punggung dan menangis kesakitan. [jeda 0.35s] Di rumah lain, ada batita 15 bulan yang tak menyentuh nasi tapi sudah habis **empat sampai lima botol susu** sejak pagi. [jeda 0.4s] Benang merahnya sering sama: **ketidaknyamanan lambung** pemicu GTM. Di **Lesson 2.3** kita bedah **GERD** dan **overfeeding susu**.
+Bunda, Ayah, ada bayi yang baru melihat sendok sudah melengkungkan punggung dan menangis kesakitan. [jeda 0.35s] Di rumah lain, ada batita 15 bulan yang tak menyentuh nasi tapi sudah habis **empat sampai lima botol susu** sejak pagi. [jeda 0.4s] Benang merahnya sering sama: **ketidaknyamanan lambung** pemicu GTM. Di **Lesson 2.3** kita bedah **GERD** dan **overfeeding susu**.
 
 ### [s02 · 0:25–0:43] Catatan Medis Penting
 [tenang, jernih, penuh tanggung jawab]

@@ -47,7 +47,7 @@ Untuk setiap video `videos/l-X-Y/`:
      --out videos/l-X-Y/assets/vo.wav \
      --instructions "<salin --instructions spesifik dari Bagian 2 PRODUCTION-BRIEF.md>"
    ```
-   - Suara default: hangat, empatik, tenang, tidak menggurui, menyapa **"Bun dan Ayah"** serta **"si kecil"**, tempo `~128–132 kata/menit`.
+   - Suara default: hangat, empatik, tenang, tidak menggurui, menyapa **"Bunda dan Ayah"** serta **"si kecil"**, tempo `~128–132 kata/menit`.
    - Jika memakai pengisi suara manusia (*voice talent*), berikan Bagian 3 (*Director's Read*) di `PRODUCTION-BRIEF.md` untuk arahan intonasi + `vo-script.txt` untuk teleprompter.
 2. **Desain Musik Bed & Mixing Audio:**
    - Musik latar lembut-hangat (*warm acoustic marimba / gentle plucked piano / soft lo-fi felt*, `88–104 BPM` untuk edukasi tenang; lebih melandai di segmen *Alert Crimson*).

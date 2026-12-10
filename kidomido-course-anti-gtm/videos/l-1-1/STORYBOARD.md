@@ -3,13 +3,13 @@
 ## Style Brief (HyperFrames Kinetic × Motion Graphic × Data Explainer — Palette v1.1 "Teal Kalem")
 
 - **Resolusi & Mesin:** `1920×1080`, 30 fps, HTML + CSS + GSAP 3 (`window.__timelines`), 100% orisinal dan tersinkronisasi penuh dengan `research/modul-01-evidence.md` dan `01-01-apa-itu-gtm.mdx`.
-- **Tema & Rasa:** Jernih, melegakan, detektif ilmiah — membantu Bun/Ayah membedakan penolakan makan yang normal dari yang perlu dievaluasi.
+- **Tema & Rasa:** Jernih, melegakan, detektif ilmiah — membantu Bunda/Ayah membedakan penolakan makan yang normal dari yang perlu dievaluasi.
 - **Palet Resmi v1.1 "Teal Kalem":** Navy `#1A2744` / `#0F1A30`, Teal `#12977A` / `#0E7C64` / `#D5F1E8`, Kidomido Red `#FF5757` / `#E5483F` / `#FFE4E0`, Star Yellow `#FCBF10` / `#FFF2C7`, Slate `#5B6B8F` / `#45557A` / `#E8EBF2`, Alert Crimson `#D93B3B` / `#B82B2B` / `#FDECEC`, Off-white `#F6F7F4` / `#FFFFFF`.
 - **Aturan Visual Keras:** **Tanpa maskot, tanpa wajah/karakter manusia, tanpa emoji.** Menggunakan objek flat-vector SVG (termometer, mangkuk, perisai otak, penggaris spektrum 3 zona, stopwatch 60 detik, buku KIA) dan ikon Lucide 2px di chip tint-100.
 - **Tipografi:** **Fredoka** (`600`–`700`, display kinetik + `tabular-nums`) + **Poppins** (`400`–`600`, label instrumen & sitasi mikro `24px–28px` di pojok bawah).
 - **Permukaan & Selang-Seling Panggung (≥ 2 lapis per adegan):** Dark Navy mesh → Off-white Slate-grid → Dark Navy Coral-glow → Color-block Slate → Off-white Yellow-halo → Dark Navy Tri-Tone Spectrum → Off-white Split Coral/Teal → Color-block Deep Teal → Dark Navy Finale.
 - **Tanda Tangan Gerak & Transisi Morfik (zero fade-slide):** Slab pill miring (`-2deg` s.d. `-3deg`), angka/teks hantu di latar, transisi bermotivasi: ayunan sendok iris wipe → tanda sama dengan membelah layar → corong magnet menarik 5 kartu → zoom-in perisai otak → penggaris garis waktu berubah menjadi spektrum 3 zona → dive ke stopwatch 60 detik → ribbon pan Teal → 3D flip ke jembatan Lesson 1.2.
-- **Target Durasi & Ritme VO:** **~3:18** (198 detik), **416 kata**, ritme hangat ~126 kata/menit, sapaan **"Bun/Ayah"** dan **"si kecil"**.
+- **Target Durasi & Ritme VO:** **~3:18** (198 detik), **416 kata**, ritme hangat ~126 kata/menit, sapaan **"Bunda/Ayah"** dan **"si kecil"**.
 
 ---
 
@@ -17,7 +17,7 @@
 
 - still: boards/stills/frame-00.png
 - act: Act 1: Menyamakan Definisi GTM
-- words: Bun, Ayah… baru menata mangkuk penuh harapan, eh begitu sendok mendekat, si kecil langsung menutup mulut rapat? Sebelum panik memberi label, yuk samakan dulu: apa sebenarnya GTM itu, dan kapan penolakan makan masih normal?
+- words: Bunda, Ayah… baru menata mangkuk penuh harapan, eh begitu sendok mendekat, si kecil langsung menutup mulut rapat? Sebelum panik memberi label, yuk samakan dulu: apa sebenarnya GTM itu, dan kapan penolakan makan masih normal?
 - description: Panggung gelap Navy `#0F1A30` dengan mesh glow Teal `#12977A` dan Coral `#FF5757`, serta teks hantu "01.1 · GTM". Di tengah melayang flat-vector mangkuk hangat dan sendok yang berhenti di udara; slab miring `-2.5deg` Coral bertuliskan "Apa itu GTM?" menghantam layar, disusul pill miring Teal "Normal vs Bermasalah". Transisi keluar: sendok berayun membuka sapuan iris melingkar Off-white `#F6F7F4` menuju Frame 2.
 - source_on_screen: — (pembuka Lesson 1.1)
 
@@ -49,7 +49,7 @@
 
 - still: boards/stills/frame-04.png
 - act: Act 2: Membedakan Fase Normal vs Bermasalah
-- words: Nah, tidak semua penolakan makan itu tanda bahaya, Bun dan Ayah. Ada fase perkembangan normal bernama food neophobia—yaitu kehati-hatian alami terhadap makanan baru atau asing. Tinjauan terhadap 142 artikel ilmiah menjelaskan ini adalah mekanisme pelindung evolusioner yang mulai menguat sejak usia 18–24 bulan, tepat saat si kecil makin lancar berjalan.
+- words: Nah, tidak semua penolakan makan itu tanda bahaya, Bunda dan Ayah. Ada fase perkembangan normal bernama food neophobia—yaitu kehati-hatian alami terhadap makanan baru atau asing. Tinjauan terhadap 142 artikel ilmiah menjelaskan ini adalah mekanisme pelindung evolusioner yang mulai menguat sejak usia 18–24 bulan, tepat saat si kecil makin lancar berjalan.
 - description: Kanvas terang Off-white `#F6F7F4` berlapis halo besar Star Yellow `#FFF2C7` dan teks hantu "NEOPHOBIA". Di tengah: ilustrasi flat-vector perisai daun hijau dan piring makanan baru di atas garis waktu usia `tabular-nums`: titik mulai menguat `18–24 bln` → puncak `2–5 thn` → fase normal `2–6 thn`. Dua chip data Slate melayang di sisi kanan: "142 artikel ilmiah (Del Campo, 2024)" dan "19 studi · 12,8%–100% (Torres, 2020)". Transisi keluar: garis waktu horizontal di bawah meluas dan terpecah menjadi penggaris spektrum 3 warna menuju Frame 6.
 - source_on_screen: Sumber: Dovey et al., 2008; Torres et al., 2020 (19 studi); Del Campo et al., 2024 (142 artikel); RSA UGM, 2025
 

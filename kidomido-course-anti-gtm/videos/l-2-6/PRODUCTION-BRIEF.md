@@ -62,12 +62,12 @@
 
 ## 2. Arahan Suara (TTS / Voice Talent) & Desain Audio
 
-- **Karakter Suara:** Hangat, berempati, dan melegakan — mengajak Bun/Ayah menertawakan sedikit pola harian yang sering tidak disadari ("oh iya, ternyata jam 10.30 sempat makan biskuit!"), lalu membangun rasa percaya diri lewat sains RCT yang jujur dan mudah dicerna.
+- **Karakter Suara:** Hangat, berempati, dan melegakan — mengajak Bunda/Ayah menertawakan sedikit pola harian yang sering tidak disadari ("oh iya, ternyata jam 10.30 sempat makan biskuit!"), lalu membangun rasa percaya diri lewat sains RCT yang jujur dan mudah dicerna.
 - **Target Mixing & Loudness:** VO **`-14 LUFS`** integrated (`true peak ≤ -1,0 dBTP`); sibilance dikontrol lembut (*de-esser* ringan pada `6–8 kHz`).
 - **Perintah CLI OpenRouter TTS (Siap Copy-Paste):**
 
 ```bash
-PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs --file videos/l-2-6/vo-script.txt --out videos/l-2-6/assets/vo.wav --instructions "Speak in warm, reassuring, clear Indonesian like a friendly pediatrician guiding parents (Bun dan Ayah) without blame. Keep a smooth conversational pace around 130 words per minute with clear breathing pauses between paragraphs. Pronounce English and scientific terms cleanly: self-regulation (self re-gyu-LEI-syen), grazing (GREI-zing), Pediatric Feeding Disorder, false sense of satiety (fols sens of sa-TAI-e-ti), over-control, override (o-ver-RAID), Perez-Escamilla (PE-res es-ka-MI-ya), Recipe Four Success (RE-si-pi for sak-SES), Early Head Start, responsive feeding, sensitive scaffolding. Slow down subtly when reading the four statistical outcomes (nilai d nol koma sembilan lima, delapan tujuh, lima delapan, lima tujuh) so parents can absorb the science easily."
+PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs --file videos/l-2-6/vo-script.txt --out videos/l-2-6/assets/vo.wav --instructions "Speak in warm, reassuring, clear Indonesian like a friendly pediatrician guiding parents (Bunda dan Ayah) without blame. Keep a smooth conversational pace around 130 words per minute with clear breathing pauses between paragraphs. Pronounce English and scientific terms cleanly: self-regulation (self re-gyu-LEI-syen), grazing (GREI-zing), Pediatric Feeding Disorder, false sense of satiety (fols sens of sa-TAI-e-ti), over-control, override (o-ver-RAID), Perez-Escamilla (PE-res es-ka-MI-ya), Recipe Four Success (RE-si-pi for sak-SES), Early Head Start, responsive feeding, sensitive scaffolding. Slow down subtly when reading the four statistical outcomes (nilai d nol koma sembilan lima, delapan tujuh, lima delapan, lima tujuh) so parents can absorb the science easily."
 ```
 
 - **Arahan Musik Bed:**
@@ -107,7 +107,7 @@ PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temam
 [empatik, tanpa menghakimi] Jebakan kedua, **kontrol berlebih** atau **over-control**, seperti memaksa si kecil menghabiskan **dua suap terakhir** demi piring bersih meski ia sudah menggeleng. [jeda 0.3s] Tinjauan **Perez-Escamilla** mengingatkan bahwa tekanan semacam ini berpotensi **menimpa, atau override**, sinyal lapar kenyang internal anak sekaligus menghambat kemandirian makannya.
 
 ### [s05 · 1:41–2:11] Kabar Baik Sains — Desain RCT Recipe 4 Success (Nix 2021) *(64 kata)*
-[lembut bertanya, lalu segera melegakan] Apakah sinyal itu telanjur rusak permanen? [jeda 0.3s] **Tidak, Bun dan Ayah.** Uji acak terkontrol **Recipe Four Success** oleh **Nix** dan kolega di jurnal **Pediatrics** melibatkan **tujuh puluh tiga** pasangan orang tua dan batita usia **delapan belas sampai tiga puluh enam bulan** peserta Early Head Start, dengan **enam puluh enam** pasangan menyelesaikan **sepuluh minggu** pendampingan memasak sederhana bersama, **responsive feeding**, dan arahan hangat dengan penilai tersamar.
+[lembut bertanya, lalu segera melegakan] Apakah sinyal itu telanjur rusak permanen? [jeda 0.3s] **Tidak, Bunda dan Ayah.** Uji acak terkontrol **Recipe Four Success** oleh **Nix** dan kolega di jurnal **Pediatrics** melibatkan **tujuh puluh tiga** pasangan orang tua dan batita usia **delapan belas sampai tiga puluh enam bulan** peserta Early Head Start, dengan **enam puluh enam** pasangan menyelesaikan **sepuluh minggu** pendampingan memasak sederhana bersama, **responsive feeding**, dan arahan hangat dengan penilai tersamar.
 
 ### [s06 · 2:11–2:55] Empat Luaran Primer RCT Recipe 4 Success (Presisi `d = 0,95`) *(95 kata)*
 [tempo tenang, artikulasi jernih pada setiap angka] Mari baca **keempat luaran utamanya** secara presisi. [jeda 0.3s] Pertama, **komposit regulasi diri perilaku batita** meningkat besar dengan **nilai d nol koma sembilan lima** dan **p kurang dari nol koma nol nol satu**. [penekanan jujur, sedikit melambat] Ingat, angka ini mengukur **regulasi diri perilaku komposit** dari uji menunggu camilan, fokus tugas, dan kontrol emosi perilaku, **bukan** pengukuran langsung hormon lambung. [jeda 0.4s] Kedua, praktik **responsive feeding** orang tua naik besar dengan **d nol koma delapan tujuh**. Ketiga, pendampingan bertahap atau **sensitive scaffolding** naik sedang dengan **d nol koma lima delapan**. Keempat, **kebiasaan makan sehat batita** naik sedang dengan **d nol koma lima tujuh**.
@@ -242,7 +242,7 @@ PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temam
     - Bawah kartu: 3 pilar intervensi (`Responsive Feeding` + `Sensitive Scaffolding` + `Paparan 10–20×`).
 - **Visual Hero:** `rct-study-badge.svg` — ilustrasi desain 1:1 acak dengan simbol spatula + 4 bahan geometris sederhana (tomat, daun, telur, mangkuk).
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"Tidak, Bun dan Ayah."* → Slab pill Teal pop-in kuat dengan kilau Star Yellow.
+  - Saat VO: *"Tidak, Bunda dan Ayah."* → Slab pill Teal pop-in kuat dengan kilau Star Yellow.
   - Saat VO: *"Recipe Four Success oleh Nix dan kolega di jurnal Pediatrics"* → Kartu desain studi terbentang.
   - Saat VO: *"tujuh puluh tiga pasangan... delapan belas sampai tiga puluh enam bulan... enam puluh enam... sepuluh minggu"* → 4 modul angka menyala berurutan (`stagger 0.3s`).
   - Saat VO: *"memasak sederhana bersama, responsive feeding, dan arahan hangat dengan penilai tersamar"* → 3 pilar bawah + badge `Blinded` berkilau.

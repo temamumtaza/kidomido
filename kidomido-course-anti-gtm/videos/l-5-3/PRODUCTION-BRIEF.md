@@ -78,10 +78,10 @@
 
 ### Profil Vokal & Delivery
 - **Persona:** Hangat, sangat empatik, rapi dan menenangkan — seperti dokter koordinator klinik tumbuh kembang yang memandu orang tua melewati pintu-pintu layanan rumah sakit tanpa bingung dan tanpa rasa bersalah.
-- **Sapaan Wajib:** **"Bun dan Ayah"** dan **"si kecil"**.
+- **Sapaan Wajib:** **"Bunda dan Ayah"** dan **"si kecil"**.
 - **Tempo Target:** **~130 WPM** — pelankan tipis saat melafalkan akronim profesi (`Sp.KFR`, `Sp.KJ`, `Sp.KGA`) di `s05` dan daftar 4 bekal emas di `s07`.
 - **Dinamika Emosi:**
-  - `s01`: Merangkul hangat (*"Peluk diri sendiri dulu, Bun dan Ayah. Meminta bantuan tenaga ahli bukan tanda gagal"*).
+  - `s01`: Merangkul hangat (*"Peluk diri sendiri dulu, Bunda dan Ayah. Meminta bantuan tenaga ahli bukan tanda gagal"*).
   - `s02–s04`: Analitis jernih, jujur ilmiah pada catatan GERD, melegakan pada *"mengangkat rasa bersalah orang tua"*.
   - `s05–s06`: Sistematis, terarah, mudah diikuti saat memetakan tiap profesi dan 3 profil nyata.
   - `s07–s08`: Praktis, memberdayakan, penuh dukungan konkret.
@@ -97,7 +97,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
   --file videos/l-5-3/vo-script.txt \
   --out videos/l-5-3/assets/vo.wav \
   --voice Zephyr \
-  --instructions "Speak in warm, empathetic, well-structured Indonesian like a pediatric care coordinator guiding parents (Bun dan Ayah) through multidisciplinary feeding support without blame or stigma. Maintain a steady pace around 130 words per minute, articulating specialist abbreviations and numbers very clearly. Pronounce terms smoothly: Goday (GO-dei), Pediatric Feeding Disorder (pe-di-A-trik FI-ding dis-OR-der), PFD (pe-ef-de), GERD (gerd), oromotor (o-ro-MO-tor), VFSS (ve-ef-es-es), FEES (ef-i-i-es), Pergeline (per-zhe-LIN), Kerzner (KERZ-ner), THT (te-ha-te), Sp.A (es-pe-a), Sp.KFR (es-pe-ka-ef-er), Sp.KJ (es-pe-ka-je), Sp.KGA (es-pe-ka-ge-a), Dietisien (di-e-TI-si-en), AAPD (a-a-pe-de), Buku KIA (buku ka-i-a), Food Journal (fud JUR-nal), mBSFS-C (em-be-es-ef-es-se), weight faltering (WEIT FOL-te-ring). Sound deeply reassuring at the opening, honestly scientific on the 4 domains, crisp on the Indonesian referral map and 4 consultation essentials, firmly protective on avoiding the 3-month chronic stage, and warmly celebratory at the end of Module 5."
+  --instructions "Speak in warm, empathetic, well-structured Indonesian like a pediatric care coordinator guiding parents (Bunda dan Ayah) through multidisciplinary feeding support without blame or stigma. Maintain a steady pace around 130 words per minute, articulating specialist abbreviations and numbers very clearly. Pronounce terms smoothly: Goday (GO-dei), Pediatric Feeding Disorder (pe-di-A-trik FI-ding dis-OR-der), PFD (pe-ef-de), GERD (gerd), oromotor (o-ro-MO-tor), VFSS (ve-ef-es-es), FEES (ef-i-i-es), Pergeline (per-zhe-LIN), Kerzner (KERZ-ner), THT (te-ha-te), Sp.A (es-pe-a), Sp.KFR (es-pe-ka-ef-er), Sp.KJ (es-pe-ka-je), Sp.KGA (es-pe-ka-ge-a), Dietisien (di-e-TI-si-en), AAPD (a-a-pe-de), Buku KIA (buku ka-i-a), Food Journal (fud JUR-nal), mBSFS-C (em-be-es-ef-es-se), weight faltering (WEIT FOL-te-ring). Sound deeply reassuring at the opening, honestly scientific on the 4 domains, crisp on the Indonesian referral map and 4 consultation essentials, firmly protective on avoiding the 3-month chronic stage, and warmly celebratory at the end of Module 5."
 ```
 
 ### Arahan Musik Bed (BGM) & Ducking
@@ -124,7 +124,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 > **Sinkronisasi 100%:** Seluruh kata lisan di bawah ini (tanpa tag `[...]` dan `**`) identik 100% karakter-demi-karakter (**573 kata**) dengan [vo-script.txt](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-5-3/vo-script.txt).
 
 ### [s01 · 0:00–0:26] Hook — Bingung Pilih Poli, Pelukan Anti-Stigma & Disclaimer *(57 kata)*
-[empatik, hangat] Saat si kecil butuh bantuan profesional, banyak orang tua bingung **mengetuk pintu poli mana dulu**: dokter anak, ahli gizi, terapis makan, psikolog, atau dokter gigi? [lembut, merangkul] **Peluk diri sendiri dulu**, Bun dan Ayah. Meminta bantuan tenaga ahli **bukan tanda gagal**, melainkan langkah bijak membangun **tim pendukung**. [jeda 0.4s] [jernih] Materi ini bersifat **edukatif** dan bukan pengganti evaluasi langsung **Dokter Spesialis Anak**.
+[empatik, hangat] Saat si kecil butuh bantuan profesional, banyak orang tua bingung **mengetuk pintu poli mana dulu**: dokter anak, ahli gizi, terapis makan, psikolog, atau dokter gigi? [lembut, merangkul] **Peluk diri sendiri dulu**, Bunda dan Ayah. Meminta bantuan tenaga ahli **bukan tanda gagal**, melainkan langkah bijak membangun **tim pendukung**. [jeda 0.4s] [jernih] Materi ini bersifat **edukatif** dan bukan pengganti evaluasi langsung **Dokter Spesialis Anak**.
 
 ### [s02 · 0:26–0:52] Konsensus PFD Goday et al. (2019) — Mengganti Dikotomi Lama & Batas ≥ 2 Minggu *(56 kata)*
 [terstruktur, mencerahkan] Dahulu dunia medis membagi kesulitan makan secara kaku antara **organik dan non-organik**, yang kerap memicu **stigma menyalahkan orang tua**. [jeda 0.3s] Pada tahun **dua ribu sembilan belas**, konsensus internasional **Goday dan rekan** merumuskan **Pediatric Feeding Disorder**: gangguan asupan oral tidak sesuai usia secara harian **minimal dua minggu**, **akut di bawah tiga bulan** dan **kronis tiga bulan atau lebih**.
@@ -151,7 +151,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 [tenang, tegas-protektif] Jangan menunggu kesulitan makan berlarut hingga masuk **fase kronis tiga bulan atau lebih**. **Jadwalkan konsultasi ke Dokter Spesialis Anak** bila gangguan makan berlangsung harian **minimal dua minggu**, sesi makan rutin **melebihi tiga puluh menit**, muncul **weight faltering**, **batuk saat menelan**, atau **kelelahan emosional berat** di rumah.
 
 ### [s10 · 4:07–4:24] Penutup Modul 5 & Jembatan ke Unit Penutup 6.0 *(37 kata)*
-[hangat, bangga, merayakan] Selamat, Bun dan Ayah baru saja menuntaskan seluruh inti **Modul lima**! Kerjakan simulasi kasus dan kuis di bawah, lalu lanjut ke **Unit Penutup enam titik nol** untuk menyusun **Rencana Aksi empat belas hari** dan membuka **Sertifikat Kidomido**.
+[hangat, bangga, merayakan] Selamat, Bunda dan Ayah baru saja menuntaskan seluruh inti **Modul lima**! Kerjakan simulasi kasus dan kuis di bawah, lalu lanjut ke **Unit Penutup enam titik nol** untuk menyusun **Rencana Aksi empat belas hari** dan membuka **Sertifikat Kidomido**.
 
 ---
 
@@ -381,7 +381,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
     1. **`Harian ≥ 2 Minggu`** — Gangguan makan tak sesuai usia tak membaik walau *feeding rules* konsisten.
     2. **`Sesi Rutin > 30 Menit`** — Makan sangat tidak efisien / asupan minim / belum mampu naik tekstur.
     3. **`Red Flag Pertumbuhan & Fisik`** — *Weight faltering*, batuk/tersedak saat menelan, nyeri menelan, atau trauma makan.
-    4. **`Kelelahan Emosional Berat`** — Setiap jam makan memicu stres & konflik tinggi bagi Bun & Ayah.
+    4. **`Kelelahan Emosional Berat`** — Setiap jam makan memicu stres & konflik tinggi bagi Bunda & Ayah.
 - **Visual Hero:** 4 kartu pemicu jelas yang melindungi keluarga agar bertindak pada jendela akut (2 minggu), bukan menunggu kronis (≥ 3 bulan).
 - **Teks On-Screen & Kinetic Word-Sync:**
   - Saat VO: *"fase kronis tiga bulan atau lebih"* → Header berdenyut tegas.

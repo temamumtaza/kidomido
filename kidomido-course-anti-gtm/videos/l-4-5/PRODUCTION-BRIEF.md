@@ -81,7 +81,7 @@
 
 ### Profil Vokal & Delivery
 - **Persona:** Pendamping klinis yang jernih, praktis, menenangkan, dan suportif — terutama saat membahas aturan menyusu malam `> 12 bulan` agar ibu menyusui merasa didukung, bukan dihakimi, dan tegas penuh perhatian saat menyebut larangan tersedak & gel benzokain.
-- **Sapaan Wajib:** **"Bun dan Ayah"** dan **"si kecil"**.
+- **Sapaan Wajib:** **"Bunda dan Ayah"** dan **"si kecil"**.
 - **Tempo Target:** **130,1 WPM** — segar dan tertata; perlambat tipis (~122 WPM) saat menyebut statistik Wilson (`52 persen`, `57 persen`, `100 persen`) di `s03` dan dosis eksak fluoride AAPD (`seribu ppm`, `0,1 miligram`, `0,25 miligram`, `120 mililiter`) di `s06–s07`.
 - **Dinamika Emosi:**
   - `s01`: Penasaran hangat, mengajak melihat dua penjaga penting rongga mulut.
@@ -159,7 +159,7 @@ Segera periksa ke **Dokter Gigi Anak** atau **Dokter Spesialis Anak** bila tampa
 
 ### [s10 · 3:57–4:16] Penutup Modul 4 & Jembatan ke Modul 5 *(41 kata)*
 `[hangat, bangga, menyemangati menuju Modul 5]`  
-Selamat, Bun dan Ayah telah menuntaskan seluruh perkakas praktis **Modul 4**! Di **Modul 5** berikutnya, kita akan membaca **kurva pertumbuhan WHO dan Buku KIA**, daftar **Red Flags lengkap**, serta **kolaborasi multidisiplin**. Yuk cek panduan per usia dan kerjakan kuis di bawah! `[musik swell & fade out 1.8s]`
+Selamat, Bunda dan Ayah telah menuntaskan seluruh perkakas praktis **Modul 4**! Di **Modul 5** berikutnya, kita akan membaca **kurva pertumbuhan WHO dan Buku KIA**, daftar **Red Flags lengkap**, serta **kolaborasi multidisiplin**. Yuk cek panduan per usia dan kerjakan kuis di bawah! `[musik swell & fade out 1.8s]`
 
 ---
 
@@ -363,7 +363,7 @@ Selamat, Bun dan Ayah telah menuntaskan seluruh perkakas praktis **Modul 4**! Di
 - **Komposisi Layar (`1920×1080`):** Atas (`y: 96px`): `logo-mark.svg` + badge Star Yellow `"MODUL 4 TUNTAS!"`. Tengah-atas (`y: 210..370`): 5 pill perkakas Modul 4 sejajar (`4.1 Feeding Rules` · `4.2 sDOR + 7 Langkah` · `4.3 Food Journal` · `4.4 Repeated Exposure` · `4.5 Oromotor & Gigi`) dengan `illo-star.svg` mini. Tengah-bawah (`y: 440..685`): kartu preview `Modul 5`. Bawah (`y: 765..890`): CTA pill Teal.
 - **Visual Hero:** Kartu preview `#0F1A30` (`border 2px solid #12977A`, `rx: 26px`) bertajuk `"Berikutnya · Modul 5: Kurva Pertumbuhan, Red Flags & Kolaborasi Multidisiplin"` dengan chip `award` dan 3 tag mikro (`Kurva WHO / KIA` · `Red Flags Lengkap` · `Dental Home & Tim Medis`). Tombol pill Teal `#12977A`: `"Buka Panduan per Usia & Kuis Lesson 4.5 →"`.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `Saat VO: "Selamat, Bun dan Ayah telah menuntaskan seluruh perkakas praktis Modul 4"` (`3:57.5`) → Badge `"MODUL 4 TUNTAS!"` & 5 pill perkakas memantul berurutan cepat (`stagger 0.15s`).
+  - `Saat VO: "Selamat, Bunda dan Ayah telah menuntaskan seluruh perkakas praktis Modul 4"` (`3:57.5`) → Badge `"MODUL 4 TUNTAS!"` & 5 pill perkakas memantul berurutan cepat (`stagger 0.15s`).
   - `Saat VO: "Modul 5 berikutnya ... kurva pertumbuhan WHO dan Buku KIA, daftar Red Flags lengkap, serta kolaborasi multidisiplin"` (`4:03.5`) → Kartu preview Modul 5 menyala terang.
   - `Saat VO: "cek panduan per usia dan kerjakan kuis di bawah"` (`4:11.0`) → Tombol CTA Teal berdenyut halus; hold bersih `2.5s`.
 - **Sitasi Mikro di Layar:** Tidak ada (penutup Modul 4 & jembatan ke Modul 5).

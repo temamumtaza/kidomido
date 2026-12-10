@@ -9,7 +9,7 @@
 - **Tipografi:** **Fredoka** (`600`–`700`, display kinetik + `tabular-nums` untuk `n = 250`, `n = 43`, `26 RCT`, `10.009`, `+14,42%`, `MD −0,69`, `SMD 0,05`, `15.348`) + **Poppins** (`400`–`600`, label instrumen & sitasi mikro `24px–28px`).
 - **Permukaan & Selang-Seling Panggung (≥ 2 lapis per adegan):** Dark Navy Headline-filter → Off-white Dual Audit Cards → Dark Navy Evidence Pyramid → Off-white 3-Metric Hero → Dark Navy 3-Pillar Synergy → Off-white Bidirectional Orbit → Color-block Teal Audit-Form → Off-white Bridge Map → Dark Navy Modul 1 Finale.
 - **Tanda Tangan Gerak & Transisi Morfik (zero fade-slide):** Slab pill miring (`-2deg` s.d. `-3deg`), angka hantu (`26 RCT`, `+14,42%`, `MODUL 2`), transisi bermotivasi: sapuan kaca pembesar → anak tangga piramida mengangkat kamera → puncak piramida membelah jadi 3 kartu metrik → kartu `SMD 0,05` mengunci 3 pilar → pilar menyatu jadi orbit bidireksional → orbit jadi kartu ceklis audit → 3D flip ke peta jembatan → sapuan diagonal Navy-Teal ke finale Modul 1.
-- **Target Durasi & Ritme VO:** **~3:18** (198 detik), **~428 kata**, ritme hangat ~130 kata/menit, sapaan **"Bun/Ayah"** dan **"si kecil"**.
+- **Target Durasi & Ritme VO:** **~3:18** (198 detik), **~428 kata**, ritme hangat ~130 kata/menit, sapaan **"Bunda/Ayah"** dan **"si kecil"**.
 
 ---
 
@@ -56,7 +56,7 @@
 
 - still: boards/stills/frame-04.png
 - act: Act 2: Bukti Emas Global WHO & Batasnya
-- words: Kenapa efek berat badan yang kecil itu justru berita baik bagi Bun dan Ayah? Karena ini membuktikan Feeding Rules bukan obat tunggal untuk semua kasus GTM. Aturan makan memperbaiki perilaku meja makan, lalu wajib berjalan beriringan dengan skrining akar medis di Modul 2 dan kepadatan energi MPASI di Modul 3!
+- words: Kenapa efek berat badan yang kecil itu justru berita baik bagi Bunda dan Ayah? Karena ini membuktikan Feeding Rules bukan obat tunggal untuk semua kasus GTM. Aturan makan memperbaiki perilaku meja makan, lalu wajib berjalan beriringan dengan skrining akar medis di Modul 2 dan kepadatan energi MPASI di Modul 3!
 - description: Panggung Navy gelap `#0F1A30` menampilkan 3 pilar vertikal datar yang naik dan saling mengunci menopang atap Teal `"Makan Tenang & Tumbuh Optimal"`: Pilar 1 Teal `"Aturan Makan · Feeding Rules (Modul 4)"`, Pilar 2 Star Yellow `"Cek Akar Medis & Non-Medis (Modul 2)"`, dan Pilar 3 Coral `"Kepadatan Energi MPASI (Modul 3)"`. Transisi keluar: ketiga pilar melingkar menyatu menjadi orbit hangat di kanvas terang Frame 6.
 - source_on_screen: Sumber: WHO Guideline for Complementary Feeding 2023 (NBK596427)
 
@@ -84,10 +84,10 @@
 - description: Kanvas Off-white `#F6F7F4` dengan jalur progres besar: lencana selesai `Modul 1 ✓` (Slate-Teal) mengarah dengan panah menyala ke kartu besar `Modul 2 · Detektif Akar Medis & Non-Medis` (ikon kaca pembesar: ADB, alergi, sembelit, GERD, ISK, 11 pemicu). Di baris bawah tampil 3 chip bekal Teal tint: "Pola BAB", "Volume Susu 24 Jam", dan "Kurva BB 3 Bulan". Transisi keluar: sapuan diagonal Navy `#1A2744` meluncur menutup layar menuju finale Frame 9.
 - source_on_screen: — (peta lanjutan kurikulum Modul 1 → Modul 2)
 
-## Frame 9: Finale Modul 1 — Selamat, Bun dan Ayah! (183–198s)
+## Frame 9: Finale Modul 1 — Selamat, Bunda dan Ayah! (183–198s)
 
 - still: boards/stills/frame-08.png
 - act: Act 3: Lepas Rasa Bersalah & Siap ke Modul 2
-- words: Selamat, Bun dan Ayah sudah menuntaskan seluruh Modul 1! Kini kita paham data, bebas rasa bersalah, dan siap jadi detektif tenang. Yuk isi audit singkat dan kuisnya, lalu sampai jumpa di Modul 2!
+- words: Selamat, Bunda dan Ayah sudah menuntaskan seluruh Modul 1! Kini kita paham data, bebas rasa bersalah, dan siap jadi detektif tenang. Yuk isi audit singkat dan kuisnya, lalu sampai jumpa di Modul 2!
 - description: Panggung penutup Navy `#1A2744` berlapis glow Teal `#12977A` & confetti geometris datar (tanpa maskot). Lencana miring Star Yellow `#FCBF10` bertuliskan "MODUL 1 TUNTAS", disusul tipografi kinetik putih "Paham Data · Lepas Rasa Bersalah · Siap Jadi Detektif", dan tombol pill Teal "Isi Audit Meja Makan & Lanjut Modul 2 →".
 - source_on_screen: — (penutup Modul 1 & ajakan lanjut ke Modul 2)

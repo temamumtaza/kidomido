@@ -79,7 +79,7 @@ Dokumen ini adalah panduan produksi menyeluruh (*all-out*) siap eksekusi untuk M
 
 ### 2.1 Karakter Suara & Delivery
 - **Persona:** Narator edukasi kesehatan anak yang hangat, tenang, berwibawa namun sangat empatik — terasa seperti dokter anak yang duduk santai mengobrol satu meja bersama orang tua, bukan penyiar berita kaku dan bukan nada menggurui.
-- **Sapaan Wajib:** **"Bun, Ayah"** / **"Bun dan Ayah"** (di teks tertulis "Bun/Ayah", tetapi di audio diucapkan natural tanpa "garis miring") serta **"si kecil"**.
+- **Sapaan Wajib:** **"Bunda, Ayah"** / **"Bunda dan Ayah"** (di teks tertulis "Bunda/Ayah", tetapi di audio diucapkan natural tanpa "garis miring") serta **"si kecil"**.
 - **Tempo & Intonasi:** Rata-rata **~128–132 kata/menit** (`~2,15 kata/detik`), jeda alami `0,35–0,55 detik` antar-poin penting dan `0,7–0,9 detik` antar-scene agar animasi transisi morfik bernapas.
 - **Kunci Emosi Anti-Panik:** Saat menyebut `23,8%` (hampir 1 dari 4 balita) dan tanda *Kapan Harus ke Dokter*, turunkan pitch sedikit untuk ketegasan dan kejelasan, namun jaga warna suara tetap menenangkan ("kita cek lebih awal supaya tuntas").
 
@@ -119,7 +119,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 
 ### [s01 · 0:00–0:23] Pembuka — Wajah Tak Pucat, Tapi Selera Hilang
 [hangat, empatik, seperti mengajak ngobrol akrab]
-Bun, Ayah, sudah ganti menu **MPASI** tiap hari tapi si kecil tetap tutup mulut, **rewel**, dan **cepat lelah**? [jeda 0.4s] Refleks kita sering bilang, [nada menirukan lembut] "Wajahnya nggak **pucat** kok." [jeda 0.5s] [nada detektif ramah, mantap] Selamat datang di **Modul 2**. Mari kenakan kacamata detektif yang tenang dan periksa tersangka medis pertama di balik GTM, yaitu **Anemia Defisiensi Besi**.
+Bunda, Ayah, sudah ganti menu **MPASI** tiap hari tapi si kecil tetap tutup mulut, **rewel**, dan **cepat lelah**? [jeda 0.4s] Refleks kita sering bilang, [nada menirukan lembut] "Wajahnya nggak **pucat** kok." [jeda 0.5s] [nada detektif ramah, mantap] Selamat datang di **Modul 2**. Mari kenakan kacamata detektif yang tenang dan periksa tersangka medis pertama di balik GTM, yaitu **Anemia Defisiensi Besi**.
 
 ### [s02 · 0:23–0:41] Catatan Medis Penting (Anti-Self-Medication)
 [tenang, jernih, penuh tanggung jawab]

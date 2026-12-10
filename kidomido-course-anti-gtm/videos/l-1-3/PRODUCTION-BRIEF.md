@@ -73,7 +73,7 @@
 
 ### Profil Vokal & Delivery
 - **Persona:** Komunikator sains kesehatan anak yang tenang, transparan, dan menentramkan — mampu menyampaikan data serius tanpa sedikit pun menakut-nakuti.
-- **Sapaan Wajib:** **"Bun dan Ayah"** dan **"si kecil"**.
+- **Sapaan Wajib:** **"Bunda dan Ayah"** dan **"si kecil"**.
 - **Tempo Target:** **~129 WPM** — jeda jelas `0.4s` di antara ketiga lapis data (`s03`) dan penekanan penuh kelegaan pada *"bukan GTM sesaat tiga hari"* (`s06`).
 - **Dinamika Emosi:**
   - `s01–s02`: Kritis-hangat, menenteramkan dari kebisingan medsos.
@@ -127,7 +127,7 @@ Kejujuran pertama yang jarang disampaikan: sampai hari ini, Indonesia **belum me
 
 ### [s03 · 0:38–1:14] Tiga Lapis Data Terverifikasi — Jangan Campur Skalanya! *(77 kata)*
 `[sangat terstruktur, artikulasi angka jernih ~126 WPM]`  
-Mari pisahkan **tiga lapis data terverifikasi** ini, Bun dan Ayah. `[jeda 0.3s]` **Skala global**: meta-analisis **Cole** atas **32 studi** memperkirakan picky eating anak hingga 30 bulan sekitar **22 persen**, atau sekitar **satu dari lima** anak. `[jeda 0.4s]` **Skala nasional resmi**: **SKI 2023** mencatat luaran gizi balita Indonesia: **21,5 persen stunting**, **15,9 persen berat badan kurang**, dan **8,5 persen wasting**. `[jeda 0.4s]` **Skala lokal**: studi **Dewi** di dua desa **Sumedang** pada **83 batita** terpapar gawai mencatat **62,7 persen GTM**, yang **belum bisa digeneralisasikan** nasional. `[jeda 0.4s]`
+Mari pisahkan **tiga lapis data terverifikasi** ini, Bunda dan Ayah. `[jeda 0.3s]` **Skala global**: meta-analisis **Cole** atas **32 studi** memperkirakan picky eating anak hingga 30 bulan sekitar **22 persen**, atau sekitar **satu dari lima** anak. `[jeda 0.4s]` **Skala nasional resmi**: **SKI 2023** mencatat luaran gizi balita Indonesia: **21,5 persen stunting**, **15,9 persen berat badan kurang**, dan **8,5 persen wasting**. `[jeda 0.4s]` **Skala lokal**: studi **Dewi** di dua desa **Sumedang** pada **83 batita** terpapar gawai mencatat **62,7 persen GTM**, yang **belum bisa digeneralisasikan** nasional. `[jeda 0.4s]`
 
 ### [s04 · 1:14–1:37] Jendela Kritis Ganda — Usia 6–23 Bulan Menurut WHO *(50 kata)*
 `[hangat-serius, menonjolkan makna jendela emas]`  
@@ -155,7 +155,7 @@ Jangan menunggu dampak jangka panjang. Segera periksakan ke **Dokter Spesialis A
 
 ### [s10 · 3:33–3:50] Penutup & Jembatan ke Lesson 1.4 *(38 kata)*
 `[hangat, tenang, mengantar ke topik berikutnya]`  
-Dengan **data jujur**, Bun dan Ayah bisa bertindak **tepat waktu tanpa panik**. `[jeda 0.3s]` Di **Lesson satu titik empat** berikutnya, kita bedah **screen time**, **makan pasif**, dan rencana **sapih layar tujuh hari**. Yuk lanjut ke bacaan dan kuis di bawah. `[musik swell & fade out 1.5s]`
+Dengan **data jujur**, Bunda dan Ayah bisa bertindak **tepat waktu tanpa panik**. `[jeda 0.3s]` Di **Lesson satu titik empat** berikutnya, kita bedah **screen time**, **makan pasif**, dan rencana **sapih layar tujuh hari**. Yuk lanjut ke bacaan dan kuis di bawah. `[musik swell & fade out 1.5s]`
 
 ---
 

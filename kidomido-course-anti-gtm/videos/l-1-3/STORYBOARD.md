@@ -9,7 +9,7 @@
 - **Tipografi:** **Fredoka** (`600`–`700`, display kinetik + `tabular-nums` untuk `~22%`, `21,5%`, `15,9%`, `8,5%`, `62,7%`, `6–23`, `4,2`) + **Poppins** (`400`–`600`, label instrumen & sitasi mikro `24px–28px`).
 - **Permukaan & Selang-Seling Panggung (≥ 2 lapis per adegan):** Dark Navy → Off-white Slate-card → Dark Navy Tri-Layer Bars → Color-block Slate → Off-white 4-Step Flow → Dark Navy Forest-Plot → Off-white 3-Timeline → Color-block Teal KIA → Alert Crimson Red Flags → Dark Navy Finale.
 - **Tanda Tangan Gerak & Transisi Morfik (zero fade-slide):** Slab pill miring (`-2deg` s.d. `-3deg`), angka hantu (`6–23`, `4,2`, `DATA`), transisi bermotivasi: palang timbangan melebar → 3 laci data terbuka ke panggung gelap → angka `6–23` meledak ke diagram Venn → irisan Venn jadi jembatan alur risiko → zoom-in kotak ke-4 ke forest-plot IQ → garis IK 95% melebar jadi 3 lini masa → 3D flip buku KIA → kurva datar menyala Crimson → tirai Navy penutup.
-- **Target Durasi & Ritme VO:** **~3:40** (220 detik), **~480 kata**, ritme hangat ~131 kata/menit, sapaan **"Bun/Ayah"** dan **"si kecil"**.
+- **Target Durasi & Ritme VO:** **~3:40** (220 detik), **~480 kata**, ritme hangat ~131 kata/menit, sapaan **"Bunda/Ayah"** dan **"si kecil"**.
 
 ---
 
@@ -33,7 +33,7 @@
 
 - still: boards/stills/frame-02.png
 - act: Act 1: Transparansi Data Epidemiologi
-- words: Pisahkan 3 lapis data terverifikasi ini, ya Bun dan Ayah. Skala global: meta-analisis Cole atas 32 studi memperkirakan picky eating anak hingga 30 bulan sekitar 22 persen—sekitar 1 dari 5 anak. Skala nasional resmi: SKI 2023 mencatat luaran gizi balita Indonesia 21,5 persen stunting, 15,9 persen berat kurang, dan 8,5 persen wasting. Skala lokal: studi Dewi di 2 desa Sumedang pada 83 batita terpapar gawai mencatat 62,7 persen GTM—angka lokal yang tidak bisa disamakan dengan survei nasional.
+- words: Pisahkan 3 lapis data terverifikasi ini, ya Bunda dan Ayah. Skala global: meta-analisis Cole atas 32 studi memperkirakan picky eating anak hingga 30 bulan sekitar 22 persen—sekitar 1 dari 5 anak. Skala nasional resmi: SKI 2023 mencatat luaran gizi balita Indonesia 21,5 persen stunting, 15,9 persen berat kurang, dan 8,5 persen wasting. Skala lokal: studi Dewi di 2 desa Sumedang pada 83 batita terpapar gawai mencatat 62,7 persen GTM—angka lokal yang tidak bisa disamakan dengan survei nasional.
 - description: Panggung data Navy `#1A2744` dengan 3 baris instrumen batang horizontal `tabular-nums` yang muncul satu per satu:
   - Baris 1 Slate (`GLOBAL · 32 STUDI`): **`~22%`** *picky eating* anak `≤ 30 bln` (Cole et al., 2017).
   - Baris 2 Teal / Yellow / Coral (`NASIONAL · SKI 2023 · Luaran Gizi Balita`): **`21,5%` Stunting · `15,9%` Underweight · `8,5%` Wasting** (catatan kecil: bukan survei khusus GTM).
