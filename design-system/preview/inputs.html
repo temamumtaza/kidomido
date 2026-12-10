@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!-- @dsCard group="Components" name="Form inputs" subtitle="Fields, focus, checkbox, toggle" viewport="700x180" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body{margin:0;background:var(--offwhite);padding:22px;color:var(--fg1);}
+  .wrap{display:grid;grid-template-columns:1fr 1fr;gap:16px 22px;max-width:640px;}
+  label{display:block;font-family:var(--font-display);font-weight:500;font-size:12.5px;color:var(--fg1);margin-bottom:6px;}
+  input{width:100%;box-sizing:border-box;font-family:var(--font-body);font-size:14px;color:var(--fg1);background:#fff;border:1.5px solid var(--border);border-radius:var(--radius-sm);padding:10px 13px;outline:none;}
+  input::placeholder{color:var(--fg3);}
+  .focused{border-color:var(--teal-500);box-shadow:0 0 0 3px rgba(18,151,122,.18);}
+  .toggle{width:42px;height:24px;background:var(--teal-500);border-radius:999px;position:relative;}
+  .toggle::after{content:"";position:absolute;top:2px;left:20px;width:20px;height:20px;background:#fff;border-radius:50%;box-shadow:var(--shadow-xs);}
+  .check{display:flex;align-items:center;gap:9px;font-family:var(--font-body);font-size:13.5px;color:var(--fg1);}
+  .cb{width:20px;height:20px;border-radius:6px;background:var(--teal-500);display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;font-weight:700;}
+  .ctl{display:flex;gap:20px;align-items:center;}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div><label>Email</label><input value="bunda@kidomido.id"></div>
+    <div><label>Nama si kecil</label><input class="focused" placeholder="Contoh: Kenzo"></div>
+  </div>
+  <div class="ctl" style="margin-top:18px;">
+    <div class="check"><span class="cb">✓</span> Kirimi saya tips</div>
+    <div class="check"><div class="toggle"></div> Pengingat aktif</div>
+  </div>
+</body>
+</html>

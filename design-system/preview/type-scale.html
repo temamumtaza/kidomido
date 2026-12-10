@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!-- @dsCard group="Type" name="Type scale" subtitle="Heading-to-caption ramp" viewport="700x230" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body{margin:0;background:var(--offwhite);padding:20px;color:var(--fg1);}
+  .scale{display:flex;flex-direction:column;gap:6px;}
+  .line{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid var(--border-soft);padding-bottom:5px;}
+  .line span.lbl{font-family:var(--font-mono);font-size:10px;color:var(--fg3);width:78px;flex:none;}
+  .s{font-family:var(--font-display);font-weight:700;color:var(--fg1);white-space:nowrap;}
+</style>
+</head>
+<body>
+  <div class="scale">
+    <div class="line"><span class="lbl">4xl · 48 · 800</span><span class="s" style="font-size:34px;font-weight:800">Makan lebih tenang</span></div>
+    <div class="line"><span class="lbl">3xl · 36 · 700</span><span class="s" style="font-size:27px">Belajar bareng</span></div>
+    <div class="line"><span class="lbl">2xl · 28 · 600</span><span class="s" style="font-size:22px;font-weight:600">Tumbuh bareng</span></div>
+    <div class="line"><span class="lbl">xl · 22 · 600</span><span class="s" style="font-size:18px;font-weight:600">Section heading</span></div>
+    <div class="line"><span class="lbl">base · 16 · 400</span><span class="s" style="font-size:15px;font-weight:400;font-family:var(--font-body)">Body — Poppins regular</span></div>
+    <div class="line"><span class="lbl">sm · 14 · 400</span><span class="s" style="font-size:13px;font-weight:400;font-family:var(--font-body);color:var(--fg3)">Caption / helper text</span></div>
+  </div>
+</body>
+</html>

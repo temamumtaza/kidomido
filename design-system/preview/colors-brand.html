@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<!-- @dsCard group="Colors" name="Brand palette" subtitle="Six core brand colors with roles" viewport="700x150" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body{margin:0;background:var(--offwhite);font-family:var(--font-body);padding:20px;}
+  .row{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;}
+  .sw{border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--shadow-sm);background:#fff;}
+  .chip{height:64px;}
+  .meta{padding:8px 10px 10px;}
+  .name{font-family:var(--font-display);font-weight:700;font-size:13px;color:var(--fg1);}
+  .hex{font-family:var(--font-mono);font-size:11px;color:var(--fg3);letter-spacing:.02em;text-transform:uppercase;}
+  .use{font-size:10.5px;color:var(--fg2);margin-top:3px;line-height:1.3;}
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="sw"><div class="chip" style="background:#1A2744"></div><div class="meta"><div class="name">Navy</div><div class="hex">#1A2744</div><div class="use">Primary / text</div></div></div>
+    <div class="sw"><div class="chip" style="background:#5B6B8F"></div><div class="meta"><div class="name">Slate</div><div class="hex">#5B6B8F</div><div class="use">Info / secondary</div></div></div>
+    <div class="sw"><div class="chip" style="background:#12977A"></div><div class="meta"><div class="name">Teal</div><div class="hex">#12977A</div><div class="use">Success / CTA</div></div></div>
+    <div class="sw"><div class="chip" style="background:#FF5757"></div><div class="meta"><div class="name">Red</div><div class="hex">#FF5757</div><div class="use">Promo</div></div></div>
+    <div class="sw"><div class="chip" style="background:#FCBF10"></div><div class="meta"><div class="name">Star Yellow</div><div class="hex">#FCBF10</div><div class="use">Highlight</div></div></div>
+    <div class="sw"><div class="chip" style="background:#F6F7F4;border-bottom:1px solid var(--border)"></div><div class="meta"><div class="name">Off-white</div><div class="hex">#F6F7F4</div><div class="use">Background</div></div></div>
+  </div>
+</body>
+</html>

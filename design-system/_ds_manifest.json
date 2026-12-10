@@ -1,0 +1,770 @@
+{
+  "namespace": "KidomidoDesignSystem_8d9924",
+  "components": [],
+  "startingPoints": [],
+  "cards": [
+    {
+      "path": "brand-guidelines/Kidomido Brand Guidelines.html",
+      "group": "Brand",
+      "subtitle": "Complete technical brand guideline — logo, color, type, tokens, components, voice",
+      "name": "Kidomido Brand Guidelines"
+    },
+    {
+      "path": "etsy-kit/Etsy Kit.html",
+      "group": "Brand",
+      "subtitle": "Gallery of all banners + delivery card with downloads",
+      "name": "Etsy Branding & Promo Kit"
+    },
+    {
+      "path": "etsy-kit/Thank You Card.html",
+      "group": "Brand",
+      "viewport": "794x1123",
+      "subtitle": "A4 delivery PDF with clickable access links",
+      "name": "Etsy Thank-You Card"
+    },
+    {
+      "path": "preview/brand-elements.html",
+      "group": "Brand",
+      "viewport": "700x160",
+      "subtitle": "Confetti, dot grids, squiggles, blobs",
+      "name": "Brand elements"
+    },
+    {
+      "path": "preview/logo.html",
+      "group": "Brand",
+      "viewport": "700x200",
+      "subtitle": "K-and-star mark + wordmark, on light and dark",
+      "name": "Logo lockups"
+    },
+    {
+      "path": "preview/illustrations.html",
+      "group": "Brand",
+      "viewport": "700x330",
+      "subtitle": "15 flat-vector concepts, one per course — no mascot",
+      "name": "Spot illustrations"
+    },
+    {
+      "path": "preview/colors-brand.html",
+      "group": "Colors",
+      "viewport": "700x150",
+      "subtitle": "Six core brand colors with roles",
+      "name": "Brand palette"
+    },
+    {
+      "path": "preview/colors-neutrals.html",
+      "group": "Colors",
+      "viewport": "700x120",
+      "subtitle": "Backgrounds, borders, text",
+      "name": "Neutrals & surfaces"
+    },
+    {
+      "path": "preview/colors-semantic.html",
+      "group": "Colors",
+      "viewport": "700x120",
+      "subtitle": "Success, info, warning, promo, danger",
+      "name": "Semantic colors"
+    },
+    {
+      "path": "preview/colors-tints.html",
+      "group": "Colors",
+      "viewport": "700x250",
+      "subtitle": "Derived ramps for each brand hue",
+      "name": "Tints & shades"
+    },
+    {
+      "path": "preview/badges.html",
+      "group": "Components",
+      "viewport": "700x150",
+      "subtitle": "Status, promo, category tags",
+      "name": "Badges & pills"
+    },
+    {
+      "path": "preview/button-states.html",
+      "group": "Components",
+      "viewport": "700x150",
+      "subtitle": "Rest / hover / press",
+      "name": "Button states"
+    },
+    {
+      "path": "preview/buttons.html",
+      "group": "Components",
+      "viewport": "700x160",
+      "subtitle": "Primary, secondary, promo, navy, ghost",
+      "name": "Buttons"
+    },
+    {
+      "path": "preview/cards.html",
+      "group": "Components",
+      "viewport": "700x170",
+      "subtitle": "White surface, soft shadow, icon chip",
+      "name": "Product cards"
+    },
+    {
+      "path": "preview/icon-chips.html",
+      "group": "Components",
+      "viewport": "700x170",
+      "subtitle": "Lucide icons in tinted circular chips",
+      "name": "Icon chips"
+    },
+    {
+      "path": "preview/inputs.html",
+      "group": "Components",
+      "viewport": "700x180",
+      "subtitle": "Fields, focus, checkbox, toggle",
+      "name": "Form inputs"
+    },
+    {
+      "path": "preview/kpi-tile.html",
+      "group": "Components",
+      "viewport": "700x150",
+      "subtitle": "Dashboard metric tiles with deltas",
+      "name": "KPI stat tiles"
+    },
+    {
+      "path": "preview/radii.html",
+      "group": "Spacing",
+      "viewport": "700x140",
+      "subtitle": "Rounded, generous — xs to pill",
+      "name": "Corner radii"
+    },
+    {
+      "path": "preview/shadows.html",
+      "group": "Spacing",
+      "viewport": "700x150",
+      "subtitle": "Soft navy-tinted shadows + CTA glow",
+      "name": "Elevation & shadows"
+    },
+    {
+      "path": "preview/spacing-tokens.html",
+      "group": "Spacing",
+      "viewport": "700x260",
+      "subtitle": "4px base grid, 1–9 steps",
+      "name": "Spacing scale"
+    },
+    {
+      "path": "preview/type-body.html",
+      "group": "Type",
+      "viewport": "700x240",
+      "subtitle": "Body typeface for paragraphs and reading copy",
+      "name": "Poppins — body"
+    },
+    {
+      "path": "preview/type-display.html",
+      "group": "Type",
+      "viewport": "700x195",
+      "subtitle": "Display typeface for headings + logo, to Bold (700)",
+      "name": "Fredoka — display"
+    },
+    {
+      "path": "preview/type-eyebrow.html",
+      "group": "Type",
+      "viewport": "700x160",
+      "subtitle": "All-caps wide-tracked label styles",
+      "name": "Eyebrow & lockup"
+    },
+    {
+      "path": "preview/type-scale.html",
+      "group": "Type",
+      "viewport": "700x230",
+      "subtitle": "Heading-to-caption ramp",
+      "name": "Type scale"
+    },
+    {
+      "path": "ui_kits/etsy/index.html",
+      "group": "UI Kit — Etsy",
+      "viewport": "1280x1400",
+      "subtitle": "Listing gallery, shop branding, sale badges & review insert",
+      "name": "Etsy Marketing Kit"
+    },
+    {
+      "path": "ui_kits/planner/index.html",
+      "group": "UI Kit — Planner",
+      "viewport": "1180x720",
+      "subtitle": "Learning dashboard, daily routine & goals app (LMS)",
+      "name": "Planner — learner app"
+    },
+    {
+      "path": "ui_kits/social/index.html",
+      "group": "UI Kit — Social",
+      "viewport": "1180x640",
+      "subtitle": "Promo, quote, feature, tips, avatar & story templates",
+      "name": "Social media post kit"
+    },
+    {
+      "path": "ui_kits/website/index.html",
+      "group": "UI Kit — Website",
+      "viewport": "1200x760",
+      "subtitle": "Course landing: hero, features, curriculum, promo, footer",
+      "name": "Website — marketing site"
+    },
+    {
+      "path": "ui_kits/mobile/index.html",
+      "group": "UI Kit — Mobile PWA",
+      "viewport": "1800x1960",
+      "subtitle": "Mobile-first learner app: login, home, catalog, course page, checkout, player, my classes, journal",
+      "name": "Mobile PWA — app screens"
+    },
+    {
+      "path": "ui_kits/mobile/components.html",
+      "group": "UI Kit — Mobile PWA",
+      "viewport": "1600x5300",
+      "subtitle": "Every mobile component with states, specs and visual do/don't pairs",
+      "name": "Mobile PWA — components & do/don't"
+    }
+  ],
+  "globalCssPaths": [
+    "brand-guidelines/guidelines.css",
+    "brand-guidelines/tokens.css",
+    "colors_and_type.css",
+    "etsy-kit/banner.css",
+    "etsy-kit/tokens.css",
+    "export/src/guidelines.css",
+    "export/src/tokens.css"
+  ],
+  "tokens": [
+    {
+      "name": "--ksz",
+      "value": "64px",
+      "kind": "spacing",
+      "definedIn": "export/src/guidelines.css",
+      "scope": ".kdm-logo"
+    },
+    {
+      "name": "--navy",
+      "value": "#1A2744",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--blue",
+      "value": "#5B6B8F",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--teal",
+      "value": "#12977A",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--coral",
+      "value": "#FF5757",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--yellow",
+      "value": "#FCBF10",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--offwhite",
+      "value": "#F6F7F4",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--white",
+      "value": "#FFFFFF",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--navy-900",
+      "value": "#0F1A30",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--navy-700",
+      "value": "#1A2744",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--navy-500",
+      "value": "#2E3E60",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--navy-300",
+      "value": "#6B7894",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--teal-700",
+      "value": "#0E7C64",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--teal-500",
+      "value": "#12977A",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--teal-100",
+      "value": "#D5F1E8",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--blue-700",
+      "value": "#45557A",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--blue-500",
+      "value": "#5B6B8F",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--blue-100",
+      "value": "#E8EBF2",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--coral-700",
+      "value": "#E5483F",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--coral-500",
+      "value": "#FF5757",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--coral-100",
+      "value": "#FFE4E0",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--yellow-700",
+      "value": "#C99300",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--yellow-500",
+      "value": "#FCBF10",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--yellow-100",
+      "value": "#FFF2C7",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--bg",
+      "value": "var(--offwhite)",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--surface",
+      "value": "#FFFFFF",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--surface-alt",
+      "value": "#F1F0EA",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--border",
+      "value": "#E7E5DD",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--border-soft",
+      "value": "#EFEEE8",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--fg1",
+      "value": "#1A2744",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--fg2",
+      "value": "#4A546B",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--fg3",
+      "value": "#8A91A3",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--fg-on-color",
+      "value": "#FFFFFF",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--success",
+      "value": "var(--teal-500)",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--info",
+      "value": "var(--blue-500)",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--warning",
+      "value": "var(--yellow-700)",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--promo",
+      "value": "var(--coral-500)",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--danger",
+      "value": "#D93B3B",
+      "kind": "color",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--font-display",
+      "value": "'Fredoka', system-ui, sans-serif",
+      "kind": "font",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--font-body",
+      "value": "'Poppins', system-ui, sans-serif",
+      "kind": "font",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--font-mono",
+      "value": "ui-monospace, 'SF Mono', Menlo, monospace",
+      "kind": "font",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--text-xs",
+      "value": "0.75rem",
+      "kind": "font",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--text-sm",
+      "value": "0.875rem",
+      "kind": "font",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--text-base",
+      "value": "1rem",
+      "kind": "font",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--text-lg",
+      "value": "1.125rem",
+      "kind": "font",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--text-xl",
+      "value": "1.375rem",
+      "kind": "font",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--text-2xl",
+      "value": "1.75rem",
+      "kind": "font",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--text-3xl",
+      "value": "2.25rem",
+      "kind": "font",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--text-4xl",
+      "value": "3rem",
+      "kind": "font",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--text-5xl",
+      "value": "3.75rem",
+      "kind": "font",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--weight-regular",
+      "value": "400",
+      "kind": "font",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--weight-medium",
+      "value": "500",
+      "kind": "font",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--weight-semibold",
+      "value": "600",
+      "kind": "font",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--weight-bold",
+      "value": "700",
+      "kind": "font",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--weight-extra",
+      "value": "700",
+      "kind": "font",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--leading-tight",
+      "value": "1.1",
+      "kind": "font",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--leading-snug",
+      "value": "1.25",
+      "kind": "font",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--leading-normal",
+      "value": "1.55",
+      "kind": "font",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--tracking-tight",
+      "value": "-0.01em",
+      "kind": "font",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--tracking-caps",
+      "value": "0.14em",
+      "kind": "font",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--radius-xs",
+      "value": "6px",
+      "kind": "radius",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--radius-sm",
+      "value": "10px",
+      "kind": "radius",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--radius-md",
+      "value": "14px",
+      "kind": "radius",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--radius-lg",
+      "value": "20px",
+      "kind": "radius",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--radius-xl",
+      "value": "28px",
+      "kind": "radius",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--radius-pill",
+      "value": "999px",
+      "kind": "radius",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--shadow-xs",
+      "value": "0 1px 2px rgba(26,39,68,0.06)",
+      "kind": "shadow",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--shadow-sm",
+      "value": "0 2px 8px rgba(26,39,68,0.07)",
+      "kind": "shadow",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--shadow-md",
+      "value": "0 8px 24px rgba(26,39,68,0.09)",
+      "kind": "shadow",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--shadow-lg",
+      "value": "0 18px 48px rgba(26,39,68,0.12)",
+      "kind": "shadow",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--shadow-cta",
+      "value": "0 8px 20px rgba(18,151,122,0.32)",
+      "kind": "shadow",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--space-1",
+      "value": "4px",
+      "kind": "spacing",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--space-2",
+      "value": "8px",
+      "kind": "spacing",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--space-3",
+      "value": "12px",
+      "kind": "spacing",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--space-4",
+      "value": "16px",
+      "kind": "spacing",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--space-5",
+      "value": "24px",
+      "kind": "spacing",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--space-6",
+      "value": "32px",
+      "kind": "spacing",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--space-7",
+      "value": "48px",
+      "kind": "spacing",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--space-8",
+      "value": "64px",
+      "kind": "spacing",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--space-9",
+      "value": "96px",
+      "kind": "spacing",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--tap-min",
+      "value": "44px",
+      "kind": "spacing",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--tap-comfort",
+      "value": "48px",
+      "kind": "spacing",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--btn-lg",
+      "value": "52px",
+      "kind": "spacing",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--m-gutter",
+      "value": "16px",
+      "kind": "spacing",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--appbar-h",
+      "value": "56px",
+      "kind": "spacing",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--navbar-h",
+      "value": "64px",
+      "kind": "spacing",
+      "definedIn": "export/src/tokens.css"
+    },
+    {
+      "name": "--sheet-radius",
+      "value": "24px",
+      "kind": "spacing",
+      "definedIn": "export/src/tokens.css"
+    }
+  ],
+  "themes": [],
+  "fonts": [],
+  "brandFonts": [
+    {
+      "family": "Fredoka",
+      "status": "ok",
+      "tokens": [
+        "--font-display"
+      ],
+      "path": "export/src/tokens.css"
+    },
+    {
+      "family": "Poppins",
+      "status": "ok",
+      "tokens": [
+        "--font-body"
+      ],
+      "path": "export/src/tokens.css"
+    }
+  ],
+  "source": "spa"
+}

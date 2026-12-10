@@ -1,0 +1,204 @@
+/* ============================================================
+   KIDOMIDO — Colors & Type foundations
+   Source of truth: official Design Kit (assets/reference/design-kit.png)
+   Fonts: Fredoka (display/headings + logo) + Poppins (body), via Google Fonts.
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+  /* ---------- BRAND PALETTE — v1.1 "Teal Kalem" ----------
+     Token names --blue / --coral are kept for compatibility:
+     --blue now holds SLATE (info), --coral holds KIDOMIDO RED (promo). */
+  --navy:    #1A2744; /* Primary / Dominant — text, headings, logo wordmark */
+  --blue:    #5B6B8F; /* SLATE — info / secondary (alias --slate) */
+  --teal:    #12977A; /* Primary CTA / success — the one action color */
+  --coral:   #FF5757; /* KIDOMIDO RED — promo, logo (alias --red) */
+  --yellow:  #FCBF10; /* STAR YELLOW — highlights, halos, logo star */
+  --offwhite:#F6F7F4; /* Page background */
+  --white:   #FFFFFF;
+  --slate:   var(--blue);
+  --red:     var(--coral);
+
+  /* ---------- TINTS & SHADES (harmonious, derived) ---------- */
+  --navy-900:#0F1A30;
+  --navy-700:#1A2744;
+  --navy-500:#2E3E60;
+  --navy-300:#6B7894;
+
+  --teal-700:#0E7C64;  /* CTA hover (darker) */
+  --teal-500:#12977A;
+  --teal-100:#D5F1E8;  /* success tint bg */
+
+  --blue-700:#45557A;  /* link hover */
+  --blue-500:#5B6B8F;
+  --blue-100:#E8EBF2;  /* info tint bg */
+
+  --coral-700:#E5483F;
+  --coral-500:#FF5757;
+  --coral-100:#FFE4E0;
+
+  --yellow-700:#C99300;
+  --yellow-500:#FCBF10;
+  --yellow-100:#FFF2C7;
+
+  /* ---------- NEUTRALS ---------- */
+  --bg:         var(--offwhite);
+  --surface:    #FFFFFF;
+  --surface-alt:#F1F0EA;   /* subtle card / row alt */
+  --border:     #E7E5DD;   /* hairline borders on offwhite */
+  --border-soft:#EFEEE8;
+
+  /* ---------- TEXT ---------- */
+  --fg1: #1A2744;          /* primary text (navy) */
+  --fg2: #4A546B;          /* secondary text */
+  --fg3: #8A91A3;          /* muted / captions */
+  --fg-on-color: #FFFFFF;  /* text on teal/navy/coral fills */
+
+  /* ---------- SEMANTIC ---------- */
+  --success: var(--teal-500);
+  --info:    var(--blue-500);
+  --warning: var(--yellow-700);
+  --promo:   var(--coral-500);
+  --danger:  #D93B3B;
+
+  /* ---------- TYPE FAMILIES ---------- */
+  --font-display: 'Fredoka', system-ui, sans-serif; /* headings, logo, UI labels (rounded, friendly) */
+  --font-body:    'Poppins', system-ui, sans-serif; /* body copy, paragraphs */
+  --font-mono:    ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* ---------- TYPE SCALE (rem @16px base) ---------- */
+  --text-xs:   0.75rem;   /* 12 */
+  --text-sm:   0.875rem;  /* 14 */
+  --text-base: 1rem;      /* 16 */
+  --text-lg:   1.125rem;  /* 18 */
+  --text-xl:   1.375rem;  /* 22 */
+  --text-2xl:  1.75rem;   /* 28 */
+  --text-3xl:  2.25rem;   /* 36 */
+  --text-4xl:  3rem;      /* 48 */
+  --text-5xl:  3.75rem;   /* 60 */
+
+  --weight-regular: 400;
+  --weight-medium:  500;
+  --weight-semibold:600;
+  --weight-bold:    700;
+  --weight-extra:   700; /* Fredoka tops out at 700 */
+
+  --leading-tight: 1.1;
+  --leading-snug:  1.25;
+  --leading-normal:1.55;
+  --tracking-tight:-0.01em;
+  --tracking-caps: 0.14em;  /* used in the "KELAS PARENTING" / eyebrow style */
+
+  /* ---------- RADII ---------- */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  /* ---------- SHADOWS (soft, diffuse — friendly) ---------- */
+  --shadow-xs: 0 1px 2px rgba(26,39,68,0.06);
+  --shadow-sm: 0 2px 8px rgba(26,39,68,0.07);
+  --shadow-md: 0 8px 24px rgba(26,39,68,0.09);
+  --shadow-lg: 0 18px 48px rgba(26,39,68,0.12);
+  --shadow-cta:0 8px 20px rgba(18,151,122,0.32); /* teal glow under primary buttons */
+
+  /* ---------- SPACING (4px base) ---------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+
+  /* MOBILE / PWA — mobile-first learner app */
+  --tap-min:      44px;   /* smallest touch target */
+  --tap-comfort:  48px;   /* list rows, secondary buttons */
+  --btn-lg:       52px;   /* primary full-width / sticky CTA */
+  --m-gutter:     16px;   /* screen side padding */
+  --appbar-h:     56px;
+  --navbar-h:     64px;   /* + env(safe-area-inset-bottom) */
+  --sheet-radius: 24px;
+  --safe-top:     env(safe-area-inset-top, 0px);
+  --safe-bottom:  env(safe-area-inset-bottom, 0px);
+}
+
+/* ============================================================
+   SEMANTIC ELEMENT STYLES — apply to a .kidomido scope or :root
+   ============================================================ */
+
+.kidomido-type h1, .kidomido-h1 {
+  font-family: var(--font-display);
+  font-weight: var(--weight-extra);
+  font-size: var(--text-4xl);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg1);
+}
+.kidomido-type h2, .kidomido-h2 {
+  font-family: var(--font-display);
+  font-weight: var(--weight-bold);
+  font-size: var(--text-3xl);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg1);
+}
+.kidomido-type h3, .kidomido-h3 {
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-2xl);
+  line-height: var(--leading-snug);
+  color: var(--fg1);
+}
+.kidomido-type h4, .kidomido-h4 {
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-xl);
+  line-height: var(--leading-snug);
+  color: var(--fg1);
+}
+.kidomido-eyebrow {
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-sm);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--teal-500);
+}
+.kidomido-type p, .kidomido-p {
+  font-family: var(--font-body);
+  font-weight: var(--weight-regular);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--fg2);
+}
+.kidomido-lead {
+  font-family: var(--font-body);
+  font-size: var(--text-lg);
+  line-height: var(--leading-normal);
+  color: var(--fg2);
+}
+.kidomido-small, .kidomido-caption {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: var(--fg3);
+}
+.kidomido-label {
+  font-family: var(--font-display);
+  font-weight: var(--weight-medium);
+  font-size: var(--text-sm);
+  color: var(--fg1);
+}
+code, .kidomido-code {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  background: var(--surface-alt);
+  padding: 0.12em 0.4em;
+  border-radius: var(--radius-xs);
+  color: var(--navy-700);
+}

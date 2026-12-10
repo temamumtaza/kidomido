@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Two chat bubbles — community and support">
+  <circle cx="120" cy="124" r="96" fill="#D5F1E8"/>
+  <circle cx="46" cy="78" r="6" fill="#FCBF10"/>
+  <rect x="186" y="60" width="11" height="22" rx="4" fill="#FF5757" transform="rotate(24 191 71)"/>
+  <circle cx="196" cy="182" r="6" fill="#12977A"/>
+  <path d="M44 74 C44 62 54 52 66 52 H136 C148 52 158 62 158 74 V118 C158 130 148 140 136 140 H86 L62 162 V140 C52 138 44 130 44 118 Z" fill="#5B6B8F"/>
+  <g fill="#fff"><circle cx="78" cy="96" r="8"/><circle cx="101" cy="96" r="8"/><circle cx="124" cy="96" r="8"/></g>
+  <path d="M196 120 C196 108 186 98 174 98 H110 C98 98 88 108 88 120 V160 C88 172 98 182 110 182 H156 L180 202 V180 C190 178 196 170 196 160 Z" fill="#FF5757"/>
+  <path d="M142 128 C136 118 120 120 120 132 C120 144 136 152 142 158 C148 152 164 144 164 132 C164 120 148 118 142 128 Z" fill="#fff"/>
+</svg>

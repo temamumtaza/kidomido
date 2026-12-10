@@ -1,0 +1,25 @@
+{
+  "name": "Kidomido spot illustration spec",
+  "version": "1.1",
+  "canvas": { "viewBox": "0 0 240 240", "noWidthHeight": true, "safeArea": { "x": [44, 196], "y": [44, 214] }, "visualCenter": [120, 122] },
+  "halo": { "shape": "circle", "cx": 120, "cy": 124, "r": 96, "required": true,
+    "tints": { "teal": "#D5F1E8", "yellow": "#FFF2C7", "red": "#FFE4E0", "slate": "#E8EBF2" },
+    "moodMap": { "teal": "success, calm, growth, health", "yellow": "celebration, food, energy, play", "red": "warmth, emotion, care (sparingly)", "slate": "night, learning, information, tech" } },
+  "confetti": { "count": 3, "maxCount": 4,
+    "shapes": [ { "type": "circle", "r": [5, 8] }, { "type": "roundedRect", "width": 11, "height": 22, "rx": 4, "rotate": [-30, 30] }, { "type": "circle", "r": [5, 6] } ],
+    "placement": "three different corners, 30–60px from the canvas edge, never overlapping the object",
+    "optional": "one squiggle path, stroke 5, round caps" },
+  "palette": {
+    "fills": { "teal": "#12977A", "teal700": "#0E7C64", "red": "#FF5757", "red700": "#E5483F", "yellow": "#FCBF10", "yellow700": "#C99300", "slate": "#5B6B8F", "slate700": "#45557A", "slate900": "#34446A", "navy": "#1A2744", "white": "#FFFFFF", "neutral": "#B8C0CF" },
+    "tintsAllowedAsFill": ["#D5F1E8", "#FFF2C7", "#FFE4E0", "#E8EBF2"],
+    "forbidden": ["gradients", "filters", "drop shadows", "black #000", "any hex not listed here"],
+    "maxHueFamiliesInObject": 3
+  },
+  "layers": ["halo", "confetti", "objectBase", "shade", "detail", "highlight"],
+  "shade": { "color": "700 value of the same hue", "opacity": [0.35, 0.55], "side": "lower or right" },
+  "highlight": { "type": "white stroke", "strokeWidth": [6, 8], "linecap": "round", "opacity": [0.45, 0.6], "position": "upper-left of the main form", "alt": "white fill band at opacity .14–.18" },
+  "geometry": { "cornerRadius": { "small": [4, 6], "medium": [12, 16], "large": [18, 24] }, "lineStroke": [5, 8], "symbolStroke": [10, 14], "linecap": "round", "linejoin": "round", "minFeature": 5 },
+  "content": { "objects": "one hero object (+ at most one tiny secondary: steam, zzz, sparkle, star)", "forbidden": ["people", "faces", "characters", "mascots", "animals with faces", "brand logos", "sentences of text", "emoji"], "text": "max 2 glyphs, Fredoka 700, white" },
+  "file": { "name": "illo-<concept>.svg (kebab-case, English noun)", "rootAttrs": ["xmlns", "viewBox", "role=\"img\"", "aria-label=\"<Object> — <meaning>\""], "noStyleTag": true, "noRaster": true, "targetSizeKB": 3 },
+  "usage": { "minDisplay": 48, "card": [80, 132], "emptyState": 128, "hero": [190, 320], "background": "off-white, white or a matching 100-tint box; never crop the halo" }
+}

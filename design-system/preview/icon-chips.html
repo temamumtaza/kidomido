@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<!-- @dsCard group="Components" name="Icon chips" subtitle="Lucide icons in tinted circular chips" viewport="700x170" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body{margin:0;background:var(--offwhite);padding:22px;color:var(--fg1);}
+  .row{display:flex;gap:20px;flex-wrap:wrap;}
+  .item{display:flex;flex-direction:column;align-items:center;gap:8px;width:84px;}
+  .chip{width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;}
+  .lbl{font-family:var(--font-display);font-weight:500;font-size:11.5px;color:var(--fg2);}
+  .t-teal{background:var(--teal-100);color:var(--teal-700);}
+  .t-blue{background:var(--blue-100);color:var(--blue-700);}
+  .t-coral{background:var(--coral-100);color:var(--coral-700);}
+  .t-yellow{background:var(--yellow-100);color:var(--yellow-700);}
+  .t-navy{background:#E7EAF1;color:var(--navy-700);}
+  svg{width:24px;height:24px;}
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="item"><div class="chip t-teal"><i data-lucide="play-circle"></i></div><span class="lbl">Video</span></div>
+    <div class="item"><div class="chip t-blue"><i data-lucide="notebook-pen"></i></div><span class="lbl">Journal</span></div>
+    <div class="item"><div class="chip t-coral"><i data-lucide="calendar"></i></div><span class="lbl">Jadwal</span></div>
+    <div class="item"><div class="chip t-teal"><i data-lucide="check-circle"></i></div><span class="lbl">Checklist</span></div>
+    <div class="item"><div class="chip t-yellow"><i data-lucide="baby"></i></div><span class="lbl">Si kecil</span></div>
+    <div class="item"><div class="chip t-navy"><i data-lucide="book-open"></i></div><span class="lbl">Modul</span></div>
+    <div class="item"><div class="chip t-blue"><i data-lucide="utensils"></i></div><span class="lbl">Makan</span></div>
+  </div>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script>lucide.createIcons();</script>
+</body>
+</html>
