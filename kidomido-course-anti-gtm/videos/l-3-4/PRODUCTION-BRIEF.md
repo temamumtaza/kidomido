@@ -75,12 +75,12 @@
 
 ## 2. Arahan Suara (TTS / Voice Talent) & Desain Audio
 
-- **Karakter Suara:** Hangat, berwibawa secara ilmiah, meyakinkan, dan sangat protektif di bagian keamanan, lalu ditutup dengan rasa bangga dan semangat menyongsong Modul 4 bersama **"Bun dan Ayah"** dan **"si kecil"**. Kejujuran nada pada studi EAT (`s04`) dan ketegasan tenang pada **Protokol Anti-Tersedak NIAID** (`s06`) serta **Anafilaksis → IGD** (`s09`) adalah kunci kualitas audio video ini.
+- **Karakter Suara:** Hangat, berwibawa secara ilmiah, meyakinkan, dan sangat protektif di bagian keamanan, lalu ditutup dengan rasa bangga dan semangat menyongsong Modul 4 bersama **"Bunda dan Ayah"** dan **"si kecil"**. Kejujuran nada pada studi EAT (`s04`) dan ketegasan tenang pada **Protokol Anti-Tersedak NIAID** (`s06`) serta **Anafilaksis → IGD** (`s09`) adalah kunci kualitas audio video ini.
 - **Target Mixing & Loudness:** VO **`-14 LUFS`** integrated (`true peak ≤ -1,0 dBTP`).
 - **Perintah CLI OpenRouter TTS (Siap Copy-Paste):**
 
 ```bash
-PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs --file videos/l-3-4/vo-script.txt --out videos/l-3-4/assets/vo.wav --instructions "Speak in warm, authoritative yet approachable Indonesian like an empathetic pediatric allergist closing Module 3 with parents (Bun dan Ayah). Maintain a clear steady pace around 130 words per minute with deliberate pauses before key clinical statistics and safety warnings. Pronounce medical and English terms accurately: toleransi oral (to-le-RAN-si O-ral), LEAP (LIP), LEAP On (LIP-ON), Du Toit (du TOIT), EAT (IT), Perkin (PER-kin), intention to treat, NIAID (NAI-ed), AAP, APAPARI (a-pa-PA-ri), puree (pyu-RE), seafood, Food Journal, anafilaksis (a-na-fi-LAK-sis). Be candid and balanced when explaining the non-significant EAT intention-to-treat result, become unmistakably clear and protective during the NIAID anti-choking protocol (zero whole nuts under 5, zero thick peanut butter lumps under 4) and anaphylaxis emergency signs, and end with warm celebratory energy for completing Module 3."
+PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs --file videos/l-3-4/vo-script.txt --out videos/l-3-4/assets/vo.wav --instructions "Speak in warm, authoritative yet approachable Indonesian like an empathetic pediatric allergist closing Module 3 with parents (Bunda dan Ayah). Maintain a clear steady pace around 130 words per minute with deliberate pauses before key clinical statistics and safety warnings. Pronounce medical and English terms accurately: toleransi oral (to-le-RAN-si O-ral), LEAP (LIP), LEAP On (LIP-ON), Du Toit (du TOIT), EAT (IT), Perkin (PER-kin), intention to treat, NIAID (NAI-ed), AAP, APAPARI (a-pa-PA-ri), puree (pyu-RE), seafood, Food Journal, anafilaksis (a-na-fi-LAK-sis). Be candid and balanced when explaining the non-significant EAT intention-to-treat result, become unmistakably clear and protective during the NIAID anti-choking protocol (zero whole nuts under 5, zero thick peanut butter lumps under 4) and anaphylaxis emergency signs, and end with warm celebratory energy for completing Module 3."
 ```
 
 - **Arahan Musik Bed:**
@@ -108,7 +108,7 @@ PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temam
 > **Catatan Sinkronisasi:** Seluruh kata yang diucapkan di bawah ini identik 100% (606 kata) dengan plain text di `videos/l-3-4/vo-script.txt`.
 
 ### [s01 · 0:00–0:29] Hook — Nasihat Lama "Tunggu Setahun" vs Paradigma Modern & Disclaimer *(63 kata)*
-[hangat, menirukan nasihat akrab] Jangan kasih telur, ikan laut, atau kacang dulu, tunggu lewat setahun biar tidak alergi. [empatik] Nasihat lama ini masih bikin tangan ragu di dapur, Bun dan Ayah. Padahal **kedokteran anak modern membalikkan paradigma itu**. [jernih] Di **Lesson tiga titik empat**, penutup Modul tiga, kita bedah **tiga uji klinis utama** dan **protokol keamanan ganda** pengenalan alergen dini. Materi ini **edukasi orang tua**, bukan pengganti dokter anak.
+[hangat, menirukan nasihat akrab] Jangan kasih telur, ikan laut, atau kacang dulu, tunggu lewat setahun biar tidak alergi. [empatik] Nasihat lama ini masih bikin tangan ragu di dapur, Bunda dan Ayah. Padahal **kedokteran anak modern membalikkan paradigma itu**. [jernih] Di **Lesson tiga titik empat**, penutup Modul tiga, kita bedah **tiga uji klinis utama** dan **protokol keamanan ganda** pengenalan alergen dini. Materi ini **edukasi orang tua**, bukan pengganti dokter anak.
 
 ### [s02 · 0:29–0:56] Mekanisme *Toleransi Oral* & Pernyataan Resmi AAP (2019) *(59 kata)*
 [terstruktur, mengalir] Mengapa menunda tidak mencegah alergi? Di tahun pertama, protein makanan yang masuk bertahap lewat saluran cerna melatih sistem imun mengenalinya sebagai teman aman, disebut **toleransi oral**. [kontras jernih] Sebaliknya, penundaan lama saat kulit eksim membuat partikel lingkungan memicu **sensitisasi** lewat sawar kulit rusak. **American Academy of Pediatrics** menegaskan **tidak ada bukti** menunda alergen melewati empat sampai enam bulan mencegah penyakit atopik.
@@ -135,7 +135,7 @@ PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temam
 [serius, tegas, protektif] Waspadai reaksi alergi segera atau **anafilaksis** dalam menit hingga dua jam: **biduran luas atau bengkak bibir, mata, dan lidah**; **muntah berulang**; **batuk, mengi, sesak, atau suara serak**; atau **anak mendadak lemas dan pucat**. **Hentikan makanan dan segera ke IGD.**
 
 ### [s10 · 4:25–4:40] Selebrasi Tuntas Modul 3 & Jembatan ke Modul 4 *(32 kata)*
-[hangat, bangga, menyemangati] **Selamat, Bun dan Ayah!** **Modul tiga kini tuntas**: empat pilar, tangga tekstur, kepadatan energi, dan alergen dini. Kerjakan kuis di bawah, lalu lanjut ke **Modul empat** tentang **tatalaksana praktis di meja makan**.
+[hangat, bangga, menyemangati] **Selamat, Bunda dan Ayah!** **Modul tiga kini tuntas**: empat pilar, tangga tekstur, kepadatan energi, dan alergen dini. Kerjakan kuis di bawah, lalu lanjut ke **Modul empat** tentang **tatalaksana praktis di meja makan**.
 
 ---
 
@@ -381,7 +381,7 @@ PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temam
     - Kanan (`#0F1A30`, border keliling `2px` `#FCBF10`): **`Mulai Modul 4 →`** — *Tatalaksana Praktis di Meja Makan (Feeding Rules, sDOR, Food Journal, Food Chaining)*.
 - **Visual Hero:** `illo-star.svg` berputar halus saat 4 chip Modul 3 tercentang rapi dan gerbang Modul 4 menyala hangat.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"Selamat, Bun dan Ayah! Modul tiga kini tuntas: empat pilar, tangga tekstur, kepadatan energi, dan alergen dini"* → Lencana `MODUL 3 TUNTAS ✓` & 4 chip memantul menyala.
+  - Saat VO: *"Selamat, Bunda dan Ayah! Modul tiga kini tuntas: empat pilar, tangga tekstur, kepadatan energi, dan alergen dini"* → Lencana `MODUL 3 TUNTAS ✓` & 4 chip memantul menyala.
   - Saat VO: *"Kerjakan kuis di bawah, lalu lanjut ke Modul empat tentang tatalaksana praktis di meja makan"* → Kartu kiri lalu kartu kanan `Modul 4` menyala terang.
 - **Sitasi Mikro (`source_on_screen`):** `—` *(selebrasi penutup Modul 3 & jembatan ke Modul 4)*
 - **Gerak Kamera & Transisi Morfik:** Hold bersih dengan *ambient glow breathing* hingga `4:40`.

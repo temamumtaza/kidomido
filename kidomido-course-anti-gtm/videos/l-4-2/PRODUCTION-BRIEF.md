@@ -76,8 +76,8 @@
 ## 2. Arahan Suara (TTS / Voice Talent) & Desain Audio
 
 ### Profil Vokal & Delivery
-- **Persona:** Pendamping meja makan yang tenang, menentramkan, dan praktis — membantu Bun/Ayah menurunkan bahu yang tegang dan percaya pada proses.
-- **Sapaan Wajib:** **"Bun dan Ayah"** dan **"si kecil"**.
+- **Persona:** Pendamping meja makan yang tenang, menentramkan, dan praktis — membantu Bunda/Ayah menurunkan bahu yang tegang dan percaya pada proses.
+- **Sapaan Wajib:** **"Bunda dan Ayah"** dan **"si kecil"**.
 - **Tempo Target:** **130,2 WPM** — tenang dan terukur; sedikit melambat (~122 WPM) saat menyebut hasil meta-analisis `26 uji acak`, `minus 0,69`, `14,42 persen` (`s03`), batas usia sDOR (`s04`), serta kejujuran status sintesis Protokol 7 Langkah (`s05`).
 - **Dinamika Emosi:**
   - `s01`: Empatik, ringan saat menirukan *"pesawatnya mau masuk"*, lalu melegakan.
@@ -121,7 +121,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 
 ### [s01 · 0:00–0:24] Pembuka — Menghentikan Adu Kuat di Meja Makan *(52 kata)*
 `[hangat, sedikit teatrikal lembut di kalimat pertama, lalu empatik]`  
-Ayo satu suap lagi, pesawatnya mau masuk. Makin keras Bun dan Ayah membujuk, makin rapat mulut si kecil mengatup. `[jeda 0.3s]` Di Lesson empat titik satu rangka meja makan sudah rapi, tetapi aturan sering runtuh bila kita masih merasa **piring harus bersih**. `[jeda 0.4s]` Hari ini kita akhiri **adu kuat** itu dengan **batas peran yang jelas**. `[jeda 0.4s]`
+Ayo satu suap lagi, pesawatnya mau masuk. Makin keras Bunda dan Ayah membujuk, makin rapat mulut si kecil mengatup. `[jeda 0.3s]` Di Lesson empat titik satu rangka meja makan sudah rapi, tetapi aturan sering runtuh bila kita masih merasa **piring harus bersih**. `[jeda 0.4s]` Hari ini kita akhiri **adu kuat** itu dengan **batas peran yang jelas**. `[jeda 0.4s]`
 
 ### [s02 · 0:24–0:50] Konsep sDOR — Wilayah Orang Tua vs Wilayah Anak *(57 kata)*
 `[jernih, melegakan]`  
@@ -145,7 +145,7 @@ Agar praktis dijalankan setiap hari, kami menyusun **Protokol 7 Langkah Meja Mak
 
 ### [s07 · 2:31–2:59] Langkah 5 — Titik Kritis Penolakan & Patokan IDAI 10–15 Menit *(60 kata)*
 `[tenang, mantap, melegakan]`  
-**Langkah 5** adalah momen paling menantang. Bila si kecil menolak, tawarkan ulang secara **netral** tanpa membujuk atau memaksa. `[jeda 0.3s]` Patokan resmi **IDAI** adalah **mengakhiri sesi dengan tenang** setelah **10 sampai 15 menit** bila tetap menolak, dengan batas total **30 menit**. Selaras **sDOR**, bila sejak **menit ke-5** ia sudah menangis atau menolak tegas, Bun dan Ayah **boleh mengakhiri lebih awal** tanpa marah. `[jeda 0.4s]`
+**Langkah 5** adalah momen paling menantang. Bila si kecil menolak, tawarkan ulang secara **netral** tanpa membujuk atau memaksa. `[jeda 0.3s]` Patokan resmi **IDAI** adalah **mengakhiri sesi dengan tenang** setelah **10 sampai 15 menit** bila tetap menolak, dengan batas total **30 menit**. Selaras **sDOR**, bila sejak **menit ke-5** ia sudah menangis atau menolak tegas, Bunda dan Ayah **boleh mengakhiri lebih awal** tanpa marah. `[jeda 0.4s]`
 
 ### [s08 · 2:59–3:29] Langkah 6 & 7 — Observasi Awal & Tutup Tanpa Menu Darurat *(64 kata)*
 `[analitis lembut, jujur pada batasan]`  

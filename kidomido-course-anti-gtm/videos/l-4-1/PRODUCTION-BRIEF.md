@@ -74,8 +74,8 @@
 ## 2. Arahan Suara (TTS / Voice Talent) & Desain Audio
 
 ### Profil Vokal & Delivery
-- **Persona:** Praktisi pendamping orang tua yang hangat, terstruktur, tenang, dan membebaskan stres — terasa seperti teman ahli yang ikut menata meja makan bersama Bun/Ayah di rumah.
-- **Sapaan Wajib:** **"Bun dan Ayah"** dan **"si kecil"**.
+- **Persona:** Praktisi pendamping orang tua yang hangat, terstruktur, tenang, dan membebaskan stres — terasa seperti teman ahli yang ikut menata meja makan bersama Bunda/Ayah di rumah.
+- **Sapaan Wajib:** **"Bunda dan Ayah"** dan **"si kecil"**.
 - **Tempo Target:** **130,0 WPM** — stabil dan renyah; sedikit lebih lambat (~122 WPM) saat menyebut batas susu `500 sampai 600 mililiter` (`s03`), patokan `30 menit` vs `10 sampai 15 menit` (`s04`), serta kejujuran studi klinis Redstone & Wilson (`s07`).
 - **Dinamika Emosi:**
   - `s01`: Hangat, empatik, senyum tipis penuh pengertian (*"maraton lima puluh menit keliling ruang tamu"*).
@@ -119,7 +119,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 
 ### [s01 · 0:00–0:18] Pembuka — Maraton 50 Menit vs Struktur Meja Makan *(40 kata)*
 `[hangat, empatik, senyum ringan]`  
-Bun dan Ayah, pernah merasakan satu mangkuk makan siang berubah jadi **maraton lima puluh menit** keliling ruang tamu? Badan pegal, makanan dingin, hati pun cemas. `[jeda 0.4s]` Selamat datang di **Modul 4**. Sering kali masalahnya bukan pada resep, melainkan **struktur meja makan**. `[jeda 0.4s]`
+Bunda dan Ayah, pernah merasakan satu mangkuk makan siang berubah jadi **maraton lima puluh menit** keliling ruang tamu? Badan pegal, makanan dingin, hati pun cemas. `[jeda 0.4s]` Selamat datang di **Modul 4**. Sering kali masalahnya bukan pada resep, melainkan **struktur meja makan**. `[jeda 0.4s]`
 
 ### [s02 · 0:18–0:36] Peta Utuh 3 Pilar Feeding Rules IDAI *(39 kata)*
 `[jernih, terstruktur]`  

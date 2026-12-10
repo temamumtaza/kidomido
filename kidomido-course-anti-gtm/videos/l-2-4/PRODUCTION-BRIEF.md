@@ -75,8 +75,8 @@ Dokumen ini adalah panduan produksi menyeluruh (*all-out*) siap eksekusi untuk M
 ## 2. Arahan Suara (TTS / Voice Talent) & Desain Audio
 
 ### 2.1 Karakter Suara & Delivery
-- **Persona:** Sangat tenang, hangat, detektif yang membawa kelegaan — khususnya pada dua momen paling rentan memicu panik orang tua: **fimosis bayi** (`s04`–`s05`, tegaskan "Tenang dulu, Bun dan Ayah — ini normal!") dan **angka 90,1% / 98,3% laringomalasia** (`s07`, tekankan penuh empati bahwa itu khusus 35,9% subkelompok rujukan tersier bergejala berulang!).
-- **Sapaan Wajib:** **"Bun, Ayah"** / **"Bun dan Ayah"** dan **"si kecil"**.
+- **Persona:** Sangat tenang, hangat, detektif yang membawa kelegaan — khususnya pada dua momen paling rentan memicu panik orang tua: **fimosis bayi** (`s04`–`s05`, tegaskan "Tenang dulu, Bunda dan Ayah — ini normal!") dan **angka 90,1% / 98,3% laringomalasia** (`s07`, tekankan penuh empati bahwa itu khusus 35,9% subkelompok rujukan tersier bergejala berulang!).
+- **Sapaan Wajib:** **"Bunda, Ayah"** / **"Bunda dan Ayah"** dan **"si kecil"**.
 - **Tempo:** **`~130 WPM`** (`~2,18 kata/detik`), melambat tipis pada `s07` (angka corong populasi `395 → 142 = 35,9%` sebelum `90,1% / 42,3% / 98,3%`) dan `s09` (pemisahan tegas Sp.A vs IGD).
 
 ### 2.2 Perintah CLI TTS (Siap Copy-Paste — OpenRouter Gemini TTS)
@@ -102,11 +102,11 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 
 ### [s01 · 0:00–0:26] Pembuka — Saat Masalahnya di Luar Saluran Makan
 [hangat, mengajak menyimak dua potret nyata]
-Bun, Ayah, ada bayi delapan bulan menolak makan dua minggu, rewel, dan **demam naik turun** tanpa batuk pilek. [jeda 0.35s] Ada pula bayi enam bulan mau membuka mulut dua teguk lalu berhenti terengah dengan **napas berbunyi halus** tanpa batuk. [jeda 0.4s] Di **Lesson 2.4** ini kita menelusuri tiga kondisi medis samar di luar saluran cerna: **ISK**, **fimosis**, dan **laringomalasia**.
+Bunda, Ayah, ada bayi delapan bulan menolak makan dua minggu, rewel, dan **demam naik turun** tanpa batuk pilek. [jeda 0.35s] Ada pula bayi enam bulan mau membuka mulut dua teguk lalu berhenti terengah dengan **napas berbunyi halus** tanpa batuk. [jeda 0.4s] Di **Lesson 2.4** ini kita menelusuri tiga kondisi medis samar di luar saluran cerna: **ISK**, **fimosis**, dan **laringomalasia**.
 
 ### [s02 · 0:26–0:47] Catatan Medis Penting
 [tenang, jernih, penuh tanggung jawab]
-**Catatan medis penting** dulu. Materi ini **edukatif** agar Bun dan Ayah lebih peka pada petunjuk samar, **bukan pengganti** Dokter Spesialis Anak, urologi, maupun THT. [jeda 0.35s] [tegas lembut] Jangan **menarik paksa kulup** bayi, jangan menunda evaluasi **demam tanpa sebab jelas**, dan jangan memberi **antibiotik** tanpa resep dokter.
+**Catatan medis penting** dulu. Materi ini **edukatif** agar Bunda dan Ayah lebih peka pada petunjuk samar, **bukan pengganti** Dokter Spesialis Anak, urologi, maupun THT. [jeda 0.35s] [tegas lembut] Jangan **menarik paksa kulup** bayi, jangan menunda evaluasi **demam tanpa sebab jelas**, dan jangan memberi **antibiotik** tanpa resep dokter.
 
 ### [s03 · 0:47–1:25] ISK Samar pada Bayi 1 Bulan–1 Tahun (IDAI 2015 & IAUI 2022)
 [informatif, teliti, jernih]
@@ -114,7 +114,7 @@ Pertama, **Infeksi Saluran Kemih** atau **ISK**, dengan bakteri tersering **Esch
 
 ### [s04 · 1:25–1:57] Fimosis Primer Itu Fisiologis — Jangan Ditarik Paksa! (IAUI 2022)
 [sangat menenangkan, meredakan kecemasan orang tua]
-Kedua, **fimosis** pada bayi laki-laki. **Tenang dulu**, Bun dan Ayah. Menurut Panduan Urologi Pediatrik **IAUI 2022**, fimosis primer tanpa bekas luka pada bayi bersifat **fisiologis alias normal**: kulup baru dapat ditarik pada sekitar **50 persen** anak usia 1 tahun dan naik alami menjadi **89 persen** di usia 3 tahun. [jeda 0.4s] [penekanan tegas namun lembut] **Jangan pernah menarik paksa kulup** yang tidak bergejala, karena berisiko merobek jaringan, menimbulkan bekas luka, hingga kegawatan **parafimosis**.
+Kedua, **fimosis** pada bayi laki-laki. **Tenang dulu**, Bunda dan Ayah. Menurut Panduan Urologi Pediatrik **IAUI 2022**, fimosis primer tanpa bekas luka pada bayi bersifat **fisiologis alias normal**: kulup baru dapat ditarik pada sekitar **50 persen** anak usia 1 tahun dan naik alami menjadi **89 persen** di usia 3 tahun. [jeda 0.4s] [penekanan tegas namun lembut] **Jangan pernah menarik paksa kulup** yang tidak bergejala, karena berisiko merobek jaringan, menimbulkan bekas luka, hingga kegawatan **parafimosis**.
 
 ### [s05 · 1:57–2:23] Kapan Salep Steroid & Kapan Sirkumsisi? (IAUI 2022)
 [terstruktur, objektif, menenangkan]

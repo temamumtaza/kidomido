@@ -76,7 +76,7 @@
 
 ### Profil Vokal & Delivery
 - **Persona:** Pendamping analitis yang hangat, menenangkan, dan objektif — mengubah rasa cemas dan kebingungan orang tua menjadi kejelasan data yang rapi tanpa terdengar kaku atau klinis dingin.
-- **Sapaan Wajib:** **"Bun dan Ayah"** dan **"si kecil"**.
+- **Sapaan Wajib:** **"Bunda dan Ayah"** dan **"si kecil"**.
 - **Tempo Target:** **128,7 WPM** — jernih dan tertata; perlambat halus (~120 WPM) di `s03` (`48 sampai 72 jam`, `25 persen`, larangan pantang sendiri) dan `s06` (seluruh deretan angka **ICC**: `0,62`, `0,79`, `0,16`, `0,85 sampai 0,87`, batas usia `6 tahun ke atas`) agar penonton menangkap presisi angka dengan mudah.
 - **Dinamika Emosi:**
   - `s01`: Hangat, sangat *relatable* (*"perasaan seperti tidak makan apa-apa"*).
@@ -131,7 +131,7 @@ Agar tidak sekadar jadi daftar menu, **Food Journal** mencatat **tiga lapis data
 
 ### [s04 · 1:24–1:48] Lapis 3 — Perilaku Anak & 4 Gaya Pengasuh (Kerzner 2015) *(51 kata)*
 `[jernih, tidak menghakimi, objektif]`  
-**Lapis Ketiga** adalah **perilaku anak, lingkungan, dan respons pengasuh**. Kerangka klinis **Kerzner** dan rekan tahun **2015** memetakan tiga pola perilaku makan anak bersama **empat gaya pengasuh**, yaitu **responsive, controlling, indulgent, dan neglectful**. `[jeda 0.3s]` Mencatat apakah si kecil tenang, mengemut, mengantuk, atau terganggu layar memberi gambaran utuh bagi Bun dan Ayah maupun dokter. `[jeda 0.4s]`
+**Lapis Ketiga** adalah **perilaku anak, lingkungan, dan respons pengasuh**. Kerangka klinis **Kerzner** dan rekan tahun **2015** memetakan tiga pola perilaku makan anak bersama **empat gaya pengasuh**, yaitu **responsive, controlling, indulgent, dan neglectful**. `[jeda 0.3s]` Mencatat apakah si kecil tenang, mengemut, mengantuk, atau terganggu layar memberi gambaran utuh bagi Bunda dan Ayah maupun dokter. `[jeda 0.4s]`
 
 ### [s05 · 1:48–2:17] Mengenal mBSFS-C — 5 Tipe, Bukan 7! *(62 kata)*
 `[menjelaskan konsep visual dengan bersih]`  
@@ -155,7 +155,7 @@ Segera bawa cetakan jurnal ke **Dokter Spesialis Anak** bila muncul tinja keras 
 
 ### [s10 · 4:12–4:30] Penutup & Jembatan ke Lesson 4.4 *(38 kata)*
 `[hangat, optimis, memberdayakan]`  
-Kini Bun dan Ayah tidak lagi berjalan dalam gelap. Di **Lesson empat titik empat**, data jurnal ini langsung kita pakai untuk **Paparan Berulang** dan **Food Chaining**. Yuk latih skala **mBSFS-C**, coba jurnal digital, dan kerjakan kuis di bawah! `[musik swell & fade out 1.5s]`
+Kini Bunda dan Ayah tidak lagi berjalan dalam gelap. Di **Lesson empat titik empat**, data jurnal ini langsung kita pakai untuk **Paparan Berulang** dan **Food Chaining**. Yuk latih skala **mBSFS-C**, coba jurnal digital, dan kerjakan kuis di bawah! `[musik swell & fade out 1.5s]`
 
 ---
 

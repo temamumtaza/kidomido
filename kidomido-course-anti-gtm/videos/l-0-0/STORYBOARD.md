@@ -9,7 +9,7 @@
 - **Tipografi:** **Fredoka** (`600`–`700`, display kinetik sentence-case + `font-variant-numeric: tabular-nums` untuk angka) + **Poppins** (`400`–`600`, label instrumen & sitasi mikro `24px–28px` di pojok bawah layar).
 - **Permukaan & Selang-Seling Panggung (≥ 2 lapis per adegan):** Dark Navy mesh → Off-white + Coral tint → Dark Navy Slate-grid → Color-block Slate → Off-white Yellow/Teal halo → Diagonal Split Off-white/Crimson → Dark Navy Teal-grid → Off-white Teal-tint → Luminous Teal Finale.
 - **Tanda Tangan Gerak & Transisi Morfik (zero fade-slide):** Slab pill miring (`-2deg` s.d. `-3deg`), teks/angka hantu raksasa di latar, kamera bernapas (`#world` drift), transisi bermotivasi: iris wipe mangkuk → garis Teal sumbu data → whip-pan 5 node → zoom-dive lensa detektif → diagonal slash Crimson → Navy curtain rise → 3D card flip → sapuan penuh Teal.
-- **Target Durasi & Ritme VO:** **~2:45** (165 detik), **360 kata**, ritme hangat ~131 kata/menit, sapaan **"Bun/Ayah"** dan **"si kecil"**, audio di-generate via Gemini TTS (OpenRouter) setelah **Gate 3** disetujui.
+- **Target Durasi & Ritme VO:** **~2:45** (165 detik), **360 kata**, ritme hangat ~131 kata/menit, sapaan **"Bunda/Ayah"** dan **"si kecil"**, audio di-generate via Gemini TTS (OpenRouter) setelah **Gate 3** disetujui.
 
 ---
 
@@ -17,7 +17,7 @@
 
 - still: boards/stills/frame-00.png
 - act: Act 1: Empati & Realitas Tanpa Menyalahkan
-- words: Halo Bun, halo Ayah… selamat datang di Kursus Anti-GTM dari KidoMido. Sebelum kita mulai belajar, tarik napas pelan dulu, ya.
+- words: Halo Bunda, halo Ayah… selamat datang di Kursus Anti-GTM dari KidoMido. Sebelum kita mulai belajar, tarik napas pelan dulu, ya.
 - description: Panggung Navy gelap `#0F1A30` dengan radial mesh glow Teal `#12977A` dan halo tipis Star Yellow `#FCBF10`, plus kata hantu raksasa "TENANG" di kedalaman. Ilustrasi flat-vector mangkuk hangat (`illo-bowl` motif) dan sendok melayang lembut di pusat, disusul slab pill miring `-2.5deg` bertuliskan "Kursus Anti-GTM" dan wordmark KidoMido (`logo-mark.svg`, tanpa maskot). Transisi keluar: lingkaran piring di bawah mangkuk membesar cepat menjadi iris wipe Off-white `#F6F7F4` yang membuka Frame 2.
 - source_on_screen: — (pembuka orientasi, tanpa klaim statistik)
 
@@ -25,7 +25,7 @@
 
 - still: boards/stills/frame-01.png
 - act: Act 1: Empati & Realitas Tanpa Menyalahkan
-- words: Kalau akhir-akhir ini mangkuk makan si kecil sering kembali utuh, mulutnya terkatup rapat, atau waktu makan berubah jadi momen penuh air mata, wajar banget kalau Bun dan Ayah merasa lelah. Tapi ingat satu hal: ini bukan tanda si kecil nakal, dan bukan bukti orang tua gagal masak.
+- words: Kalau akhir-akhir ini mangkuk makan si kecil sering kembali utuh, mulutnya terkatup rapat, atau waktu makan berubah jadi momen penuh air mata, wajar banget kalau Bunda dan Ayah merasa lelah. Tapi ingat satu hal: ini bukan tanda si kecil nakal, dan bukan bukti orang tua gagal masak.
 - description: Kanvas terang Off-white `#F6F7F4` dengan sapuan diagonal lembut Coral tint `#FFE4E0` dan dot-grid halus. Kiri: jam meja flat-vector menunjukkan jarum berputar 30 menit di samping mangkuk yang masih penuh. Kanan: dua stempel miring Coral `#FF5757` ("Anak Nakal", "Gagal Masak") muncul lalu dicoret tegas oleh garis Teal `#12977A` yang melesat dan memunculkan pill miring Teal "Selalu Ada Pemicu yang Bisa Ditelusuri". Transisi keluar: garis Teal memanjang lurus menjadi sumbu horizontal panggung data gelap Frame 3.
 - source_on_screen: — (validasi empatik & prinsip dasar edukasi)
 
@@ -33,7 +33,7 @@
 
 - still: boards/stills/frame-02.png
 - act: Act 1: Empati & Realitas Tanpa Menyalahkan
-- words: Masalah makan dialami banyak keluarga di seluruh dunia—hingga sekitar 1 dari 5 balita mengalami picky eating, dan di studi lokal Indonesia angkanya bisa lebih tinggi lagi. Jadi, Bun dan Ayah sama sekali tidak sendirian. Yang kita butuhkan bukan rasa bersalah, melainkan peta langkah yang jernih.
+- words: Masalah makan dialami banyak keluarga di seluruh dunia—hingga sekitar 1 dari 5 balita mengalami picky eating, dan di studi lokal Indonesia angkanya bisa lebih tinggi lagi. Jadi, Bunda dan Ayah sama sekali tidak sendirian. Yang kita butuhkan bukan rasa bersalah, melainkan peta langkah yang jernih.
 - description: Panggung data Navy `#1A2744` bertekstur dot-grid Slate `#45557A` dengan angka hantu raksasa "1 : 5". Kiri: lima ikon mangkuk flat-vector sejajar; satu mangkuk menyala Star Yellow `#FCBF10` dengan angka `tabular-nums` "~22% (~1 dari 5)" untuk picky eating global usia ≤ 30 bulan. Kanan: kartu instrumen Slate-Coral bertajuk "Studi Lokal Indonesia" menampilkan indikator batang yang lebih tinggi dengan catatan jujur "cakupan lokal, bukan fenomena langka". Transisi keluar: kelima ikon mangkuk bermorfing menjadi lima node rel perjalanan Modul 01–05 dengan whip-pan ke kanan menuju Frame 4.
 - source_on_screen: Sumber: Cole et al., 2017 (32 studi global, ≤ 30 bln) & Dewi et al., 2025 (studi lokal Sumedang, n = 83)
 
@@ -57,7 +57,7 @@
 
 - still: boards/stills/frame-05.png
 - act: Act 2: Peta 5 Modul & Batas Edukasi
-- words: Dan di Modul 5, kita belajar mengenali Red Flags atau tanda bahaya—kapan masalah makan cukup diatur di rumah, dan kapan harus segera rujuk ke Dokter Spesialis Anak. Penting diingat, kelas ini bersifat edukasi ilmiah, bukan pengganti pemeriksaan dokter, tapi menjadi bekal data objektif saat Bun dan Ayah berkonsultasi.
+- words: Dan di Modul 5, kita belajar mengenali Red Flags atau tanda bahaya—kapan masalah makan cukup diatur di rumah, dan kapan harus segera rujuk ke Dokter Spesialis Anak. Penting diingat, kelas ini bersifat edukasi ilmiah, bukan pengganti pemeriksaan dokter, tapi menjadi bekal data objektif saat Bunda dan Ayah berkonsultasi.
 - description: Layar terbelah diagonal kontras tinggi: sisi kiri terang Off-white `#F6F7F4` beraksen Teal ("Atur di Rumah · Pantau Kurva KIA"), poros tengah badge miring Navy "Modul 05", dan sisi kanan Alert Crimson `#B82B2B` dengan stetoskop flat-vector putih ("RED FLAGS · Segera ke Sp.A"). Di bagian bawah membentang pita Navy tegas dengan teks Poppins bersih: "Catatan Medis: Materi Edukatif · Bukan Pengganti Pemeriksaan Dokter Spesialis Anak". Transisi keluar: pita Navy bawah naik penuh seperti tirai menyapu layar ke Frame 7.
 - source_on_screen: Sumber: Standar Edukasi Klinis KidoMido — Evaluasi Langsung ke Sp.A bila Ada Red Flags
 
@@ -81,6 +81,6 @@
 
 - still: boards/stills/frame-08.png
 - act: Act 3: Cara Belajar & Langkah Pertama
-- words: Ingat Bun, ingat Ayah: memperbaiki pola makan si kecil itu proses, bukan sulap. Satu kebiasaan kecil dengan hati tenang jauh lebih bermakna. Yuk, mulai perjalanan kita bareng KidoMido sekarang!
+- words: Ingat Bunda, ingat Ayah: memperbaiki pola makan si kecil itu proses, bukan sulap. Satu kebiasaan kecil dengan hati tenang jauh lebih bermakna. Yuk, mulai perjalanan kita bareng KidoMido sekarang!
 - description: Panggung finale Luminous Teal `#12977A` berlapis radial terang `#0E7C64` di tepi dan confetti geometris datar (lingkaran, kapsul, bintang kecil; tanpa maskot). Kalimat pembuka kinetik besar dalam Fredoka putih "Proses, bukan sulap." digarisbawahi swoosh Star Yellow `#FCBF10`, diikuti tombol pill Navy `#1A2744` bertuliskan "Kerjakan Pre-Test & Mulai Modul 1 →" serta wordmark KidoMido.
 - source_on_screen: — (penutup motivasi & ajakan mulai belajar)

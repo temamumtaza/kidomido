@@ -75,7 +75,7 @@
 
 ### Profil Vokal & Delivery
 - **Persona:** Mentor nutrisi yang optimis, realistis, dan sangat jujur pada kekuatan sains — memberi semangat maraton yang hangat sekaligus menjaga standar bukti ilmiah tetap transparan.
-- **Sapaan Wajib:** **"Bun dan Ayah"** dan **"si kecil"**.
+- **Sapaan Wajib:** **"Bunda dan Ayah"** dan **"si kecil"**.
 - **Tempo Target:** **130,2 WPM** — segar dan mengalir; perlambat halus (~122 WPM) saat membacakan statistik **USDA NESR** (`21 studi`, `14 uji acak terkontrol`, `Grade Moderate`, `8 sampai 10 hari`, `4 sampai 24 bulan`) di `s02` dan klarifikasi **Fishbein & Fraker** (`tinjauan rekam medis retrospektif`, `hanya 10 anak`, `tanpa kelompok kontrol`) di `s05`.
 - **Dinamika Emosi:**
   - `s01`: Hangat, tersenyum ringan memeluk rasa frustrasi orang tua.
@@ -118,7 +118,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 
 ### [s01 · 0:00–0:22] Pembuka — Penolakan Hari 1–3 Hanyalah Babak Pembuka *(48 kata)*
 `[hangat, empatik, senyum ringan]`  
-Sudah dua kali dimasak, dua-duanya dilepeh. Wajar jika Bun dan Ayah mengira si kecil **anti sayur**. `[jeda 0.3s]` Padahal menurut sains nutrisi anak, penolakan **hari pertama sampai ketiga** hanyalah **babak pembuka belajar rasa**. Hari ini kita padukan dua strategi memperluas variasi makan secara tenang, dengan **jujur membedakan kekuatan bukti ilmiahnya**. `[jeda 0.4s]`
+Sudah dua kali dimasak, dua-duanya dilepeh. Wajar jika Bunda dan Ayah mengira si kecil **anti sayur**. `[jeda 0.3s]` Padahal menurut sains nutrisi anak, penolakan **hari pertama sampai ketiga** hanyalah **babak pembuka belajar rasa**. Hari ini kita padukan dua strategi memperluas variasi makan secara tenang, dengan **jujur membedakan kekuatan bukti ilmiahnya**. `[jeda 0.4s]`
 
 ### [s02 · 0:22–0:55] Fondasi Bukti Terkuat — Repeated Exposure (USDA/NESR 2019) *(71 kata)*
 `[sedikit lebih pelan ~124 WPM, meyakinkan dan akurat]`  
@@ -130,7 +130,7 @@ Agar ekspektasi realistis, pahami **tiga catatan penting** laporan **USDA NESR**
 
 ### [s04 · 1:29–1:49] Temuan #4 — Banyak Ibu Tidak Menyadari Progres Anak *(44 kata)*
 `[hangat, membuka mata, tersambung ke Lesson 4.3]`  
-Temuan keempat **USDA NESR** justru paling mengejutkan. Saat penerimaan anak sebenarnya sudah naik secara objektif, **para ibu sering kali tidak menyadarinya**. `[jeda 0.3s]` Karena itu, catat tiap paparan di **Food Journal** agar Bun dan Ayah melihat kemajuan kecil dan **tidak berhenti terlalu cepat di hari ketiga**. `[jeda 0.4s]`
+Temuan keempat **USDA NESR** justru paling mengejutkan. Saat penerimaan anak sebenarnya sudah naik secara objektif, **para ibu sering kali tidak menyadarinya**. `[jeda 0.3s]` Karena itu, catat tiap paparan di **Food Journal** agar Bunda dan Ayah melihat kemajuan kecil dan **tidak berhenti terlalu cepat di hari ketiga**. `[jeda 0.4s]`
 
 ### [s05 · 1:49–2:24] Mengenal Food Chaining & Kejujuran Tingkat Buktinya *(75 kata)*
 `[jujur ilmiah, tenang, jelas membedakan]`  

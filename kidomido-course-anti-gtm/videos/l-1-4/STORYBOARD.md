@@ -9,7 +9,7 @@
 - **Tipografi:** **Fredoka** (`600`–`700`, display kinetik + `tabular-nums` untuk `r = 0,751`, `61.674`, `7/8`, `1 jam/hari`, `3–5 hari`) + **Poppins** (`400`–`600`, label instrumen & sitasi mikro `24px–28px`).
 - **Permukaan & Selang-Seling Panggung (≥ 2 lapis per adegan):** Dark Navy Phone-glow → Off-white Scatter-plot → Dark Navy Cycle-ring → Color-block Slate Signal-circuit → Off-white 61.674 Data-card → Dark Navy 3-Column Guidelines → Off-white Teal-ribbon Timeline → Color-block Deep Teal Transition-curve → Dark Navy Finale.
 - **Tanda Tangan Gerak & Transisi Morfik (zero fade-slide):** Slab pill miring (`-2deg` s.d. `-3deg`), angka hantu (`0,751`, `61.674`, `7 HARI`), transisi bermotivasi: bingkai ponsel melebar jadi kanvas scatter plot → garis korelasi melengkung jadi siklus 4 panah → push-through layar ponsel ke sirkuit otak → piring sayur bergeser membuka kartu 61.674 anak → klik tombol power TV mematikan layar ke panggung Navy → pita Teal melipat jadi timeline 7 hari → kartu Hari 4–5 membesar ke kurva transisi → kurva naik menembus penutup.
-- **Target Durasi & Ritme VO:** **~3:24** (204 detik), **~442 kata**, ritme hangat ~130 kata/menit, sapaan **"Bun/Ayah"** dan **"si kecil"**.
+- **Target Durasi & Ritme VO:** **~3:24** (204 detik), **~442 kata**, ritme hangat ~130 kata/menit, sapaan **"Bunda/Ayah"** dan **"si kecil"**.
 
 ---
 
@@ -17,7 +17,7 @@
 
 - still: boards/stills/frame-00.png
 - act: Act 1: Realitas Layar & Data Korelasi Jujur
-- words: Lagi capek seharian, begitu video di ponsel dinyalakan, suapan mendadak lancar. Lega sebentar—sampai beberapa minggu kemudian, layar dimatikan dan mulut si kecil langsung terkunci. Tenang Bun, Ayah… menyalakan layar lahir dari niat baik, bukan karena orang tua malas.
+- words: Lagi capek seharian, begitu video di ponsel dinyalakan, suapan mendadak lancar. Lega sebentar—sampai beberapa minggu kemudian, layar dimatikan dan mulut si kecil langsung terkunci. Tenang Bunda, Ayah… menyalakan layar lahir dari niat baik, bukan karena orang tua malas.
 - description: Panggung Navy gelap `#0F1A30` dengan pancaran cahaya Star Yellow `#FCBF10` & Slate dari siluet ponsel flat-vector di kanan yang membuat mangkuk di kiri tampak redup. Pill miring Coral `-2.5deg` bertuliskan "Layar Mati = Mulut Terkunci?", lalu muncul judul utama "Screen Time & Makan Pasif" dan sub-pill hangat Teal "Pahami Mekanismenya, Lepas Bertahap". Transisi keluar: bingkai ponsel meluas cepat menjadi kanvas terang Frame 2.
 - source_on_screen: — (pembuka empatik Lesson 1.4)
 
@@ -69,7 +69,7 @@
 
 - still: boards/stills/frame-06.png
 - act: Act 3: Pedoman Resmi & Rencana Sapih Layar 7 Hari
-- words: Menyapih layar bukan lomba satu hari, Bun dan Ayah. Mulai pelan lewat rencana 7 hari: sepakati dulu bersama pasangan dan pengasuh, buat "tempat parkir ponsel" jauh dari meja makan, beri tahu si kecil saat sedang ceria, ganti layar dengan interaksi hangat seperti pegang sendok sendiri, lalu duduk makan bareng sebagai teladan nyata.
+- words: Menyapih layar bukan lomba satu hari, Bunda dan Ayah. Mulai pelan lewat rencana 7 hari: sepakati dulu bersama pasangan dan pengasuh, buat "tempat parkir ponsel" jauh dari meja makan, beri tahu si kecil saat sedang ceria, ganti layar dengan interaksi hangat seperti pegang sendok sendiri, lalu duduk makan bareng sebagai teladan nyata.
 - description: Kanvas Off-white `#F6F7F4` dengan pita lintasan Teal `#12977A` dan angka hantu "7 HARI". Empat tonggak kartu putih menyala berurutan sepanjang pita: `Hari 1–2: Sepakat & Parkir Ponsel`, `Hari 3: Beri Tahu Anak Saat Ceria`, `Hari 4–5: Ganti Interaksi Aktif & Validasi Emosi`, `Hari 6–7: Makan Bareng & Rayakan Kemajuan Kecil`. Transisi keluar: kartu `Hari 4–5` membesar meluncur mengisi panggung Teal Frame 8.
 - source_on_screen: Sumber: Penerapan Media-Free Meals AAP (2024) & Responsive Feeding IDAI (2015)
 

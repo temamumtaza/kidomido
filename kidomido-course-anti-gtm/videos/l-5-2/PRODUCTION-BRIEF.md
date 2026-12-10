@@ -76,7 +76,7 @@
 
 ### Profil Vokal & Delivery
 - **Persona:** Hangat, sabar, meyakinkan seperti dokter gigi anak (Sp.KGA) sahabat keluarga yang menghilangkan rasa takut orang tua terhadap ruang periksa gigi.
-- **Sapaan Wajib:** **"Bun dan Ayah"** dan **"si kecil"**.
+- **Sapaan Wajib:** **"Bunda dan Ayah"** dan **"si kecil"**.
 - **Tempo Target:** **~130 WPM** — tenang dan sangat jernih saat membacakan takaran pasta `1.000 ppm`, `0,1 mg`, batas usia `12 bulan / 2 tahun / 3–6 tahun`, dan `118 mililiter`.
 - **Dinamika Emosi:**
   - `s01`: Empatik, lembut (mengajak memahami rasa ngilu yang tak terucap).
@@ -95,7 +95,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
   --file videos/l-5-2/vo-script.txt \
   --out videos/l-5-2/assets/vo.wav \
   --voice Zephyr \
-  --instructions "Speak in warm, gentle, reassuring Indonesian like a trusted pediatric dentist (Sp.KGA) guiding parents (Bun dan Ayah) on early dental care and the Dental Home concept. Keep a calm, steady pace around 130 words per minute with clear pauses between scenes. Pronounce medical and English terms smoothly: GTM (ge-te-em), AAPD (a-a-pe-de), Dental Home (DEN-tal HOUM), Early Childhood Caries (ER-li CAILD-hud KE-ris), IGD (i-ge-de), intraoral (in-tra-O-ral), erupsi (e-RUP-si), frenulum (fre-NU-lum), oklusi (o-KLU-si), fluoride (FLU-o-raid), ppm (pe-pe-em), smear (SMIR), on-demand (on di-MEN), benzokain (ben-zo-KA-in), knee-to-knee (NI tu NI). Sound empathetic when describing hidden chewing pain, crystal-clear on toothpaste measurements and drink limits, warm on trauma-free visit prep, and calmly protective on urgent dental warning signs."
+  --instructions "Speak in warm, gentle, reassuring Indonesian like a trusted pediatric dentist (Sp.KGA) guiding parents (Bunda dan Ayah) on early dental care and the Dental Home concept. Keep a calm, steady pace around 130 words per minute with clear pauses between scenes. Pronounce medical and English terms smoothly: GTM (ge-te-em), AAPD (a-a-pe-de), Dental Home (DEN-tal HOUM), Early Childhood Caries (ER-li CAILD-hud KE-ris), IGD (i-ge-de), intraoral (in-tra-O-ral), erupsi (e-RUP-si), frenulum (fre-NU-lum), oklusi (o-KLU-si), fluoride (FLU-o-raid), ppm (pe-pe-em), smear (SMIR), on-demand (on di-MEN), benzokain (ben-zo-KA-in), knee-to-knee (NI tu NI). Sound empathetic when describing hidden chewing pain, crystal-clear on toothpaste measurements and drink limits, warm on trauma-free visit prep, and calmly protective on urgent dental warning signs."
 ```
 
 ### Arahan Musik Bed (BGM) & Ducking
@@ -139,7 +139,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 [tegas-protektif, rapi] Lengkapi dengan **pola minum ramah gigi**. **Hentikan** kebiasaan minum **botol dot atau menyusu malam on-demand** setelah usia **dua belas bulan** agar susu tidak menggenangi gigi saat tidur. Hindari **gula tambahan di bawah usia dua tahun**, **tanpa jus buah** pada enam sampai dua belas bulan, dan maksimal **seratus delapan belas mililiter** jus murni untuk satu sampai tiga tahun. [jeda 0.3s] [penekanan tegas] Penting pula: **hindari gel anestesi topikal seperti benzokain** saat tumbuh gigi.
 
 ### [s07 · 2:50–3:14] Persiapan Kunjungan Pertama Bebas Trauma — Knee-to-Knee & 4 Tip *(52 kata)*
-[hangat, menenangkan] Kunjungan dini sejak bayi justru **mencegah trauma klinik** karena belum ada tindakan menyakitkan. Dokter gigi anak biasanya memakai posisi **knee-to-knee**, sehingga tubuh si kecil tetap nyaman dalam pelukan Bun dan Ayah. [jeda 0.3s] Pilih **jam anak segar**, ajak **main peran menghitung gigi** di rumah, dan gunakan **bahasa positif** tanpa kata sakit, suntik, atau cabut.
+[hangat, menenangkan] Kunjungan dini sejak bayi justru **mencegah trauma klinik** karena belum ada tindakan menyakitkan. Dokter gigi anak biasanya memakai posisi **knee-to-knee**, sehingga tubuh si kecil tetap nyaman dalam pelukan Bunda dan Ayah. [jeda 0.3s] Pilih **jam anak segar**, ajak **main peran menghitung gigi** di rumah, dan gunakan **bahasa positif** tanpa kata sakit, suntik, atau cabut.
 
 ### [s08 · 3:14–3:39] Kapan Harus ke Sp.KGA atau IGD? (Blok Alert Crimson) *(54 kata)*
 [tenang, serius, protektif] Jangan tunggu kontrol enam bulanan jika muncul tanda ini. **Segera ke Dokter Gigi Spesialis Kedokteran Gigi Anak atau IGD** bila **gusi atau pipi membengkak**, **demam disertai nyeri gigi**, **gigi patah karena jatuh**, atau **sariawan luas** hingga anak menolak minum. [jeda 0.3s] **Jadwalkan segera** pula bila terlihat **bercak putih kapur**, **lubang gigi**, atau anak **mendadak menolak mengunyah**.
@@ -318,15 +318,15 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 - **Komposisi Layar (`1920×1080`):**
   - Teks hantu latar: `TENANG` (`Fredoka 700`, `240px`, `#12977A`, `opacity 0.06`).
   - Header (`y: 85`): slab pill miring `-2deg` Teal `#12977A` teks `#FFFFFF`: **`KUNJUNGAN PERTAMA BEBAS TRAUMA`**.
-  - Kiri (`x: 120–930, y: 225–900`): `knee-to-knee-schematic.svg` — kartu skema posisi **`Knee-to-Knee`** (`#FFFFFF`, `rx: 24px`, border keliling `2px` `#12977A`): diagram geometris abstrak **2 kursi saling berhadapan (TANPA wajah/karakter manusia!)** dengan jembatan penopang lunak berlabel `"Kepala bersandar nyaman · Tubuh tetap dipeluk aman Bun & Ayah"` + ikon `illo-heart.svg` kecil.
+  - Kiri (`x: 120–930, y: 225–900`): `knee-to-knee-schematic.svg` — kartu skema posisi **`Knee-to-Knee`** (`#FFFFFF`, `rx: 24px`, border keliling `2px` `#12977A`): diagram geometris abstrak **2 kursi saling berhadapan (TANPA wajah/karakter manusia!)** dengan jembatan penopang lunak berlabel `"Kepala bersandar nyaman · Tubuh tetap dipeluk aman Bunda & Ayah"` + ikon `illo-heart.svg` kecil.
   - Kanan (`x: 970–1800, y: 225–900`): 4 kartu tip persiapan bertumpuk rapi (`830×150px`, `#FFFFFF`, `rx: 20px`, border keliling `1.8px` `#5B6B8F`, nol left-border stripe):
     1. **`01 · Pilih Jam Segar`** — Pagi setelah tidur cukup & sarapan, bukan jam mengantuk/lapar.
     2. **`02 · Main Peran 2–3 Hari Sebelumnya`** — Latih *"buka mulut aaaa & hitung gigi"* secara santai.
     3. **`03 · Bahasa Positif & Jujur`** — Katakan *"hitung & lap gigi"*; **coret kata** `"sakit"`, `"suntik"`, `"cabut"`, `"bor"`.
-    4. **`04 · Ketenangan Bun & Ayah`** — Nada suara rileks menjadi sinyal aman terbaik di klinik.
+    4. **`04 · Ketenangan Bunda & Ayah`** — Nada suara rileks menjadi sinyal aman terbaik di klinik.
 - **Visual Hero:** Skema posisi *knee-to-knee* abstrak nan menenangkan + coretan rapi pada kata-kata pemicu takut.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"posisi knee-to-knee, sehingga tubuh si kecil tetap nyaman dalam pelukan Bun dan Ayah"* → Skema 2 kursi kiri bergeser rapat membentuk jembatan aman + `illo-heart.svg` menyala.
+  - Saat VO: *"posisi knee-to-knee, sehingga tubuh si kecil tetap nyaman dalam pelukan Bunda dan Ayah"* → Skema 2 kursi kiri bergeser rapat membentuk jembatan aman + `illo-heart.svg` menyala.
   - Saat VO: *"Pilih jam anak segar... main peran menghitung gigi... bahasa positif tanpa kata sakit, suntik, atau cabut"* → Kartu 1–4 pop-in berurutan, lalu tiga chip kata negatif di Kartu 3 dicoret rapi.
 - **Sitasi Mikro (`source_on_screen`):** `Checklist persiapan 6 poin tersimpan otomatis tersedia di halaman Lesson 5.2 (Adaptasi klinis AAPD, 2026)` (`Poppins 24px`, `#45557A`, `y: 1018`).
 - **Gerak Kamera & Transisi Morfik:** Drift lembut ke kanan. **Transisi keluar (`3:13.2–3:14.0`):** ikon stetoskop/tanda waspada muncul dari sudut kanan-bawah menyapu iris diagonal menuju panggung **Alert Crimson Deep** `s08`.

@@ -66,12 +66,12 @@
 
 ## 2. Arahan Suara (TTS / Voice Talent) & Desain Audio
 
-- **Karakter Suara:** Hangat, menenangkan, objektif-ilmiah, dan membawa nuansa pencapaian hangat saat menutup Modul 2. Sangat penting menjaga nada **tidak menyalahkan** orang tua yang telat naik tekstur ("ini asosiasi risiko, bukan vonis permanen") dan nada **tenang-tegas** saat membedakan *gagging* vs *choking* serta blok dokter. Sapaan konsisten **"Bun dan Ayah"** dan **"si kecil"**.
+- **Karakter Suara:** Hangat, menenangkan, objektif-ilmiah, dan membawa nuansa pencapaian hangat saat menutup Modul 2. Sangat penting menjaga nada **tidak menyalahkan** orang tua yang telat naik tekstur ("ini asosiasi risiko, bukan vonis permanen") dan nada **tenang-tegas** saat membedakan *gagging* vs *choking* serta blok dokter. Sapaan konsisten **"Bunda dan Ayah"** dan **"si kecil"**.
 - **Target Mixing & Loudness:** VO **`-14 LUFS`** integrated (`true peak ≤ -1,0 dBTP`).
 - **Perintah CLI OpenRouter TTS (Siap Copy-Paste):**
 
 ```bash
-PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs --file videos/l-2-8/vo-script.txt --out videos/l-2-8/assets/vo.wav --instructions "Speak in warm, calm, reassuring Indonesian like an empathetic pediatrician wrapping up Module 2 with parents (Bun dan Ayah). Maintain a clear conversational rhythm around 130 words per minute with smooth pauses between sections. Pronounce scientific and English terms naturally and accurately: lumpy solids (LAM-pi SO-lids), finger food, ALSPAC (AL-spak), Coulthard (KUL-tard), Almotairy (al-mo-TAI-ri), masseter (ma-SE-ter), Ugolini (u-go-LI-ni), posterior crossbite (pos-TE-ri-or KROS-bait), crowding (KRAU-ding), Boo Gordillo (bo-o gor-DI-yo), AAPD, ECC, ppm (pe-pe-em), gagging (GE-ging), choking (CO-king), lift the lip. Keep a gentle, non-alarmist tone when explaining ALSPAC risk ratios and honest study limits, become focused and protective during choking and doctor warnings, and finish with warm celebratory encouragement for completing Module 2."
+PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs --file videos/l-2-8/vo-script.txt --out videos/l-2-8/assets/vo.wav --instructions "Speak in warm, calm, reassuring Indonesian like an empathetic pediatrician wrapping up Module 2 with parents (Bunda dan Ayah). Maintain a clear conversational rhythm around 130 words per minute with smooth pauses between sections. Pronounce scientific and English terms naturally and accurately: lumpy solids (LAM-pi SO-lids), finger food, ALSPAC (AL-spak), Coulthard (KUL-tard), Almotairy (al-mo-TAI-ri), masseter (ma-SE-ter), Ugolini (u-go-LI-ni), posterior crossbite (pos-TE-ri-or KROS-bait), crowding (KRAU-ding), Boo Gordillo (bo-o gor-DI-yo), AAPD, ECC, ppm (pe-pe-em), gagging (GE-ging), choking (CO-king), lift the lip. Keep a gentle, non-alarmist tone when explaining ALSPAC risk ratios and honest study limits, become focused and protective during choking and doctor warnings, and finish with warm celebratory encouragement for completing Module 2."
 ```
 
 - **Arahan Musik Bed:**
@@ -104,7 +104,7 @@ PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temam
 [rapi, terstruktur] Sesuai IDAI, MPASI dimulai usia **enam bulan** dengan bubur kental lumat bertahap makin kasar. Di rentang **enam sampai sembilan bulan**, sebelum sepuluh bulan, terbuka **jendela kritis** mengenalkan makanan bergumpal lunak atau **lumpy solids**. [penekanan meyakinkan] Jangan menunggu geraham, karena **gusi bayi kuat melumat** potongan empuk. Usia **sembilan sampai sebelas bulan** naik ke cincang dan **finger food lunak**, lalu makanan keluarga di **dua belas bulan**.
 
 ### [s03 · 0:53–1:33] Data Kohort Besar ALSPAC (`n = 7.821`) di Usia 7 Tahun *(86 kata)*
-[analitis namun tetap hangat] Mengapa **enam sampai sembilan bulan** begitu penting? Kohort besar **ALSPAC** oleh **Coulthard** mengikuti **tujuh ribu delapan ratus dua puluh satu** anak hingga usia **tujuh tahun**. Dibanding **enam sampai sembilan bulan**, anak yang baru mengenal lumpy solids di usia **sepuluh bulan ke atas** berpeluang lebih tinggi makan kurang dari satu porsi **buah** dengan **rasio peluang satu koma tiga tiga**, **sayur satu koma dua satu**, serta **lebih pemilih satu koma satu enam**. [jeda 0.4s] [sangat menenangkan] Namun tenang, Bun dan Ayah. Ini **asosiasi risiko, bukan vonis permanen**; mengunyah tetap bisa dilatih bertahap.
+[analitis namun tetap hangat] Mengapa **enam sampai sembilan bulan** begitu penting? Kohort besar **ALSPAC** oleh **Coulthard** mengikuti **tujuh ribu delapan ratus dua puluh satu** anak hingga usia **tujuh tahun**. Dibanding **enam sampai sembilan bulan**, anak yang baru mengenal lumpy solids di usia **sepuluh bulan ke atas** berpeluang lebih tinggi makan kurang dari satu porsi **buah** dengan **rasio peluang satu koma tiga tiga**, **sayur satu koma dua satu**, serta **lebih pemilih satu koma satu enam**. [jeda 0.4s] [sangat menenangkan] Namun tenang, Bunda dan Ayah. Ini **asosiasi risiko, bukan vonis permanen**; mengunyah tetap bisa dilatih bertahap.
 
 ### [s04 · 1:33–2:09] Kinematika Rahang & Adaptasi Otot *Masseter* (Almotairy 2021) *(77 kata)*
 [informatif, mengalir] Secara biologis, mengunyah memang bertahap panjang. Studi kinematika rahang dan **otot masseter** oleh **Almotairy** pada **enam puluh subjek** usia **tiga sampai tujuh belas tahun** plus dewasa menemukan anak gigi sulung punya gerak rahang menyamping lebih pendek dan butuh lebih banyak siklus kunyah. Sepanjang usia **tiga sampai empat belas tahun**, adaptasi otot masseter terhadap kekerasan makanan **belum setara dewasa**, dan baru matang penuh di usia **lima belas sampai tujuh belas tahun**. Jadi tekstur wajib naik **bertahap sesuai usia**.
@@ -125,7 +125,7 @@ PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temam
 [serius, tenang, protektif] **Segera konsultasi** dokter anak, terapis makan, atau dokter gigi anak bila usia lewat **sepuluh sampai dua belas bulan** anak selalu muntah, batuk, atau tersedak tiap bertemu gumpalan; lidah sulit menggeser makanan, makanan keluar sudut bibir, atau mengemut berat **lebih dari tiga puluh menit**; tampak **bercak putih kapur**, lubang gigi, nyeri kunyah, atau **gigitan silang**; atau lewat **dua belas bulan** belum pernah ke dokter gigi.
 
 ### [s10 · 4:41–4:54] Selebrasi Tuntas Modul 2 & Jembatan ke Modul 3 *(29 kata)*
-[hangat, bangga, menyemangati] **Selamat, Bun dan Ayah!** Seluruh investigasi akar masalah **Modul dua kini tuntas**. Kerjakan kuis di bawah, lalu kita masuk ke **Modul tiga** tentang **Empat Pilar MPASI dan Tangga Tekstur**.
+[hangat, bangga, menyemangati] **Selamat, Bunda dan Ayah!** Seluruh investigasi akar masalah **Modul dua kini tuntas**. Kerjakan kuis di bawah, lalu kita masuk ke **Modul tiga** tentang **Empat Pilar MPASI dan Tangga Tekstur**.
 
 ---
 
@@ -373,7 +373,7 @@ PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temam
     - Kanan (`#FF5757` border `#FFE4E0`, fill `#0F1A30`): **`Mulai Modul 3 · Lesson 3.1 →`** — *Empat Pilar MPASI WHO & IDAI* + *Tangga Tekstur*.
 - **Visual Hero:** Lencana `illo-star.svg` berputar halus saat 5 chip Modul 2 tercentang rapi dan gerbang Coral Modul 3 menyala hangat.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"Selamat, Bun dan Ayah! Seluruh investigasi akar masalah Modul dua kini tuntas"* → Lencana `MODUL 2 TUNTAS ✓` memantul dengan percikan bintang geometris minimal (tanpa emoji!).
+  - Saat VO: *"Selamat, Bunda dan Ayah! Seluruh investigasi akar masalah Modul dua kini tuntas"* → Lencana `MODUL 2 TUNTAS ✓` memantul dengan percikan bintang geometris minimal (tanpa emoji!).
   - Saat VO: *"Kerjakan kuis di bawah"* → Kartu kiri menyala.
   - Saat VO: *"masuk ke Modul tiga tentang Empat Pilar MPASI dan Tangga Tekstur"* → Kartu kanan beraksen Coral Modul 3 menyala terang.
 - **Sitasi Mikro (`source_on_screen`):** `—` *(selebrasi penutup Modul 2 & jembatan ke Lesson 3.1)*

@@ -73,7 +73,7 @@
 
 ### Profil Vokal & Delivery
 - **Persona:** Narator edukasi parenting perempuan/laki-laki dewasa usia 28–35 tahun yang hangat, tenang, terpelajar namun membumi — seperti sahabat sekaligus mentor yang paham sains dan tidak pernah menghakimi.
-- **Sapaan Wajib:** **"Bun dan Ayah"** / **"Halo Bun, halo Ayah"** serta **"si kecil"**.
+- **Sapaan Wajib:** **"Bunda dan Ayah"** / **"Halo Bunda, halo Ayah"** serta **"si kecil"**.
 - **Tempo Target:** **~130 WPM** (santun, memberi ruang napas di setiap titik dan jeda visual, khususnya saat kata-kata kunci masuk layar).
 - **Dinamika Emosi:**
   - `s01–s02`: Lembut, dekat di telinga (*intimate*), tersenyum hangat, ritme sedikit melambat di *"tarik napas pelan dulu, ya"*.
@@ -119,15 +119,15 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 
 ### [s01 · 0:00–0:11] Pembuka Hangat — Mangkuk Utuh & Napas Tenang *(22 kata)*
 `[hangat, ramah, sedikit pelan — beri ruang 0.8s musik pembuka]`  
-Halo Bun, halo Ayah. Selamat datang di **Kursus Anti-GTM** dari **KidoMido**. `[jeda 0.4s]` Sebelum kita mulai belajar bersama, yuk **tarik napas pelan** dulu, ya. `[jeda 0.6s]`
+Halo Bunda, halo Ayah. Selamat datang di **Kursus Anti-GTM** dari **KidoMido**. `[jeda 0.4s]` Sebelum kita mulai belajar bersama, yuk **tarik napas pelan** dulu, ya. `[jeda 0.6s]`
 
 ### [s02 · 0:11–0:33] Validasi Meja Makan — Bukan Anak Nakal, Bukan Gagal Masak *(47 kata)*
 `[empatik, lembut, seperti mengerti rasa lelah orang tua]`  
-Kalau akhir-akhir ini **mangkuk makan** si kecil sering kembali utuh, mulutnya terkatup rapat, atau jam makan berubah jadi momen penuh air mata, wajar banget bila Bun dan Ayah merasa lelah. `[jeda 0.4s]` `[penekanan lembut, meyakinkan]` Tapi ingat satu hal: ini **bukan** tanda si kecil **nakal**, dan **bukan** bukti orang tua **gagal masak**. `[jeda 0.5s]`
+Kalau akhir-akhir ini **mangkuk makan** si kecil sering kembali utuh, mulutnya terkatup rapat, atau jam makan berubah jadi momen penuh air mata, wajar banget bila Bunda dan Ayah merasa lelah. `[jeda 0.4s]` `[penekanan lembut, meyakinkan]` Tapi ingat satu hal: ini **bukan** tanda si kecil **nakal**, dan **bukan** bukti orang tua **gagal masak**. `[jeda 0.5s]`
 
 ### [s03 · 0:33–0:53] Skala Nyata & Jujur — Kamu Tidak Sendirian *(46 kata)*
 `[jernih, menenangkan, tempo stabil ~130 WPM]`  
-Masalah makan dialami banyak keluarga di seluruh dunia. Meta-analisis global memperkirakan sekitar **satu dari lima anak** hingga usia 30 bulan mengalami **picky eating**, dan pada **studi lokal Indonesia** angkanya bisa lebih tinggi. `[jeda 0.4s]` Jadi, Bun dan Ayah **tidak sendirian**. Yang kita butuhkan adalah **peta langkah yang jernih**. `[jeda 0.5s]`
+Masalah makan dialami banyak keluarga di seluruh dunia. Meta-analisis global memperkirakan sekitar **satu dari lima anak** hingga usia 30 bulan mengalami **picky eating**, dan pada **studi lokal Indonesia** angkanya bisa lebih tinggi. `[jeda 0.4s]` Jadi, Bunda dan Ayah **tidak sendirian**. Yang kita butuhkan adalah **peta langkah yang jernih**. `[jeda 0.5s]`
 
 ### [s04 · 0:53–1:15] Peta Perjalanan (Bagian 1) — Modul 1 & Modul 2 *(47 kata)*
 `[terstruktur, bersemangat lembut, artikulasi rapi]`  
@@ -139,7 +139,7 @@ Lanjut ke **Modul 3**, kita menata fondasi **MPASI** sesuai pedoman **WHO** dan 
 
 ### [s06 · 1:37–2:00] Modul 5 & Batas Edukasi Medis — Kapan Harus ke Dokter *(46 kata)*
 `[mantap, bertanggung jawab, tenang — jangan menakutkan]`  
-Dan di **Modul 5**, kita belajar mengenali tanda bahaya atau **Red Flags**, kapan cukup ditata di rumah dan kapan harus segera rujuk ke **Dokter Spesialis Anak**. `[jeda 0.4s]` `[nada jujur & jelas]` Ingat ya, kelas ini bersifat **edukasi ilmiah**, **bukan pengganti** pemeriksaan dokter, melainkan **bekal data objektif** saat Bun dan Ayah berkonsultasi. `[jeda 0.5s]`
+Dan di **Modul 5**, kita belajar mengenali tanda bahaya atau **Red Flags**, kapan cukup ditata di rumah dan kapan harus segera rujuk ke **Dokter Spesialis Anak**. `[jeda 0.4s]` `[nada jujur & jelas]` Ingat ya, kelas ini bersifat **edukasi ilmiah**, **bukan pengganti** pemeriksaan dokter, melainkan **bekal data objektif** saat Bunda dan Ayah berkonsultasi. `[jeda 0.5s]`
 
 ### [s07 · 2:00–2:19] Cara Belajar Ringan — Ritme 15 Menit per Lesson *(43 kata)*
 `[ringan, praktis, memotivasi]`  
@@ -151,7 +151,7 @@ Sebelum masuk ke Modul 1, siapkan **Buku KIA** si kecil tiga bulan terakhir, aja
 
 ### [s09 · 2:35–2:49] Penutup — Proses, Bukan Sulap *(30 kata)*
 `[hangat penuh harapan, tersenyum di akhir kalimat]`  
-Ingat Bun, ingat Ayah, memperbaiki pola makan si kecil itu **proses, bukan sulap** semalam. `[jeda 0.3s]` Satu kebiasaan kecil dengan **hati tenang** jauh lebih bermakna. `[jeda 0.4s]` Yuk, mulai perjalanan kita bareng **KidoMido** sekarang. `[musik swell & fade out 1.5s]`
+Ingat Bunda, ingat Ayah, memperbaiki pola makan si kecil itu **proses, bukan sulap** semalam. `[jeda 0.3s]` Satu kebiasaan kecil dengan **hati tenang** jauh lebih bermakna. `[jeda 0.4s]` Yuk, mulai perjalanan kita bareng **KidoMido** sekarang. `[musik swell & fade out 1.5s]`
 
 ---
 
@@ -168,7 +168,7 @@ Ingat Bun, ingat Ayah, memperbaiki pola makan si kecil itu **proses, bukan sulap
 - **Komposisi Layar (`1920×1080`):** Simetris terpusat. Atas (`y: 120px`): wordmark `logo-mark.svg` versi terang (`height: 52px`). Pusat (`x: 960, y: 470`): objek hero mangkuk hangat di atas piring tipis. Bawah (`y: 720–860px`): slab pill miring + subjudul napas tenang.
 - **Visual Hero:** Ilustrasi flat-vector turunan `public/brand/illo-bowl.svg` (skala `320×320px`) tanpa wajah/maskot: mangkuk melengkung putih-cream `#FFFFFF` bergaris Navy `#1A2744` (`stroke 4px`), isi hangat beraksen Teal `#12977A` & Star Yellow `#FCBF10`, uap melengkung 3 garis tipis yang naik perlahan (*wave path animation*), berdiri di atas piring lingkaran pipih `#D5F1E8` (`rx=150, ry=28`) dengan sendok datar bersandar halus. 3 confetti geometris datar kecil (lingkaran `#FCBF10`, kapsul `#12977A`, bintang kecil `#FF5757`) melayang lembut.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `Saat VO: "Halo Bun, halo Ayah"` (`0:00.8`) → Wordmark `logo-mark.svg` + mangkuk `illo-bowl` naik mantul lembut (`y: +36 → 0`, `back.out(1.4)`).
+  - `Saat VO: "Halo Bunda, halo Ayah"` (`0:00.8`) → Wordmark `logo-mark.svg` + mangkuk `illo-bowl` naik mantul lembut (`y: +36 → 0`, `back.out(1.4)`).
   - `Saat VO: "Kursus Anti-GTM"` (`0:03.2`) → Slab pill miring `-2.5deg` Teal `#12977A` (teks putih `Fredoka 700 · 64px`, padding `18px 44px`, radius `22px`) menghantam ringan ke `(960, 735)`.
   - `Saat VO: "dari KidoMido"` (`0:04.8`) → Label `Poppins 500 · 28px` warna `#D5F1E8`: `"Panduan Ilmiah & Tenang untuk Orang Tua"` muncul bersih di bawah pill.
   - `Saat VO: "tarik napas pelan"` (`0:07.6`) → Lingkaran halo di belakang mangkuk membesar perlahan (`scale 1.0 → 1.18 → 1.02`, `2.6s` `sine.inOut`) seirama ritme napas.
@@ -188,7 +188,7 @@ Ingat Bun, ingat Ayah, memperbaiki pola makan si kecil itu **proses, bukan sulap
   - Kanan: Dua kartu/stempel miring (`-2deg` dan `+2deg`) berlatar `#FFE4E0` bertuliskan Navy/Coral `"Anak Nakal"` dan `"Gagal Masak"` lengkap dengan chip ikon Lucide `x-circle` tint-100 (`#FFE4E0`).
 - **Teks On-Screen & Kinetic Word-Sync:**
   - `Saat VO: "mangkuk makan si kecil sering kembali utuh"` (`0:12.5`) → Jarum jam berputar mulus mengisi busur 30 menit sementara mangkuk tetap penuh; badge kecil `Poppins 600 · 24px` Slate: `"30 menit berlalu"`.
-  - `Saat VO: "wajar banget bila Bun dan Ayah merasa lelah"` (`0:20.0`) → Teks `Fredoka 600 · 42px` Navy di atas kanan: `"Wajar banget merasa lelah."`
+  - `Saat VO: "wajar banget bila Bunda dan Ayah merasa lelah"` (`0:20.0`) → Teks `Fredoka 600 · 42px` Navy di atas kanan: `"Wajar banget merasa lelah."`
   - `Saat VO: "bukan tanda si kecil nakal"` (`0:24.8`) → Stempel `"Anak Nakal"` (`Fredoka 700 · 48px`) muncul lalu seketika dicoret garis diagonal Teal `#12977A` (`stroke-dashoffset` cepat `0.35s`).
   - `Saat VO: "bukan bukti orang tua gagal masak"` (`0:27.6`) → Stempel `"Gagal Masak"` dicoret garis Teal kedua; kedua stempel meredup ke `opacity 0.28`.
   - `Saat VO: akhir kalimat` (`0:30.2`) → Slab pill miring `-2.5deg` Teal `#12977A` memantul di bawahnya: `"Selalu Ada Pemicu yang Bisa Ditelusuri"` (`Fredoka 700 · 38px`, putih).
@@ -209,7 +209,7 @@ Ingat Bun, ingat Ayah, memperbaiki pola makan si kecil itu **proses, bukan sulap
 - **Teks On-Screen & Kinetic Word-Sync:**
   - `Saat VO: "satu dari lima anak hingga usia 30 bulan"` (`0:36.5`) → Mangkuk 1 menyala Star Yellow; angka `~22%` count-up cepat `0 → 22%`.
   - `Saat VO: "studi lokal Indonesia angkanya bisa lebih tinggi"` (`0:41.5`) → Kartu kanan terangkat dan batang `62,7%` memanjang halus dengan label jujur `"cakupan lokal"`.
-  - `Saat VO: "Bun dan Ayah tidak sendirian"` (`0:46.5`) → Pill miring `-2deg` Teal `#12977A` muncul di pusat bawah (`y: 865px`): `"Kamu Tidak Sendirian · Butuh Peta Jernih"`.
+  - `Saat VO: "Bunda dan Ayah tidak sendirian"` (`0:46.5`) → Pill miring `-2deg` Teal `#12977A` muncul di pusat bawah (`y: 865px`): `"Kamu Tidak Sendirian · Butuh Peta Jernih"`.
 - **Sitasi Mikro di Layar:** `Poppins 400 · 24px`, warna `#E8EBF2` (`opacity 0.85`), posisi `left: 96px; bottom: 40px`: `"Sumber: Cole et al., 2017 (32 studi global, ≤ 30 bln) & Dewi et al., 2025 (studi lokal Sumedang, n = 83)"` — muncul saat `0:36.0`.
 - **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift mikro `scale: 1.00 → 1.025`. **Transisi keluar (`0:52.2–0:53.0`):** Kelima ikon mangkuk di kiri menyusut menjadi 5 titik lingkaran node berwarna yang terhubung garis rel horizontal (`01–02–03–04–05`), lalu melakukan **whip-pan cepat ke kanan** menuju panggung color-block Slate `s04`.
 - **Cue Musik & SFX:** BGM `0.18`, swell singkat `0.28` di jeda `0:52.2` bersamaan masuknya *light brush shaker* lembut untuk Act 2. `0:36.5` `sfx-wood-pop.wav`; `0:41.8` `sfx-wood-pop.wav`; `0:52.2` `sfx-soft-whoosh.wav`.

@@ -9,7 +9,7 @@
 - **Tipografi:** **Fredoka** (`600`–`700`, display kinetik + `tabular-nums` untuk `n`, `mL`, `fl oz`, `b`) + **Poppins** (`400`–`600`, label instrumen & sitasi mikro `24px–28px`).
 - **Permukaan & Selang-Seling Panggung (≥ 2 lapis per adegan):** Dark Navy → Off-white Coral-wash → Dark Navy Data Stage → Off-white Teal-core → Color-block Kidomido Red → Dark Navy Milk-gauge → Off-white Multi-bar Chart → Color-block Slate → Off-white Teal-tint → Dark Navy Finale.
 - **Tanda Tangan Gerak & Transisi Morfik (zero fade-slide):** Slab pill miring (`-2deg` s.d. `-3deg`), angka hantu (`#01`, `#02`, `#03`), transisi bermotivasi: kartu Jebakan #1 meluncur wipe → rotasi meteran WLZ → spin panah bidireksional → cincin Teal bermorfing jadi roda/layar → gelombang cairan putih susu naik memenuhi layar → zoom gelas ukur jadi bar chart mililiter → 3D card lift klarifikasi WHO → lipatan ke checklist audit → sapuan pita Teal.
-- **Target Durasi & Ritme VO:** **~3:42** (222 detik), **~490 kata**, ritme hangat ~132 kata/menit, sapaan **"Bun/Ayah"** dan **"si kecil"**.
+- **Target Durasi & Ritme VO:** **~3:42** (222 detik), **~490 kata**, ritme hangat ~132 kata/menit, sapaan **"Bunda/Ayah"** dan **"si kecil"**.
 
 ---
 
@@ -17,7 +17,7 @@
 
 - still: boards/stills/frame-00.png
 - act: Act 1: Empati & Peta 3 Jebakan
-- words: Si kecil baru makan 3 suap lalu tutup mulut. Refleks kita biasanya cepat: membujuk sambil menekan, menyalakan video atau menggendong keliling, atau langsung membuatkan sebotol susu. Kalau Bun dan Ayah pernah melakukan ketiganya, peluk diri sendiri dulu—semua itu lahir dari rasa sayang.
+- words: Si kecil baru makan 3 suap lalu tutup mulut. Refleks kita biasanya cepat: membujuk sambil menekan, menyalakan video atau menggendong keliling, atau langsung membuatkan sebotol susu. Kalau Bunda dan Ayah pernah melakukan ketiganya, peluk diri sendiri dulu—semua itu lahir dari rasa sayang.
 - description: Panggung Navy gelap `#0F1A30` dengan mesh glow Coral `#FF5757` dan Star Yellow `#FCBF10`, plus angka hantu "03". Tiga kartu ikon datar melayang miring berurutan: "01 Suap Paksa" (ikon sendok bergetar), "02 Distraksi" (ikon TV & sepeda), "03 Susu Berlebih" (ikon botol penuh). Di bawahnya memantul pill miring Teal `#12977A` "Lahir dari Niat Baik, Tapi Sering Jadi Jebakan". Transisi keluar: kartu 01 membesar menyapu layar ke kiri menuju Frame 2.
 - source_on_screen: — (pembuka empatik Lesson 1.2)
 
@@ -90,7 +90,7 @@
 
 - still: boards/stills/frame-08.png
 - act: Act 5: Aksi Praktis & Penutup
-- words: Mulai hari ini, Bun dan Ayah bisa coba 4 audit ringan: hitung total mililiter susu si kecil selama 24 jam lewat kalkulator di bawah, tawarkan hanya air putih di sela jadwal makan, ganti kalimat paksaan jadi respons netral, dan sepakati komitmen bebas distraksi bareng pengasuh.
+- words: Mulai hari ini, Bunda dan Ayah bisa coba 4 audit ringan: hitung total mililiter susu si kecil selama 24 jam lewat kalkulator di bawah, tawarkan hanya air putih di sela jadwal makan, ganti kalimat paksaan jadi respons netral, dan sepakati komitmen bebas distraksi bareng pengasuh.
 - description: Kanvas Off-white `#F6F7F4` berlapis tint Teal `#D5F1E8`. Empat kartu checklist datar dengan centang animasi Teal dan ikon Lucide 2px: "1. Hitung Total Susu 24 Jam (Pakai Kalkulator)", "2. Air Putih Saja di Sela Jadwal", "3. Kalimat Netral Tanpa Paksaan", "4. Sepakat Bebas Distraksi Bareng Pengasuh". Transisi keluar: pita Teal dari item ke-4 melesat menyapu layar ke Frame 10.
 - source_on_screen: Sumber: Prinsip Responsive Feeding WHO (2023) & IDAI (2015)
 

@@ -73,7 +73,7 @@
 
 ### Profil Vokal & Delivery
 - **Persona:** Mentor parenting penuh kehangatan yang membebaskan orang tua dari *mom-guilt*, cerdas membaca data tanpa menggurui, dan menutup Modul 1 dengan rasa bangga tenang.
-- **Sapaan Wajib:** **"Bun dan Ayah"** dan **"si kecil"** (kontekstual anak/baduta).
+- **Sapaan Wajib:** **"Bunda dan Ayah"** dan **"si kecil"** (kontekstual anak/baduta).
 - **Tempo Target:** **~128,5 WPM** — jeda napas khusus di `s02` saat memisahkan Studi Bali dan Studi Pekanbaru, serta jeda kontras di `s04` sebelum kalimat *"Namun sains juga jujur soal batasnya"*.
 - **Dinamika Emosi:**
   - `s01`: Lembut, menyentuh rasa sesak *mom-guilt* lalu segera menenangkan.
@@ -133,7 +133,7 @@ Hasilnya sangat jernih dan jujur. Pada sub-analisis **tiga uji acak terkontrol**
 
 ### [s05 · 1:45–2:08] Mengapa SMD 0,05 Justru Berita Baik? — Sinergi Tiga Pilar *(51 kata)*
 `[hangat, mencerahkan — momen "aha!"]`  
-Mengapa efek berat badan yang kecil itu justru **berita baik** bagi Bun dan Ayah? Karena ini membuktikan **Feeding Rules bukan obat tunggal** untuk semua kasus GTM. `[jeda 0.3s]` Aturan makan memperbaiki **perilaku di meja makan**, lalu wajib berjalan beriringan dengan **skrining akar medis di Modul 2** dan **kepadatan energi MPASI di Modul 3**. `[jeda 0.4s]`
+Mengapa efek berat badan yang kecil itu justru **berita baik** bagi Bunda dan Ayah? Karena ini membuktikan **Feeding Rules bukan obat tunggal** untuk semua kasus GTM. `[jeda 0.3s]` Aturan makan memperbaiki **perilaku di meja makan**, lalu wajib berjalan beriringan dengan **skrining akar medis di Modul 2** dan **kepadatan energi MPASI di Modul 3**. `[jeda 0.4s]`
 
 ### [s06 · 2:08–2:33] Lepaskan Mom-Guilt — Pola Makan Itu Interaksi Dua Arah *(54 kata)*
 `[hangat merangkul, menenangkan hati orang tua]`  
@@ -147,9 +147,9 @@ Di bawah video ini, luangkan **dua menit** mengisi **Audit Awal Kebiasaan Meja M
 `[bersemangat lembut, memandu ke babak baru]`  
 Setelah ini, kita melangkah ke **Modul 2** menjadi **detektif tenang**, menyaring **anemia, alergi, sembelit, refluks**, atau **infeksi saluran kemih**, serta **sebelas pemicu non-medis**. `[jeda 0.3s]` Cukup siapkan catatan ringkas **pola buang air besar**, **volume susu harian**, dan **kurva berat badan** tiga bulan terakhir. `[jeda 0.4s]`
 
-### [s09 · 3:09–3:25] Finale Modul 1 — Selamat, Bun dan Ayah! *(33 kata)*
+### [s09 · 3:09–3:25] Finale Modul 1 — Selamat, Bunda dan Ayah! *(33 kata)*
 `[penuh syukur, merayakan dengan hangat]`  
-**Selamat**, Bun dan Ayah sudah menuntaskan seluruh **Modul 1**. Kini kita **paham data**, **bebas rasa bersalah**, dan siap menjadi **detektif tenang**. `[jeda 0.3s]` Yuk isi audit singkat dan kuisnya, lalu sampai jumpa di **Modul 2**. `[musik swell hangat & resolve 2s]`
+**Selamat**, Bunda dan Ayah sudah menuntaskan seluruh **Modul 1**. Kini kita **paham data**, **bebas rasa bersalah**, dan siap menjadi **detektif tenang**. `[jeda 0.3s]` Yuk isi audit singkat dan kuisnya, lalu sampai jumpa di **Modul 2**. `[musik swell hangat & resolve 2s]`
 
 ---
 
@@ -315,7 +315,7 @@ Setelah ini, kita melangkah ke **Modul 2** menjadi **detektif tenang**, menyarin
 - **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift `x: +12px → -12px`. **Transisi keluar (`3:08.2–3:09.0`):** Sapuan **diagonal blok Navy `#1A2744` + tepian tipis Teal `#12977A`** meluncur cepat dari kanan-bawah menutup kanvas menuju panggung finale `s09`.
 - **Cue Musik & SFX:** BGM `0.21`. 3 ketukan `sfx-wood-pop.wav`; `3:08.2` `sfx-soft-whoosh.wav`.
 
-### Scene `s09` — Finale Modul 1: Selamat, Bun dan Ayah!
+### Scene `s09` — Finale Modul 1: Selamat, Bunda dan Ayah!
 - **Timing & Durasi + Act/Beat:** `3:09–3:25` (`16s` · frame `5670–6150`) · **Act 3** · Beat 4 (Selebrasi Elegan Tuntas Modul 1).
 - **Stage & Layer Permukaan (3 lapis):**
   1. Dasar: Dark Navy `#1A2744`.
@@ -324,7 +324,7 @@ Setelah ini, kita melangkah ke **Modul 2** menjadi **detektif tenang**, menyarin
 - **Komposisi Layar (`1920×1080`):** Simetris vertikal lega. Atas (`y: 120px`): `logo-mark.svg`. Tengah-atas (`y: 230px`): lencana miring Star Yellow `"MODUL 1 TUNTAS"`. Tengah (`y: 380..590`): tipografi kinetik 3 tonggak keberhasilan. Bawah (`y: 690..860`): tombol CTA pill Teal.
 - **Visual Hero:** Lencana miring `-2.5deg` Star Yellow `#FCBF10` (teks Navy `Fredoka 700 · 44px`, chip `award`): `"MODUL 1 TUNTAS"`. Di bawahnya 3 pilar tipografi putih besar `Fredoka 700 · 58px` dipisahkan titik Teal: **`Paham Data · Bebas Rasa Bersalah · Siap Jadi Detektif`**. Tombol CTA pill Teal `#12977A`: `"Isi Audit Meja Makan & Lanjut Modul 2 →"`.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `Saat VO: "Selamat, Bun dan Ayah sudah menuntaskan seluruh Modul 1"` (`3:16.0`) → Lencana `"MODUL 1 TUNTAS"` memantul masuk bersama semburan halus confetti geometris.
+  - `Saat VO: "Selamat, Bunda dan Ayah sudah menuntaskan seluruh Modul 1"` (`3:16.0`) → Lencana `"MODUL 1 TUNTAS"` memantul masuk bersama semburan halus confetti geometris.
   - `Saat VO: "paham data, bebas rasa bersalah, dan siap menjadi detektif tenang"` (`3:20.2`) → Ketiga frasa menyala berurutan dengan garis bawah swoosh Star Yellow.
   - `Saat VO: "isi audit singkat dan kuisnya, lalu sampai jumpa di Modul 2"` (`3:25.0`) → Tombol CTA Teal memantul masuk + hold elegan `2.5s`.
 - **Sitasi Mikro di Layar:** Tidak ada (penutup & selebrasi Modul 1).
