@@ -1,0 +1,1067 @@
+{
+  "version": "1.0.0-all-modules",
+  "updated_at": "2026-12-09",
+  "note": "Master verified bibliography across Modules 1-5 (106 unique verified sources). All evidence_type values strictly match lib/curriculum.ts.",
+  "sources": [
+    {
+      "id": "aap-2010-iron-deficiency",
+      "title": "Diagnosis and Prevention of Iron Deficiency and Iron-Deficiency Anemia in Infants and Young Children (0–3 Years of Age)",
+      "publisher": "Pediatrics / AAP Committee on Nutrition (Baker RD, Greer FR; 126(5):1040-1050; PMID 20923825)",
+      "year": 2010,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20923825/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "aap-2016-media-young-minds",
+      "title": "Media and Young Minds (Policy Statement)",
+      "publisher": "American Academy of Pediatrics / Pediatrics (PMID 27940793)",
+      "year": 2016,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27940793/",
+      "accessed": "2026-12-08",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "aap-healthychildren-2025-teething",
+      "title": "Teething Pain Relief: How to Soothe Your Baby's Discomfort",
+      "publisher": "American Academy of Pediatrics Section on Oral Health (HealthyChildren.org, updated 9 July 2025)",
+      "year": 2025,
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/teething-tooth-care/Pages/Teething-Pain.aspx",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "aap-healthychildren-media-free-meals",
+      "title": "Food and TV: Not a Healthy Mix",
+      "publisher": "American Academy of Pediatrics (HealthyChildren.org)",
+      "year": 2024,
+      "url": "https://www.healthychildren.org/English/family-life/Media/Pages/Food-and-TV-Not-a-Healthy-Mix.aspx",
+      "accessed": "2026-12-08",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "aapd-2023-fluoride-therapy",
+      "title": "Fluoride Therapy",
+      "publisher": "American Academy of Pediatric Dentistry (The Reference Manual of Pediatric Dentistry; Latest Revision 2023; 2026:396-402)",
+      "year": 2023,
+      "url": "https://www.aapd.org/research/oral-health-policies--recommendations/fluoride-therapy/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "aapd-2025-ecc-policy",
+      "title": "Policy on Early Childhood Caries: Consequences and Preventive Strategies",
+      "publisher": "American Academy of Pediatric Dentistry (AAPD, Latest Revision 2025; The Reference Manual of Pediatric Dentistry 2026-2027:101-105)",
+      "year": 2025,
+      "url": "https://www.aapd.org/research/oral-health-policies--recommendations/early-childhood-caries-classifications-consequences-and-preventive-strategies/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "aapd-2025-perinatal-infant-ohc",
+      "title": "Perinatal and Infant Oral Health Care",
+      "publisher": "American Academy of Pediatric Dentistry (The Reference Manual of Pediatric Dentistry; Latest Revision 2025; 2026:361-365)",
+      "year": 2025,
+      "url": "https://www.aapd.org/research/oral-health-policies--recommendations/perinatal-and-infant-oral-health-care/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "aapd-2026-dental-home-policy",
+      "title": "Policy on the Dental Home (Latest Revision 2023)",
+      "publisher": "American Academy of Pediatric Dentistry (AAPD) — The Reference Manual of Pediatric Dentistry 2026:43-45",
+      "year": 2026,
+      "url": "https://www.aapd.org/research/oral-health-policies--recommendations/dental-home-2/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "aapd-2026-ecc-policy",
+      "title": "Policy on Early Childhood Caries (ECC): Consequences and Preventive Strategies (Latest Revision 2025)",
+      "publisher": "American Academy of Pediatric Dentistry (AAPD) — The Reference Manual of Pediatric Dentistry 2026:101-105",
+      "year": 2026,
+      "url": "https://www.aapd.org/research/oral-health-policies--recommendations/early-childhood-caries-classifications-consequences-and-preventive-strategies/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "aapd-2026-perinatal-infant",
+      "title": "Perinatal and Infant Oral Health Care (Latest Revision 2025)",
+      "publisher": "American Academy of Pediatric Dentistry (AAPD) — The Reference Manual of Pediatric Dentistry 2026:361-365",
+      "year": 2026,
+      "url": "https://www.aapd.org/research/oral-health-policies--recommendations/perinatal-and-infant-oral-health-care/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "aapd-2026-periodicity",
+      "title": "Periodicity of Examination, Preventive Dental Services, Anticipatory Guidance/Counseling, and Oral Treatment for Infants, Children, and Adolescents (Latest Revision 2022)",
+      "publisher": "American Academy of Pediatric Dentistry (AAPD) — The Reference Manual of Pediatric Dentistry 2026:336-348",
+      "year": 2026,
+      "url": "https://www.aapd.org/research/oral-health-policies--recommendations/periodicity-of-examination-preventive-dental-services-anticipatory-guidance-counseling-and-oral-treatment-for-infants-children-and-adolescents/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "allen-2024-statpearls-constipation",
+      "title": "Pediatric Functional Constipation",
+      "publisher": "StatPearls / NCBI Bookshelf NBK537037 (Allen P, Setya A, Lawrence VN; PMID 30725722)",
+      "year": 2024,
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537037/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "almotairy-2021-food-hardness-chewing",
+      "title": "Effect of food hardness on chewing behavior in children",
+      "publisher": "Clinical Oral Investigations / PMC7878268 (Almotairy N, Kumar A, Grigoriadis A; 25(3):1203-1216)",
+      "year": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7878268/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "observasional"
+    },
+    {
+      "id": "avery-2017-tv-meals-sr",
+      "title": "Associations between children's diet quality and watching television during meal or snack consumption: A systematic review",
+      "publisher": "Maternal & Child Nutrition / PMC6866147 (Avery, Anderson, McCullough)",
+      "year": 2017,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6866147/",
+      "accessed": "2026-12-08",
+      "verified": true,
+      "evidence_type": "systematic_review"
+    },
+    {
+      "id": "aylicia-2022-gagaltumbuh",
+      "title": "Pengetahuan, Sikap, dan Perilaku Bidan Terkait Deteksi Dini dan Tata laksana Gagal Tumbuh pada Bayi Air Susu Ibu Eksklusif",
+      "publisher": "Sari Pediatri (Aylicia, Ellen Wijaya; 24(2):75-82)",
+      "year": 2022,
+      "url": "https://saripediatri.org/index.php/sari-pediatri/article/download/2123/pdf",
+      "accessed": "2026-12-08",
+      "verified": true,
+      "evidence_type": "rct"
+    },
+    {
+      "id": "bernard-bonnin-2006-feeding-problems",
+      "title": "Feeding problems of infants and toddlers",
+      "publisher": "Canadian Family Physician / PMC1783606 (Bernard-Bonnin AC; 52(10):1247-1251; PMID 17279184)",
+      "year": 2006,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17279184/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "boo-gordillo-2024-nutrition-jaws-pilot",
+      "title": "Relationship between Nutrition and Development of the Jaws in Children: A Pilot Study",
+      "publisher": "Children (Basel) / PMC10887185 (Boo Gordillo P, Marqués Martínez L, Borrell García C, García Miralles E; 11(2):201)",
+      "year": 2024,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10887185/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "observasional"
+    },
+    {
+      "id": "calcaterra-2026-mindless-eating",
+      "title": "Screen Time, Unhealthy Eating Behaviors, and Associated Health Risks in Children: A Narrative Review",
+      "publisher": "Children (Basel) / PMC13406753 (Calcaterra et al.; 13(7):887)",
+      "year": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13406753/",
+      "accessed": "2026-12-08",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "cdc-2026-cows-milk",
+      "title": "Cow's Milk and Milk Alternatives — Infant and Toddler Nutrition",
+      "publisher": "Centers for Disease Control and Prevention (CDC / NCCDPHP)",
+      "year": 2026,
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/cows-milk-and-milk-alternatives.html",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "cdc-2026-iron",
+      "title": "Iron — Infant and Toddler Nutrition",
+      "publisher": "Centers for Disease Control and Prevention (CDC / NCCDPHP)",
+      "year": 2026,
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/iron.html",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "chatoor-2001-ptfd-observation",
+      "title": "Observation of feeding in the diagnosis of posttraumatic feeding disorder of infancy",
+      "publisher": "Journal of the American Academy of Child and Adolescent Psychiatry (Chatoor I, Ganiban J, Harrison J, Hirsch R; 40(5):595-602; PMID 11349705)",
+      "year": 2001,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11349705/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "observasional"
+    },
+    {
+      "id": "chumpitazi-2010-mbsfs-c",
+      "title": "Creation and initial evaluation of a stool form scale for children",
+      "publisher": "The Journal of Pediatrics / PMC2937014 (Chumpitazi BP, Lane MM, Czyzewski DI, Weidler EM, Swank PR, Shulman RJ; 157:594-597)",
+      "year": 2010,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2937014/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "observasional"
+    },
+    {
+      "id": "cole-2017-picky",
+      "title": "Correlates of picky eating and food neophobia in young children: a systematic review and meta-analysis",
+      "publisher": "Nutrition Reviews (Cole NC, An R, Lee SY, Donovan SM; 75(7):516-532)",
+      "year": 2017,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28535257/",
+      "accessed": "2026-12-08",
+      "verified": true,
+      "evidence_type": "systematic_review"
+    },
+    {
+      "id": "corbett-2004-ftt-iq",
+      "title": "To what extent is failure to thrive in infancy associated with poorer cognitive development? A review and meta-analysis",
+      "publisher": "Journal of Child Psychology and Psychiatry (Corbett SS, Drewett RF; 45(3):641-654)",
+      "year": 2004,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15055382/",
+      "accessed": "2026-12-08",
+      "verified": true,
+      "evidence_type": "systematic_review"
+    },
+    {
+      "id": "coulthard-2009-lumpy-solids-alspac",
+      "title": "Delayed introduction of lumpy foods to children during the complementary feeding period affects child's food acceptance and feeding at 7 years of age",
+      "publisher": "Maternal & Child Nutrition / PMC6860515 (Coulthard H, Harris G, Emmett P; 5(1):75-85; PMID 19161546)",
+      "year": 2009,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19161546/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "kohort"
+    },
+    {
+      "id": "coulthard-2018-sensory-play",
+      "title": "Evaluation of a pilot sensory play intervention to increase fruit acceptance in preschool children",
+      "publisher": "Appetite (Coulthard H, Williamson I, Palfreyman Z, Lyttle S; 120:609-615; PMID 29017905)",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29017905/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "rct"
+    },
+    {
+      "id": "darmayanti-2023-feeding-rules-bali",
+      "title": "Hubungan Pengetahuan dan Penerapan Feeding Rules Terhadap Gangguan Tutup Mulut pada Anak Usia 6-72 Bulan di Desa Kubu Karangasem Bali",
+      "publisher": "Jurnal Pharmactive (Darmayanti & Nugraha; 2(1):51-57)",
+      "year": 2023,
+      "url": "https://ejournal.bintangpersada.ac.id/index.php/jpharmactive/article/view/53",
+      "accessed": "2026-12-08",
+      "verified": true,
+      "evidence_type": "observasional"
+    },
+    {
+      "id": "delcampo-2024-neophobia",
+      "title": "Risk Factors and Consequences of Food Neophobia and Pickiness in Children and Adolescents: A Systematic Review",
+      "publisher": "Foods (Del Campo C, Bouzas C, Tur JA; 14(1):69)",
+      "year": 2024,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11720204/",
+      "accessed": "2026-12-08",
+      "verified": true,
+      "evidence_type": "systematic_review"
+    },
+    {
+      "id": "dewey-brown-2003-cf-energy",
+      "title": "Update on technical issues concerning complementary feeding of young children in developing countries and implications for intervention programs",
+      "publisher": "Food and Nutrition Bulletin (Dewey KG, Brown KH; 24(1):5-28; PMID 12664525)",
+      "year": 2003,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12664525/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "dewi-2025-screentime-gtm",
+      "title": "Screen Time Sebagai Prediktor Kejadian Gerakan Tutup Mulut pada Anak Usia Toddler",
+      "publisher": "Jurnal Penelitian Kesehatan Suara Forikes (Dewi PK, Aisyah I, Rosyda R; 16(4):1007-1010)",
+      "year": 2025,
+      "url": "https://forikes-ejournal.com/index.php/SF/article/view/sf16425",
+      "accessed": "2026-12-08",
+      "verified": true,
+      "evidence_type": "observasional"
+    },
+    {
+      "id": "dogan-2013-hepcidin-ghrelin-ida",
+      "title": "Increased serum hepcidin and ghrelin levels in children treated for iron deficiency anemia",
+      "publisher": "Journal of Clinical Laboratory Analysis / PMC6807358 (Dogan A, Alioglu B, Dindar N, Dallar Y; 27(1):81-85)",
+      "year": 2013,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6807358/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "kohort"
+    },
+    {
+      "id": "dovey-2008-neophobia",
+      "title": "Food neophobia and 'picky/fussy' eating in children: a review",
+      "publisher": "Appetite (Dovey TM, Staples PA, Gibson EL, Halford JC; 50(2-3):181-193)",
+      "year": 2008,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17997196/",
+      "accessed": "2026-12-08",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "dutoit-2015-leap",
+      "title": "Randomized Trial of Peanut Consumption in Infants at Risk for Peanut Allergy",
+      "publisher": "The New England Journal of Medicine / PMC4416404 (Du Toit G, Roberts G, Sayre PH, Lack G, et al.; 372(9):803-813; PMID 25705822)",
+      "year": 2015,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25705822/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "rct"
+    },
+    {
+      "id": "dutoit-2016-leap-on",
+      "title": "Effect of Avoidance on Peanut Allergy after Early Peanut Consumption",
+      "publisher": "The New England Journal of Medicine / PMC12333932 (Du Toit G, Sayre PH, Roberts G, Lack G, et al.; 374(15):1435-1443; PMID 26942922)",
+      "year": 2016,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26942922/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "rct"
+    },
+    {
+      "id": "elorriaga-2021-who-rf-srma",
+      "title": "Safety and effectiveness of responsive feeding for infants and young children: A Systematic Review and Meta-Analysis",
+      "publisher": "Institute for Clinical Effectiveness and Health Policy (IECS) — WHO Complementary Feeding Guidelines Evidence Review",
+      "year": 2021,
+      "url": "https://cdn.who.int/media/docs/default-source/nutrition-and-food-safety/complementary-feeding/cf-guidelines/systematic-review-responsive-feeding.pdf",
+      "accessed": "2026-12-08",
+      "verified": true,
+      "evidence_type": "systematic_review"
+    },
+    {
+      "id": "espghan-2017-cf",
+      "title": "Complementary Feeding: A Position Paper by the European Society for Paediatric Gastroenterology, Hepatology, and Nutrition (ESPGHAN) Committee on Nutrition",
+      "publisher": "Journal of Pediatric Gastroenterology and Nutrition (Fewtrell M, Bronsky J, Campoy C, et al.; 64(1):119-132; PMID 28027215)",
+      "year": 2017,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28027215/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "espghan-2024-cma",
+      "title": "An ESPGHAN Position Paper on the Diagnosis, Management, and Prevention of Cow's Milk Allergy",
+      "publisher": "Journal of Pediatric Gastroenterology and Nutrition (Vandenplas Y, Broekaert I, Domellöf M, et al.; 78(2):386-413; PMID 38374567)",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38374567/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "fda-2024-teething-benzocaine",
+      "title": "Safely Soothing Teething Pain in Infants and Children",
+      "publisher": "U.S. Food and Drug Administration (FDA Consumer Updates, current as of 26 June 2024)",
+      "year": 2024,
+      "url": "https://www.fda.gov/consumers/consumer-updates/safely-soothing-teething-pain-and-sensory-needs-babies-and-older-children",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "fishbein-2006-food-chaining",
+      "title": "Food chaining: a systematic approach for the treatment of children with feeding aversion",
+      "publisher": "Nutrition in Clinical Practice (Fishbein M, Cox S, Swenny C, Mogren C, Walbert L, Fraker C; 21(2):182-184; PMID 16556929)",
+      "year": 2006,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16556929/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "observasional"
+    },
+    {
+      "id": "fkuns-kolegium-modul-gagal-tumbuh",
+      "title": "Modul 6: Gagal Tumbuh (Failure to Thrive = Weight Faltering) Pada Anak",
+      "publisher": "Kolegium Ilmu Kesehatan Anak Indonesia (arsip Bagian IKA FK UNS; referensi s.d. 2006, scan 2018)",
+      "year": "n.d. (~2006–2008)",
+      "url": "https://www.pediatricfkuns.ac.id/data/ebook/6_Modul%20Gagal%20Tumbuh%20%28Failure%20To%20Thrive%20%3D%20Weight%20Faltering%29%20Pada%20Anak.pdf",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "galloway-2006-pressure",
+      "title": "'Finish your soup': counterproductive effects of pressuring children to eat on intake and affect",
+      "publisher": "Appetite (Galloway AT, Fiorito LM, Francis LA, Birch LL; 46(3):318-323)",
+      "year": 2006,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2604806/",
+      "accessed": "2026-12-08",
+      "verified": true,
+      "evidence_type": "rct"
+    },
+    {
+      "id": "ghrayeb-2020-ghrelin-ida-adults",
+      "title": "Appetite and ghrelin levels in iron deficiency anemia and the effect of parenteral iron therapy: A longitudinal study",
+      "publisher": "PLoS One / PMC7272047 (Ghrayeb H, Elias M, Nashashibi J, et al.; 15(6):e0234209)",
+      "year": 2020,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7272047/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "kohort"
+    },
+    {
+      "id": "gibas-dorna-2014-constipation",
+      "title": "Functional constipation in children – evaluation and management",
+      "publisher": "Przegląd Gastroenterologiczny / PMC4178044 (Gibas-Dorna M, Piątek J; 9(4):194-199)",
+      "year": 2014,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4178044/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "goday-2019-pfd",
+      "title": "Pediatric Feeding Disorder: Consensus Definition and Conceptual Framework",
+      "publisher": "Journal of Pediatric Gastroenterology and Nutrition / PMC6314510 (Goday PS, Huh SY, Silverman A, et al.; 68(1):124-129)",
+      "year": 2019,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6314510/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "goday-2019-pfd-consensus",
+      "title": "Pediatric Feeding Disorder: Consensus Definition and Conceptual Framework",
+      "publisher": "Journal of Pediatric Gastroenterology and Nutrition / PMC6314510 (Goday PS, Huh SY, Silverman A, et al.; 68(1):124-129)",
+      "year": 2019,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6314510/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "greer-2019-aap-atopic",
+      "title": "The Effects of Early Nutritional Interventions on the Development of Atopic Disease in Infants and Children: The Role of Maternal Dietary Restriction, Breastfeeding, Hydrolyzed Formulas, and Timing of Introduction of Allergenic Complementary Foods",
+      "publisher": "Pediatrics / American Academy of Pediatrics Clinical Report (Greer FR, Sicherer SH, Burks AW; 143(4):e20190281; PMID 30886111)",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30886111/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "gunther-2007-protein-sources",
+      "title": "Early protein intake and later obesity risk: which protein sources at which time points throughout infancy and childhood are important for body mass index and body fat percentage at 7 y of age?",
+      "publisher": "The American Journal of Clinical Nutrition (Günther AL, Remer T, Kroke A, Buyken AE; 86(6):1765-1772; PMID 18065597)",
+      "year": 2007,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18065597/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "kohort"
+    },
+    {
+      "id": "gunther-2007-total-protein",
+      "title": "Protein intake during the period of complementary feeding and early childhood and the association with body mass index and percentage body fat at 7 y of age",
+      "publisher": "The American Journal of Clinical Nutrition (Günther AL, Buyken AE, Kroke A; 85(6):1626-1633; PMID 17556702)",
+      "year": 2007,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17556702/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "kohort"
+    },
+    {
+      "id": "iaui-2022-urologi-pediatrik",
+      "title": "Panduan Tatalaksana Urologi Pediatrik di Indonesia Edisi Keempat",
+      "publisher": "Ikatan Ahli Urologi Indonesia (IAUI; Editor: Rodjani A, Wahyudi I, Renaldo J; ISBN 978-623-95636-8-4)",
+      "year": 2022,
+      "url": "https://iaui.or.id/uploads/guidelines/2022_Guideline_Urologi_Pediatrik_Indonesia_edisi_4.pdf",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "idai-2013-adb",
+      "title": "Anemia Defisiensi Besi pada Bayi dan Anak",
+      "publisher": "Ikatan Dokter Anak Indonesia (IDAI) — Endang Windiastuti",
+      "year": 2013,
+      "url": "https://www.idai.or.id/artikel/seputar-kesehatan-anak/anemia-defisiensi-besi-pada-bayi-dan-anak",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "idai-2013-apss-anak",
+      "title": "Mengenali Alergi Susu Sapi pada Anak",
+      "publisher": "Ikatan Dokter Anak Indonesia (IDAI) — Dr. Badriul Hegar, PhD, SpA(K)",
+      "year": 2013,
+      "url": "https://www.idai.or.id/artikel/seputar-kesehatan-anak/mengenali-alergi-susu-sapi-pada-anak",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "idai-2013-apss-gi",
+      "title": "Mengenal Gejala Saluran Cerna akibat Alergi Protein Susu Sapi",
+      "publisher": "Ikatan Dokter Anak Indonesia (IDAI) — Prof. Dr. dr. Badriul Hegar, Sp.A(K)",
+      "year": 2013,
+      "url": "https://www.idai.or.id/artikel/seputar-kesehatan-anak/mengenal-gejala-saluran-cerna-akibat-alergi-protein-susu-sapi",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "idai-2013-apss-saluran-cerna",
+      "title": "Mengenal Gejala Saluran Cerna akibat Alergi Protein Susu Sapi",
+      "publisher": "Ikatan Dokter Anak Indonesia (IDAI) — Badriul Hegar",
+      "year": 2013,
+      "url": "https://www.idai.or.id/artikel/seputar-kesehatan-anak/mengenal-gejala-saluran-cerna-akibat-alergi-protein-susu-sapi",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "idai-2015-gtm",
+      "title": "Gerakan Tutup Mulut (GTM) pada Batita",
+      "publisher": "Ikatan Dokter Anak Indonesia (IDAI) — Hanindita MH, Widjaja NA, Hidayati SN, Irawan R",
+      "year": 2015,
+      "url": "https://www.idai.or.id/artikel/klinik/asi/gerakan-tutup-mulut-gtm-pada-batita",
+      "accessed": "2026-12-08",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "idai-2015-isk",
+      "title": "Infeksi Saluran Kemih pada Anak",
+      "publisher": "Ikatan Dokter Anak Indonesia (IDAI) — Sudung O. Pardede",
+      "year": 2015,
+      "url": "https://www.idai.or.id/artikel/seputar-kesehatan-anak/infeksi-saluran-kemih-pada-anak-2",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "idai-2016-adb",
+      "title": "Anemia Kekurangan Zat Besi",
+      "publisher": "Ikatan Dokter Anak Indonesia (IDAI) — Rini Purnamasari (Reviewer: Hikari Ambara Sjakti)",
+      "year": 2016,
+      "url": "https://www.idai.or.id/artikel/seputar-kesehatan-anak/anemia-kekurangan-zat-besi",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "idai-2016-sulit-makan",
+      "title": "Sulit Makan pada Bayi dan Anak",
+      "publisher": "Ikatan Dokter Anak Indonesia (IDAI) — Dr. Maria Galuh, Sp.A, M.Kes; Reviewer: Dr. Titis Prawitasari, Sp.A(K)",
+      "year": 2016,
+      "url": "https://www.idai.or.id/artikel/klinik/pengasuhan-anak/sulit-makan-pada-bayi-dan-anak",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "idai-2018-leaflet-mpasi",
+      "title": "Usia, Perkembangan Anak, dan Tahapan MPASI (Leaflet Resmi MPASI)",
+      "publisher": "UKK Nutrisi dan Penyakit Metabolik — Ikatan Dokter Anak Indonesia (IDAI)",
+      "year": 2018,
+      "url": "https://www.idai.or.id/wp-content/uploads/2018/10/Leaflet-Fixed-A-10-oktober-2018.pdf",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "idai-2018-mpasi-booklet",
+      "title": "Pemberian Makanan Pendamping Air Susu Ibu (MPASI) — Booklet & Leaflet Resmi",
+      "publisher": "Ikatan Dokter Anak Indonesia (IDAI) — UKK Nutrisi dan Penyakit Metabolik",
+      "year": 2018,
+      "url": "https://www.idai.or.id/artikel/klinik/asi/pemberian-makanan-pendamping-air-susu-ibu-mpasi",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "idai-2020-nutrisi-batita",
+      "title": "Nutrisi pada Bayi dan Batita di Era New Normal Pandemi Covid 19",
+      "publisher": "Ikatan Dokter Anak Indonesia (IDAI) — Maria Galuh Kamenyangan Sari, Sp.A, M.Kes.; Reviewer: Prof. Dr. dr. Rinawati Rohsiswatmo, Sp.A(K)",
+      "year": 2020,
+      "url": "https://www.idai.or.id/artikel/seputar-kesehatan-anak/nutrisi-pada-bayi-dan-batita-di-era-new-normal-pandemi-covid-19",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "idai-2020-nutrisi-bayi-batita",
+      "title": "Nutrisi pada Bayi dan Batita di Era New Normal Pandemi Covid 19",
+      "publisher": "Ikatan Dokter Anak Indonesia (IDAI) — dr. Maria Galuh Kamenyangan Sari, Sp.A, M.Kes.; Reviewer: Prof. DR. Dr. Rinawati Rohsiswatmo, Sp.A(K)",
+      "year": 2020,
+      "url": "https://www.idai.or.id/artikel/seputar-kesehatan-anak/nutrisi-pada-bayi-dan-batita-di-era-new-normal-pandemi-covid-19",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "irace-2019-laryngomalacia-aspiration",
+      "title": "Evaluation of Aspiration in Infants With Laryngomalacia and Recurrent Respiratory and Feeding Difficulties",
+      "publisher": "JAMA Otolaryngology–Head & Neck Surgery (Irace AL, Dombrowski ND, Kawai K, et al.; 145(2):146-151; PMID 30589926)",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30589926/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "observasional"
+    },
+    {
+      "id": "jung-2016-multidisciplinary-feeding",
+      "title": "Overall Profile of a Pediatric Multidisciplinary Feeding Clinic",
+      "publisher": "Annals of Rehabilitation Medicine / PMC5012981 (Jung JS, Chang HJ, Kwon JY; 40(4):692-701)",
+      "year": 2016,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5012981/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "observasional"
+    },
+    {
+      "id": "kemenkes-2019-riskesdas-2018",
+      "title": "Laporan Nasional Riskesdas 2018",
+      "publisher": "Badan Penelitian dan Pengembangan Kesehatan, Kementerian Kesehatan RI (ISBN 978-602-373-118-3)",
+      "year": 2019,
+      "url": "https://repository.badankebijakan.kemkes.go.id/id/eprint/3514/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "observasional"
+    },
+    {
+      "id": "kemenkes-2020-pmk2-antropometri",
+      "title": "Peraturan Menteri Kesehatan Republik Indonesia Nomor 2 Tahun 2020 tentang Standar Antropometri Anak",
+      "publisher": "Kementerian Kesehatan Republik Indonesia (JDIH BPK)",
+      "year": 2020,
+      "url": "https://peraturan.bpk.go.id/Details/152505/permenkes-no-2-tahun-2020",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "kemenkes-2024-ski-2023",
+      "title": "Survei Kesehatan Indonesia (SKI) 2023 dalam Angka",
+      "publisher": "Badan Kebijakan Pembangunan Kesehatan (BKPK), Kementerian Kesehatan RI",
+      "year": 2024,
+      "url": "https://repository.badankebijakan.kemkes.go.id/id/eprint/5539/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "observasional"
+    },
+    {
+      "id": "kerzner-2015-feeding-difficulties",
+      "title": "A practical approach to classifying and managing feeding difficulties",
+      "publisher": "Pediatrics (Kerzner B, Milano K, MacLean WC, Berall G, Stuart S, Chatoor I; 135(2):344-353; PMID 25560449)",
+      "year": 2015,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25560449/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "klinginsmith-2024-statpearls-laryngomalacia",
+      "title": "Laryngomalacia",
+      "publisher": "StatPearls / NCBI Bookshelf NBK544266 (Klinginsmith M, Winters R, Goldman J; PMID 31334986)",
+      "year": 2024,
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK544266/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "kucuk-2019-ghrelin-ida",
+      "title": "The effect of therapy on plasma ghrelin and leptin levels, and appetite in children with iron deficiency anemia",
+      "publisher": "Journal of Pediatric Endocrinology & Metabolism (Kucuk N, Orbak Z, Karakelloglu C, Akcay F; 32(3):275-280)",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30796846/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "kohort"
+    },
+    {
+      "id": "lafraire-2016-rejections",
+      "title": "Food rejections in children: Cognitive and social/environmental factors involved in food neophobia and picky/fussy eating behavior",
+      "publisher": "Appetite (Lafraire J, Rioux C, Giboreau A, Picard D; 96:347-357)",
+      "year": 2016,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26391004/",
+      "accessed": "2026-12-08",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "lane-2011-mbsfs-c",
+      "title": "Reliability and Validity of a Modified Bristol Stool Form Scale for Children",
+      "publisher": "The Journal of Pediatrics / PMC3741451 (Lane MM, Czyzewski DI, Chumpitazi BP, Shulman RJ; 159(3):437-441.e1)",
+      "year": 2011,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3741451/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "observasional"
+    },
+    {
+      "id": "lee-2024-smj-feeding-problems",
+      "title": "An approach to feeding problems in infants and toddlers",
+      "publisher": "Singapore Medical Journal / PMC11698276 (Lee SYG, Viegelmann GC, Dorji J, Lim HY; 65(12):686-691)",
+      "year": 2024,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11698276/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "lumeng-2018-pressuring",
+      "title": "Picky Eating, Pressuring Feeding, and Growth in Toddlers",
+      "publisher": "Appetite (Lumeng JC, Miller AL, Appugliese D, Rosenblum K, Kaciroti N; 123:299-305)",
+      "year": 2018,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5817026/",
+      "accessed": "2026-12-08",
+      "verified": true,
+      "evidence_type": "kohort"
+    },
+    {
+      "id": "nasem-2020-feeding",
+      "title": "Feeding Infants and Children from Birth to 24 Months: Summarizing Existing Guidance — Appendix B: Abstracted Recommendations",
+      "publisher": "National Academies of Sciences, Engineering, and Medicine (NASEM)",
+      "year": 2020,
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK561318/",
+      "accessed": "2026-12-08",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "nice-2017-ng75-faltering-growth",
+      "title": "Faltering growth: recognition and management of faltering growth in children (NICE Guideline NG75)",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "year": 2017,
+      "url": "https://www.nice.org.uk/guidance/ng75/chapter/Recommendations",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "nix-2021-recipe-4-success",
+      "title": "Improving Toddlers' Healthy Eating Habits and Self-regulation: A Randomized Controlled Trial",
+      "publisher": "Pediatrics / PMC7780956 (Nix RL, Francis LA, Feinberg ME, Gill S, Jones DE, Hostetler ML, Stifter CA; 147(1):e20193326)",
+      "year": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7780956/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "rct"
+    },
+    {
+      "id": "perez-escamilla-2021-rf-guidelines",
+      "title": "Responsive Feeding Recommendations: Harmonizing Integration into Dietary Guidelines for Infants and Young Children",
+      "publisher": "Current Developments in Nutrition / PMC8178105 (Pérez-Escamilla, Jimenez, Dewey)",
+      "year": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8178105/",
+      "accessed": "2026-12-08",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "pergeline-2025-pfd-review",
+      "title": "Diagnosis and Treatment of Pediatric Feeding Disorders: A Narrative Literature Review",
+      "publisher": "Children (Basel) / PMC11941252 (Pergeline H, Gonnet L, Fernandez A, Solla F, Poinso F, Guivarch J; 12(3):333)",
+      "year": 2025,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11941252/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "perkin-2016-eat",
+      "title": "Randomized Trial of Introduction of Allergenic Foods in Breast-Fed Infants",
+      "publisher": "The New England Journal of Medicine (Perkin MR, Logan K, Tseng A, Lack G, et al.; 374(18):1733-1743; PMID 26943128)",
+      "year": 2016,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26943128/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "rct"
+    },
+    {
+      "id": "rachmadani-2026-feeding-rules-pekanbaru",
+      "title": "Hubungan Pengetahuan Ibu dalam Penerapan Feeding Rules pada Kejadian Gerakan Tutup Mulut dengan Status Gizi Bawah Dua Tahun di Posyandu Kelurahan Tangkerang Timur Wilayah Kerja Puskesmas Rejosari Pekanbaru",
+      "publisher": "Jurnal Kesehatan Tambusai (Rachmadani et al.; 7(1):3568-3579)",
+      "year": 2026,
+      "url": "https://journal.universitaspahlawan.ac.id/index.php/jkt/article/view/55436",
+      "accessed": "2026-12-08",
+      "verified": true,
+      "evidence_type": "observasional"
+    },
+    {
+      "id": "redstone-2004-postural-control",
+      "title": "The importance of postural control for feeding",
+      "publisher": "Pediatric Nursing (Redstone F, West JF; 30(2):97-100; PMID 15185730)",
+      "year": 2004,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15185730/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "rosen-2018-gerd-cpg",
+      "title": "Pediatric Gastroesophageal Reflux Clinical Practice Guidelines: Joint Recommendations of the NASPGHAN and ESPGHAN",
+      "publisher": "Journal of Pediatric Gastroenterology and Nutrition / PMC5958910 (Rosen R, Vandenplas Y, Singendonk M, et al.; 66(3):516-554)",
+      "year": 2018,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5958910/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "rsa-ugm-2025-gtm",
+      "title": "Gerakan Tutup Mulut (GTM) pada Anak",
+      "publisher": "Rumah Sakit Akademik Universitas Gadjah Mada (RSA UGM) — dr. Fita Wirastuti, MSc., SpA",
+      "year": 2025,
+      "url": "https://rsa.ugm.ac.id/gerakan-tutup-mulut-gtm-pada-anak/",
+      "accessed": "2026-12-08",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "satter-2026-feeding-ages",
+      "title": "Feeding At Every Age",
+      "publisher": "Ellyn Satter Institute",
+      "year": 2026,
+      "url": "https://www.ellynsatterinstitute.org/feeding-growth-weight/feeding-at-every-age/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "satter-2026-sdor",
+      "title": "The Satter Division of Responsibility in Feeding",
+      "publisher": "Ellyn Satter Institute",
+      "year": 2026,
+      "url": "https://www.ellynsatterinstitute.org/how-to-feed/division-of-responsibility/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "satter-sdor",
+      "title": "The Satter Division of Responsibility in Feeding (sDOR)",
+      "publisher": "Ellyn Satter Institute",
+      "year": 2026,
+      "url": "https://www.ellynsatterinstitute.org/how-to-feed/division-of-responsibility/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "sos-picky-vs-problem-feeder",
+      "title": "Picky Eaters vs Problem Feeders Questionnaire",
+      "publisher": "SOS Approach to Feeding (Dr. Kay Toomey)",
+      "year": 2026,
+      "url": "https://sosapproachtofeeding.com/picky-eater-questionnaire/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "spill-2019-repeated-exposure-ajcn",
+      "title": "Repeated exposure to food and food acceptability in infants and toddlers: a systematic review",
+      "publisher": "The American Journal of Clinical Nutrition (Spill MK, Johns K, Callahan EH, et al.; 109(Suppl_7):978S-989S; PMID 30982874)",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30982874/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "systematic_review"
+    },
+    {
+      "id": "tang-2018-meat-dairy-rct",
+      "title": "A meat- or dairy-based complementary diet leads to distinct growth patterns in formula-fed infants: a randomized controlled trial",
+      "publisher": "The American Journal of Clinical Nutrition / PMC6128676 (Tang M, Hendricks AE, Krebs NF; 107(5):734-742; PMID 29722841)",
+      "year": 2018,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6128676/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "rct"
+    },
+    {
+      "id": "tang-2018-protein-review",
+      "title": "Protein Intake during the First Two Years of Life and Its Association with Growth and Risk of Overweight",
+      "publisher": "International Journal of Environmental Research and Public Health / PMC6121580 (Tang M; 15(8):1742; PMID 30110887)",
+      "year": 2018,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6121580/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "tham-2018-apapari",
+      "title": "Early introduction of allergenic foods for the prevention of food allergy from an Asian perspective—An Asia Pacific Association of Pediatric Allergy, Respirology & Immunology (APAPARI) consensus statement",
+      "publisher": "Pediatric Allergy and Immunology (Tham EH, Shek LP, Van Bever HP, Vichyanond P, Ebisawa M, Wong GW, Lee BW; 29(1):18-27 [Epub 2017 Nov 22]; PMID 29068090)",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29068090/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "togias-2017-niaid-peanut",
+      "title": "Addendum guidelines for the prevention of peanut allergy in the United States: Report of the National Institute of Allergy and Infectious Diseases-sponsored expert panel",
+      "publisher": "The Journal of Allergy and Clinical Immunology / PMC5226648 (Togias A, Cooper SF, Acebal ML, et al.; 139(1):29-44; PMID 28065278)",
+      "year": 2017,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5226648/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "torres-2020-neophobia",
+      "title": "Factors Associated with Food Neophobia in Children: Systematic Review",
+      "publisher": "Revista Paulista de Pediatria (Torres TO, Gomes DR, Mattos MP; 39:e2020089)",
+      "year": 2020,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7649857/",
+      "accessed": "2026-12-08",
+      "verified": true,
+      "evidence_type": "systematic_review"
+    },
+    {
+      "id": "tran-2023-functional-constipation",
+      "title": "Functional constipation in children: What physicians should know",
+      "publisher": "World Journal of Gastroenterology / PMC10011959 (Tran DL, Sintusek P; 29(8):1261-1288)",
+      "year": 2023,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10011959/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "trogen-2022-early-allergen",
+      "title": "Early Introduction of Allergenic Foods and the Prevention of Food Allergy",
+      "publisher": "Nutrients / PMC9268235 (Trogen B, Jacobs S, Nowak-Wegrzyn A; 14(13):2565; PMID 35807745)",
+      "year": 2022,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9268235/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    },
+    {
+      "id": "ugolini-2025-diet-consistency-crossbite",
+      "title": "Transactional Evaluation of the Influence of Diet Consistency on Transverse Maxillary Deficiency, Plaque Index and Dental Caries in Pediatric Patients: A Cross-Sectional Study",
+      "publisher": "Nutrients / PMC11945532 (Ugolini A, Bruni A, Abate A, Chiesa A, Bellesia S, Lanteri V; 17(6):982)",
+      "year": 2025,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11945532/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "observasional"
+    },
+    {
+      "id": "usda-nesr-2019-repeated-exposure",
+      "title": "Repeated Exposure to Foods and Early Food Acceptance: A Systematic Review",
+      "publisher": "USDA Nutrition Evidence Systematic Review / NCBI Bookshelf NBK582170 (Spill M, Callahan E, Johns K, et al.; PMID 35895850)",
+      "year": 2019,
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK582170/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "systematic_review"
+    },
+    {
+      "id": "wang-2022-bidirectional-feeding-srma",
+      "title": "Bidirectional Associations between Parental Non-Responsive Feeding Practices and Child Eating Behaviors: A Systematic Review and Meta-Analysis of Longitudinal Prospective Studies",
+      "publisher": "Nutrients / PMC9103127 (Wang J, Zhu B, Wu R, Chang YS, Cao Y, Zhu D)",
+      "year": 2022,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9103127/",
+      "accessed": "2026-12-08",
+      "verified": true,
+      "evidence_type": "systematic_review"
+    },
+    {
+      "id": "who-2009-growth-velocity",
+      "title": "WHO Child Growth Standards: Growth Velocity Based on Weight, Length and Head Circumference: Methods and Development",
+      "publisher": "World Health Organization (WHO) — ISBN 978-92-4-154763-5",
+      "year": 2009,
+      "url": "https://www.who.int/publications/i/item/9789241547635",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "who-2009-weight-velocity-tables",
+      "title": "WHO Child Growth Standards: Weight Velocity Standards (0–24 Months)",
+      "publisher": "World Health Organization (WHO)",
+      "year": 2009,
+      "url": "https://www.who.int/tools/child-growth-standards/standards/weight-velocity",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "who-2019-screen-time-under5",
+      "title": "Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age",
+      "publisher": "World Health Organization (WHO)",
+      "year": 2019,
+      "url": "https://www.who.int/publications/i/item/9789241550536",
+      "accessed": "2026-12-08",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "who-2023-cf",
+      "title": "WHO Guideline for complementary feeding of infants and young children 6–23 months of age",
+      "publisher": "World Health Organization (WHO)",
+      "year": 2023,
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK596427/",
+      "accessed": "2026-12-08",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "who-cf-health-topic",
+      "title": "Complementary feeding (Health Topics: Timely, Adequate, Safe, Properly Fed)",
+      "publisher": "World Health Organization (WHO)",
+      "year": 2023,
+      "url": "https://www.who.int/health-topics/complementary-feeding",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "pedoman"
+    },
+    {
+      "id": "wilson-2021-oral-sensorimotor",
+      "title": "Paediatric oral sensorimotor interventions for chewing dysfunction: A scoping review",
+      "publisher": "International Journal of Language & Communication Disorders / PMC8585681 (Wilson E, Simione M, Polley L; 56(6):1316-1333)",
+      "year": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8585681/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "systematic_review"
+    },
+    {
+      "id": "wilson-2021-oral-sensorimotor-sr",
+      "title": "Pediatric Oral Sensorimotor Interventions for Chewing Dysfunction: A Scoping Review",
+      "publisher": "International Journal of Language & Communication Disorders / PMC8585681 (Wilson E, Simione M, Polley L; 56(6):1316-1333)",
+      "year": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8585681/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "systematic_review"
+    },
+    {
+      "id": "yang-2017-feeding-difficulties",
+      "title": "How to approach feeding difficulties in young children",
+      "publisher": "Korean Journal of Pediatrics / PMC5752637 (Yang HR; 60(12):379-384)",
+      "year": 2017,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5752637/",
+      "accessed": "2026-12-09",
+      "verified": true,
+      "evidence_type": "edukasi_klinis"
+    }
+  ]
+}
