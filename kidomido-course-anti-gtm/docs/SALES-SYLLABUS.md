@@ -11,12 +11,12 @@
 ## 1. Proposisi Nilai Utama (Value Proposition)
 
 ### Janji Inti Kelas
-Membantu **Bun dan Ayah** mengubah jam makan yang penuh cemas, drama, dan tebak-tebakan menjadi rutinitas yang tenang, terukur, dan berbasis bukti ilmiah — mulai dari membedah akar masalah medis dan non-medis, membangun fondasi MPASI sesuai pedoman **WHO** dan **IDAI**, mempraktikkan *Feeding Rules* dan *Division of Responsibility* (sDOR), hingga mengetahui secara jernih kapan aman dioptimalkan di rumah dan kapan harus segera menemui **Dokter Spesialis Anak (Sp.A)**.
+Membantu **Bunda dan Ayah** mengubah jam makan yang penuh cemas, drama, dan tebak-tebakan menjadi rutinitas yang tenang, terukur, dan berbasis bukti ilmiah — mulai dari membedah akar masalah medis dan non-medis, membangun fondasi MPASI sesuai pedoman **WHO** dan **IDAI**, mempraktikkan *Feeding Rules* dan *Division of Responsibility* (sDOR), hingga mengetahui secara jernih kapan aman dioptimalkan di rumah dan kapan harus segera menemui **Dokter Spesialis Anak (Sp.A)**.
 
 ### Empat Pilar Pembeda KidoMido
-1. **Bedah akar masalah, bukan sekadar kumpulan resep:** GTM (Gerakan Tutup Mulut) adalah gejala perilaku penolakan makan yang multifaktorial, bukan satu diagnosis tunggal. Kelas ini melatih Bun/Ayah melihat gambaran utuh — mulai dari Anemia Defisiensi Besi (ADB), Alergi Protein Susu Sapi (APSS), konstipasi fungsional, refluks/GERD, hingga 11 pemicu non-medis sehari-hari.
+1. **Bedah akar masalah, bukan sekadar kumpulan resep:** GTM (Gerakan Tutup Mulut) adalah gejala perilaku penolakan makan yang multifaktorial, bukan satu diagnosis tunggal. Kelas ini melatih Bunda/Ayah melihat gambaran utuh — mulai dari Anemia Defisiensi Besi (ADB), Alergi Protein Susu Sapi (APSS), konstipasi fungsional, refluks/GERD, hingga 11 pemicu non-medis sehari-hari.
 2. **100% berbasis pedoman resmi dan literatur terverifikasi:** Merujuk langsung pada pedoman **WHO, IDAI, Kemenkes RI, AAP/RWJF-HER, NASPGHAN/ESPGHAN, NICE, AAPD, IAUI, CDC**, serta **106 sumber ilmiah terverifikasi** — dengan kejujuran penuh terhadap kekuatan bukti (membedakan pedoman resmi, tinjauan sistematis, uji acak terkontrol/RCT, dan studi potong-lintang).
-3. **Alat praktik digital + 4 Worksheet PDF siap cetak:** Bun/Ayah tidak hanya menonton lalu bingung saat di meja makan. Tersedia **Food Journal digital**, **Skala BAB Anak mBSFS-C**, **Kalkulator Batas Susu & Energi MPASI**, **Simulator Jarak Makan**, **Penyusun Jadwal Harian**, **Food Chain Builder**, **Red Flag Checker**, serta **4 lembar kerja PDF A4 siap cetak**.
+3. **Alat praktik digital + 4 Worksheet PDF siap cetak:** Bunda/Ayah tidak hanya menonton lalu bingung saat di meja makan. Tersedia **Food Journal digital**, **Skala BAB Anak mBSFS-C**, **Kalkulator Batas Susu & Energi MPASI**, **Simulator Jarak Makan**, **Penyusun Jadwal Harian**, **Food Chain Builder**, **Red Flag Checker**, serta **4 lembar kerja PDF A4 siap cetak**.
 4. **Hangat tanpa menghakimi, tegas tanpa menakut-nakuti:** Disusun dengan empati untuk orang tua yang lelah melihat mangkuk makan kembali utuh. Tidak menyalahkan Bunda/Ayah, tidak memakai taktik menakut-nakuti, dan tidak mempromosikan merek susu, suplemen, atau produk makanan bayi komersial apa pun.
 
 ---
@@ -30,7 +30,7 @@ Mengikuti pola tipografi Master Design System KidoMido, kata kerja utama diberi 
 - **Headline:**
   > Bantu Bunda `<span style="color:#5B6B8F">pahami akar</span>`, `<span style="color:#12977A">terapkan aturan makan</span>`, dan `<span style="color:#FF5757">akhiri drama GTM</span>` bersama si kecil.
 - **Subheadline:**
-  > Tenang, Bun dan Ayah — kamu nggak sendirian. Pelajari pendekatan terpadu berbasis pedoman WHO dan IDAI: dari bedah penyebab medis dan non-medis, fondasi MPASI, hingga praktik meja makan yang tenang tanpa suap paksa.
+  > Tenang, Bunda dan Ayah — kamu nggak sendirian. Pelajari pendekatan terpadu berbasis pedoman WHO dan IDAI: dari bedah penyebab medis dan non-medis, fondasi MPASI, hingga praktik meja makan yang tenang tanpa suap paksa.
 - **CTA Primer (Teal `#12977A`):** `Tonton Trailer & Preview Gratis`
 - **CTA Sekunder (Netral):** `Lihat Silabus 5 Modul`
 
@@ -39,7 +39,7 @@ Mengikuti pola tipografi Master Design System KidoMido, kata kerja utama diberi 
 - **Headline:**
   > Saatnya `<span style="color:#FF5757">berhenti menebak</span>`, `<span style="color:#5B6B8F">kenali sinyal tubuh</span>` si kecil, dan `<span style="color:#12977A">pulihkan jam makan tenang</span>` dalam 14 hari.
 - **Subheadline:**
-  > Bukan soal anak "nakal" atau orang tua "gagal masak". Dalam 27 unit belajar ringkas (video 2–6 menit + bacaan interaktif + 4 worksheet siap cetak), Bun dan Ayah mendapat peta jelas dari pencegahan MPASI hingga langkah konsultasi ke dokter anak.
+  > Bukan soal anak "nakal" atau orang tua "gagal masak". Dalam 27 unit belajar ringkas (video 2–6 menit + bacaan interaktif + 4 worksheet siap cetak), Bunda dan Ayah mendapat peta jelas dari pencegahan MPASI hingga langkah konsultasi ke dokter anak.
 - **CTA Primer (Teal `#12977A`):** `Coba Gratis Lesson 0 & Lesson 1.1`
 
 ### Varian C — Fokus Data & Kesiapan MPASI (Orang Tua Bayi 5–12 Bulan)
@@ -55,7 +55,7 @@ Mengikuti pola tipografi Master Design System KidoMido, kata kerja utama diberi 
 ## 3. Siapa yang Paling Terbantu (dan Siapa yang Perlu ke Dokter Dulu)
 
 ### Paling Cocok untuk:
-- **Bun dan Ayah dengan si kecil usia 6–36 bulan** yang sedang menghadapi GTM, makan diemut, hanya mau menu tertentu, bergantung pada gawai saat makan, atau bingung menyeimbangkan porsi makanan padat dan susu.
+- **Bunda dan Ayah dengan si kecil usia 6–36 bulan** yang sedang menghadapi GTM, makan diemut, hanya mau menu tertentu, bergantung pada gawai saat makan, atau bingung menyeimbangkan porsi makanan padat dan susu.
 - **Orang tua yang sedang bersiap memulai MPASI (usia 5–6 bulan)** dan ingin membangun kebiasaan makan sehat, jadwal teratur, dan kenaikan tekstur tepat waktu sejak awal.
 - **Pengasuh utama di rumah (termasuk kakek, nenek, atau pengasuh pendamping)** yang ingin menyamakan satu pola *Feeding Rules* agar tidak saling bertabrakan di meja makan.
 - **Orang tua anak prasekolah (>3 tahun)** yang masih ingin menerapkan ulang struktur *Feeding Rules*, sDOR, dan *Food Chaining* di rumah.
@@ -77,7 +77,7 @@ Setiap lesson memadukan **video visual generatif ringkas (2:47–5:30 menit)**, 
 ### Modul 0 — Orientasi & Pengenalan (1 Unit · Preview Gratis)
 - **Lesson 0.0 — Trailer & Cara Belajar** *(Video 2:47 · Baca 5 menit · Preview Gratis)*
   Peta perjalanan 5 modul Anti-GTM, alur belajar paling efektif di sela rutinitas mengasuh, batas tegas antara edukasi dan konsultasi medis, serta Pre-test 5 soal tanpa menghakimi untuk memetakan kondisi awal si kecil.
-- **Hasil konkret:** Bun/Ayah memahami arah belajar, mengenal batas aman edukasi vs rujukan medis, dan mengetahui titik awal kebiasaan makan di rumah.
+- **Hasil konkret:** Bunda/Ayah memahami arah belajar, mengenal batas aman edukasi vs rujukan medis, dan mengetahui titik awal kebiasaan makan di rumah.
 
 ---
 
@@ -94,7 +94,7 @@ Memahami apa itu GTM secara objektif, mengenali tiga jebakan pengasuhan terserin
   Mekanisme *mindless eating* yang memutus sinyal lapar–kenyang, tinjauan sistematis makan sambil menonton TV (13 studi, `n = 61.674`), pembacaan jujur studi potong-lintang lokal (*korelasi ≠ sebab-akibat*), dan langkah sapih layar 7 hari.
 - **Lesson 1.5 — Feeding Rules: Data Penerapannya di Indonesia** *(Video 3:30 · Baca 7 menit)*
   Evaluasi bukti penerapan aturan makan di Indonesia dan tinjauan global (26 uji acak terkontrol, `n = 10.009`), plus audit mandiri awal kebiasaan meja makan di rumah.
-- **Hasil konkret Modul 1:** Bun/Ayah mampu membedakan adaptasi makan normal dari pola GTM yang perlu ditata ulang, berhenti menyalahkan diri sendiri, dan menghentikan 3 jebakan utama di meja makan.
+- **Hasil konkret Modul 1:** Bunda/Ayah mampu membedakan adaptasi makan normal dari pola GTM yang perlu ditata ulang, berhenti menyalahkan diri sendiri, dan menghentikan 3 jebakan utama di meja makan.
 
 ---
 
@@ -117,7 +117,7 @@ Menjadi "detektif tenang" untuk menyaring akar medis samar, keluhan saluran cern
   Mengenal peta klinis Chatoor, matriks perilaku dan gaya pengasuh Kerzner (2015), definisi 4 domain *Pediatric Feeding Disorder* (Goday, 2019 — durasi `≥2 minggu`), serta kuesioner reflektif non-diagnostik *Picky Eater* vs *Problem Feeder* (SOS Approach).
 - **Lesson 2.8 — Oromotor, Tekstur & Kesehatan Gigi-Mulut** *(Video 4:15 · Baca 9 menit)*
   Jendela kritis pengenalan tekstur bergumpal (*lumpy solids*) pada usia `≤9 bulan` dan dampaknya hingga usia 7 tahun (kohort ALSPAC, `n = 7.821`), pengaruh diet lunak berkepanjangan pada kerja otot pengunyahan dan pertumbuhan rahang, serta nyeri gigi tersembunyi.
-- **Hasil konkret Modul 2:** Bun/Ayah mampu memetakan dugaan penyebab GTM si kecil secara sistematis — tahu gejala medis mana yang perlu dicek dokter dan pemicu rumah mana yang bisa langsung diperbaiki.
+- **Hasil konkret Modul 2:** Bunda/Ayah mampu memetakan dugaan penyebab GTM si kecil secara sistematis — tahu gejala medis mana yang perlu dicek dokter dan pemicu rumah mana yang bisa langsung diperbaiki.
 
 ---
 
@@ -135,7 +135,7 @@ Menyusun teknik pemberian MPASI yang tepat waktu, adekuat, aman, dan responsif s
   Proporsi makronutrien IDAI (2020) — **Karbohidrat 35–60%, Protein 10–15% (utamakan protein hewani kaya zat besi heme), Lemak 30–45%** — dan penjelasan ilmiah mengapa tren *double protein* ekstrem yang memangkas karbohidrat serta lemak justru berisiko mengganggu kepadatan energi dan metabolisme jangka panjang.
 - **Lesson 3.4 — Pengenalan Alergen Dini** *(Video 4:30 · Baca 9 menit)*
   Perubahan paradigma berbasis bukti (uji klinis LEAP, LEAP-On, EAT, serta panduan AAP/APAPARI/NIAID): tidak menunda pengenalan alergen melewati usia 1 tahun, skrining bayi berisiko tinggi (eksim berat/alergi telur), dan aturan mutlak anti-tersedak (tanpa kacang utuh `<5 tahun`, tanpa selai kacang kental langsung dari sendok `<4 tahun`).
-- **Hasil konkret Modul 3:** Bun/Ayah mampu merancang porsi, tekstur, kepadatan kalori, dan pengenalan alergen yang tepat sesuai usia tanpa bingung oleh informasi simpang siur di media sosial.
+- **Hasil konkret Modul 3:** Bunda/Ayah mampu merancang porsi, tekstur, kepadatan kalori, dan pengenalan alergen yang tepat sesuai usia tanpa bingung oleh informasi simpang siur di media sosial.
 
 ---
 
@@ -152,12 +152,12 @@ Panduan operasional harian di meja makan agar teori langsung berubah menjadi rut
   Prinsip *repeated exposure* berbasis tinjauan sistematis USDA/NESR (Spill et al., 2019; 21 studi termasuk 14 RCT, `Grade: Moderate`: **8–10 hari paparan** efektif usia 4–24 bulan) dipadukan dengan teknik jembatan bertahap *Food Chaining* (dengan penjelasan jujur mengenai keterbatasan studi retrospektif klinisnya) dan eksplorasi sensori di luar jam makan.
 - **Lesson 4.5 — Latihan Oromotor & Kebersihan Gigi-Mulut** *(Video 4:00 · Baca 8 menit)*
   Stimulasi mengunyah aman via *finger food* anti-tersedak serta pencegahan karies dini (*Early Childhood Caries*/ECC) sesuai revisi kebijakan AAPD (2025): sikat gigi sejak gigi pertama 2×/hari dengan pasta berfluoride **1.000 ppm** (selapis tipis sebutir beras `<3 tahun`, sebiji kacang polong `3–6 tahun`), hentikan botol malam `>12 bulan`, dan tanpa gula tambahan `<2 tahun`.
-- **Hasil konkret Modul 4:** Bun/Ayah memiliki sistem meja makan harian yang bisa langsung dipraktikkan bersama seluruh pengasuh di rumah tanpa drama, tanpa layar, dan tanpa suap paksa.
+- **Hasil konkret Modul 4:** Bunda/Ayah memiliki sistem meja makan harian yang bisa langsung dipraktikkan bersama seluruh pengasuh di rumah tanpa drama, tanpa layar, dan tanpa suap paksa.
 
 ---
 
 ### Modul 5 — Red Flags, Evaluasi Pertumbuhan & Kapan Rujuk (3 Unit)
-Menetapkan batas klinis yang jernih agar Bun/Ayah tidak terlambat mencari bantuan profesional, sekaligus tidak mudah panik. *(Seluruh unit Modul 5 dilengkapi disclaimer medis dan kotak "Kapan Harus ke Dokter?").*
+Menetapkan batas klinis yang jernih agar Bunda/Ayah tidak terlambat mencari bantuan profesional, sekaligus tidak mudah panik. *(Seluruh unit Modul 5 dilengkapi disclaimer medis dan kotak "Kapan Harus ke Dokter?").*
 
 - **Lesson 5.1 — Red Flags Pertumbuhan & Klinis** *(Video 5:00 · Baca 10 menit)*
   Cara membaca arah tren kurva Buku KIA/KMS sesuai **Permenkes RI No. 2/2020** (identik hingga gram dengan **P5 WHO Growth Velocity 2009** untuk usia 0–24 bulan) serta ambang ruang persentil **NICE NG75 (2017)**, ditambah pemetaan lengkap **2 kelompok Red Flags klinis Kerzner (2015)** — 7 tanda Organik/Medis dan 5 tanda Perilaku (melengkapi ringkasan 8 poin Pergeline 2025).
@@ -165,7 +165,7 @@ Menetapkan batas klinis yang jernih agar Bun/Ayah tidak terlambat mencari bantua
   Konsep *Dental Home* AAPD (kunjungan pertama dokter gigi dalam 6 bulan pascaerupsi gigi pertama dan paling lambat usia 12 bulan), apa yang diperiksa dokter gigi anak, serta persiapan kunjungan bebas trauma.
 - **Lesson 5.3 — Jalur Kolaborasi Multidisiplin** *(Video 4:00 · Baca 8 menit)*
   Memetakan peran 4 domain tim penanganan kesulitan makan (**Sp.A**, **Sp.KFR + Terapis Wicara/Okupasi**, **Sp.KGA**, **Ahli Gizi**, dan **Psikolog Anak**) serta menyusun "Paket Bekal Konsultasi 15 Menit Efektif".
-- **Hasil konkret Modul 5:** Bun/Ayah memiliki kompas triase objektif untuk membedakan kasus yang aman dipantau di rumah vs wajib segera dirujuk, dan datang ke dokter dengan data yang siap pakai.
+- **Hasil konkret Modul 5:** Bunda/Ayah memiliki kompas triase objektif untuk membedakan kasus yang aman dipantau di rumah vs wajib segera dirujuk, dan datang ke dokter dengan data yang siap pakai.
 
 ---
 
@@ -226,22 +226,22 @@ Seluruh materi kelas merujuk pada **106 sumber ilmiah terverifikasi** (`research
 Kurikulum ini dirancang khusus untuk orang tua dengan si kecil usia **6–36 bulan** (masa awal MPASI hingga akhir batita). Namun, prinsip inti seperti 3 Pilar *Feeding Rules*, sDOR, *Food Chaining*, *Food Journaling*, dan skrining *Red Flags* tetap sangat relevan diterapkan hingga anak usia prasekolah (3–5 tahun).
 
 ### 2. Apakah kelas ini menggantikan konsultasi ke Dokter Spesialis Anak (Sp.A)?
-**Tidak.** Kelas ini bersifat edukatif dan tidak dimaksudkan untuk mendiagnosis penyakit si kecil di rumah. Justru salah satu kekuatan utama kelas ini adalah membantu Bun/Ayah mengenali *Red Flags* sejak dini dan menyiapkan **Food Journal 7 Hari** beserta catatan pertumbuhan agar konsultasi 15 menit bersama Sp.A menjadi jauh lebih terarah dan efektif.
+**Tidak.** Kelas ini bersifat edukatif dan tidak dimaksudkan untuk mendiagnosis penyakit si kecil di rumah. Justru salah satu kekuatan utama kelas ini adalah membantu Bunda/Ayah mengenali *Red Flags* sejak dini dan menyiapkan **Food Journal 7 Hari** beserta catatan pertumbuhan agar konsultasi 15 menit bersama Sp.A menjadi jauh lebih terarah dan efektif.
 
 ### 3. Anak saya sekarang sudah 18 bulan dan terlanjur terbiasa makan sambil menonton ponsel. Apakah masih bisa diperbaiki?
-Bisa, Bun/Ayah. Kebiasaan makan pasif (*mindless eating*) dan sinyal lapar–kenyang yang terganggu memang butuh proses untuk ditata ulang, bukan berubah dalam semalam. Di Modul 1, Modul 2, dan Modul 4 — lalu dirangkum dalam **Rencana Aksi 14 Hari** — tersedia langkah bertahap menyapih layar dan mengembalikan struktur jadwal makan tanpa memicu konflik keras di meja makan.
+Bisa, Bunda/Ayah. Kebiasaan makan pasif (*mindless eating*) dan sinyal lapar–kenyang yang terganggu memang butuh proses untuk ditata ulang, bukan berubah dalam semalam. Di Modul 1, Modul 2, dan Modul 4 — lalu dirangkum dalam **Rencana Aksi 14 Hari** — tersedia langkah bertahap menyapih layar dan mengembalikan struktur jadwal makan tanpa memicu konflik keras di meja makan.
 
 ### 4. Apakah di kelas ini ada kumpulan resep MPASI atau rekomendasi merek suplemen/vitamin penambah nafsu makan?
 Kelas ini berfokus pada **akar masalah, komposisi gizi seimbang, tekstur, kepadatan energi, dan strategi meja makan** — bukan kumpulan ratusan resep semata. Sesuai kebijakan netralitas ilmiah KidoMido, kami **tidak menyebutkan atau mempromosikan merek komersial** susu formula, suplemen zat besi, vitamin, maupun makanan bayi kemasan. Bila anak dicurigai membutuhkan suplementasi zat besi atau formula khusus, keputusan dan dosisnya selalu berada di tangan Sp.A.
 
 ### 5. Berapa lama waktu yang dibutuhkan untuk menyelesaikan seluruh kelas?
-Total ada **27 unit belajar** yang dirancang ramah untuk jadwal orang tua sibuk. Setiap unit terdiri dari video ringkas **2:47–5:30 menit** dan bacaan interaktif **5–12 menit**. Jika Bun/Ayah belajar santai **1 unit per hari** (sekitar 15 menit saat si kecil tidur siang atau malam), seluruh kurikulum bisa tuntas dalam **3–4 minggu** sambil langsung mempraktikkan alatnya di rumah.
+Total ada **27 unit belajar** yang dirancang ramah untuk jadwal orang tua sibuk. Setiap unit terdiri dari video ringkas **2:47–5:30 menit** dan bacaan interaktif **5–12 menit**. Jika Bunda/Ayah belajar santai **1 unit per hari** (sekitar 15 menit saat si kecil tidur siang atau malam), seluruh kurikulum bisa tuntas dalam **3–4 minggu** sambil langsung mempraktikkan alatnya di rumah.
 
 ### 6. Bagaimana kalau di rumah si kecil juga diasuh nenek/kakek atau pengasuh, sehingga aturan makan sering berbeda-beda?
 Situasi ini sangat umum dialami keluarga di Indonesia. Karena itu, kelas ini menyediakan **4 Worksheet PDF siap cetak** (termasuk *Panduan Jadwal Makan per Usia* dan *Tracker Rencana Aksi 14 Hari*) dengan bahasa yang ramah, visual jelas, dan tidak menggurui — sangat praktis ditempel di kulkas sebagai panduan bersama agar seluruh pengasuh berjalan seirama.
 
 ### 7. Apakah progres belajar, catatan pribadi, dan Food Journal saya tersimpan dengan aman?
-Ya. Progres lesson, skor kuis, ceklis harian, catatan pribadi per lesson, dan data Food Journal digital tersimpan otomatis di perangkat Bun/Ayah. Data Food Journal juga dapat diekspor ke berkas **CSV** atau dicetak langsung ke **PDF** kapan saja saat hendak dibawa kontrol ke dokter.
+Ya. Progres lesson, skor kuis, ceklis harian, catatan pribadi per lesson, dan data Food Journal digital tersimpan otomatis di perangkat Bunda/Ayah. Data Food Journal juga dapat diekspor ke berkas **CSV** atau dicetak langsung ke **PDF** kapan saja saat hendak dibawa kontrol ke dokter.
 
 ### 8. Apakah peserta mendapat sertifikat setelah menyelesaikan kelas?
 Ya. Setelah menyelesaikan materi dan mengerjakan **Post-Test 10 soal** di unit Penutup dengan skor minimal **75% (8 dari 10 jawaban benar)**, halaman **Sertifikat KidoMido** akan terbuka secara otomatis dengan nama orang tua yang dapat diisi dan siap dicetak atau disimpan sebagai PDF.

@@ -37,10 +37,10 @@ Dokumen ini menjadi acuan tunggal untuk seluruh **Content Writer**, **Research V
 ## 2. Nada Bahasa & Gaya Penulisan (Bahasa Indonesia)
 
 ### 2.1 Sapaan & Persona
-- **Sapaan wajib:** **"Bun/Ayah"** (boleh diselingi "Bun" pada dialog empatik ringan, dan selalu inklusif terhadap Ayah/pengasuh utama di poin tindakan praktis).
+- **Sapaan wajib:** **"Bunda/Ayah"**, **"Bunda & Ayah"**, atau **"Bunda dan Ayah"** — **hindari** gabungan `"Bun/Ayah"` / `"Bun & Ayah"`. Sapaan singkat **"Bun"** hanya digunakan untuk panggilan berdiri sendiri (vokatif tanpa kata Ayah, mis. *"Tenang, Bun…"*), dan bila menjadi subjek/objek dalam kalimat wajib ditulis lengkap **"Bunda"**.
 - **Nada:** Hangat, empatik, menenangkan, tidak menghakimi, tidak menakut-nakuti, namun tegas saat membahas bukti ilmiah dan *Red Flags*.
 - **Contoh nada yang tepat:**
-  - *"Tenang, Bun/Ayah… kamu nggak sendirian. Hampir semua orang tua pernah merasa cemas melihat mangkuk makan kembali utuh."*
+  - *"Tenang, Bunda/Ayah… kamu nggak sendirian. Hampir semua orang tua pernah merasa cemas melihat mangkuk makan kembali utuh."*
   - *"Ini bukan soal anak 'nakal' atau orang tua 'gagal masak'. Mari kita bedah pelan-pelan apa yang sebenarnya sedang terjadi di tubuh dan pikiran si kecil."*
 - **Hindari:**
   - Nada menyalahkan (*"Kesalahan fatal ibu adalah…"* → ubah menjadi *"Jebakan yang sering tanpa sadar terjadi adalah…"*).
@@ -171,7 +171,7 @@ sources:
 | `<StoolScale>` | `selectable?`, `onSelect?` | Ilustrasi SVG orisinal mBSFS-C (atribusi Lane et al., 2011). |
 | `<FoodChainBuilder>` | `preset?` | Penyusun rantai *accepted food → bridge → target food*. |
 | `<Glossary>` | `term`, `children?` | Tooltip interaktif terhubung ke `lib/glossary-data.ts`. |
-| `<CaseStudy>` | `title`, `scenario`, `choices={[{ label, outcome, feedback, isRecommended }]}` | Studi kasus bercabang *"Apa yang Bun/Ayah lakukan?"*. |
+| `<CaseStudy>` | `title`, `scenario`, `choices={[{ label, outcome, feedback, isRecommended }]}` | Studi kasus bercabang *"Apa yang Bunda/Ayah lakukan?"*. |
 | `<Timestamp>` | `t="1:24"`, `label?` | Lompat ke detik tertentu pada video player di atas. |
 
 ---
