@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Video lesson card — online class">
+  <circle cx="120" cy="124" r="96" fill="#FFF2C7"/>
+  <circle cx="50" cy="84" r="6" fill="#FF5757"/>
+  <rect x="188" y="168" width="11" height="22" rx="4" fill="#5B6B8F" transform="rotate(30 193 179)"/>
+  <circle cx="192" cy="70" r="6" fill="#FCBF10"/>
+  <rect x="46" y="62" width="148" height="104" rx="18" fill="#1A2744"/>
+  <rect x="56" y="72" width="128" height="84" rx="12" fill="#5B6B8F"/>
+  <circle cx="120" cy="114" r="24" fill="#fff"/>
+  <path d="M112 102 L134 114 L112 126 Z" fill="#FF5757"/>
+  <rect x="62" y="180" width="116" height="10" rx="5" fill="#E8EBF2"/>
+  <rect x="62" y="180" width="72" height="10" rx="5" fill="#12977A"/>
+  <circle cx="134" cy="185" r="9" fill="#fff" stroke="#12977A" stroke-width="4"/>
+</svg>

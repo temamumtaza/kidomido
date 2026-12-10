@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Little potty — toilet training">
+  <circle cx="120" cy="124" r="96" fill="#D5F1E8"/>
+  <circle cx="50" cy="84" r="6" fill="#FF5757"/>
+  <rect x="188" y="168" width="11" height="22" rx="4" fill="#5B6B8F" transform="rotate(30 193 179)"/>
+  <circle cx="192" cy="70" r="6" fill="#FCBF10"/>
+  <rect x="74" y="58" width="92" height="46" rx="16" fill="#5B6B8F"/>
+  <rect x="90" y="70" width="60" height="10" rx="5" fill="#fff" opacity=".5"/>
+  <path d="M60 112 H180 C180 150 160 174 136 180 L142 196 H98 L104 180 C80 174 60 150 60 112 Z" fill="#fff"/>
+  <path d="M60 112 H180 C180 122 178 132 174 140 C138 146 100 146 66 140 C62 132 60 122 60 112 Z" fill="#E8EBF2"/>
+  <ellipse cx="120" cy="112" rx="60" ry="12" fill="#12977A"/>
+  <ellipse cx="120" cy="112" rx="42" ry="7" fill="#0E7C64"/>
+  <rect x="90" y="194" width="60" height="12" rx="6" fill="#12977A"/>
+  <path d="M172 60 L176 72 L188 76 L176 80 L172 92 L168 80 L156 76 L168 72 Z" fill="#FCBF10"/>
+</svg>

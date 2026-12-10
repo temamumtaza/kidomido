@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<!-- @dsCard group="Components" name="Badges & pills" subtitle="Status, promo, category tags" viewport="700x150" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body{margin:0;background:var(--offwhite);padding:22px;color:var(--fg1);}
+  .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;}
+  .badge{font-family:var(--font-display);font-weight:600;font-size:12px;padding:5px 12px;border-radius:var(--radius-pill);display:inline-flex;align-items:center;gap:6px;}
+  .dot{width:7px;height:7px;border-radius:50%;}
+  .b-success{background:var(--teal-100);color:var(--teal-700);}
+  .b-info{background:var(--blue-100);color:var(--blue-700);}
+  .b-promo{background:var(--coral-100);color:var(--coral-700);}
+  .b-warn{background:var(--yellow-100);color:var(--yellow-700);}
+  .b-navy{background:var(--navy-700);color:#fff;}
+  .b-out{background:#fff;color:var(--fg2);border:1.5px solid var(--border);}
+</style>
+</head>
+<body>
+  <div class="row" style="margin-bottom:14px;">
+    <span class="badge b-success"><span class="dot" style="background:var(--teal-500)"></span>Selesai</span>
+    <span class="badge b-info">Baru</span>
+    <span class="badge b-promo">Hemat 50%</span>
+    <span class="badge b-warn">Segera</span>
+    <span class="badge b-navy">Paket Lengkap</span>
+    <span class="badge b-out">MPASI</span>
+  </div>
+  <div class="row">
+    <span class="badge b-out">GTM</span>
+    <span class="badge b-out">Tidur</span>
+    <span class="badge b-out">Tumbuh Kembang</span>
+    <span class="badge b-success">Lunas</span>
+  </div>
+</body>
+</html>

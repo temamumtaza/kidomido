@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kidomido — Brand Guidelines</title>
+<link rel="stylesheet" href="tokens.css" />
+<link rel="stylesheet" href="guidelines.css" />
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+</head>
+<body>
+
+<template id="__bundler_thumbnail" data-bg-color="#1A2744">
+  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="800" fill="#1A2744"/>
+    <rect x="450" y="250" width="300" height="300" rx="64" fill="#12977A"/>
+    <text x="600" y="465" font-family="Fredoka, Verdana, sans-serif" font-size="180" font-weight="700" fill="#1A2744" text-anchor="middle">K</text>
+    <circle cx="380" cy="300" r="16" fill="#5B6B8F"/>
+    <rect x="800" y="280" width="20" height="34" rx="6" fill="#FF5757" transform="rotate(20 810 297)"/>
+    <circle cx="830" cy="520" r="13" fill="#FCBF10"/>
+    <rect x="370" y="500" width="26" height="14" rx="6" fill="#FF5757"/>
+    <text x="600" y="640" font-family="Fredoka, Verdana, sans-serif" font-size="52" font-weight="600" fill="#F6F7F4" text-anchor="middle">Kidomido</text>
+    <text x="600" y="690" font-family="Verdana, sans-serif" font-size="24" letter-spacing="8" fill="#12977A" text-anchor="middle">BRAND GUIDELINES</text>
+  </svg>
+</template>
+
+<button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation"><i data-lucide="menu"></i></button>
+
+<div class="app">
+
+  <!-- ============ SIDEBAR ============ -->
+  <aside class="sidebar" id="sidebar">
+    <div class="brand-mark">
+      <img src="assets/logo-icon.png" alt="Kidomido K mark" />
+      <div>
+        <div class="bm-name">Kidomido</div>
+        <div class="bm-sub">Kelas Parenting</div>
+      </div>
+    </div>
+    <div class="doc-meta">
+      <div><b>Brand Guidelines</b></div>
+      <div>Version 1.0 · December 2026</div>
+      <div>Owner: Brand &amp; Design</div>
+    </div>
+
+    <div class="nav-group-label">Foundations</div>
+    <ul class="nav">
+      <li><a href="#foundation"><span class="num">01</span> Brand Foundation</a></li>
+      <li><a href="#logo"><span class="num">02</span> Logo System</a></li>
+      <li><a href="#color"><span class="num">03</span> Color</a></li>
+      <li><a href="#type"><span class="num">04</span> Typography</a></li>
+    </ul>
+
+    <div class="nav-group-label">Tokens &amp; Style</div>
+    <ul class="nav">
+      <li><a href="#spacing"><span class="num">05</span> Spacing &amp; Grid</a></li>
+      <li><a href="#shape"><span class="num">06</span> Radii &amp; Shape</a></li>
+      <li><a href="#elevation"><span class="num">07</span> Elevation</a></li>
+      <li><a href="#motion"><span class="num">08</span> Motion</a></li>
+    </ul>
+
+    <div class="nav-group-label">Brand Assets</div>
+    <ul class="nav">
+      <li><a href="#icon"><span class="num">09</span> Iconography</a></li>
+      <li><a href="#elements"><span class="num">10</span> Brand Elements</a></li>
+      <li><a href="#illustration"><span class="num">11</span> Illustration</a></li>
+      <li><a href="#photo"><span class="num">12</span> Photography</a></li>
+    </ul>
+
+    <div class="nav-group-label">Application</div>
+    <ul class="nav">
+      <li><a href="#components"><span class="num">13</span> UI Components</a></li>
+      <li><a href="#mobile"><span class="num">14</span> Mobile &amp; PWA</a></li>
+      <li><a href="#voice"><span class="num">15</span> Voice &amp; Tone</a></li>
+      <li><a href="#dodont"><span class="num">16</span> Do &amp; Don't</a></li>
+      <li><a href="#resources"><span class="num">17</span> Resources</a></li>
+    </ul>
+  </aside>
+
+  <!-- ============ MAIN ============ -->
+  <main class="main">
+
+    <!-- COVER -->
+    <header class="cover" id="top">
+      <span class="confetti" style="background:var(--teal-500); width:14px;height:14px; top:18%; left:14%; transform:rotate(20deg);"></span>
+      <span class="confetti" style="background:var(--coral-500); width:10px;height:22px; top:30%; left:30%; transform:rotate(-25deg);"></span>
+      <span class="confetti" style="background:var(--blue-500); width:12px;height:12px; top:14%; left:46%;"></span>
+      <span class="confetti" style="background:var(--yellow-500); width:9px;height:9px; border-radius:50%; top:40%; left:9%;"></span>
+      <div class="inner">
+        <div class="cover-top">
+          <div class="cover-logo">
+            <img src="assets/logo-icon.png" alt="Kidomido K mark" />
+            <div>
+              <div style="font-family:var(--font-display); font-weight:700; font-size:1.5rem; color:var(--navy); line-height:1;">Kidomido</div>
+              <div style="font-family:var(--font-display); font-weight:600; font-size:.72rem; letter-spacing:.24em; color:var(--teal-500); text-transform:uppercase; margin-top:4px;">Kelas Parenting</div>
+            </div>
+          </div>
+          <span class="eyebrow">Brand &amp; Design System · v1.1</span>
+        </div>
+
+        <h1>Brand Guidelines</h1>
+        <p class="promise">The complete technical reference for our identity — online courses that help every Bunda <span class="b">learn</span>, <span class="t">practice</span>, and <span class="c">grow together</span> with her little one, age 0–7.</p>
+
+        <div class="cover-meta-row">
+          <div class="cm-item"><div class="cm-k">Released</div><div class="cm-v">December 2026</div></div>
+          <div class="cm-item"><div class="cm-k">Version</div><div class="cm-v">1.1</div></div>
+          <div class="cm-item"><div class="cm-k">Maintained by</div><div class="cm-v">Brand &amp; Design</div></div>
+          <div class="cm-item"><div class="cm-k">Social</div><div class="cm-v">@kidomido</div></div>
+        </div>
+      </div>
+      <img class="mark-cover" src="assets/logo-mark.svg" alt="Kidomido K mark" />
+    </header>
+
+    <!-- 01 FOUNDATION -->
+    <section class="section" id="foundation">
+      <div class="sec-head">
+        <span class="sec-num">01 / Foundations</span>
+        <h2>Brand Foundation</h2>
+        <p class="lead">Who we are and how we behave. Every visual and verbal decision in this document traces back to these principles.</p>
+      </div>
+
+      <div class="grid g2">
+        <div class="card">
+          <span class="eyebrow">Mission</span>
+          <p style="font-family:var(--font-display); font-weight:500; font-size:1.35rem; color:var(--navy); margin:12px 0 0; line-height:1.35;">Help every Bunda raise her 0–7-year-old with calm and confidence — through science-based, practical courses that feel like learning from a caring friend, not a lecture.</p>
+        </div>
+        <div class="card">
+          <span class="eyebrow">What we make</span>
+          <p style="margin:12px 0 0; color:var(--fg2);">A learning platform (LMS) of <b style="color:var(--navy);">video courses, short modules, worksheets, food journals and live Q&amp;A sessions</b> for mothers of children aged 0–7 — feeding &amp; MPASI, picky eating (GTM), growth &amp; development, sleep, play and everyday parenting. Learn at your own pace, on any phone. <span style="color:var(--fg3);">(The Anti-GTM course is one example — the catalogue spans the whole 0–7 journey.)</span></p>
+        </div>
+      </div>
+
+      <h3 class="subhead">Brand personality</h3>
+      <div class="persona">
+        <div class="p">
+          <div class="ic ic-blue" style="background:var(--blue-100);"><i data-lucide="smile"></i></div>
+          <h4>Friendly &amp; Warm</h4>
+          <p>We're like a helpful friend. Approachable, never corporate or distant.</p>
+        </div>
+        <div class="p">
+          <div class="ic ic-teal" style="background:var(--teal-100);"><i data-lucide="message-circle"></i></div>
+          <h4>Clear &amp; Simple</h4>
+          <p>We keep things easy to understand. Plain language, zero jargon.</p>
+        </div>
+        <div class="p">
+          <div class="ic ic-coral" style="background:var(--coral-100);"><i data-lucide="heart"></i></div>
+          <h4>Encouraging</h4>
+          <p>We motivate and support. We celebrate small wins along the way.</p>
+        </div>
+        <div class="p">
+          <div class="ic ic-yellow" style="background:var(--yellow-100);"><i data-lucide="star"></i></div>
+          <h4>Empowering</h4>
+          <p>We help Bunda feel confident and in control at home.</p>
+        </div>
+      </div>
+
+      <h3 class="subhead">Positioning &amp; vibe</h3>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <tbody>
+            <tr><th style="width:200px;">Brand in three words</th><td>Cheerful · Clear · Capable</td></tr>
+            <tr><th>Audience</th><td>Mothers (Bunda) of children aged 0–7 — first-time moms, working moms and the caregivers beside them — who want calm, science-based guidance without guilt or jargon.</td></tr>
+            <tr><th>Promise</th><td>Belajar tenang, praktik nyata, tumbuh bareng si kecil. <span style="color:var(--fg3);">(Learn calmly, practice for real, grow together with your little one.)</span></td></tr>
+            <tr><th>Personality cue</th><td>The <b>K</b> mark with its star and flat-vector spot illustrations carry the brand's warmth. Kidomido has <b>no mascot</b> — personality comes from color, illustration and voice, <em>not</em> emoji.</td></tr>
+            <tr><th>Channels</th><td>Course platform (LMS), landing pages, digital-shop listings, Instagram / TikTok / YouTube as <span class="mono">@kidomido</span>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 02 LOGO -->
+    <section class="section" id="logo">
+      <div class="sec-head">
+        <span class="sec-num">02 / Foundations</span>
+        <h2>Logo System</h2>
+        <p class="lead">The logo pairs the <b>K</b> lettermark — a chunky, rounded red K circled by a yellow orbit that ends in a star (a little one on her way up) — with the <b>Kidomido</b> wordmark and the wide-tracked <span class="mono">KELAS PARENTING</span> tagline. Keep it clear, keep it un-distorted, keep it on-brand.</p>
+      </div>
+
+      <h3 class="subhead">Variations</h3>
+      <div class="grid g3">
+        <div class="logo-card">
+          <div class="logo-stage">
+            <span class="kdm-logo v" style="--ksz:104px;">
+              <img class="kdm-icon" src="assets/logo-icon.png" alt="Kidomido K mark" />
+              <span class="kdm-word"><span class="kdm-name">Kidomido</span><span class="kdm-tag">Kelas Parenting</span></span>
+            </span>
+          </div>
+          <p class="cap"><b>Vertical lockup.</b> K mark above the wordmark. Default for hero areas, covers, packaging and listing thumbnails where vertical space allows.</p>
+        </div>
+        <div class="logo-card">
+          <div class="logo-stage">
+            <span class="kdm-logo" style="--ksz:82px;">
+              <img class="kdm-icon" src="assets/logo-icon.png" alt="Kidomido K mark" />
+              <span class="kdm-word"><span class="kdm-name">Kidomido</span><span class="kdm-tag">Kelas Parenting</span></span>
+            </span>
+          </div>
+          <p class="cap"><b>Horizontal lockup.</b> K mark left, wordmark right. For site headers, navbars, email signatures and any wide, short space.</p>
+        </div>
+        <div class="logo-card">
+          <div class="logo-stage dark">
+            <span class="kdm-logo icon" style="--ksz:140px;">
+              <img class="kdm-icon" src="assets/logo-icon.png" alt="Kidomido K mark" />
+            </span>
+          </div>
+          <p class="cap"><b>Icon / avatar.</b> The K and star alone, no wordmark. App icons, social avatars and tight spaces. Recommended social size <span class="mono">1080×1080px</span>.</p>
+        </div>
+      </div>
+
+      <h3 class="subhead">Light &amp; dark</h3>
+      <p style="color:var(--fg2);margin-top:0;">Every lockup is built from the same transparent K mark (SVG master: <span class="mono">assets/logo-mark.svg</span>) plus the live <b>Fredoka</b> wordmark — never a flattened image with a baked-in white box. On dark surfaces the wordmark reverses to white; the tagline shifts to teal-500.</p>
+      <div class="grid g2">
+        <div class="logo-stage" style="min-height:150px;">
+          <span class="kdm-logo" style="--ksz:72px;">
+            <img class="kdm-icon" src="assets/logo-icon.png" alt="Kidomido logo on light" />
+            <span class="kdm-word"><span class="kdm-name">Kidomido</span><span class="kdm-tag">Kelas Parenting</span></span>
+          </span>
+        </div>
+        <div class="logo-stage dark" style="min-height:150px;">
+          <span class="kdm-logo dark" style="--ksz:72px;">
+            <img class="kdm-icon" src="assets/logo-icon.png" alt="Kidomido logo on dark" />
+            <span class="kdm-word"><span class="kdm-name">Kidomido</span><span class="kdm-tag">Kelas Parenting</span></span>
+          </span>
+        </div>
+      </div>
+
+      <div class="callout">
+        <i data-lucide="info" class="ic" style="color:var(--blue-700);"></i>
+        <div class="tx">Four approved lockups exist: <b>Primary (vertical)</b>, <b>Horizontal</b>, <b>Compact</b> and <b>Icon only</b>. Choose by available space and aspect ratio — never stretch one lockup to fill another's space. The K mark is fixed artwork in two flat colors (red <span class="mono">#FF5757</span>, yellow <span class="mono">#FCBF10</span>): never redraw it, recolor it, remove the star or add gradients.</div>
+      </div>
+
+      <h3 class="subhead">Clear space &amp; minimum size</h3>
+      <div class="grid g2">
+        <div>
+          <div class="clearspace">
+            <div class="frame">
+              <span class="x top">X = K height ÷ 2</span>
+              <span class="x left">X</span>
+              <span class="kdm-logo v" style="--ksz:118px;">
+                <img class="kdm-icon" src="assets/logo-icon.png" alt="Kidomido logo with clear space" />
+                <span class="kdm-word"><span class="kdm-name">Kidomido</span><span class="kdm-tag">Kelas Parenting</span></span>
+              </span>
+            </div>
+          </div>
+          <p class="note">Maintain minimum clear space of <b>X</b> on all sides, where X equals half the height of the K mark. Nothing — text, imagery or edges — may enter this zone.</p>
+        </div>
+        <div class="card">
+          <span class="eyebrow">Minimum sizes</span>
+          <div class="tbl-wrap" style="margin-top:14px; box-shadow:none; border:0;">
+            <table class="tbl">
+              <thead><tr><th>Lockup</th><th>Digital</th><th>Print</th></tr></thead>
+              <tbody>
+                <tr><td>Primary (vertical)</td><td class="mono">120px wide</td><td class="mono">32mm</td></tr>
+                <tr><td>Horizontal</td><td class="mono">160px wide</td><td class="mono">40mm</td></tr>
+                <tr><td>Icon only</td><td class="mono">32px</td><td class="mono">10mm</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="note">Below these sizes the star and orbit and the <span class="mono">KELAS PARENTING</span> tracking become illegible.</p>
+        </div>
+      </div>
+
+      <h3 class="subhead">Misuse — never do this</h3>
+      <div class="misuse">
+        <div class="m">
+          <div class="stage"><span class="kdm-logo v" style="--ksz:50px; transform:scaleX(1.6);"><img class="kdm-icon" src="assets/logo-icon.png" alt="" /><span class="kdm-word"><span class="kdm-name">Kidomido</span><span class="kdm-tag">Kelas Parenting</span></span></span></div>
+          <div class="lab"><span class="x"><i data-lucide="x" style="width:14px;height:14px;"></i></span> Stretch or distort proportions</div>
+        </div>
+        <div class="m">
+          <div class="stage" style="background:var(--coral-500);"><span class="kdm-logo v" style="--ksz:50px;"><img class="kdm-icon" src="assets/logo-icon.png" alt="" /><span class="kdm-word"><span class="kdm-name">Kidomido</span><span class="kdm-tag">Kelas Parenting</span></span></span></div>
+          <div class="lab"><span class="x"><i data-lucide="x" style="width:14px;height:14px;"></i></span> Place on clashing or low-contrast color</div>
+        </div>
+        <div class="m">
+          <div class="stage"><span class="kdm-logo v" style="--ksz:50px; filter:grayscale(1) hue-rotate(80deg);"><img class="kdm-icon" src="assets/logo-icon.png" alt="" /><span class="kdm-word"><span class="kdm-name">Kidomido</span><span class="kdm-tag">Kelas Parenting</span></span></span></div>
+          <div class="lab"><span class="x"><i data-lucide="x" style="width:14px;height:14px;"></i></span> Recolor or apply filters</div>
+        </div>
+        <div class="m">
+          <div class="stage"><span class="kdm-logo v" style="--ksz:50px; transform:rotate(-14deg);"><img class="kdm-icon" src="assets/logo-icon.png" alt="" /><span class="kdm-word"><span class="kdm-name">Kidomido</span><span class="kdm-tag">Kelas Parenting</span></span></span></div>
+          <div class="lab"><span class="x"><i data-lucide="x" style="width:14px;height:14px;"></i></span> Rotate or tilt the lockup</div>
+        </div>
+        <div class="m">
+          <div class="stage" style="background:repeating-linear-gradient(45deg,#cfcfcf,#cfcfcf 8px,#e8e8e8 8px,#e8e8e8 16px);"><span class="kdm-logo v" style="--ksz:50px;"><img class="kdm-icon" src="assets/logo-icon.png" alt="" /><span class="kdm-word"><span class="kdm-name">Kidomido</span><span class="kdm-tag">Kelas Parenting</span></span></span></div>
+          <div class="lab"><span class="x"><i data-lucide="x" style="width:14px;height:14px;"></i></span> Place on busy photography without a plate</div>
+        </div>
+        <div class="m">
+          <div class="stage"><span class="kdm-logo v" style="--ksz:50px; box-shadow:6px 6px 0 rgba(0,0,0,.4); border-radius:8px; padding:6px;"><img class="kdm-icon" src="assets/logo-icon.png" alt="" /><span class="kdm-word"><span class="kdm-name">Kidomido</span><span class="kdm-tag">Kelas Parenting</span></span></span></div>
+          <div class="lab"><span class="x"><i data-lucide="x" style="width:14px;height:14px;"></i></span> Add drop shadows, outlines or effects</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 COLOR -->
+    <section class="section" id="color">
+      <div class="sec-head">
+        <span class="sec-num">03 / Foundations</span>
+        <h2>Color</h2>
+        <p class="lead">A calm palette built around the logo. <b>Navy</b> and <b>off-white</b> do the heavy lifting, <b>teal</b> is the single action color, and the logo's own <b>red</b> and <b>yellow</b> are reserved for promos and highlights. <b>Slate</b> is a quiet navy-family tone for info and secondary accents — there is no extra blue or coral.</p>
+      </div>
+
+      <p class="copy-hint"><i data-lucide="clipboard-copy" style="width:15px;height:15px;"></i> Tip: click any swatch to copy its HEX value.</p>
+
+      <h3 class="subhead">Brand palette</h3>
+            <div class="swatch-grid" id="brandSwatches"></div>
+
+      <h3 class="subhead">Logo colors</h3>
+      <div class="grid g2">
+        <div class="card" style="display:flex;align-items:center;gap:16px;">
+          <div style="width:72px;height:72px;border-radius:var(--radius-md);background:#FF5757;flex:none;"></div>
+          <div><div style="font-family:var(--font-display);font-weight:600;color:var(--navy);">Kidomido Red</div><div class="mono" style="color:var(--fg2);">#FF5757</div><div style="font-size:var(--text-sm);color:var(--fg3);">The K letterform.</div></div>
+        </div>
+        <div class="card" style="display:flex;align-items:center;gap:16px;">
+          <div style="width:72px;height:72px;border-radius:var(--radius-md);background:#FCBF10;flex:none;"></div>
+          <div><div style="font-family:var(--font-display);font-weight:600;color:var(--navy);">Star Yellow</div><div class="mono" style="color:var(--fg2);">#FCBF10</div><div style="font-size:var(--text-sm);color:var(--fg3);">The orbit swoosh and the star.</div></div>
+        </div>
+      </div>
+      <p class="note">Since v1.1 the palette uses the logo's own red and yellow, so the logo, UI and marketing share exactly the same two warm colors. The mark itself stays fixed artwork.</p>
+
+      <h3 class="subhead">Tints &amp; shades</h3>
+      <p style="color:var(--fg2); margin-top:0;">Each bright ships with a dark shade (hover/active states) and a 100-level tint (backgrounds, chips, badges). Navy carries a full neutral-leaning ramp for text and surfaces.</p>
+      <div class="grid g2">
+        <div class="card">
+          <div style="font-family:var(--font-display);font-weight:600;color:var(--navy);margin-bottom:12px;">Teal · primary CTA / success</div>
+          <div class="ramp" data-ramp="teal"></div>
+        </div>
+        <div class="card">
+          <div style="font-family:var(--font-display);font-weight:600;color:var(--navy);margin-bottom:12px;">Slate · info / secondary</div>
+          <div class="ramp" data-ramp="blue"></div>
+        </div>
+        <div class="card">
+          <div style="font-family:var(--font-display);font-weight:600;color:var(--navy);margin-bottom:12px;">Kidomido Red · promo</div>
+          <div class="ramp" data-ramp="coral"></div>
+        </div>
+        <div class="card">
+          <div style="font-family:var(--font-display);font-weight:600;color:var(--navy);margin-bottom:12px;">Star Yellow · highlight</div>
+          <div class="ramp" data-ramp="yellow"></div>
+        </div>
+      </div>
+
+      <h3 class="subhead">Neutrals &amp; text</h3>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>Token</th><th>HEX</th><th>Role</th></tr></thead>
+          <tbody>
+            <tr><td><span class="tok">--navy / --fg1</span></td><td class="mono">#1A2744</td><td>Primary text, headings, dominant brand color</td></tr>
+            <tr><td><span class="tok">--fg2</span></td><td class="mono">#4A546B</td><td>Secondary / supporting text</td></tr>
+            <tr><td><span class="tok">--fg3</span></td><td class="mono">#8A91A3</td><td>Muted text, captions (large sizes only — see a11y)</td></tr>
+            <tr><td><span class="tok">--bg / --offwhite</span></td><td class="mono">#F6F7F4</td><td>Default page background</td></tr>
+            <tr><td><span class="tok">--surface</span></td><td class="mono">#FFFFFF</td><td>Cards, panels, elevated surfaces</td></tr>
+            <tr><td><span class="tok">--surface-alt</span></td><td class="mono">#F1F0EA</td><td>Subtle row / card alternate fill</td></tr>
+            <tr><td><span class="tok">--border</span></td><td class="mono">#E7E5DD</td><td>Hairline borders on off-white</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="subhead">Usage ratio</h3>
+      <p style="color:var(--fg2);margin-top:0;">Keep layouts calm. Roughly <b>60% neutral surfaces</b>, <b>25% navy</b>, and <b>15% accents</b> — mostly teal, with red and yellow used in small doses.</p>
+      <div class="ratio">
+        <span style="background:var(--offwhite);color:var(--navy);flex:60;">60% · Off-white / White</span>
+        <span style="background:var(--navy);color:#fff;flex:25;">25% · Navy</span>
+        <span style="background:var(--teal-500);color:#fff;flex:7;">Teal</span>
+        <span style="background:var(--blue-500);color:#fff;flex:3;">Slate</span>
+        <span style="background:var(--coral-500);color:#fff;flex:3;">Red</span>
+        <span style="background:var(--yellow-500);color:var(--navy);flex:2;">Yellow</span>
+      </div>
+
+      <h3 class="subhead">Accessibility &amp; contrast</h3>
+      <div class="callout yellow">
+        <i data-lucide="alert-triangle" class="ic" style="color:var(--yellow-700);"></i>
+        <div class="tx"><b>Critical rule:</b> Teal, Red and Yellow are <b>not</b> legible as small text on white (Slate is, at 5.0:1). Use <b>navy text</b> for all body copy. On colored fills, prefer navy text — and reserve white-on-teal for large, bold (Fredoka 16px+) button labels only.</div>
+      </div>
+      <div class="tbl-wrap" style="margin-top:18px;">
+        <table class="tbl">
+          <thead><tr><th>Foreground</th><th>Background</th><th>Ratio</th><th>WCAG</th></tr></thead>
+          <tbody>
+            <tr><td>Navy <span class="mono">#1A2744</span></td><td>Off-white</td><td class="mono">13.8:1</td><td><span class="badge b-success">AAA</span></td></tr>
+            <tr><td>Secondary <span class="mono">#4A546B</span></td><td>White</td><td class="mono">7.6:1</td><td><span class="badge b-success">AAA</span></td></tr>
+            <tr><td>Muted <span class="mono">#8A91A3</span></td><td>White</td><td class="mono">3.2:1</td><td><span class="badge b-warn">AA Large only</span></td></tr>
+            <tr><td>Navy</td><td>Teal <span class="mono">#12977A</span></td><td class="mono">4.0:1</td><td><span class="badge b-warn">AA Large</span></td></tr>
+            <tr><td>White</td><td>Teal</td><td class="mono">3.7:1</td><td><span class="badge b-warn">AA Large — button labels 15px+ bold</span></td></tr>
+            <tr><td>White</td><td>Teal-700 <span class="mono">#0E7C64</span></td><td class="mono">5.1:1</td><td><span class="badge b-success">AA</span></td></tr>
+            <tr><td>Slate <span class="mono">#5B6B8F</span></td><td>Off-white</td><td class="mono">5.0:1</td><td><span class="badge b-success">AA</span></td></tr>
+            <tr><td>Navy</td><td>Yellow <span class="mono">#FCBF10</span></td><td class="mono">8.9:1</td><td><span class="badge b-success">AAA</span></td></tr>
+            <tr><td>White</td><td>Red <span class="mono">#FF5757</span></td><td class="mono">3.1:1</td><td><span class="badge b-promo">Large/bold only</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 04 TYPE -->
+    <section class="section" id="type">
+      <div class="sec-head">
+        <span class="sec-num">04 / Foundations</span>
+        <h2>Typography</h2>
+        <p class="lead">Two families, no exceptions. <b>Fredoka</b> for display, headings, the wordmark, buttons and UI labels. <b>Poppins</b> for body and reading copy.</p>
+      </div>
+
+      <div class="grid g2">
+        <div class="specimen">
+          <span class="eyebrow">Display / UI</span>
+          <div class="big" style="font-family:'Fredoka';">Fredoka</div>
+          <div class="alpha" style="font-family:'Fredoka';">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br/>abcdefghijklmnopqrstuvwxyz 0123456789</div>
+          <div class="weights">
+            <div class="w"><span class="ww" style="font-family:'Fredoka';font-weight:400;">Aa</span><span class="wl">Regular 400</span></div>
+            <div class="w"><span class="ww" style="font-family:'Fredoka';font-weight:500;">Aa</span><span class="wl">Medium 500</span></div>
+            <div class="w"><span class="ww" style="font-family:'Fredoka';font-weight:600;">Aa</span><span class="wl">SemiBold 600</span></div>
+            <div class="w"><span class="ww" style="font-family:'Fredoka';font-weight:700;">Aa</span><span class="wl">Bold 700</span></div>
+          </div>
+        </div>
+        <div class="specimen">
+          <span class="eyebrow">Body / Reading</span>
+          <div class="big" style="font-family:'Poppins';font-weight:600;">Poppins</div>
+          <div class="alpha" style="font-family:'Poppins';">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br/>abcdefghijklmnopqrstuvwxyz 0123456789</div>
+          <div class="weights">
+            <div class="w"><span class="ww" style="font-family:'Poppins';font-weight:400;">Aa</span><span class="wl">Regular 400</span></div>
+            <div class="w"><span class="ww" style="font-family:'Poppins';font-weight:500;">Aa</span><span class="wl">Medium 500</span></div>
+            <div class="w"><span class="ww" style="font-family:'Poppins';font-weight:600;">Aa</span><span class="wl">SemiBold 600</span></div>
+            <div class="w"><span class="ww" style="font-family:'Poppins';font-weight:700;">Aa</span><span class="wl">Bold 700</span></div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="subhead">Type scale</h3>
+      <div class="card">
+        <div class="scale-row"><div class="meta"><div class="nm">Display</div><div class="px">60px / 3.75rem · Fredoka 700</div></div><div class="sample" style="font-size:46px;">Makan lebih tenang</div></div>
+        <div class="scale-row"><div class="meta"><div class="nm">H1</div><div class="px">48px / 3rem · Fredoka 700</div></div><div class="sample" style="font-size:40px;">Tumbuh bareng</div></div>
+        <div class="scale-row"><div class="meta"><div class="nm">H2</div><div class="px">36px / 2.25rem · Fredoka 700</div></div><div class="sample" style="font-size:32px;">Modul MPASI</div></div>
+        <div class="scale-row"><div class="meta"><div class="nm">H3</div><div class="px">28px / 1.75rem · Fredoka 600</div></div><div class="sample" style="font-size:26px;">Progres belajar</div></div>
+        <div class="scale-row"><div class="meta"><div class="nm">H4</div><div class="px">22px / 1.375rem · Fredoka 600</div></div><div class="sample" style="font-size:22px;">Materi hari ini</div></div>
+        <div class="scale-row"><div class="meta"><div class="nm">Lead</div><div class="px">18px / 1.125rem · Poppins 400</div></div><div class="sample" style="font-family:var(--font-body);font-weight:400;font-size:18px;color:var(--fg2);">Pahami sinyal lapar &amp; kenyang si kecil, tanpa drama.</div></div>
+        <div class="scale-row"><div class="meta"><div class="nm">Body</div><div class="px">16px / 1rem · Poppins 400 · 1.55</div></div><div class="sample" style="font-family:var(--font-body);font-weight:400;font-size:16px;color:var(--fg2);">The default reading size for paragraphs.</div></div>
+        <div class="scale-row"><div class="meta"><div class="nm">Small</div><div class="px">14px / 0.875rem · Poppins 400</div></div><div class="sample" style="font-family:var(--font-body);font-weight:400;font-size:14px;color:var(--fg3);">Captions, helper text and metadata.</div></div>
+        <div class="scale-row"><div class="meta"><div class="nm">Eyebrow</div><div class="px">14px · Fredoka 600 · caps · 0.14em</div></div><div class="sample" style="font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-500);">Akses Seumur Hidup</div></div>
+      </div>
+
+      <div class="grid g2" style="margin-top:24px;">
+        <div class="card">
+          <span class="eyebrow">Pairing rules</span>
+          <ul style="margin:14px 0 0;padding-left:18px;color:var(--fg2);line-height:1.7;font-size:var(--text-sm);">
+            <li>Headings &amp; UI labels → <b>Fredoka</b>, SemiBold or Bold.</li>
+            <li>Paragraphs &amp; long copy → <b>Poppins</b>, Regular, line-height 1.55.</li>
+            <li>Eyebrows / tags → Fredoka SemiBold, ALL-CAPS, tracking 0.14em.</li>
+            <li>Body headings use sentence case; only eyebrows and the tagline use caps.</li>
+            <li>Never use more than these two families. The kit warns: don't use too many fonts.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="eyebrow">Signature device — colored verbs</span>
+          <p style="margin:14px 0 0;color:var(--fg2);font-size:var(--text-sm);">Color 2–3 action verbs in a sentence with brand colors for energy. Use sparingly — once per headline.</p>
+          <p style="font-family:var(--font-display);font-weight:600;font-size:1.35rem;color:var(--navy);margin:18px 0 0;line-height:1.35;">Bantu Bunda <span style="color:var(--blue-500);">belajar</span>, <span style="color:var(--teal-500);">praktik</span>, dan <span style="color:var(--coral-500);">tumbuh bareng</span>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 SPACING -->
+    <section class="section" id="spacing">
+      <div class="sec-head">
+        <span class="sec-num">05 / Tokens</span>
+        <h2>Spacing &amp; Grid</h2>
+        <p class="lead">A strict 4px base grid keeps layouts airy and consistent. Designs stay clean, organized and uncluttered.</p>
+      </div>
+
+      <h3 class="subhead">Spacing scale</h3>
+      <div class="card" id="spaceScale"></div>
+
+      <div class="grid g2" style="margin-top:24px;">
+        <div class="card">
+          <span class="eyebrow">Layout grid</span>
+          <ul style="margin:14px 0 0;padding-left:18px;color:var(--fg2);line-height:1.7;font-size:var(--text-sm);">
+            <li>Content max-width: <span class="tok">1080–1200px</span></li>
+            <li>Desktop columns: <b>12</b>, gutter <span class="tok">24px</span></li>
+            <li>Page margins: <span class="tok">24–72px</span> responsive</li>
+            <li>Section rhythm: <span class="tok">64–96px</span> vertical</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="eyebrow">Density</span>
+          <ul style="margin:14px 0 0;padding-left:18px;color:var(--fg2);line-height:1.7;font-size:var(--text-sm);">
+            <li>Card padding: <span class="tok">20–32px</span></li>
+            <li>Button padding: <span class="tok">12px 24px</span></li>
+            <li>Min touch target: <span class="tok">44×44px</span></li>
+            <li>Generous negative space is a feature, not a gap to fill.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 SHAPE -->
+    <section class="section" id="shape">
+      <div class="sec-head">
+        <span class="sec-num">06 / Tokens</span>
+        <h2>Radii &amp; Shape</h2>
+        <p class="lead">Rounded and generous everywhere — it's core to the soft, approachable feel. Avoid sharp 0–2px corners.</p>
+      </div>
+      <div class="radii-grid" id="radiiGrid"></div>
+      <div class="callout teal" style="margin-top:24px;">
+        <i data-lucide="check-circle" class="ic" style="color:var(--teal-700);"></i>
+        <div class="tx">Buttons &amp; inputs <b>10–14px</b> · cards <b>14–20px</b> · large panels <b>20–28px</b> · pills, avatars &amp; illustration halos are fully round <span class="mono">(999px)</span>.</div>
+      </div>
+    </section>
+
+    <!-- 07 ELEVATION -->
+    <section class="section" id="elevation">
+      <div class="sec-head">
+        <span class="sec-num">07 / Tokens</span>
+        <h2>Elevation</h2>
+        <p class="lead">Soft, diffuse, navy-tinted shadows — never pure black. Elevation signals friendliness and is kept light. No inner shadows or neumorphism.</p>
+      </div>
+      <div class="shadow-grid" id="shadowGrid"></div>
+      <div class="tbl-wrap" style="margin-top:24px;">
+        <table class="tbl">
+          <thead><tr><th>Token</th><th>Value</th><th>Use</th></tr></thead>
+          <tbody>
+            <tr><td><span class="tok">--shadow-xs</span></td><td class="mono">0 1px 2px rgba(26,39,68,.06)</td><td>Hairline lift, inputs</td></tr>
+            <tr><td><span class="tok">--shadow-sm</span></td><td class="mono">0 2px 8px rgba(26,39,68,.07)</td><td>Resting cards</td></tr>
+            <tr><td><span class="tok">--shadow-md</span></td><td class="mono">0 8px 24px rgba(26,39,68,.09)</td><td>Hovered cards, popovers</td></tr>
+            <tr><td><span class="tok">--shadow-lg</span></td><td class="mono">0 18px 48px rgba(26,39,68,.12)</td><td>Modals, overlays</td></tr>
+            <tr><td><span class="tok">--shadow-cta</span></td><td class="mono">0 8px 20px rgba(18,151,122,.32)</td><td>Teal glow under primary buttons</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 08 MOTION -->
+    <section class="section" id="motion">
+      <div class="sec-head">
+        <span class="sec-num">08 / Tokens</span>
+        <h2>Motion</h2>
+        <p class="lead">Friendly and gentle. Soft fades, short ease-out transitions, and the occasional small bounce for delight. No aggressive parallax or long, flashy motion.</p>
+      </div>
+      <div class="grid g3">
+        <div class="card"><span class="eyebrow">Duration</span><p style="margin:10px 0 0;color:var(--fg2);font-size:var(--text-sm);">Micro-interactions <span class="tok">150–250ms</span>. Anything over 400ms feels sluggish.</p></div>
+        <div class="card"><span class="eyebrow">Easing — entrance</span><p style="margin:10px 0 0;color:var(--fg2);font-size:var(--text-sm);"><span class="tok">cubic-bezier(.2,.8,.2,1)</span> for elements appearing.</p></div>
+        <div class="card"><span class="eyebrow">Easing — state</span><p style="margin:10px 0 0;color:var(--fg2);font-size:var(--text-sm);"><span class="tok">ease-in-out</span> for hover &amp; state changes.</p></div>
+      </div>
+      <h3 class="subhead">Interaction states</h3>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>Element</th><th>Hover</th><th>Press</th></tr></thead>
+          <tbody>
+            <tr><td>Primary button (teal)</td><td>Darken to teal-700, lift, larger soft shadow</td><td>Scale 0.97, reduce shadow (squishy)</td></tr>
+            <tr><td>Secondary / outline</td><td>Fill tints in (slate-100), text → slate-700</td><td>Scale 0.97</td></tr>
+            <tr><td>Card</td><td>Lift 2–4px, deeper soft shadow</td><td>—</td></tr>
+            <tr><td>Link</td><td>Teal text, shifts to teal-700, no underline</td><td>—</td></tr>
+            <tr><td>Success moment</td><td colspan="2">Small bounce / pop, optional confetti burst</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Respect <span class="mono">prefers-reduced-motion</span>: drop bounces and parallax, keep instant opacity changes.</p>
+    </section>
+
+    <!-- 09 ICONOGRAPHY -->
+    <section class="section" id="icon">
+      <div class="sec-head">
+        <span class="sec-num">09 / Brand Assets</span>
+        <h2>Iconography</h2>
+        <p class="lead">Simple · Friendly · Consistent stroke · Rounded corners. We use the <a href="https://lucide.dev" target="_blank" rel="noopener">Lucide</a> set as our system icons — a close match to the kit's style.</p>
+      </div>
+      <h3 class="subhead">Icon chips</h3>
+      <p style="color:var(--fg2);margin-top:0;">Icons commonly sit inside a circular chip filled with a brand tint, icon in the matching strong color.</p>
+      <div class="card">
+        <div class="chip-row">
+          <div class="ic-chip-wrap"><div class="icon-chip ic-teal"><i data-lucide="play-circle"></i></div><span class="cn">teal-100</span></div>
+          <div class="ic-chip-wrap"><div class="icon-chip ic-blue"><i data-lucide="calendar"></i></div><span class="cn">slate-100</span></div>
+          <div class="ic-chip-wrap"><div class="icon-chip ic-coral"><i data-lucide="list-checks"></i></div><span class="cn">red-100</span></div>
+          <div class="ic-chip-wrap"><div class="icon-chip ic-yellow"><i data-lucide="baby"></i></div><span class="cn">yellow-100</span></div>
+          <div class="ic-chip-wrap"><div class="icon-chip ic-teal"><i data-lucide="book-open"></i></div><span class="cn">teal-100</span></div>
+          <div class="ic-chip-wrap"><div class="icon-chip ic-blue"><i data-lucide="utensils"></i></div><span class="cn">slate-100</span></div>
+          <div class="ic-chip-wrap"><div class="icon-chip ic-coral"><i data-lucide="file-text"></i></div><span class="cn">red-100</span></div>
+          <div class="ic-chip-wrap"><div class="icon-chip ic-yellow"><i data-lucide="heart-handshake"></i></div><span class="cn">yellow-100</span></div>
+        </div>
+      </div>
+      <div class="grid g2" style="margin-top:24px;">
+        <div class="card">
+          <span class="eyebrow">Specs</span>
+          <ul style="margin:14px 0 0;padding-left:18px;color:var(--fg2);line-height:1.7;font-size:var(--text-sm);">
+            <li>Stroke width: <span class="tok">2px</span>, consistent across the set</li>
+            <li>Rounded line caps &amp; joins</li>
+            <li>Default sizes: <span class="tok">20 / 24 / 32px</span></li>
+            <li>Prefer inline SVG over raster</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="eyebrow">Rules</span>
+          <ul style="margin:14px 0 0;padding-left:18px;color:var(--fg2);line-height:1.7;font-size:var(--text-sm);">
+            <li>No emoji as functional UI icons — personality comes from color and illustration.</li>
+            <li>Platform glyphs (YouTube, Zoom, WhatsApp) are real product logos — use only when referring to those apps.</li>
+            <li>One stroke weight per layout; don't mix filled and line styles randomly.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 BRAND ELEMENTS -->
+    <section class="section" id="elements">
+      <div class="sec-head">
+        <span class="sec-num">10 / Brand Assets</span>
+        <h2>Brand Elements &amp; Patterns</h2>
+        <p class="lead">Decoration is sparse and sits behind or around content — never over text. Three motifs: confetti, soft blobs and dotted patterns.</p>
+      </div>
+      <div class="grid g3">
+        <div class="card">
+          <div style="position:relative;height:120px;background:var(--surface-alt);border-radius:var(--radius-md);overflow:hidden;">
+            <span class="confetti" style="background:var(--teal-500);width:16px;height:16px;top:30%;left:20%;transform:rotate(20deg);"></span>
+            <span class="confetti" style="background:var(--coral-500);width:10px;height:24px;top:50%;left:44%;transform:rotate(-25deg);"></span>
+            <span class="confetti" style="background:var(--blue-500);width:14px;height:14px;top:25%;left:64%;border-radius:50%;"></span>
+            <span class="confetti" style="background:var(--yellow-500);width:12px;height:12px;top:60%;left:74%;transform:rotate(15deg);"></span>
+          </div>
+          <div style="font-family:var(--font-display);font-weight:600;color:var(--navy);margin-top:14px;">Confetti</div>
+          <p style="font-size:var(--text-sm);color:var(--fg2);margin:4px 0 0;">Small rounded rects, dots and squiggles in brand colors. Used playfully around spot illustrations and on success moments.</p>
+        </div>
+        <div class="card">
+          <div style="position:relative;height:120px;border-radius:var(--radius-md);overflow:hidden;background:
+            radial-gradient(120px 90px at 20% 30%, rgba(91,107,143,.18), transparent 70%),
+            radial-gradient(140px 100px at 80% 80%, rgba(18,151,122,.16), transparent 70%),
+            var(--surface-alt);"></div>
+          <div style="font-family:var(--font-display);font-weight:600;color:var(--navy);margin-top:14px;">Soft blobs</div>
+          <p style="font-size:var(--text-sm);color:var(--fg2);margin:4px 0 0;">Low-contrast pastel organic shapes anchored to canvas corners. Very subtle — they should never compete with content.</p>
+        </div>
+        <div class="card">
+          <div style="height:120px;border-radius:var(--radius-md);background-color:var(--surface-alt);background-image:radial-gradient(var(--blue-500) 1.5px, transparent 1.5px);background-size:16px 16px;opacity:1;"></div>
+          <div style="font-family:var(--font-display);font-weight:600;color:var(--navy);margin-top:14px;">Dotted pattern</div>
+          <p style="font-size:var(--text-sm);color:var(--fg2);margin:4px 0 0;">Low-opacity dot grids for texture in headers and section dividers. Keep contrast low.</p>
+        </div>
+      </div>
+      <div class="callout">
+        <i data-lucide="info" class="ic" style="color:var(--blue-700);"></i>
+        <div class="tx">Backgrounds stay <b>flat off-white or white</b>. No heavy gradients, no glassmorphism. The only soft glow is the tinted halo behind spot illustrations.</div>
+      </div>
+    </section>
+
+    <!-- 11 ILLUSTRATION -->
+    <section class="section" id="illustration">
+      <div class="sec-head">
+        <span class="sec-num">11 / Brand Assets</span>
+        <h2>Illustration</h2>
+        <p class="lead">Kidomido has <b>no mascot</b>. Warmth comes from flat-vector spot illustrations — one clear object per concept — and one hero illustration per course, so every class in the catalog gets its own icon, drawn in the brand palette with rounded shapes and a soft tinted halo. They carry feeling so the copy doesn't have to lean on emoji.</p>
+      </div>
+      <div class="illo-grid">
+        <div class="mc"><img src="assets/illustrations/illo-heart.svg" alt="Heart with check" /><div class="nm">Heart Check</div><div class="ds">Approval, success, CTAs</div></div>
+        <div class="mc"><img src="assets/illustrations/illo-star.svg" alt="Star badge" /><div class="nm">Star Badge</div><div class="ds">Milestones, certificates</div></div>
+        <div class="mc"><img src="assets/illustrations/illo-sprout.svg" alt="Growing sprout" /><div class="nm">Sprout</div><div class="ds">Empty states, growth, motivation</div></div>
+        <div class="mc"><img src="assets/illustrations/illo-journal.svg" alt="Food journal" /><div class="nm">Food Journal</div><div class="ds">Planning, onboarding, tracking</div></div>
+        <div class="mc"><img src="assets/illustrations/illo-bowl.svg" alt="Meal bowl" /><div class="nm">Meal Bowl</div><div class="ds">Feeding, MPASI, mealtime</div></div>
+        <div class="mc"><img src="assets/illustrations/illo-moon.svg" alt="Sleep Moon" /><div class="nm">Sleep Moon</div><div class="ds">Kelas Sleep Training</div></div>
+        <div class="mc"><img src="assets/illustrations/illo-blocks.svg" alt="Learning Blocks" /><div class="nm">Learning Blocks</div><div class="ds">Kelas Montessori</div></div>
+        <div class="mc"><img src="assets/illustrations/illo-speech.svg" alt="Speech Bubble" /><div class="nm">Speech Bubble</div><div class="ds">Kelas Fonik & Speak</div></div>
+        <div class="mc"><img src="assets/illustrations/illo-cloud.svg" alt="Calm Cloud" /><div class="nm">Calm Cloud</div><div class="ds">Kelas Tantrum & Emosi</div></div>
+        <div class="mc"><img src="assets/illustrations/illo-puzzle.svg" alt="Puzzle" /><div class="nm">Puzzle</div><div class="ds">Stimulasi, pengganti screen time</div></div>
+        <div class="mc"><img src="assets/illustrations/illo-potty.svg" alt="Potty" /><div class="nm">Potty</div><div class="ds">Kelas Toilet Training</div></div>
+        <div class="mc"><img src="assets/illustrations/illo-abacus.svg" alt="Abacus" /><div class="nm">Abacus</div><div class="ds">Kelas Calistung</div></div>
+        <div class="mc"><img src="assets/illustrations/illo-backpack.svg" alt="Backpack" /><div class="nm">Backpack</div><div class="ds">Persiapan Sekolah</div></div>
+        <div class="mc"><img src="assets/illustrations/illo-video.svg" alt="Video Lesson" /><div class="nm">Video Lesson</div><div class="ds">Lessons, player, previews</div></div>
+        <div class="mc"><img src="assets/illustrations/illo-community.svg" alt="Community" /><div class="nm">Community</div><div class="ds">Grup Bunda, support, chat</div></div>
+      </div>
+      <div class="callout teal" style="margin-top:28px;"><i data-lucide="pencil-ruler" class="ic" style="color:var(--teal-700);"></i><div class="tx"><b>Make your own.</b> These 15 are a reference set, not a closed library. When a course or screen needs a new object, draw it with the same recipe: tinted halo circle (r 96) → 3 confetti in 3 corners → one chunky flat object → one 700-shade shape → one white symbol → one white highlight stroke. Full rules, a machine-readable spec and an annotated starter SVG are in <code>docs/ILLUSTRATION_STYLE.md</code>, <code>docs/illustration-spec.json</code> and <code>docs/illustration-template.svg</code>.</div></div>
+      <div class="dd" style="margin-top:28px;">
+        <div class="col do card">
+          <h4><span class="pill"><i data-lucide="check" style="width:15px;height:15px;"></i> Do</span></h4>
+          <ul>
+            <li><i data-lucide="check-circle" class="ic" style="color:var(--teal-700);"></i> Keep illustrations flat, rounded and on-palette.</li>
+            <li><i data-lucide="check-circle" class="ic" style="color:var(--teal-700);"></i> Give them clear space; let them sit near, not on, text.</li>
+            <li><i data-lucide="check-circle" class="ic" style="color:var(--teal-700);"></i> Pick the object that matches the message (bowl for feeding, sprout for growth).</li>
+          </ul>
+        </div>
+        <div class="col dont card">
+          <h4><span class="pill"><i data-lucide="x" style="width:15px;height:15px;"></i> Don't</span></h4>
+          <ul>
+            <li><i data-lucide="x-circle" class="ic" style="color:var(--danger);"></i> Introduce a character or mascot — Kidomido stays mascot-free.</li>
+            <li><i data-lucide="x-circle" class="ic" style="color:var(--danger);"></i> Use realistic 3D, heavy gradients or hard drop shadows.</li>
+            <li><i data-lucide="x-circle" class="ic" style="color:var(--danger);"></i> Crowd them with confetti over text.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12 PHOTOGRAPHY -->
+    <section class="section" id="photo">
+      <div class="sec-head">
+        <span class="sec-num">12 / Brand Assets</span>
+        <h2>Photography</h2>
+        <p class="lead">Warm, real family moments — Bunda and her little one at the table, playing, reading. Bright natural light, warm-neutral tones. Never moody, black-and-white or heavily filtered.</p>
+      </div>
+      <div class="grid g3">
+        <div class="photo-ph" style="min-height:180px;"><span class="tag">Bunda + si kecil at mealtime</span></div>
+        <div class="photo-ph" style="min-height:180px;"><span class="tag">hands + MPASI bowl, light table</span></div>
+        <div class="photo-ph" style="min-height:180px;"><span class="tag">course on phone, cozy living room</span></div>
+      </div>
+      <div class="grid g2" style="margin-top:24px;">
+        <div class="card"><span class="eyebrow">Mood</span><p style="margin:10px 0 0;color:var(--fg2);font-size:var(--text-sm);">Bright, airy, optimistic. Soft natural light, plenty of white space, neutral warm tones.</p></div>
+        <div class="card"><span class="eyebrow">Avoid</span><p style="margin:10px 0 0;color:var(--fg2);font-size:var(--text-sm);">Dark/moody grading, heavy filters, crying-child shock imagery, posed stock families, food that is unsafe for the age shown.</p></div>
+      </div>
+    </section>
+
+    <!-- 13 COMPONENTS -->
+    <section class="section" id="components">
+      <div class="sec-head">
+        <span class="sec-num">13 / Application</span>
+        <h2>UI Components</h2>
+        <p class="lead">Building blocks assembled from the tokens above. White surfaces, rounded corners, soft shadows, comfortable padding — category accents as colored chips and values, never as left-border stripes.</p>
+      </div>
+
+      <h3 class="subhead">Buttons</h3>
+      <div class="card">
+        <div class="btn-row">
+          <button class="btn btn-primary">Mulai belajar</button>
+          <button class="btn btn-secondary">Lihat silabus</button>
+          <button class="btn btn-promo">Hemat 50%</button>
+          <button class="btn btn-ghost">Nanti saja</button>
+        </div>
+        <p class="note">Primary = teal with teal glow (one per view). Secondary = slate outline. Promo = Kidomido red. Ghost for low-emphasis actions.</p>
+      </div>
+
+      <h3 class="subhead">Inputs</h3>
+      <div class="grid g2">
+        <div class="card">
+          <label class="field-label">Email address</label>
+          <input class="demo-input" type="email" placeholder="bunda@contoh.com" />
+          <p class="note">Focus ring uses teal-100 glow + teal-500 border.</p>
+        </div>
+        <div class="card">
+          <label class="field-label">Usia si kecil</label>
+          <input class="demo-input" type="text" value="18 bulan" />
+          <p class="note">Numbers are friendly and concrete — "18 bulan", "4 dari 5 modul".</p>
+        </div>
+      </div>
+
+      <h3 class="subhead">Badges</h3>
+      <div class="card">
+        <div class="btn-row">
+          <span class="badge b-success"><i data-lucide="check" style="width:13px;height:13px;"></i> Selesai</span>
+          <span class="badge b-info"><i data-lucide="info" style="width:13px;height:13px;"></i> Akses seumur hidup</span>
+          <span class="badge b-promo"><i data-lucide="tag" style="width:13px;height:13px;"></i> Promo terbatas</span>
+          <span class="badge b-warn"><i data-lucide="alert-triangle" style="width:13px;height:13px;"></i> Perlu dicek</span>
+          <span class="badge b-neutral">Draft</span>
+        </div>
+      </div>
+
+      <h3 class="subhead">KPI card</h3>
+      <div class="grid g3">
+        <div class="card" style="box-shadow:var(--shadow-sm);">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <div class="icon-chip ic-teal" style="width:44px;height:44px;"><i data-lucide="book-open" style="width:20px;height:20px;"></i></div>
+            <div><div style="font-size:var(--text-sm);color:var(--fg3);">Modul selesai</div><div style="font-family:var(--font-display);font-weight:700;font-size:1.6rem;color:var(--navy);">4 / 5</div></div>
+          </div>
+          <div style="margin-top:10px;"><span class="badge b-success">+1 minggu ini</span></div>
+        </div>
+        <div class="card" style="box-shadow:var(--shadow-sm);">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <div class="icon-chip ic-coral" style="width:44px;height:44px;"><i data-lucide="clock" style="width:20px;height:20px;"></i></div>
+            <div><div style="font-size:var(--text-sm);color:var(--fg3);">Jam belajar</div><div style="font-family:var(--font-display);font-weight:700;font-size:1.6rem;color:var(--navy);">6,5 jam</div></div>
+          </div>
+          <div style="margin-top:10px;"><span class="badge b-neutral">Target 8 jam</span></div>
+        </div>
+        <div class="card" style="box-shadow:var(--shadow-sm);">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <div class="icon-chip ic-blue" style="width:44px;height:44px;"><i data-lucide="calendar-check" style="width:20px;height:20px;"></i></div>
+            <div><div style="font-size:var(--text-sm);color:var(--fg3);">Streak food journal</div><div style="font-family:var(--font-display);font-weight:700;font-size:1.6rem;color:var(--navy);">12 hari</div></div>
+          </div>
+          <div style="margin-top:10px;"><span class="badge b-info">Rekor baru</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14 MOBILE & PWA -->
+    <section class="section" id="mobile">
+      <div class="sec-head">
+        <span class="sec-num">14 / Application</span>
+        <h2>Mobile &amp; PWA</h2>
+        <p class="lead">Kidomido is <b>mobile-first</b>: most Bunda open a class on her phone, often one-handed while holding the little one. The learner app ships as a <b>Progressive Web App</b> — installable from the browser, works offline for downloaded lessons. Design at <span class="tok">390×844</span>, check at <span class="tok">360</span> and <span class="tok">430</span>, then scale up.</p>
+      </div>
+
+      <div class="phones">
+        <figure><img src="assets/mobile/screen-home.png" alt="Home screen" /><figcaption>Beranda</figcaption></figure>
+        <figure><img src="assets/mobile/screen-explore.png" alt="Catalog" /><figcaption>Jelajah kelas</figcaption></figure>
+        <figure><img src="assets/mobile/screen-detail.png" alt="Course page" /><figcaption>Detail kelas / landing iklan</figcaption></figure>
+        <figure><img src="assets/mobile/screen-checkout.png" alt="Checkout sheet" /><figcaption>Checkout</figcaption></figure>
+        <figure><img src="assets/mobile/screen-lesson.png" alt="Lesson player" /><figcaption>Pemutar materi</figcaption></figure>
+        <figure><img src="assets/mobile/screen-mine.png" alt="My classes, offline" /><figcaption>Kelasku (offline)</figcaption></figure>
+      </div>
+      <p class="note" style="margin-top:14px;">Full screens, every component with its states, and visual do/don't pairs live in <span class="mono">ui_kits/mobile/</span> (<span class="mono">index.html</span> + <span class="mono">components.html</span>).</p>
+
+      <h3 class="subhead">Mobile foundations</h3>
+      <div class="card">
+        <table class="spec-table">
+          <thead><tr><th>Token</th><th>Value</th><th>Rule</th></tr></thead>
+          <tbody>
+            <tr><td><span class="tok">--tap-min</span></td><td>44px</td><td>Smallest touch area for anything tappable — icons included. Spacing ≥ 8px between targets.</td></tr>
+            <tr><td><span class="tok">--tap-comfort</span></td><td>48px</td><td>Default for list rows, chips' hit area and secondary buttons.</td></tr>
+            <tr><td><span class="tok">--btn-lg</span></td><td>52px</td><td>Primary full-width CTA and sticky "Beli kelas" button.</td></tr>
+            <tr><td><span class="tok">--m-gutter</span></td><td>16px</td><td>Side padding on every screen; 12px gap between cards, 24px between sections.</td></tr>
+            <tr><td><span class="tok">--appbar-h</span></td><td>56px</td><td>Top bar. Back on the left, max two actions on the right.</td></tr>
+            <tr><td><span class="tok">--navbar-h</span></td><td>64px + safe area</td><td>Bottom navigation: Beranda · Jelajah · Kelasku · Jurnal · Profil. Never more than 5.</td></tr>
+            <tr><td><span class="tok">env(safe-area-inset-*)</span></td><td>—</td><td>Pad app bar, bottom nav, sticky CTA and sheets so nothing sits under the notch or home indicator. Use <span class="mono">viewport-fit=cover</span>.</td></tr>
+            <tr><td>Type on mobile</td><td>15–16 / 22–28</td><td>Body 15px (inputs <b>16px</b> to stop iOS zoom), screen title 22px, hero 26–28px, captions never below 12px.</td></tr>
+            <tr><td>Radii</td><td>14 / 18 / 24</td><td>Buttons &amp; fields 14px, cards 18px, bottom sheets 24px top corners.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="subhead">PWA essentials</h3>
+      <div class="grid g3">
+        <div class="card">
+          <span class="eyebrow">App icon</span>
+          <div class="pwa-icons">
+            <img src="assets/pwa/icon-512.png" alt="" style="width:72px;border-radius:16px;" />
+            <img src="assets/pwa/maskable-512.png" alt="" style="width:72px;border-radius:50%;" />
+            <img src="assets/pwa/apple-touch-icon.png" alt="" style="width:56px;border-radius:13px;" />
+          </div>
+          <p class="note">K mark on off-white. <span class="mono">icon-192/512</span> for "any", <span class="mono">maskable-512</span> keeps the K inside the 80% safe zone, <span class="mono">apple-touch-icon</span> 180px for iOS. All in <span class="mono">assets/pwa/</span>.</p>
+        </div>
+        <div class="card">
+          <span class="eyebrow">Manifest</span>
+          <p class="note" style="margin-top:10px;"><span class="mono">name</span> "Kidomido — Kelas Parenting" · <span class="mono">short_name</span> "Kidomido" · <span class="mono">display</span> standalone · <span class="mono">orientation</span> portrait · <span class="mono">background_color</span> <span class="tok">#F6F7F4</span> · <span class="mono">theme_color</span> <span class="tok">#1A2744</span> · shortcuts to Kelasku and Jurnal. Template: <span class="mono">assets/pwa/manifest.webmanifest</span>.</p>
+        </div>
+        <div class="card">
+          <span class="eyebrow">Offline &amp; install</span>
+          <p class="note" style="margin-top:10px;">Cache the app shell, fonts, illustrations and any lesson Bunda downloads. Offline = soft yellow banner, never a browser error. Offer install <b>after the first finished lesson</b> as a dismissible navy card (once per 14 days); on iOS show the Share → Add to Home Screen steps.</p>
+        </div>
+      </div>
+
+      <h3 class="subhead">One course, one page — the Meta-ads landing pattern</h3>
+      <div class="card">
+        <p class="note" style="margin-top:0;">Every class is sold on its own. The in-app course page and the ad landing page share one structure, so a Bunda arriving from Instagram sees exactly what she'll get after paying:</p>
+        <ol class="flow">
+          <li><b>Hero</b> — course illustration on its tint, age badge, "Kelas &lt;nama&gt;", one benefit line with a colored verb.</li>
+          <li><b>Proof</b> — rating · videos · number of Bunda, in three small stat tiles.</li>
+          <li><b>Isi kelas</b> — modules as an accordion, first lesson free to preview.</li>
+          <li><b>Testimoni</b> — 2–3 short quotes with child's age, real photos only.</li>
+          <li><b>FAQ</b> — access period, payment, refund, which age it fits.</li>
+          <li><b>Sticky CTA</b> — strike-through price, price, "Akses seumur hidup", one teal button, visible from the first scroll.</li>
+        </ol>
+        <p class="note">Keep it light: LCP under 2.5s on 4G, illustrations as SVG, no autoplay video, one primary CTA, UTM preserved through checkout.</p>
+      </div>
+
+      <h3 class="subhead">Mobile do &amp; don't</h3>
+      <div class="dd">
+        <div class="col do card">
+          <h4><span class="pill"><i data-lucide="check" style="width:15px;height:15px;"></i> Do</span></h4>
+          <ul>
+            <li><i data-lucide="check-circle" class="ic" style="color:var(--teal-700);"></i> Keep every touch target ≥ 44×44px, with 8px between them.</li>
+            <li><i data-lucide="check-circle" class="ic" style="color:var(--teal-700);"></i> Put the one primary action at the bottom, in the thumb zone (sticky CTA, full-width button).</li>
+            <li><i data-lucide="check-circle" class="ic" style="color:var(--teal-700);"></i> Use bottom sheets for choices, filters and checkout.</li>
+            <li><i data-lucide="check-circle" class="ic" style="color:var(--teal-700);"></i> Labels above fields, 16px input text, the right keyboard via inputmode, OTP via WhatsApp instead of passwords.</li>
+            <li><i data-lucide="check-circle" class="ic" style="color:var(--teal-700);"></i> Show skeletons while loading and a friendly banner when offline.</li>
+            <li><i data-lucide="check-circle" class="ic" style="color:var(--teal-700);"></i> Respect safe areas and test at 360px with Indonesian copy (it runs long).</li>
+            <li><i data-lucide="check-circle" class="ic" style="color:var(--teal-700);"></i> Let lessons resume where Bunda stopped and download for offline viewing.</li>
+            <li><i data-lucide="check-circle" class="ic" style="color:var(--teal-700);"></i> Give unreleased classes a "Segera hadir" badge and a reminder bell.</li>
+          </ul>
+        </div>
+        <div class="col dont card">
+          <h4><span class="pill"><i data-lucide="x" style="width:15px;height:15px;"></i> Don't</span></h4>
+          <ul>
+            <li><i data-lucide="x-circle" class="ic" style="color:var(--danger);"></i> Rely on hover — there is none on a phone. Every state must work on tap.</li>
+            <li><i data-lucide="x-circle" class="ic" style="color:var(--danger);"></i> Stack two or three competing CTAs, or park the only CTA at the top.</li>
+            <li><i data-lucide="x-circle" class="ic" style="color:var(--danger);"></i> Use more than 5 bottom-nav tabs or icons without labels.</li>
+            <li><i data-lucide="x-circle" class="ic" style="color:var(--danger);"></i> Open centered modals with tiny "×" buttons or native dropdowns for key choices.</li>
+            <li><i data-lucide="x-circle" class="ic" style="color:var(--danger);"></i> Pop an install prompt on the first visit — especially for traffic from ads.</li>
+            <li><i data-lucide="x-circle" class="ic" style="color:var(--danger);"></i> Show browser error pages or endless spinners when the signal drops.</li>
+            <li><i data-lucide="x-circle" class="ic" style="color:var(--danger);"></i> Shrink text below 12px or set small copy on top of illustrations.</li>
+            <li><i data-lucide="x-circle" class="ic" style="color:var(--danger);"></i> Build desktop first and "squeeze" it down — start from the phone.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 15 VOICE -->
+    <section class="section" id="voice">
+      <div class="sec-head">
+        <span class="sec-num">15 / Application</span>
+        <h2>Voice &amp; Tone</h2>
+        <p class="lead">We write in warm, everyday Indonesian. We speak to <b>"Bunda"</b> and say <b>"kita"</b> — learning side by side, like a caring friend who happens to know the science. Calm, supportive, benefit-first, never guilt-tripping, always jargon-free.</p>
+      </div>
+
+      <div class="voice-grid">
+        <div class="vc say">
+          <div class="h"><i data-lucide="thumbs-up" style="width:18px;height:18px;"></i> We say</div>
+          <ul>
+            <li>Tenang, Bun — Bunda nggak sendirian.</li>
+            <li>Kenali sinyal lapar &amp; kenyang si kecil dalam 10 menit.</li>
+            <li>Hebat, Bun — satu modul lagi selesai!</li>
+            <li>Mulai belajar · Akses seumur hidup · Lihat silabus.</li>
+          </ul>
+        </div>
+        <div class="vc avoid">
+          <div class="h"><i data-lucide="thumbs-down" style="width:18px;height:18px;"></i> We avoid</div>
+          <ul style="list-style:none;padding-left:20px;">
+            <li style="position:relative;"><span style="position:absolute;left:-20px;color:var(--danger);">×</span>Anak susah makan karena ibunya kurang sabar.</li>
+            <li style="position:relative;"><span style="position:absolute;left:-20px;color:var(--danger);">×</span>DAFTAR SEKARANG!!! JANGAN SAMPAI MENYESAL!!!</li>
+            <li style="position:relative;"><span style="position:absolute;left:-20px;color:var(--danger);">×</span>Optimalisasi luaran nutrisi melalui intervensi pemberian makan.</li>
+            <li style="position:relative;"><span style="position:absolute;left:-20px;color:var(--danger);">×</span>Emoji-stuffed course copy 👶🍼🔥.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid g3" style="margin-top:24px;">
+        <div class="card"><span class="eyebrow">Casing</span><p style="margin:10px 0 0;color:var(--fg2);font-size:var(--text-sm);">Sentence case for body and headings. Caps only for eyebrows and the <span class="mono">KELAS PARENTING</span> tagline. Don't shout in body copy.</p></div>
+        <div class="card"><span class="eyebrow">Numbers &amp; promos</span><p style="margin:10px 0 0;color:var(--fg2);font-size:var(--text-sm);">Concrete and friendly, matched to the course: "Hemat 50%", "Akses seumur hidup", "5 modul · 40+ video", "Usia 6–12 bulan". Generous and time-bound, never pushy — and never fear-based.</p></div>
+        <div class="card"><span class="eyebrow">Emoji</span><p style="margin:10px 0 0;color:var(--fg2);font-size:var(--text-sm);">Not used in course copy. Illustration and the K mark carry personality.</p></div>
+      </div>
+    </section>
+
+    <!-- 16 DO & DONT -->
+    <section class="section" id="dodont">
+      <div class="sec-head">
+        <span class="sec-num">16 / Application</span>
+        <h2>Do &amp; Don't</h2>
+        <p class="lead">A quick reference distilled from the rules above. When in doubt, choose clarity and calm.</p>
+      </div>
+      <div class="dd">
+        <div class="col do card">
+          <h4><span class="pill"><i data-lucide="check" style="width:15px;height:15px;"></i> Do</span></h4>
+          <ul>
+            <li><i data-lucide="check-circle" class="ic" style="color:var(--teal-700);"></i> Use approved colors and the two brand fonts.</li>
+            <li><i data-lucide="check-circle" class="ic" style="color:var(--teal-700);"></i> Keep clear space around the logo.</li>
+            <li><i data-lucide="check-circle" class="ic" style="color:var(--teal-700);"></i> Use spot illustrations and the K mark to add warmth.</li>
+            <li><i data-lucide="check-circle" class="ic" style="color:var(--teal-700);"></i> Keep designs clean, organized and airy.</li>
+            <li><i data-lucide="check-circle" class="ic" style="color:var(--teal-700);"></i> Lead with the benefit, speak to "you".</li>
+          </ul>
+        </div>
+        <div class="col dont card">
+          <h4><span class="pill"><i data-lucide="x" style="width:15px;height:15px;"></i> Don't</span></h4>
+          <ul>
+            <li><i data-lucide="x-circle" class="ic" style="color:var(--danger);"></i> Change or recolor the logo.</li>
+            <li><i data-lucide="x-circle" class="ic" style="color:var(--danger);"></i> Stretch, distort or re-draw the K mark.</li>
+            <li><i data-lucide="x-circle" class="ic" style="color:var(--danger);"></i> Use too many fonts or colors at once.</li>
+            <li><i data-lucide="x-circle" class="ic" style="color:var(--danger);"></i> Clutter the design or fill negative space.</li>
+            <li><i data-lucide="x-circle" class="ic" style="color:var(--danger);"></i> Use heavy gradients or moody photography.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 17 RESOURCES -->
+    <section class="section" id="resources">
+      <div class="sec-head">
+        <span class="sec-num">17 / Application</span>
+        <h2>Resources</h2>
+        <p class="lead">Token reference and where to find the source files. Build with the variables — never hard-code values.</p>
+      </div>
+      <h3 class="subhead">Core token map</h3>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>Category</th><th>Tokens</th></tr></thead>
+          <tbody>
+            <tr><td>Palette</td><td class="mono">--navy --teal --red (--coral) --yellow --slate (--blue) --offwhite</td></tr>
+            <tr><td>Tints / shades</td><td class="mono">--{color}-100 / -500 / -700 · --navy-300…900</td></tr>
+            <tr><td>Text</td><td class="mono">--fg1 --fg2 --fg3 --fg-on-color</td></tr>
+            <tr><td>Type</td><td class="mono">--font-display (Fredoka) · --font-body (Poppins) · --text-xs…5xl</td></tr>
+            <tr><td>Spacing</td><td class="mono">--space-1…9 (4px base)</td></tr>
+            <tr><td>Radii</td><td class="mono">--radius-xs…xl · --radius-pill</td></tr>
+            <tr><td>Shadow</td><td class="mono">--shadow-xs…lg · --shadow-cta</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid g3" style="margin-top:24px;">
+        <div class="card"><span class="eyebrow">Stylesheet</span><p style="margin:8px 0 0;color:var(--fg2);font-size:var(--text-sm);"><span class="mono">tokens.css</span> — the single source of truth for variables and helper classes.</p></div>
+        <div class="card"><span class="eyebrow">Assets</span><p style="margin:8px 0 0;color:var(--fg2);font-size:var(--text-sm);">Logo lockups (PNG + SVG master) and 15 spot illustrations (SVG), PWA icons + manifest and mobile screen renders live in <span class="mono">/assets</span>.</p></div>
+        <div class="card"><span class="eyebrow">Fonts</span><p style="margin:8px 0 0;color:var(--fg2);font-size:var(--text-sm);">Fredoka &amp; Poppins via Google Fonts. Weights 300–700.</p></div>
+      </div>
+    </section>
+
+    <footer class="doc-footer">
+      <div class="row">
+        <div>© 2026 Kidomido · Brand Guidelines v1.1</div>
+        <div>Questions? Reach the Brand &amp; Design team · @kidomido</div>
+      </div>
+    </footer>
+
+  </main>
+</div>
+
+<!-- toast -->
+<div id="toast" style="position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--navy);color:#fff;font-family:var(--font-display);font-weight:600;font-size:.9rem;padding:10px 18px;border-radius:var(--radius-pill);box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .2s, transform .2s;z-index:99;">Copied!</div>
+
+<script>
+/* ---------- data ---------- */
+const BRAND = [
+  { name:'Navy', role:'Primary / Dominant', hex:'#1A2744', rgb:'26, 39, 68', cmyk:'62 · 43 · 0 · 73', pantone:'533 C', fg:'#fff' },
+  { name:'Slate', role:'Info / Secondary', hex:'#5B6B8F', rgb:'91, 107, 143', cmyk:'36 · 25 · 0 · 44', pantone:'≈ 7544 C', fg:'#fff' },
+  { name:'Teal', role:'Primary CTA / Success', hex:'#12977A', rgb:'18, 151, 122', cmyk:'88 · 0 · 19 · 41', pantone:'≈ 3285 C', fg:'#fff' },
+  { name:'Kidomido Red', role:'Promo / Logo', hex:'#FF5757', rgb:'255, 87, 87', cmyk:'0 · 66 · 66 · 0', pantone:'≈ 178 C', fg:'#fff' },
+  { name:'Star Yellow', role:'Highlight / Logo', hex:'#FCBF10', rgb:'252, 191, 16', cmyk:'0 · 24 · 94 · 1', pantone:'≈ 7408 C', fg:'#1A2744' },
+  { name:'Off-white', role:'Page background', hex:'#F6F7F4', rgb:'246, 247, 244', cmyk:'0 · 0 · 1 · 3', pantone:'11-0601 TCX', fg:'#1A2744' },
+];
+const RAMPS = {
+  teal:   [['--teal-100','#D5F1E8'],['--teal-500','#12977A'],['--teal-700','#0E7C64']],
+  blue:   [['--blue-100','#E8EBF2'],['--blue-500','#5B6B8F'],['--blue-700','#45557A']],
+  coral:  [['--coral-100','#FFE4E0'],['--coral-500','#FF5757'],['--coral-700','#E5483F']],
+  yellow: [['--yellow-100','#FFF2C7'],['--yellow-500','#FCBF10'],['--yellow-700','#C99300']],
+};
+const SPACE = [['--space-1',4],['--space-2',8],['--space-3',12],['--space-4',16],['--space-5',24],['--space-6',32],['--space-7',48],['--space-8',64],['--space-9',96]];
+const RADII = [['--radius-xs',6],['--radius-sm',10],['--radius-md',14],['--radius-lg',20],['--radius-xl',28],['--radius-pill',999]];
+const SHADOWS = ['--shadow-xs','--shadow-sm','--shadow-md','--shadow-lg','--shadow-cta'];
+
+/* ---------- render swatches ---------- */
+const bs = document.getElementById('brandSwatches');
+BRAND.forEach(c => {
+  const el = document.createElement('div');
+  el.className = 'swatch'; el.dataset.copy = c.hex;
+  el.innerHTML = `
+    <div class="chip" style="background:${c.hex};${c.name==='Off-white'?'border-bottom:1px solid var(--border);':''}"></div>
+    <div class="body">
+      <div class="name">${c.name}</div>
+      <div class="role">${c.role}</div>
+      <div class="specs">
+        <div><span class="k">HEX</span><span>${c.hex}</span></div>
+        <div><span class="k">RGB</span><span>${c.rgb}</span></div>
+        <div><span class="k">CMYK</span><span>${c.cmyk}</span></div>
+        <div><span class="k">PANTONE</span><span>${c.pantone}</span></div>
+      </div>
+    </div>`;
+  bs.appendChild(el);
+});
+
+/* ---------- ramps ---------- */
+document.querySelectorAll('.ramp').forEach(r => {
+  RAMPS[r.dataset.ramp].forEach(([tok,hex]) => {
+    const s = document.createElement('div');
+    s.className='step'; s.dataset.copy = hex;
+    s.innerHTML = `<div class="bar" style="background:${hex}"></div><div class="lab"><div class="tk">${tok}</div><div class="hx">${hex}</div></div>`;
+    r.appendChild(s);
+  });
+});
+
+/* ---------- spacing scale ---------- */
+const ss = document.getElementById('spaceScale');
+SPACE.forEach(([tok,px]) => {
+  const row = document.createElement('div');
+  row.className='space-row';
+  row.innerHTML = `<div class="lab">${tok} <b>${px}px</b></div><div class="bar" style="width:${px}px"></div>`;
+  ss.appendChild(row);
+});
+
+/* ---------- radii ---------- */
+const rg = document.getElementById('radiiGrid');
+RADII.forEach(([tok,px]) => {
+  const r = document.createElement('div');
+  r.className='r';
+  const radius = px===999 ? '999px (pill)' : px+'px';
+  r.innerHTML = `<div class="box" style="border-radius:${px}px"></div><div class="lab">${tok}<br>${radius}</div>`;
+  rg.appendChild(r);
+});
+
+/* ---------- shadows ---------- */
+const sg = document.getElementById('shadowGrid');
+SHADOWS.forEach(tok => {
+  const s = document.createElement('div');
+  s.className='s';
+  s.innerHTML = `<div class="box" style="box-shadow:var(${tok})"></div><div class="lab">${tok}</div>`;
+  sg.appendChild(s);
+});
+
+/* ---------- copy to clipboard ---------- */
+const toast = document.getElementById('toast');
+let toastTimer;
+function showToast(msg){
+  toast.textContent = msg;
+  toast.style.opacity = '1';
+  toast.style.transform = 'translateX(-50%) translateY(0)';
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(()=>{ toast.style.opacity='0'; toast.style.transform='translateX(-50%) translateY(20px)'; }, 1400);
+}
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-copy]');
+  if(!t) return;
+  const val = t.dataset.copy;
+  navigator.clipboard?.writeText(val).then(()=>showToast('Copied '+val)).catch(()=>showToast(val));
+});
+
+/* ---------- active nav (IntersectionObserver) ---------- */
+const navLinks = [...document.querySelectorAll('.nav a')];
+const linkFor = id => navLinks.find(a => a.getAttribute('href') === '#'+id);
+const io = new IntersectionObserver(entries => {
+  entries.forEach(en => {
+    if(en.isIntersecting){
+      navLinks.forEach(a=>a.classList.remove('active'));
+      const l = linkFor(en.target.id);
+      if(l) l.classList.add('active');
+    }
+  });
+}, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+document.querySelectorAll('.section').forEach(s => io.observe(s));
+
+/* ---------- mobile menu ---------- */
+const sidebar = document.getElementById('sidebar');
+document.getElementById('menuToggle').addEventListener('click', ()=> sidebar.classList.toggle('open'));
+document.querySelectorAll('.nav a').forEach(a => a.addEventListener('click', ()=> sidebar.classList.remove('open')));
+
+/* ---------- icons ---------- */
+lucide.createIcons();
+</script>
+</body>
+</html>

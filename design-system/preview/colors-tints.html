@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<!-- @dsCard group="Colors" name="Tints & shades" subtitle="Derived ramps for each brand hue" viewport="700x250" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body{margin:0;background:var(--offwhite);font-family:var(--font-body);padding:20px;}
+  .ramp{display:flex;flex-direction:column;gap:12px;}
+  .line{display:flex;align-items:center;gap:0;border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--shadow-xs);}
+  .cell{flex:1;height:46px;display:flex;align-items:flex-end;padding:5px 8px;font-family:var(--font-mono);font-size:9.5px;}
+  .lbl{width:60px;flex:none;font-family:var(--font-display);font-weight:600;font-size:12px;color:var(--fg1);}
+</style>
+</head>
+<body>
+  <div class="ramp">
+    <div style="display:flex;align-items:center;gap:12px;"><div class="lbl">Navy</div><div class="line" style="flex:1">
+      <div class="cell" style="background:#0F1A30;color:#fff">900</div>
+      <div class="cell" style="background:#1A2744;color:#fff">700</div>
+      <div class="cell" style="background:#2E3E60;color:#fff">500</div>
+      <div class="cell" style="background:#6B7894;color:#fff">300</div>
+    </div></div>
+    <div style="display:flex;align-items:center;gap:12px;"><div class="lbl">Teal</div><div class="line" style="flex:1">
+      <div class="cell" style="background:#0E7C64;color:#fff">700</div>
+      <div class="cell" style="background:#12977A;color:#fff">500</div>
+      <div class="cell" style="background:#D5F1E8;color:#1A2744">100</div>
+    </div></div>
+    <div style="display:flex;align-items:center;gap:12px;"><div class="lbl">Slate</div><div class="line" style="flex:1">
+      <div class="cell" style="background:#45557A;color:#fff">700</div>
+      <div class="cell" style="background:#5B6B8F;color:#fff">500</div>
+      <div class="cell" style="background:#E8EBF2;color:#1A2744">100</div>
+    </div></div>
+    <div style="display:flex;align-items:center;gap:12px;"><div class="lbl">Red</div><div class="line" style="flex:1">
+      <div class="cell" style="background:#E5483F;color:#fff">700</div>
+      <div class="cell" style="background:#FF5757;color:#fff">500</div>
+      <div class="cell" style="background:#FFE4E0;color:#1A2744">100</div>
+    </div></div>
+    <div style="display:flex;align-items:center;gap:12px;"><div class="lbl">Yellow</div><div class="line" style="flex:1">
+      <div class="cell" style="background:#C99300;color:#fff">700</div>
+      <div class="cell" style="background:#FCBF10;color:#1A2744">500</div>
+      <div class="cell" style="background:#FFF2C7;color:#1A2744">100</div>
+    </div></div>
+  </div>
+</body>
+</html>

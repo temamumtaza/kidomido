@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<!-- @dsCard group="Colors" name="Neutrals & surfaces" subtitle="Backgrounds, borders, text" viewport="700x120" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body{margin:0;background:var(--offwhite);font-family:var(--font-body);padding:20px;}
+  .row{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;}
+  .sw{border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--shadow-xs);background:#fff;}
+  .chip{height:50px;}
+  .meta{padding:8px 10px;}
+  .name{font-family:var(--font-display);font-weight:600;font-size:12px;color:var(--fg1);}
+  .hex{font-family:var(--font-mono);font-size:10px;color:var(--fg3);}
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="sw"><div class="chip" style="background:#F6F7F4;border-bottom:1px solid var(--border)"></div><div class="meta"><div class="name">bg</div><div class="hex">#F6F7F4</div></div></div>
+    <div class="sw"><div class="chip" style="background:#FFFFFF;border-bottom:1px solid var(--border)"></div><div class="meta"><div class="name">surface</div><div class="hex">#FFFFFF</div></div></div>
+    <div class="sw"><div class="chip" style="background:#F1F0EA;border-bottom:1px solid var(--border)"></div><div class="meta"><div class="name">surface-alt</div><div class="hex">#F1F0EA</div></div></div>
+    <div class="sw"><div class="chip" style="background:#E7E5DD"></div><div class="meta"><div class="name">border</div><div class="hex">#E7E5DD</div></div></div>
+    <div class="sw"><div class="chip" style="background:#1A2744"></div><div class="meta"><div class="name">fg1</div><div class="hex">#1A2744</div></div></div>
+  </div>
+</body>
+</html>

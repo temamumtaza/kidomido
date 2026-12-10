@@ -1,0 +1,111 @@
+/* ============================================================
+   KIDOMIDO — Etsy banner kit (shared)
+   Consumes tokens.css. Each banner is a fixed-px .artboard.
+   ============================================================ */
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: var(--font-body); background: var(--surface-alt); }
+img { display: block; }
+
+/* ---- exact-size artboard ---- */
+.artboard {
+  position: relative;
+  overflow: hidden;
+  background: var(--offwhite);
+  font-family: var(--font-display);
+  color: var(--navy);
+}
+
+/* off-white brand field with the approved soft-blob motif */
+.field-light {
+  background:
+    radial-gradient(60% 90% at 86% -10%, rgba(252,191,16,.20), transparent 62%),
+    radial-gradient(52% 80% at -6% 110%, rgba(18,151,122,.14), transparent 60%),
+    radial-gradient(40% 70% at 50% 120%, rgba(91,107,143,.08), transparent 60%),
+    var(--offwhite);
+}
+.field-navy {
+  background:
+    radial-gradient(55% 90% at 88% -12%, rgba(252,191,16,.22), transparent 60%),
+    radial-gradient(50% 80% at -4% 112%, rgba(18,151,122,.20), transparent 60%),
+    var(--navy);
+  color: #fff;
+}
+.field-coral {
+  background:
+    radial-gradient(60% 100% at 12% -10%, rgba(255,255,255,.22), transparent 60%),
+    radial-gradient(50% 90% at 96% 116%, rgba(26,39,68,.18), transparent 60%),
+    var(--coral-500);
+  color: #fff;
+}
+
+/* dotted texture overlay (low contrast) */
+.dots {
+  position: absolute; inset: 0; pointer-events: none;
+  background-image: radial-gradient(currentColor 1.4px, transparent 1.4px);
+  background-size: 26px 26px;
+  opacity: .06;
+}
+
+/* ===== Kidomido lockup — transparent K mark + live Fredoka wordmark ===== */
+.kdm-logo { --ksz: 64px; display: inline-flex; align-items: center; gap: calc(var(--ksz) * .26); }
+.kdm-logo .kdm-icon { height: var(--ksz); width: var(--ksz); flex: none; display: block; }
+.kdm-logo .kdm-word { display: flex; flex-direction: column; line-height: 1; }
+.kdm-logo .kdm-name {
+  font-family: var(--font-display); font-weight: 700; font-size: calc(var(--ksz) * .48);
+  color: var(--navy); letter-spacing: -0.01em; line-height: .92;
+}
+.kdm-logo .kdm-tag {
+  font-family: var(--font-display); font-weight: 600; text-transform: uppercase;
+  font-size: calc(var(--ksz) * .145); letter-spacing: .22em; color: var(--teal-700);
+  display: flex; align-items: center; gap: calc(var(--ksz) * .12);
+  margin-top: calc(var(--ksz) * .1); white-space: nowrap;
+}
+.kdm-logo .kdm-tag::before, .kdm-logo .kdm-tag::after {
+  content: ""; width: calc(var(--ksz) * .075); height: calc(var(--ksz) * .075);
+  border-radius: 50%; background: var(--blue-500); flex: none;
+}
+.kdm-logo.v { flex-direction: column; gap: calc(var(--ksz) * .16); text-align: center; }
+.kdm-logo.v .kdm-word { align-items: center; }
+.kdm-logo.icon { gap: 0; }
+.kdm-logo.icon .kdm-word { display: none; }
+.kdm-logo.dark .kdm-name { color: #fff; }
+.kdm-logo.dark .kdm-tag { color: var(--teal-500); }
+
+/* ===== confetti ===== */
+.confetti { position: absolute; border-radius: 3px; z-index: 1; }
+
+/* ===== eyebrow + colored verbs ===== */
+.eyebrow {
+  font-family: var(--font-display); font-weight: 600;
+  letter-spacing: .14em; text-transform: uppercase; color: var(--teal-700);
+}
+.v-blue  { color: var(--blue-500); }
+.v-teal  { color: var(--teal-500); }
+.v-coral { color: var(--coral-500); }
+
+/* ===== feature pills ===== */
+.pill-row { display: flex; gap: 14px; flex-wrap: wrap; }
+.pill {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: var(--font-display); font-weight: 600;
+  background: #fff; color: var(--navy);
+  border-radius: 999px; box-shadow: var(--shadow-sm);
+}
+.pill .dot { width: 9px; height: 9px; border-radius: 50%; flex: none; }
+
+/* ===== sale badge ===== */
+.sale-badge {
+  display: inline-flex; flex-direction: column; align-items: center; justify-content: center;
+  background: var(--coral-500); color: #fff; border-radius: 999px;
+  box-shadow: 0 14px 30px rgba(229,72,63,.40);
+  font-family: var(--font-display); line-height: .95; text-align: center;
+}
+
+/* ===== gallery (index) chrome — never captured ===== */
+.frame-label {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--navy);
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Stacked learning blocks — Montessori play">
+  <circle cx="120" cy="124" r="96" fill="#FFE4E0"/>
+  <circle cx="52" cy="186" r="6" fill="#5B6B8F"/>
+  <rect x="40" y="70" width="11" height="22" rx="4" fill="#12977A" transform="rotate(-24 45 81)"/>
+  <circle cx="194" cy="74" r="6" fill="#FF5757"/>
+  <rect x="54" y="132" width="64" height="64" rx="14" fill="#5B6B8F"/>
+  <rect x="122" y="132" width="64" height="64" rx="14" fill="#12977A"/>
+  <rect x="88" y="64" width="64" height="64" rx="14" fill="#FCBF10" transform="rotate(-8 120 96)"/>
+  <circle cx="86" cy="164" r="14" fill="#fff" opacity=".9"/>
+  <path d="M140 178 L154 150 L168 178 Z" fill="#fff" opacity=".9"/>
+  <rect x="106" y="82" width="28" height="28" rx="6" fill="#FF5757" transform="rotate(-8 120 96)"/>
+  <rect x="54" y="190" width="132" height="10" rx="5" fill="#E5483F" opacity=".35"/>
+</svg>

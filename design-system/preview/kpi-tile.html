@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<!-- @dsCard group="Components" name="KPI stat tiles" subtitle="Dashboard metric tiles with deltas" viewport="700x150" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body{margin:0;background:var(--offwhite);padding:22px;color:var(--fg1);}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+  .tile{background:#fff;border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);padding:18px;}
+  .cap{font-family:var(--font-display);font-weight:600;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg3);}
+  .val{font-family:var(--font-display);font-weight:800;font-size:30px;color:var(--navy-700);margin:6px 0 4px;letter-spacing:-.02em;}
+  .delta{font-family:var(--font-body);font-weight:500;font-size:12.5px;display:inline-flex;align-items:center;gap:4px;}
+  .up{color:var(--teal-700);}
+  .down{color:var(--coral-700);}
+  svg{width:14px;height:14px;}
+</style>
+</head>
+<body>
+  <div class="grid">
+    <div class="tile"><div class="cap">Modul Selesai</div><div class="val">4 / 5</div><div class="delta up"><i data-lucide="trending-up"></i> +1 vs bulan lalu</div></div>
+    <div class="tile"><div class="cap">Porsi Habis</div><div class="val">68%</div><div class="delta down"><i data-lucide="trending-down"></i> −4% vs bulan lalu</div></div>
+    <div class="tile"><div class="cap">Streak Journal</div><div class="val" style="color:var(--teal-700)">12 hari</div><div class="delta up"><i data-lucide="trending-up"></i> +5 vs bulan lalu</div></div>
+  </div>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script>lucide.createIcons();</script>
+</body>
+</html>

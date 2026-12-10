@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<!-- @dsCard group="Components" name="Product cards" subtitle="White surface, soft shadow, icon chip" viewport="700x170" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body{margin:0;background:var(--offwhite);padding:22px;color:var(--fg1);}
+  .grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;}
+  .card{background:#fff;border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);padding:18px;}
+  .chip{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-bottom:12px;}
+  .t-teal{background:var(--teal-100);color:var(--teal-700);}
+  .t-blue{background:var(--blue-100);color:var(--blue-700);}
+  .t-coral{background:var(--coral-100);color:var(--coral-700);}
+  svg{width:20px;height:20px;}
+  h4{font-family:var(--font-display);font-weight:600;font-size:15px;margin:0 0 5px;color:var(--fg1);}
+  p{font-family:var(--font-body);font-size:12.5px;line-height:1.45;color:var(--fg2);margin:0;}
+</style>
+</head>
+<body>
+  <div class="grid">
+    <div class="card"><div class="chip t-teal"><i data-lucide="utensils"></i></div><h4>Kelas Anti-GTM</h4><p>Jam makan lebih tenang, tanpa drama dan paksaan.</p></div>
+    <div class="card"><div class="chip t-blue"><i data-lucide="calendar-check"></i></div><h4>MPASI Pertama</h4><p>Tahapan tekstur dan menu padat gizi sesuai usia.</p></div>
+    <div class="card"><div class="chip t-coral"><i data-lucide="sprout"></i></div><h4>Tumbuh Kembang</h4><p>Pantau milestone si kecil dan rayakan tiap kemajuan.</p></div>
+  </div>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script>lucide.createIcons();</script>
+</body>
+</html>

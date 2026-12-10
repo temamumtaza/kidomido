@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Lunchbox — packed meal, school readiness">
+  <!-- 1 · HALO — always this exact circle. Fill = one tint: #D5F1E8 teal · #FFF2C7 yellow · #FFE4E0 red · #E8EBF2 slate -->
+  <circle cx="120" cy="124" r="96" fill="#FFF2C7"/>
+  <!-- 2 · CONFETTI — exactly 3, near three different corners, never touching the object. Colours differ from the halo family. -->
+  <circle cx="52" cy="70" r="7" fill="#12977A"/>
+  <rect x="184" y="58" width="11" height="22" rx="4" fill="#FF5757" transform="rotate(24 189 69)"/>
+  <circle cx="194" cy="184" r="6" fill="#5B6B8F"/>
+  <!-- 3 · OBJECT BASE — flat fills, rounded geometry, sits inside x 44–196 / y 44–214 -->
+  <rect x="58" y="96" width="124" height="96" rx="20" fill="#12977A"/>
+  <path d="M96 96 V84 C96 76 102 70 110 70 H130 C138 70 144 76 144 84 V96" fill="none" stroke="#0E7C64" stroke-width="10" stroke-linecap="round"/>
+  <!-- 4 · SHADE — same hue, darker 700 value, opacity .35–.55, on the lower/right side -->
+  <path d="M58 150 H182 V172 C182 183 173 192 162 192 H78 C67 192 58 183 58 172 Z" fill="#0E7C64" opacity=".45"/>
+  <!-- 5 · DETAIL / SYMBOL — white or a second accent; one clear focal mark -->
+  <rect x="104" y="128" width="32" height="14" rx="7" fill="#FCBF10"/>
+  <!-- 6 · HIGHLIGHT — one white round-cap stroke, upper-left, opacity .45–.6 -->
+  <path d="M72 116 C74 110 78 107 84 106" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+</svg>
