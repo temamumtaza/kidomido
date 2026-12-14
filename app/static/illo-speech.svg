@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Speech bubble with letters — phonics and speaking">
+  <circle cx="120" cy="124" r="96" fill="#D5F1E8"/>
+  <circle cx="50" cy="84" r="6" fill="#FF5757"/>
+  <rect x="188" y="168" width="11" height="22" rx="4" fill="#5B6B8F" transform="rotate(30 193 179)"/>
+  <circle cx="192" cy="70" r="6" fill="#FCBF10"/>
+  <path d="M52 70 C52 58 62 48 74 48 H166 C178 48 188 58 188 70 V136 C188 148 178 158 166 158 H104 L74 186 V158 C62 158 52 148 52 136 Z" fill="#12977A"/>
+  <path d="M52 70 C52 58 62 48 74 48 H166 C178 48 188 58 188 70 V86 C150 92 92 92 52 86 Z" fill="#fff" opacity=".14"/>
+  <text x="120" y="126" text-anchor="middle" font-family="Fredoka, Poppins, sans-serif" font-weight="700" font-size="60" fill="#fff">Ab</text>
+  <path d="M168 176 C176 182 180 190 180 200" fill="none" stroke="#5B6B8F" stroke-width="6" stroke-linecap="round"/>
+  <path d="M184 166 C196 176 202 188 202 204" fill="none" stroke="#5B6B8F" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+</svg>

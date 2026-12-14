@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Crescent moon and stars — sleep">
+  <circle cx="120" cy="124" r="96" fill="#E8EBF2"/>
+  <circle cx="46" cy="78" r="6" fill="#FCBF10"/>
+  <rect x="186" y="60" width="11" height="22" rx="4" fill="#FF5757" transform="rotate(24 191 71)"/>
+  <circle cx="196" cy="182" r="6" fill="#12977A"/>
+  <path d="M136 52 C100 58 76 90 80 126 C84 162 116 188 152 184 C166 182 178 176 186 168 C150 168 118 142 116 106 C114 84 122 64 136 52 Z" fill="#FCBF10"/>
+  <path d="M136 52 C112 70 104 100 112 128 C120 156 146 172 176 172 C180 172 183 170 186 168 C150 168 118 142 116 106 C114 84 122 64 136 52 Z" fill="#C99300" opacity=".35"/>
+  <path d="M164 84 L168 96 L180 100 L168 104 L164 116 L160 104 L148 100 L160 96 Z" fill="#5B6B8F"/>
+  <path d="M190 120 L192.5 127 L199 129.5 L192.5 132 L190 139 L187.5 132 L181 129.5 L187.5 127 Z" fill="#12977A"/>
+  <path d="M56 176 C56 164 66 156 78 158 C82 148 96 144 106 150 C116 146 128 154 126 166 C134 168 136 182 126 184 H62 C54 184 52 178 56 176 Z" fill="#fff"/>
+  <path d="M136 132 h12 l-12 14 h12" fill="none" stroke="#34446A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

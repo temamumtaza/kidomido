@@ -1,0 +1,9 @@
+*
+!*.go
+!go.mod
+!go.sum
+!schema.sql
+!views/
+!static/
+!lessons/
+!bonus/
