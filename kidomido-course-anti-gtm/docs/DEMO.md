@@ -29,7 +29,7 @@ Node 24 dapat menjalankan uji kontrak lokal dengan `node scripts/test-pricing.mj
 Untuk membaca harga dari Midtrans, gunakan secret server berikut per environment. Gunakan database terpisah. Jangan gunakan awalan NEXT_PUBLIC. Setiap variabel paket berisi order_id dari Payment Link FIXED_AMOUNT milik merchant yang sesuai, bukan payment_link_id atau URL publik. Lihat https://docs.midtrans.com/reference/get-payment-link-details.
 
 - MIDTRANS_ENV diisi sandbox atau production
-- MIDTRANS_SERVER_KEY
+- MIDTRANS_SANDBOX_SERVER_KEY untuk sandbox atau MIDTRANS_PRODUCTION_SERVER_KEY untuk production. Nama lama MIDTRANS_SERVER_KEY hanya berlaku bila kedua variabel khusus ini tidak diatur.
 - MIDTRANS_REGULAR_BELAJAR
 - MIDTRANS_REGULAR_CETAK
 - MIDTRANS_REGULAR_LENGKAP

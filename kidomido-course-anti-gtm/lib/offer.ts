@@ -3,12 +3,14 @@ export const plans=['belajar','cetak','lengkap'] as const
 export type Plan=typeof plans[number]
 export const titles={belajar:'Belajar',cetak:'Belajar + Cetak',lengkap:'Lengkap'}
 export const parsePlan=(id:unknown):Plan=>id==='belajar'||id==='cetak'?id:'lengkap'
-export const isDemo=()=>process.env.ENABLE_DEMO==='1'&&!process.env.MIDTRANS_ENV&&!process.env.MIDTRANS_SERVER_KEY
+export const isDemo=()=>process.env.ENABLE_DEMO==='1'&&!process.env.MIDTRANS_ENV&&!process.env.MIDTRANS_SERVER_KEY&&!process.env.MIDTRANS_SANDBOX_SERVER_KEY&&!process.env.MIDTRANS_PRODUCTION_SERVER_KEY
 // Isolated preview fixtures only. Never fall back to them for a configured merchant.
 const demoEnd=Date.parse('2026-12-21T00:00:00+07:00')
 async function readAmount(plan:Plan,phase:string){
  const mode=process.env.MIDTRANS_ENV
- const key=process.env.MIDTRANS_SERVER_KEY
+ const sandbox=process.env.MIDTRANS_SANDBOX_SERVER_KEY
+ const production=process.env.MIDTRANS_PRODUCTION_SERVER_KEY
+ const key=sandbox||production ? (mode==='sandbox'?sandbox:production) : process.env.MIDTRANS_SERVER_KEY
  const id=process.env['MIDTRANS_'+phase+'_'+plan.toUpperCase()]
  if(!key||!id||!/^[-a-zA-Z0-9_.]+$/.test(id)||(mode!=='sandbox'&&mode!=='production'))throw Error('Configuration incomplete')
  const host=mode==='production'?'api.midtrans.com':'api.sandbox.midtrans.com'
