@@ -19,6 +19,7 @@ func TestEmail(t *testing.T) {
 			t.Fatal("invalid email accepted")
 		}
 	}
+	t.Setenv("EMAIL_PROVIDER", "resend")
 	t.Setenv("RESEND_API_KEY", "test")
 	t.Setenv("EMAIL_FROM", "")
 	if emailSender() != nil {

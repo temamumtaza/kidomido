@@ -33,7 +33,15 @@ type resend struct {
 }
 
 func emailSender() Sender {
-	key, from := env("RESEND_API_KEY"), normalizeEmail(env("EMAIL_FROM"))
+	from := normalizeEmail(env("EMAIL_FROM"))
+	switch env("EMAIL_PROVIDER") {
+	case "smtp":
+		return smtpSender(from)
+	case "", "resend":
+	default:
+		return nil
+	}
+	key := env("RESEND_API_KEY")
 	if key == "" || from == "" {
 		return nil
 	}
@@ -41,7 +49,7 @@ func emailSender() Sender {
 }
 
 func (s *resend) SendOTP(ctx context.Context, to, code string) error {
-	payload, _ := json.Marshal(obj{"from": "Kidomido <" + s.from + ">", "to": []string{to}, "subject": "Kode verifikasi Kidomido", "text": "Halo, Bunda.\n\nKode verifikasi Kidomido Bunda adalah " + code + ". Kode berlaku 5 menit dan hanya bisa dipakai sekali.\n\nJangan bagikan kode ini kepada siapa pun, termasuk tim Kidomido. Jika Bunda tidak meminta kode, abaikan email ini."})
+	payload, _ := json.Marshal(obj{"from": "Kidomido <" + s.from + ">", "to": []string{to}, "subject": "Kode verifikasi Kidomido", "text": otpBody(code)})
 	req, e := http.NewRequestWithContext(ctx, "POST", "https://api.resend.com/emails", bytes.NewReader(payload))
 	if e != nil {
 		return e
@@ -58,4 +66,8 @@ func (s *resend) SendOTP(ctx context.Context, to, code string) error {
 		return errors.New("email not accepted")
 	}
 	return nil
+}
+
+func otpBody(code string) string {
+	return "Halo, Bunda.\n\nKode verifikasi Kidomido Bunda adalah " + code + ". Kode berlaku 5 menit dan hanya bisa dipakai sekali.\n\nJangan bagikan kode ini kepada siapa pun, termasuk tim Kidomido. Jika Bunda tidak meminta kode, abaikan email ini."
 }

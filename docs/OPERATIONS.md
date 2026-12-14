@@ -12,7 +12,7 @@ Git menjadi acuan lintas agen. Branch implementasi feature/go-lms, direktori app
 - Pemeriksaan domain mendapati parkir Hostinger. Dua Payment Link publik menampilkan Rp109.000 dan Rp129.000. Tidak ada pembayaran yang dilakukan.
 - Menurut serah terima, project Coolify sqwnhiwojkur749hqxwnnvdc dan aplikasi y22b89lmarqyxbw7clhp96jx memakai placeholder nginx:alpine yang belum di-deploy. Enam env Midtrans tersimpan di sana. Belum diverifikasi ulang dari mesin Cloud. Port 22 kedua rute SSH menolak koneksi sebelum autentikasi. Perlu jalur dari perangkat di tailnet atau koneksi Coolify resmi.
 - Server Key sandbox sebelumnya ditolak 401. Jangan lakukan checkout sandbox sampai Tema memperbaiki dan Mindy menguji ulang kredensial lengkap. Tema merotasi kunci produksi sebelum rilis. Periksa hanya keberadaan nama env di Coolify. Jangan ekspor konfigurasi berisi secret.
-- Tema memilih OTP email untuk login dan checkout. Adapter awal Resend menggunakan RESEND_API_KEY dan EMAIL_FROM (alamat saja, domain pengirim terverifikasi) sebagai runtime secrets. Tanpa konfigurasi, pengiriman dinonaktifkan. Gunakan akun email yang sama untuk pembelian dan akses member. Kode berlaku lima menit, sekali pakai, maksimal lima percobaan dan tiga pengiriman per alamat dalam sepuluh menit. Akun berbasis nomor lama tetap terpisah agar alamat yang belum diverifikasi tidak mengambil alih hak kelas. VideoSigner.SignedManifest harus memakai penyedia HLS eksternal dan URL bertanda tangan dengan validasi di origin termasuk segmen. Tanpa adapter video, permintaan video ditolak. Tidak ada OTP bypass. Meta belum terhubung.
+- Tema memilih OTP email untuk login dan checkout. Gunakan SMTP yang sudah dilanggan Tema. Lihat konfigurasi SMTP di bawah. Tanpa konfigurasi, pengiriman dinonaktifkan. Gunakan akun email yang sama untuk pembelian dan akses member. Kode berlaku lima menit, sekali pakai, maksimal lima percobaan dan tiga pengiriman per alamat dalam sepuluh menit. Akun berbasis nomor lama tetap terpisah agar alamat yang belum diverifikasi tidak mengambil alih hak kelas. VideoSigner.SignedManifest harus memakai penyedia HLS eksternal dan URL bertanda tangan dengan validasi di origin termasuk segmen. Tanpa adapter video, permintaan video ditolak. Tidak ada OTP bypass. Meta belum terhubung.
 - Teks 27 unit diekstrak dari MDX tanpa menjalankan JSX. Interaksi JSX, kuis, sertifikat, dashboard penjualan Next.js dan semua alat lama belum dimigrasikan. Jurnal dan jadwal sederhana per sesi. Tinjau hasil ekstraksi dan lakukan review Sp.A sebelum dijual. Cache offline menyimpan shell dan cuplikan publik. Materi berbayar tetap memerlukan otorisasi online. Jangan aktifkan cache HTML untuk sesi, checkout, API, unduhan, progress, materi privat atau video.
 - Belum ada bukti produksi live. Catat target, tanggal, SHA dan hasil verifikasi di sini sesudah deploy.
 
@@ -37,3 +37,25 @@ Aset runtime sudah disematkan ke binary. Setelah mengedit template, jalankan npm
 
 OTP email diuji lokal di PostgreSQL 17 dengan pengirim dan respons HTTP Resend tiruan. Belum ada pengiriman sungguhan atau verifikasi pengaturan Coolify.
 Preview email saat ini menjalankan binary Go dengan PostgreSQL lokal. Form login dan checkout diuji di Chromium lebar 390 px. Build ulang Docker untuk revisi email terhenti karena ruang disk Cloud habis. Bangun ulang dari app/ saat deploy.
+
+## OTP otomatis melalui SMTP
+
+Kode dibuat dan diverifikasi aplikasi Go. PostgreSQL menyimpan HMAC kode, masa berlaku dan jumlah percobaan. Relay SMTP mengirimkan email saat pengguna meminta kode di login atau checkout. Tidak diperlukan worker tambahan atau cron.
+
+Di Coolify pilih aplikasi Kidomido, Environment Variables, dan pasang variabel runtime berikut. Jangan masukkan password ke tahap build atau Git. Gunakan nilai persis dari panel penyedia SMTP. Nama layanan yang disampaikan Tema adalah Sumopo, detail host dan port belum dikonfirmasi.
+
+| Nama | Nilai |
+|---|---|
+| EMAIL_PROVIDER | smtp |
+| SMTP_HOST | Host SMTP tanpa protokol |
+| SMTP_PORT | Port submission dari penyedia |
+| SMTP_SECURITY | tls untuk TLS langsung, biasanya 465. starttls untuk STARTTLS wajib, biasanya 587 |
+| SMTP_USERNAME | Username autentikasi SMTP |
+| SMTP_PASSWORD | Secret SMTP khusus pengiriman |
+| EMAIL_FROM | Alamat email pengirim yang diizinkan, tanpa nama tampilan |
+
+SMTP mendukung AUTH PLAIN dan LOGIN di dalam TLS minimal 1.2. Jika konfigurasi SMTP tidak lengkap, pengiriman berhenti tanpa pindah ke Resend. Adapter Resend lama tetap tersedia untuk instalasi lama bila EMAIL_PROVIDER=resend atau kosong dan RESEND_API_KEY terpasang. Gunakan kredensial khusus transaksi, verifikasi domain pengirim dan periksa SPF, DKIM, DMARC sesuai panel penyedia. Jangan tambahkan dua record SPF pada nama yang sama.
+
+Sesudah redeploy, periksa /healthz dan uji satu permintaan kode dengan alamat penguji yang disetujui. Pastikan email diterima, OTP hanya bisa digunakan sekali, serta akun yang sama dapat mengakses kelas sesudah pembayaran. Pantau kuota dan status pengiriman di dashboard SMTP. Respons sukses SMTP berarti relay menerima pesan, belum memastikan pesan masuk inbox.
+
+Uji lokal cabang feature/go-lms pada 14 Desember 2026 memakai relay tiruan TLS dan STARTTLS, termasuk penolakan sertifikat tidak dipercaya dan koneksi tanpa TLS. Uji PostgreSQL memakai pengirim tiruan. Tidak ada email sungguhan atau perubahan Coolify.
