@@ -46,7 +46,7 @@ func init() {
 	}
 }
 func main() {
-	a := &app{origin: env("PUBLIC_URL"), member: env("MEMBER_URL")}
+	a := &app{sender: emailSender(), origin: env("PUBLIC_URL"), member: env("MEMBER_URL")}
 	if a.member == "" {
 		a.member = a.origin
 	}

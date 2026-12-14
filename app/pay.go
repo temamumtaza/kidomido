@@ -82,7 +82,8 @@ func (a *app) checkout(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	var owned bool
-	if a.db.QueryRow(ctx, "SELECT EXISTS(SELECT 1 FROM entitlements WHERE uid=$1 AND course='anti-gtm')", uid).Scan(&owned) != nil {
+	var email string
+	if a.db.QueryRow(ctx, "SELECT EXISTS(SELECT 1 FROM entitlements WHERE uid=$1 AND course='anti-gtm'),email FROM users WHERE id=$1 AND email_verified", uid).Scan(&owned, &email) != nil {
 		unavailable(w)
 		return
 	}
@@ -99,7 +100,7 @@ func (a *app) checkout(w http.ResponseWriter, r *http.Request) {
 	var result struct {
 		Redirect string `json:"redirect_url"`
 	}
-	data := obj{"transaction_details": obj{"order_id": id, "gross_amount": price.Amount}, "enabled_payments": pay, "callbacks": obj{"finish": a.origin + "/checkout/selesai"}}
+	data := obj{"customer_details": obj{"email": email}, "transaction_details": obj{"order_id": id, "gross_amount": price.Amount}, "enabled_payments": pay, "callbacks": obj{"finish": a.origin + "/checkout/selesai"}}
 	if a.mid(ctx, a.snap+"/snap/v1/transactions", data, &result) != nil || !strings.HasPrefix(result.Redirect, a.snap+"/snap/") {
 		unavailable(w)
 		return
@@ -210,15 +211,15 @@ func (a *app) dispatch() {
 	}
 }
 func (a *app) sendOne(ctx context.Context) {
-	var id, course, phone, email string
+	var id, course, email string
 	var amt, ts int64
 	var attrs obj
 	err := a.db.QueryRow(ctx, `WITH picked AS (UPDATE events SET attempts=attempts+1,retry=now()+interval '5 minutes' WHERE order_id=(SELECT order_id FROM events WHERE retry<=now() AND attempts<12 AND sent IS NULL ORDER BY retry LIMIT 1 FOR UPDATE SKIP LOCKED) RETURNING order_id)
- SELECT o.id,o.course,o.amount,extract(epoch from o.paid)::bigint,o.attribution,u.phone,coalesce(u.email,'') FROM picked JOIN orders o ON o.id=order_id JOIN users u ON u.id=o.uid WHERE o.paid IS NOT NULL`).Scan(&id, &course, &amt, &ts, &attrs, &phone, &email)
+ SELECT o.id,o.course,o.amount,extract(epoch from o.paid)::bigint,o.attribution,CASE WHEN u.email_verified THEN u.email ELSE '' END FROM picked JOIN orders o ON o.id=order_id JOIN users u ON u.id=o.uid WHERE o.paid IS NOT NULL`).Scan(&id, &course, &amt, &ts, &attrs, &email)
 	if err != nil {
 		return
 	}
-	attrs["ph"] = []string{hash(phone)}
+
 	if email != "" {
 		attrs["em"] = []string{hash(strings.ToLower(strings.TrimSpace(email)))}
 	}

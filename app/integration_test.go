@@ -68,19 +68,21 @@ func TestIntegration(t *testing.T) {
 			t.Fatalf("expected %d got %d", status, w.Code)
 		}
 	}
-	phone := url.Values{"phone": {"081234567890"}}.Encode()
-	check(request("/otp", phone), 200)
+	email := url.Values{"email": {"Bunda+Test@Example.com"}}.Encode()
+	check(request("/otp", "email=081234567890"), 400)
+	check(request("/otp", email), 200)
+	email = url.Values{"email": {"bunda+test@example.com"}}.Encode()
 	if len(f.code) != 6 {
 		t.Fatal("OTP")
 	}
-	check(request("/verify", phone+"&code=bad"), 401)
-	auth := request("/verify", phone+"&code="+f.code)
+	check(request("/verify", email+"&code=bad"), 401)
+	auth := request("/verify", email+"&code="+f.code)
 	check(auth, 303)
 	session = auth.Result().Cookies()[0]
 	if !session.Secure || !session.HttpOnly || session.SameSite != http.SameSiteLaxMode {
 		t.Fatal("unsafe cookie")
 	}
-	check(request("/verify", phone+"&code="+f.code), 401)
+	check(request("/verify", email+"&code="+f.code), 401)
 	check(request("/checkout/selesai", ""), 200)
 	check(request("/materi/1.1", ""), 403)
 	check(request("/video/1.1", ""), 403)
@@ -133,7 +135,16 @@ func TestIntegration(t *testing.T) {
 	check(request("/belajar", ""), 200)
 	check(request("/logout", "ok"), 303)
 	check(request("/materi/1.1", ""), 401)
-	check(request("/otp", phone), 200)
-	check(request("/otp", phone), 200)
-	check(request("/otp", phone), 429)
+	check(request("/otp", email), 200)
+	again := request("/verify", email+"&code="+f.code)
+	check(again, 303)
+	session = again.Result().Cookies()[0]
+	check(request("/materi/1.1", ""), 200)
+	check(request("/otp", email+"&plan=extra&method=va"), 200)
+	review := request("/verify", email+"&code="+f.code+"&plan=extra&method=va")
+	check(review, 200)
+	if !strings.Contains(review.Body.String(), "Rp129.000") {
+		t.Fatal("plan lost")
+	}
+	check(request("/otp", email), 429)
 }

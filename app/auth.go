@@ -9,8 +9,6 @@ import (
 	"fmt"
 	"math/big"
 	"net/http"
-	"regexp"
-	"strings"
 )
 
 type Sender interface {
@@ -25,15 +23,6 @@ func digest(s string) string {
 	return hex.EncodeToString(h.Sum(nil))
 }
 
-var number = regexp.MustCompile("^628[0-9]{8,11}$")
-
-func phone(r *http.Request) string {
-	s := strings.TrimPrefix(strings.ReplaceAll(strings.TrimSpace(r.PostFormValue("phone")), " ", ""), "+")
-	if strings.HasPrefix(s, "0") {
-		s = "62" + s[1:]
-	}
-	return s
-}
 func (a *app) allow(ctx context.Context, k string, max int) bool {
 	var n int
 	err := a.db.QueryRow(ctx, `INSERT INTO limits VALUES($1,1,now()+interval '10 minutes') ON CONFLICT(k) DO UPDATE SET n=CASE WHEN limits.expires<now() THEN 1 ELSE limits.n+1 END,expires=CASE WHEN limits.expires<now() THEN excluded.expires ELSE limits.expires END RETURNING n`, digest(k)).Scan(&n)
@@ -41,13 +30,13 @@ func (a *app) allow(ctx context.Context, k string, max int) bool {
 }
 func (a *app) otp(w http.ResponseWriter, r *http.Request) {
 	ctx := r.Context()
-	p := phone(r)
-	if !number.MatchString(p) {
-		http.Error(w, "Periksa nomor WhatsApp Bunda.", 400)
+	p := normalizeEmail(r.PostFormValue("email"))
+	if p == "" {
+		http.Error(w, "Periksa alamat email Bunda.", 400)
 		return
 	}
 	if a.sender == nil {
-		http.Error(w, "Pengiriman kode WhatsApp belum aktif. Belum ada tagihan.", 503)
+		http.Error(w, "Pengiriman kode email belum aktif. Belum ada tagihan.", 503)
 		return
 	}
 	if !a.allow(ctx, p, 3) || !a.allow(ctx, "send:"+clientIP(r), 30) {
@@ -60,21 +49,23 @@ func (a *app) otp(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	code := fmt.Sprintf("%06d", n)
-	_, e = a.db.Exec(ctx, `INSERT INTO challenges VALUES($1,$2,now()+interval '5 minutes',0) ON CONFLICT(phone) DO UPDATE SET digest=excluded.digest,expires=excluded.expires,tries=0`, p, digest(p+":"+code))
+	_, e = a.db.Exec(ctx, `INSERT INTO email_challenges VALUES($1,$2,now()+interval '5 minutes',0) ON CONFLICT(email) DO UPDATE SET digest=excluded.digest,expires=excluded.expires,tries=0`, p, digest(p+":"+code))
 	if e != nil {
 		unavailable(w)
 		return
 	}
 	if a.sender.SendOTP(ctx, p, code) != nil {
-		a.db.Exec(ctx, "DELETE FROM challenges WHERE phone=$1 AND digest=$2", p, digest(p+":"+code))
+		a.db.Exec(ctx, "DELETE FROM email_challenges WHERE email=$1 AND digest=$2", p, digest(p+":"+code))
+		http.Error(w, "Kode belum berhasil dikirim. Silakan coba lagi nanti.", 503)
+		return
 	}
-	render(w, "code", map[string]string{"Phone": p, "Plan": r.PostFormValue("plan"), "Method": r.PostFormValue("method")})
+	render(w, "code", map[string]string{"Email": p, "Plan": r.PostFormValue("plan"), "Method": r.PostFormValue("method")})
 }
 func (a *app) verify(w http.ResponseWriter, r *http.Request) {
 	ctx := r.Context()
-	p := phone(r)
+	p := normalizeEmail(r.PostFormValue("email"))
 	var want string
-	if !number.MatchString(p) || !a.allow(ctx, "verify:"+p, 15) {
+	if p == "" || !a.allow(ctx, "verify:"+p, 15) {
 		w.WriteHeader(429)
 		return
 	}
@@ -84,7 +75,7 @@ func (a *app) verify(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	defer tx.Rollback(ctx)
-	e = tx.QueryRow(ctx, "UPDATE challenges SET tries=tries+1 WHERE phone=$1 AND expires>now() AND tries<5 RETURNING digest", p).Scan(&want)
+	e = tx.QueryRow(ctx, "UPDATE email_challenges SET tries=tries+1 WHERE email=$1 AND expires>now() AND tries<5 RETURNING digest", p).Scan(&want)
 	if e != nil || !hmac.Equal([]byte(want), []byte(digest(p+":"+r.PostFormValue("code")))) {
 		tx.Commit(ctx)
 		http.Error(w, "Kode salah atau kedaluwarsa. Kembali untuk mencoba lagi.", 401)
@@ -92,9 +83,9 @@ func (a *app) verify(w http.ResponseWriter, r *http.Request) {
 	}
 	var uid int64
 	t := token()
-	_, e = tx.Exec(ctx, "DELETE FROM challenges WHERE phone=$1", p)
+	_, e = tx.Exec(ctx, "DELETE FROM email_challenges WHERE email=$1", p)
 	if e == nil {
-		e = tx.QueryRow(ctx, "INSERT INTO users(phone) VALUES($1) ON CONFLICT(phone) DO UPDATE SET phone=excluded.phone RETURNING id", p).Scan(&uid)
+		e = tx.QueryRow(ctx, "INSERT INTO users(email,email_verified) VALUES($1,true) ON CONFLICT(email) WHERE email_verified DO UPDATE SET email=excluded.email RETURNING id", p).Scan(&uid)
 	}
 	if e == nil {
 		_, e = tx.Exec(ctx, "INSERT INTO sessions VALUES($1,$2,now()+interval '7 days')", hash(t), uid)
