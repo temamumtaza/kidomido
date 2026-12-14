@@ -25,13 +25,13 @@ export default function DashboardPage() {
   } = useCourse();
 
   const allLessons = getAllLessons();
-  const antiGtmOwned = hydrated ? isCourseOwned("anti-gtm") : true;
+  const antiGtmOwned = hydrated ? isCourseOwned("anti-gtm") : false;
   const doneTotal = state.completedLessons.length;
   const pctTotal = Math.round((doneTotal / allLessons.length) * 100);
   const posttestPassed = Boolean(state.quizScores["posttest-gtm"]?.passed);
 
   const ownedCourses = CATALOG_COURSES.filter((c) =>
-    hydrated ? isCourseOwned(c.slug) : c.slug === "anti-gtm"
+    hydrated ? isCourseOwned(c.slug) : false
   );
 
   const resumeLesson =
@@ -63,34 +63,6 @@ export default function DashboardPage() {
             </p>
           </div>
 
-          {/* Demo toggle: Sudah Beli vs Belum Beli */}
-          <div className="flex flex-wrap items-center gap-2 rounded-2xl border border-[#E7E5DD] bg-white px-3.5 py-2 text-xs">
-            <span className="font-medium text-[#5B6B8F]">
-              Status Anti-GTM:
-            </span>
-            <button
-              type="button"
-              onClick={() => setCourseOwned("anti-gtm", true)}
-              className={`rounded-full px-3 py-1 font-display font-semibold cursor-pointer transition-colors ${
-                antiGtmOwned
-                  ? "bg-[#D5F1E8] text-[#0E7C64]"
-                  : "text-[#5B6B8F] hover:bg-[#F6F7F4]"
-              }`}
-            >
-              Sudah Beli
-            </button>
-            <button
-              type="button"
-              onClick={() => setCourseOwned("anti-gtm", false)}
-              className={`rounded-full px-3 py-1 font-display font-semibold cursor-pointer transition-colors ${
-                !antiGtmOwned
-                  ? "bg-[#FFF2C7] text-[#8A5F00]"
-                  : "text-[#5B6B8F] hover:bg-[#F6F7F4]"
-              }`}
-            >
-              Belum Beli
-            </button>
-          </div>
         </div>
 
         {/* OWNED COURSES ONLY */}

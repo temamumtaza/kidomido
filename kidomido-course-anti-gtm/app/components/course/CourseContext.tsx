@@ -34,22 +34,22 @@ interface CourseContextValue {
 
 const CourseContext = createContext<CourseContextValue | null>(null);
 
-export function CourseProvider({ children }: { children: React.ReactNode }) {
+export function CourseProvider({ children,uid,owned }: { children: React.ReactNode,uid:string,owned:boolean }) {
   const [state, setState] = useState<CourseState>(DEFAULT_COURSE_STATE);
   const [hydrated, setHydrated] = useState(false);
 
   useEffect(() => {
-    setState(localCourseStorage.load());
+    setState({...localCourseStorage(uid).load(),ownedCourses:owned?["anti-gtm"]:[]});
     setHydrated(true);
-  }, []);
+  }, [uid,owned]);
 
   const updateState = useCallback((updater: (prev: CourseState) => CourseState) => {
     setState((prev) => {
       const next = updater(prev);
-      localCourseStorage.save(next);
+      localCourseStorage(uid).save(next);
       return next;
     });
-  }, []);
+  }, [uid,owned]);
 
   const isLessonCompleted = useCallback(
     (lessonId: string) => state.completedLessons.includes(lessonId),
@@ -178,29 +178,8 @@ export function CourseProvider({ children }: { children: React.ReactNode }) {
     [updateState]
   );
 
-  const isCourseOwned = useCallback(
-    (courseSlug: string) => state.ownedCourses.includes(courseSlug),
-    [state.ownedCourses]
-  );
-
-  const setCourseOwned = useCallback(
-    (courseSlug: string, owned: boolean) => {
-      updateState((prev) => {
-        const exists = prev.ownedCourses.includes(courseSlug);
-        if (owned && !exists) {
-          return { ...prev, ownedCourses: [...prev.ownedCourses, courseSlug] };
-        }
-        if (!owned && exists) {
-          return {
-            ...prev,
-            ownedCourses: prev.ownedCourses.filter((s) => s !== courseSlug),
-          };
-        }
-        return prev;
-      });
-    },
-    [updateState]
-  );
+  const isCourseOwned = (slug:string) => slug==="anti-gtm" && owned;
+  const setCourseOwned = () => window.location.assign("/checkout");
 
   const isWaitlisted = useCallback(
     (courseSlug: string) => state.waitlistCourses.includes(courseSlug),

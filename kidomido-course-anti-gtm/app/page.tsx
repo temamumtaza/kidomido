@@ -114,17 +114,17 @@ export default function HomePage() {
 
             <div className="flex flex-wrap items-center gap-3.5 mb-7">
               <a
-                href="#katalog"
+                href="/kelas/anti-gtm"
                 className="km-btn-primary inline-flex min-h-[52px] items-center gap-2.5 rounded-[14px] px-7 text-base no-underline"
               >
-                <span>Jelajahi Katalog Kelas</span>
+                <span>Lihat Kursus Anti-GTM</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </a>
               <Link
-                href="/dashboard"
+                href="#katalog"
                 className="inline-flex min-h-[52px] items-center gap-2 rounded-[14px] border border-[#E7E5DD] bg-[#F6F7F4] px-6 font-display text-base font-semibold text-[#1A2744] hover:bg-[#E8EBF2] no-underline transition-colors"
               >
-                <span>Buka Kelasku</span>
+                <span>Jelajahi katalog</span>
               </Link>
             </div>
 

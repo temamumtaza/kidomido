@@ -95,7 +95,7 @@ export function CourseCatalogSection() {
           <CourseCatalogCard
             key={course.slug}
             course={course}
-            owned={hydrated ? isCourseOwned(course.slug) : course.slug === "anti-gtm"}
+            owned={hydrated ? isCourseOwned(course.slug) : false}
             waitlisted={hydrated ? isWaitlisted(course.slug) : false}
             progressPct={course.slug === "anti-gtm" ? pctAntiGtm : 0}
             doneLessons={course.slug === "anti-gtm" ? doneAntiGtm : 0}

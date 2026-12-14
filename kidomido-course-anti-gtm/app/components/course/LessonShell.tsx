@@ -65,7 +65,7 @@ export function LessonShell({
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [rightTab, setRightTab] = useState<"toc" | "notes">("toc");
 
-  const antiGtmOwned = hydrated ? isCourseOwned("anti-gtm") : true;
+  const antiGtmOwned = hydrated ? isCourseOwned("anti-gtm") : false;
   const isLessonUnlocked = antiGtmOwned || Boolean(lesson.freePreview);
 
   useEffect(() => {

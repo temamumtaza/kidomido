@@ -100,7 +100,7 @@ export function AntiGtmCourseDetailClient() {
   } = useCourse();
 
   const course = getCourseBySlug("anti-gtm")!;
-  const owned = hydrated ? isCourseOwned("anti-gtm") : true;
+  const owned = hydrated ? isCourseOwned("anti-gtm") : false;
   const allLessons = getAllLessons();
   const doneTotal = state.completedLessons.length;
   const pctTotal = Math.round((doneTotal / allLessons.length) * 100);
@@ -137,13 +137,6 @@ export function AntiGtmCourseDetailClient() {
             <span className="font-semibold text-[#1A2744]">Kursus Anti-GTM</span>
           </nav>
 
-          <button
-            type="button"
-            onClick={() => setCourseOwned("anti-gtm", false)}
-            className="rounded-full border border-[#E7E5DD] bg-white px-3.5 py-1.5 font-display text-xs font-semibold text-[#5B6B8F] hover:bg-[#FFF2C7] hover:text-[#8A5F00] transition-colors cursor-pointer"
-          >
-            Lihat tampilan belum beli
-          </button>
         </div>
 
         {/* Course Home Hero & Continue Learning */}
@@ -266,7 +259,7 @@ export function AntiGtmCourseDetailClient() {
             </h2>
           </div>
 
-          <div className="grid gap-5 md:grid-cols-2">
+          <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
             {COURSE_MODULES.map((mod) => {
               const modDone = mod.lessons.filter((l) =>
                 isLessonCompleted(l.id)
@@ -279,7 +272,7 @@ export function AntiGtmCourseDetailClient() {
               return (
                 <div
                   key={mod.slug}
-                  className="km-card p-5 flex flex-col justify-between"
+                  className="km-card min-w-0 p-5 flex flex-col justify-between"
                 >
                   <div>
                     <div className="flex items-start gap-4 mb-3">

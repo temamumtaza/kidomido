@@ -14,7 +14,7 @@ const CHROME_BIN =
 
 const LOGO_URL = `file://${path.join(ROOT, "public", "brand", "logo-mark.svg")}`;
 const FREDOKA_URL = `file://${path.join(ROOT, "public", "fonts", "Fredoka.woff2")}`;
-const OUT_DIR = path.join(ROOT, "public", "downloads");
+const OUT_DIR = path.join(ROOT, "worksheets");
 
 /**
  * Optionally extract locally cached Poppins @font-face declarations from .next

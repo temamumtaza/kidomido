@@ -1,3 +1,4 @@
+import {guard} from "@/lib/shop";
 import React from "react";
 import { notFound } from "next/navigation";
 import {
@@ -38,6 +39,7 @@ export default async function LessonPage({
   const meta = getLessonMeta(modul, lessonSlug);
   if (!meta) notFound();
 
+  if(!meta.freePreview) await guard();
   const compiled = await loadLessonMdx(meta);
   const { prev, next } = getAdjacentLessons(meta.id);
 

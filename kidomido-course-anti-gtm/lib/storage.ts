@@ -48,7 +48,7 @@ export const DEFAULT_COURSE_STATE: CourseState = {
   notes: {},
   foodJournal: [],
   certificateName: "",
-  ownedCourses: ["anti-gtm"],
+  ownedCourses: [],
   waitlistCourses: [],
   waitlistContact: "",
   hiddenTools: [],
@@ -65,11 +65,11 @@ export interface CourseStorageAdapter {
   save(state: CourseState): void;
 }
 
-export const localCourseStorage: CourseStorageAdapter = {
+export const localCourseStorage = (uid:string): CourseStorageAdapter => ({
   load(): CourseState {
     if (typeof window === "undefined") return DEFAULT_COURSE_STATE;
     try {
-      const raw = window.localStorage.getItem(STORAGE_KEY);
+      const raw = window.localStorage.getItem(STORAGE_KEY+uid);
       if (!raw) return DEFAULT_COURSE_STATE;
       const parsed = JSON.parse(raw) as Partial<CourseState>;
       return {
@@ -107,9 +107,9 @@ export const localCourseStorage: CourseStorageAdapter = {
   save(state: CourseState): void {
     if (typeof window === "undefined") return;
     try {
-      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      window.localStorage.setItem(STORAGE_KEY+uid, JSON.stringify(state));
     } catch {
       // Ignore storage quota errors gracefully
     }
   },
-};
+});

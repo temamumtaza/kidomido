@@ -70,7 +70,7 @@ export function AdaptiveToolsHub() {
     (t) => !(hydrated && isToolHidden(t.id))
   );
   const hiddenCount = unlockedTools.length - visibleTools.length;
-  const antiGtmOwned = hydrated ? isCourseOwned("anti-gtm") : true;
+  const antiGtmOwned = hydrated ? isCourseOwned("anti-gtm") : false;
 
   return (
     <main className="mx-auto max-w-5xl px-4 sm:px-6 py-8">

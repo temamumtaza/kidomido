@@ -250,3 +250,10 @@ body {
     display: block !important;
   }
 }
+
+@media (max-width: 640px) {
+  .km-prose table {
+    display: block;
+    overflow-x: auto;
+  }
+}
