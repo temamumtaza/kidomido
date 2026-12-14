@@ -1,4 +1,5 @@
 const name='km-public-1'
+self.addEventListener("activate",e=>e.waitUntil(self.clients.claim()))
 const paths=['/static/main.css','/static/poppins.woff2','/static/fredoka.woff2','/static/logo-mark.svg','/static/illo-bowl.svg','/static/site.js','/static/offline.html']
 self.addEventListener('install',e=>e.waitUntil(caches.open(name).then(c=>c.addAll(paths))))
 self.addEventListener('fetch',e=>{

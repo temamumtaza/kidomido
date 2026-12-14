@@ -30,3 +30,7 @@ Git menjadi acuan lintas agen. Branch implementasi feature/go-lms, direktori app
 Dari app/, gunakan Go 1.25.5 atau lebih baru. Siapkan TEST_DATABASE_URL untuk PostgreSQL 17 lokal khusus pengujian. Jalankan go test -count=1 ./... dan go vet ./.... Tes memakai schema acak, pengirim tiruan dan SHA512 sintetis. Tidak ada akses sandbox. Untuk menjalankan server, atur DATABASE_URL, PUBLIC_URL, SESSION_SECRET dan go run . . Gunakan HTTPS untuk sesi Secure.
 
 Aset runtime sudah disematkan ke binary. Setelah mengedit template, jalankan npm ci lalu npx tailwindcss -i style.css -o static/main.css --minify. Untuk regenerasi teks, jalankan npm ci di kidomido-course-anti-gtm/ lalu node --input-type=module < ../app/import.mjs dari direktori tersebut dengan Node 24. Jangan sertakan berkas kredensial atau data pengguna dalam build.
+
+## Bukti uji Cloud
+
+14 Desember 2026, cabang feature/go-lms. Docker lokal dengan PostgreSQL 17.12 lulus /healthz dan pemeriksaan internal. Jika builder Cloud menggunakan CA tambahan, pakai Docker BuildKit dengan --secret id=ca,src=/etc/ssl/certs/ca-certificates.crt hanya pada langkah download modul. Browser Chromium 390 × 844 menampilkan katalog, halaman penjualan, dialog checkout dan masuk. Transfer navigasi awal halaman Anti-GTM sekitar 49 KB tanpa Meta. Saat jaringan diputus, navigasi materi menampilkan cuplikan publik saja. Endpoint webhook menolak tanda tangan palsu. Tidak ada perubahan di VPS, DNS, Coolify atau Midtrans.
