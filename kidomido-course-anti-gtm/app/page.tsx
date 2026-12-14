@@ -1,3 +1,5 @@
+import {money} from "@/lib/shop";
+import {offer} from "@/lib/offer";
 import React from "react";
 import Link from "next/link";
 import {
@@ -13,7 +15,7 @@ import {
   Wallet,
 } from "lucide-react";
 import { CATALOG_COURSES } from "@/lib/catalog";
-import { CourseHeader } from "./components/course/CourseHeader";
+import {Brand} from "@/app/Brand";
 import { CourseCatalogSection } from "./components/course/CourseCatalogSection";
 
 export const metadata = {
@@ -37,7 +39,7 @@ const PLATFORM_PILLARS = [
   },
   {
     title: "Alat praktik & PDF cetak",
-    body: "Bukan sekadar teori — tiap kelas dilengkapi alat interaktif di HP dan lembar kerja A4 yang bisa dibawa ke dokter.",
+    body: "Paket Lengkap Anti-GTM dilengkapi alat interaktif di HP dan lembar kerja A4 yang bisa dibawa ke dokter.",
     Icon: ClipboardList,
     chip: "bg-[#FFF2C7] text-[#8A5F00]",
   },
@@ -66,7 +68,7 @@ const PLATFORM_FAQS = [
   },
   {
     q: "Kelas apa saja yang sudah bisa langsung diikuti hari ini?",
-    a: "Saat ini Kursus Anti-GTM (27 unit belajar, 6 alat praktik interaktif, 4 worksheet PDF A4, dan 106 sumber ilmiah terverifikasi) sudah terbuka penuh. Lima kelas lainnya (MPASI Pertama, Tidur Nyenyak, Bicara Dini, Toilet Training, dan Emosi & Disiplin Positif) sedang dalam tahap kurasi dan dapat diikuti waitlist-nya.",
+    a: "Saat ini Kursus Anti-GTM (27 unit belajar, 6 alat praktik dan 4 worksheet PDF di paket Lengkap, dan 106 sumber ilmiah terverifikasi) sudah terbuka penuh. Lima kelas lainnya (MPASI Pertama, Tidur Nyenyak, Bicara Dini, Toilet Training, dan Emosi & Disiplin Positif) sedang dalam tahap kurasi dan dapat diikuti waitlist-nya.",
   },
   {
     q: "Bisakah saya mencoba materi dulu sebelum membeli kelas?",
@@ -78,15 +80,16 @@ const PLATFORM_FAQS = [
   },
 ];
 
-export default function HomePage() {
+export default async function HomePage() {
   const antiGtm = CATALOG_COURSES[0];
+  const quote=await offer();
   const comingSoonCount = CATALOG_COURSES.filter(
     (c) => c.status === "coming_soon"
   ).length;
 
   return (
     <div className="min-h-screen bg-[#F6F7F4]">
-      <CourseHeader />
+      <Brand home />
 
       {/* HERO SECTION — Multi-Course Platform */}
       <section className="relative overflow-hidden border-b border-[#E7E5DD] bg-white">
@@ -240,7 +243,7 @@ export default function HomePage() {
       </section>
 
       {/* INTERACTIVE MULTI-COURSE CATALOG */}
-      <CourseCatalogSection />
+      <CourseCatalogSection price={quote?"Mulai "+money(quote.prices.belajar):"Cek ketersediaan"} />
 
       {/* 4 PILLARS OF A LA CARTE MODEL */}
       <section className="mx-auto max-w-6xl px-4 sm:px-6 pb-16">
@@ -315,10 +318,10 @@ export default function HomePage() {
               <ArrowRight className="h-5 w-5" aria-hidden="true" />
             </Link>
             <Link
-              href="/dashboard"
+              href="#katalog"
               className="inline-flex min-h-[52px] items-center gap-2 rounded-[14px] border border-white/25 bg-white/10 px-6 font-display text-base font-semibold text-white hover:bg-white/20 transition-colors no-underline"
             >
-              <span>Lihat Kelasku</span>
+              <span>Lihat semua kelas</span>
             </Link>
           </div>
         </div>

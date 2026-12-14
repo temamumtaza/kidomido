@@ -18,7 +18,7 @@ import { useCourse } from "./CourseContext";
 
 type FilterTab = "all" | "available" | "coming_soon";
 
-export function CourseCatalogSection() {
+export function CourseCatalogSection({price}:{price:string}) {
   const [filter, setFilter] = useState<FilterTab>("all");
   const { state, hydrated, isCourseOwned, isWaitlisted, toggleWaitlist } =
     useCourse();
@@ -94,7 +94,7 @@ export function CourseCatalogSection() {
         {filteredCourses.map((course) => (
           <CourseCatalogCard
             key={course.slug}
-            course={course}
+            course={course.slug==="anti-gtm"?{...course,priceLabel:price}:course}
             owned={hydrated ? isCourseOwned(course.slug) : false}
             waitlisted={hydrated ? isWaitlisted(course.slug) : false}
             progressPct={course.slug === "anti-gtm" ? pctAntiGtm : 0}
@@ -283,13 +283,13 @@ function CourseCatalogCard({
               )}
             </Link>
             {course.previewHref && (
-              <Link
+              <a
                 href={course.previewHref}
                 className="inline-flex min-h-[40px] w-full items-center justify-center gap-1.5 rounded-xl bg-[#F6F7F4] px-3 font-display text-xs font-semibold text-[#1A2744] hover:bg-[#D5F1E8] hover:text-[#0E7C64] transition-colors no-underline"
               >
                 <span>{owned ? "Lanjut ke Ruang Belajar" : "Coba Preview Gratis (2 Unit)"}</span>
                 <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-              </Link>
+              </a>
             )}
           </div>
         ) : (

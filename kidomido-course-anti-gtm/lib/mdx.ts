@@ -4,6 +4,7 @@ import matter from "gray-matter";
 import { evaluate } from "@mdx-js/mdx";
 import remarkGfm from "remark-gfm";
 import * as runtime from "react/jsx-runtime";
+import {account} from "./shop";
 import React from "react";
 import {
   COURSE_MODULES,
@@ -67,8 +68,14 @@ export async function loadLessonMdx(
     development: false,
   });
 
+  const components={...COURSE_MDX_COMPONENTS}
+  if((await account())?.plan!=='lengkap'){
+    for(const name of ['Calculator','ScheduleBuilder','RedFlagChecker','FoodJournal','StoolScale','FoodChainBuilder'] as const){
+      components[name]=()=>React.createElement('p',null,'Alat digital ini tersedia di paket Lengkap.')
+    }
+  }
   const rendered = React.createElement(MDXContent, {
-    components: COURSE_MDX_COMPONENTS,
+    components,
   });
 
   return {

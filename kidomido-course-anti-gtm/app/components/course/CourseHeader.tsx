@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import Link from "next/link";
+import {useCourse} from "./CourseContext";
 import { usePathname } from "next/navigation";
 import {
   Compass,
@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 
 const NAV_LINKS = [
-  { href: "/", label: "Katalog", Icon: Compass, match: "catalog" as const },
+  { href: "/katalog", label: "Katalog", Icon: Compass, match: "catalog" as const },
   { href: "/dashboard", label: "Kelasku", Icon: LayoutDashboard, match: "dashboard" as const },
   { href: "/alat", label: "Alat Praktik", Icon: Wrench, match: "tools" as const },
   { href: "/sertifikat", label: "Sertifikat", Icon: Award, match: "certificate" as const },
@@ -20,6 +20,8 @@ const NAV_LINKS = [
 
 export function CourseHeader({ compact = false }: { compact?: boolean }) {
   const pathname = usePathname();
+  const {plan}=useCourse()
+  const menu=NAV_LINKS.filter(l=>l.match!=="tools"||plan==="cetak"||plan==="lengkap")
 
   const isNavActive = (match: "catalog" | "dashboard" | "tools" | "certificate") => {
     if (!pathname) return false;
@@ -54,8 +56,8 @@ export function CourseHeader({ compact = false }: { compact?: boolean }) {
         }`}
       >
         {/* Official Kidomido Lockup: K lettermark + live Fredoka wordmark + KELAS PARENTING */}
-        <Link
-          href="/"
+        <a
+          href="/dashboard"
           className="flex items-center gap-2.5 no-underline focus:outline-none focus:ring-2 focus:ring-[#12977A] rounded-xl"
         >
           <img
@@ -71,14 +73,14 @@ export function CourseHeader({ compact = false }: { compact?: boolean }) {
               KELAS PARENTING
             </span>
           </span>
-        </Link>
+        </a>
 
         {/* Desktop Nav — Clean 4-item multi-course global bar */}
         <nav aria-label="Navigasi utama" className="hidden md:flex items-center gap-1">
-          {NAV_LINKS.map(({ href, label, Icon, match }) => {
+          {menu.map(({ href, label, Icon, match }) => {
             const active = isNavActive(match);
             return (
-              <Link
+              <a
                 key={href}
                 href={href}
                 className={`inline-flex min-h-[40px] items-center gap-2 rounded-xl px-3.5 py-2 font-display text-sm font-semibold transition-colors no-underline ${
@@ -88,21 +90,21 @@ export function CourseHeader({ compact = false }: { compact?: boolean }) {
                 }`}
               >
                 <Icon className="h-4 w-4" aria-hidden="true" />
-                <span>{label}</span>
-              </Link>
+                <span>{match==="tools"&&plan==="cetak"?"Worksheet":label}</span>
+              </a>
             );
           })}
         </nav>
 
         {/* Single Teal Primary CTA */}
         <div className="flex items-center gap-2">
-          <Link
+          <a
             href="/dashboard"
             className="km-btn-primary inline-flex min-h-[42px] items-center gap-2 rounded-xl px-4 text-sm no-underline"
           >
             <PlayCircle className="h-4 w-4" aria-hidden="true" />
             <span>Mulai belajar</span>
-          </Link>
+          </a>
         </div>
       </div>
 
@@ -111,10 +113,10 @@ export function CourseHeader({ compact = false }: { compact?: boolean }) {
         aria-label="Navigasi cepat mobile"
         className="flex md:hidden items-center justify-around border-t border-[#EFEEE8] bg-white px-2 py-1"
       >
-        {NAV_LINKS.map(({ href, label, Icon, match }) => {
+        {menu.map(({ href, label, Icon, match }) => {
           const active = isNavActive(match);
           return (
-            <Link
+            <a
               key={href}
               href={href}
               className={`flex min-h-[44px] flex-col items-center justify-center gap-0.5 rounded-xl px-2.5 text-[11px] font-display font-semibold no-underline ${
@@ -122,8 +124,8 @@ export function CourseHeader({ compact = false }: { compact?: boolean }) {
               }`}
             >
               <Icon className="h-4 w-4" aria-hidden="true" />
-              <span>{label}</span>
-            </Link>
+              <span>{match==="tools"&&plan==="cetak"?"Worksheet":label}</span>
+            </a>
           );
         })}
       </nav>

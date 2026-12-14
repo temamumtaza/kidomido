@@ -47,15 +47,14 @@ export const CATALOG_COURSES: CatalogCourse[] = [
     modulesCount: 5,
     lessonsCount: 27,
     durationLabel: "27 unit · video + bacaan interaktif",
-    priceLabel: "Rp 249.000",
-    originalPriceLabel: "Rp 399.000",
+    priceLabel: "Pilih paket",
     accessModel: "Beli terpisah · Akses selamanya",
     detailHref: "/kelas/anti-gtm",
     previewHref: "/kelas/anti-gtm/modul-00/trailer-cara-belajar",
     highlights: [
       "5 Modul inti + Trailer & Rencana Aksi 14 Hari (27 unit lengkap)",
-      "6 alat interaktif (Food Journal, mBSFS-C, Kalkulator Susu/MPASI, Jadwal, Food Chaining, Red Flag Checker)",
-      "4 Worksheet PDF A4 siap cetak + 106 referensi ilmiah terverifikasi",
+      "Paket Lengkap · 6 alat interaktif (Food Journal, mBSFS-C, Kalkulator Susu/MPASI, Jadwal, Food Chaining, Red Flag Checker)",
+      "Paket Cetak & Lengkap · 4 Worksheet PDF A4 siap cetak + 106 referensi ilmiah terverifikasi",
       "Pre-test, kuis per lesson, Post-test, & Sertifikat Kidomido",
     ],
     plannedModules: [

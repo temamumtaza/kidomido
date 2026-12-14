@@ -13,7 +13,7 @@ import {
   getComingSoonCourses,
   getCourseBySlug,
 } from "@/lib/catalog";
-import { CourseHeader } from "@/app/components/course/CourseHeader";
+import {Brand} from "@/app/Brand";
 import { ComingSoonWaitlistCard } from "./ComingSoonWaitlistCard";
 
 export function generateStaticParams() {
@@ -50,7 +50,7 @@ export default async function ComingSoonCoursePage({
 
   return (
     <div className="min-h-screen bg-[#F6F7F4]">
-      <CourseHeader />
+      <Brand />
 
       {/* HERO SECTION */}
       <section className="relative overflow-hidden border-b border-[#E7E5DD] bg-white">

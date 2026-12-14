@@ -10,6 +10,7 @@ import {
 } from "@/lib/storage";
 
 interface CourseContextValue {
+  plan?:string|null;
   state: CourseState;
   hydrated: boolean;
   isLessonCompleted: (lessonId: string) => boolean;
@@ -34,7 +35,7 @@ interface CourseContextValue {
 
 const CourseContext = createContext<CourseContextValue | null>(null);
 
-export function CourseProvider({ children,uid,owned }: { children: React.ReactNode,uid:string,owned:boolean }) {
+export function CourseProvider({ children,uid,owned,plan }: { plan?:string|null, children: React.ReactNode,uid:string,owned:boolean }) {
   const [state, setState] = useState<CourseState>(DEFAULT_COURSE_STATE);
   const [hydrated, setHydrated] = useState(false);
 
@@ -248,6 +249,7 @@ export function CourseProvider({ children,uid,owned }: { children: React.ReactNo
         deleteFoodJournalEntry,
         setCertificateName,
         isCourseOwned,
+        plan,
         setCourseOwned,
         isWaitlisted,
         toggleWaitlist,

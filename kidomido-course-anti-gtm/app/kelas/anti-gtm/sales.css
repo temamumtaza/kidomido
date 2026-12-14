@@ -1,0 +1,70 @@
+.sales{--ink:#123f39;--green:#096b55;--paper:#fffbf1;background:var(--paper);color:var(--ink);font-size:16px;line-height:1.65}
+.sales .wrap{width:min(1112px,89%);margin:auto}
+.sales header{max-width:1112px;width:89%;padding:24px 0}
+.sales .ribbon{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--ink);color:white;font-size:14px;padding:10px 0}
+.ribbon span{color:#ffdc82;letter-spacing:.04em}
+.sales .hero,.sales .demo,.sales .learn{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;padding:20px 0 84px}
+.sales .hero>img{width:100%;border-radius:48% 48% 8% 8%;aspect-ratio:1;object-fit:cover}
+.sales .kicker{font-weight:600;color:var(--green);font-size:12px;text-transform:uppercase;letter-spacing:.14em}
+.sales h1,.sales h2,.sales h3,.sales blockquote,.sales .amount{font-family:Fredoka,sans-serif;font-weight:550;line-height:1.04;letter-spacing:-.026em;text-wrap:balance}
+.sales h1{font-size:clamp(52px,5.1vw,76px);margin:20px 0 24px}
+.sales h1 em{font-style:normal;color:#c44829}
+.sales p{color:#435953;margin:12px 0;max-width:50ch}
+.sales .buy{background:var(--green);color:#fff;display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:16px 24px;border-radius:14px;font-size:16px;font-weight:600;margin:16px 0 10px;transition:transform .18s}
+.sales .buy:hover{transform:translateY(-2px);box-shadow:0 5px 0 #102d2926}
+.sales small{display:block;font-size:12px}
+.sales .practice{background:#f8ebcd}
+.sales .demo,.sales .learn{padding:80px 0;gap:10%}
+.sales h2{font-size:clamp(34px,3.6vw,52px);margin:16px 0 22px}
+.sales blockquote{font-size:clamp(24px,2.4vw,34px);line-height:1.26;background:#fffdf6;border-radius:34px 34px 34px 4px;position:relative;padding:38px 36px 50px;transform:rotate(1deg)}
+.sales blockquote img{position:absolute;bottom:-38px;right:14px;transform:rotate(12deg)}
+.sales .module{display:flex;gap:20px;padding:18px 0;border-bottom:1px solid #173f3826}
+.sales .module b{color:#ba4426}
+.sales .module p{font-size:14px;margin:7px 0 0}
+.sales h3{font-size:23px;font-weight:550}
+.sales #paket{background:#e1f0e7;padding:74px 0;text-align:center}
+.sales #paket>.wrap>p{margin:10px auto;max-width:74ch}
+.sales .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:50px 0 28px;text-align:left}
+.sales article{display:flex;flex-direction:column;background:var(--paper);border-radius:24px;padding:30px 24px;position:relative}
+.sales article.best{background:#0e4b40;color:white}
+.sales article strong{background:#ffcf66;position:absolute;top:-16px;left:24px;color:#43320a;font-size:13px;padding:5px 15px;border-radius:30px}
+.sales .amount{font-size:40px;margin:18px 0 6px}
+.sales ul{border-top:1px solid #82948b66;padding:20px 0;margin-top:22px;flex:1}
+.sales li{display:flex;align-items:center;gap:8px;font-size:14px;margin-bottom:8px}
+.sales li svg{width:17px;height:17px}
+.sales article p,.sales .note{font-size:13px}
+.sales article.best p{color:#ffdc82;font-weight:500}
+.sales article .buy{font-size:14px;background:transparent;color:inherit;box-shadow:inset 0 0 0 1px var(--ink);margin:8px 0 0}
+.sales .best .buy{background:#ffcf66;color:#173d35}
+.sales .faq{max-width:720px;padding:72px 0}
+.sales details{border-bottom:1px solid #173f3833}
+.sales summary{cursor:pointer;display:flex;justify-content:space-between;gap:15px;align-items:center;padding:20px 0;font-weight:600}
+.sales summary svg{flex-shrink:0}
+.sales details[open] svg{transform:rotate(45deg)}
+.sales .faq p{max-width:70ch;margin:0 0 20px}
+.sales .faq .buy{margin-top:32px}
+.sales footer{text-align:center;padding:28px 5%;background:#133e37;color:#f9f8ec;font-size:12px}
+.sales .dock{display:none}
+@media(max-width:850px){
+ .sales .tiers{grid-template-columns:1fr;gap:26px;max-width:450px;margin:40px auto 24px}
+ .sales .best{order:-1}
+ .sales article{padding:26px 22px 20px}
+ .sales ul{padding:10px 0 0;margin-top:14px}
+ .sales .amount{margin:10px 0 4px;font-size:36px}
+ .sales .hero,.sales .demo,.sales .learn{grid-template-columns:1fr;gap:24px;padding:36px 0 54px;max-width:520px}
+ .sales .hero{padding:8px 0 36px}
+ .sales header{padding:16px 0;max-width:520px}
+ .sales h1{font-size:clamp(40px,11.4vw,58px);margin:10px 0 14px}
+ .sales p{font-size:14px;margin:8px 0}
+ .sales .hero .buy{width:100%;font-size:14px;padding:15px 8px;margin:12px 0 7px}
+ .sales .hero small{text-align:center;font-size:11px}
+ .sales .hero>img{border-radius:50% 50% 20px 20px}
+ .sales .ribbon{font-size:12px;gap:6px}
+ .sales .kicker{font-size:11px}
+ .sales .demo{padding-bottom:70px}
+ .sales #paket{padding:46px 0}
+ .sales .faq{padding:40px 0}
+ .sales footer{padding-bottom:112px}
+ .sales .dock{display:flex;justify-content:space-between;align-items:center;position:fixed;bottom:0;left:0;right:0;z-index:10;background:#fffdf7;border-top:1px solid #123f3922;padding:10px 5% calc(10px + env(safe-area-inset-bottom));font-size:13px}
+ .sales .dock>b{background:var(--green);color:white;padding:12px 18px;border-radius:12px}
+}

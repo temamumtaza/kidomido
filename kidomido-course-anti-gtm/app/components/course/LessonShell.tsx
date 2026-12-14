@@ -219,7 +219,7 @@ export function LessonShell({
                 {antiGtmOwned ? "Kelasku" : "Katalog Kelas"}
               </Link>
               <span>/</span>
-              <Link href="/kelas/anti-gtm" className="hover:text-[#1A2744] no-underline">
+              <Link href="/belajar/anti-gtm" className="hover:text-[#1A2744] no-underline">
                 Kursus Anti-GTM
               </Link>
               <span>/</span>
@@ -292,7 +292,7 @@ export function LessonShell({
                     MATERI TERKUNCI · KURSUS ANTI-GTM
                   </span>
                   <span className="rounded-full bg-white/10 px-3 py-1 font-display text-xs font-medium text-[#D5F1E8]">
-                    Beli terpisah · Rp 249.000 (akses selamanya)
+                    Pilih paket kelas
                   </span>
                 </div>
                 <h2 className="font-display text-xl sm:text-2xl font-bold mb-2">
@@ -424,7 +424,7 @@ export function LessonShell({
                   Bacaan interaktif & kuis lesson ini terkunci
                 </h3>
                 <p className="text-sm text-[#4A546B] max-w-md mx-auto mb-5">
-                  Aktifkan akses penuh Kursus Anti-GTM untuk membuka seluruh 27 bacaan interaktif, 6 alat praktik, kuis, dan sertifikat kelulusan.
+                  Aktifkan akses penuh Kursus Anti-GTM untuk membuka seluruh 27 bacaan interaktif, kuis, dan sertifikat kelulusan.
                 </p>
                 <div className="flex flex-wrap items-center justify-center gap-3">
                   <button
@@ -436,7 +436,7 @@ export function LessonShell({
                     <span>Buka Akses Kelas Anti-GTM</span>
                   </button>
                   <Link
-                    href="/kelas/anti-gtm"
+                    href="/belajar/anti-gtm"
                     className="inline-flex min-h-[46px] items-center rounded-xl border border-[#E7E5DD] bg-[#F6F7F4] px-5 font-display text-sm font-semibold text-[#1A2744] hover:bg-[#E8EBF2] no-underline"
                   >
                     Lihat Detail & Silabus

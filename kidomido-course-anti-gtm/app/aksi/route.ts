@@ -1,4 +1,5 @@
-import {account,db,digest,price} from '@/lib/shop'
+import {offer,parsePlan,isDemo} from '@/lib/offer'
+import {account,db,digest} from '@/lib/shop'
 import {randomBytes,randomUUID,scrypt,timingSafeEqual} from 'node:crypto'
 import {promisify} from 'node:util'
 import {cookies} from 'next/headers'
@@ -9,6 +10,7 @@ export async function POST(req:Request){
  if(!origin||(origin!==process.env.PREVIEW_ORIGIN&&new URL(origin).host!==req.headers.get('host'))||Number(req.headers.get('content-length'))>4096||!req.headers.get('content-type')?.startsWith('application/x-www-form-urlencoded'))return new Response(null,{status:403})
  const f=await req.formData(),action=f.get('action'),jar=await cookies(),d=db()
  const now=Date.now()
+ const plan=parsePlan(f.get('plan'))
  try{
  if(action==='logout'){
  d.prepare('DELETE FROM sessions WHERE token=?').run(digest(jar.get('km')?.value||''))
@@ -18,13 +20,16 @@ export async function POST(req:Request){
  if(action==='demo'){
  const u=await account()
  if(!u)return go('/masuk')
- if(process.env.ENABLE_DEMO!=='1')return new Response(null,{status:403})
- d.prepare('INSERT INTO orders VALUES(?,?,?,?) ON CONFLICT(uid) DO NOTHING').run(randomUUID(),u.uid,price,now)
+ if(!isDemo())return new Response(null,{status:403})
+ const price=(await offer())?.prices[plan]
+ const method=String(f.get("method"))
+ if(!price||plan!==f.get("plan")||Number(f.get("amount"))!==price || !["QRIS","VA","GoPay"].includes(method))return go('/checkout?refresh=1&paket='+plan)
+ d.prepare('INSERT INTO orders(id,uid,amount,created,plan) VALUES(?,?,?,?,?) ON CONFLICT(uid) DO NOTHING').run(randomUUID(),u.uid,price,now,plan)
  return go('/sukses')
  }
  if(action!=='login'&&action!=='register')return new Response(null,{status:400})
  const email=String(f.get('email')||'').trim().toLowerCase(),pw=String(f.get('password')||'')
- const fail='/masuk?error=1'
+ const fail='/masuk?error=1&paket='+plan
  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||email.length>254||pw.length<10||pw.length>128)return go(fail)
  d.prepare('DELETE FROM attempts WHERE until<?').run(now)
  d.prepare('DELETE FROM sessions WHERE expires<?').run(now)
@@ -40,6 +45,6 @@ export async function POST(req:Request){
  const token=randomBytes(32).toString('hex')
  d.prepare('INSERT INTO sessions VALUES(?,?,?)').run(digest(token),uid,now+86400000)
  jar.set('km',token,{httpOnly:true,sameSite:'lax',secure:origin.startsWith('https:'),maxAge:86400,path:'/'})
- return go(email===process.env.ADMIN_EMAIL?'/penjualan':'/checkout')
+ return go(email===process.env.ADMIN_EMAIL?'/penjualan':f.get('plan')?'/checkout?paket='+plan:'/dashboard')
  }finally{d.close()}
 }

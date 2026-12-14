@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import Link from "next/link";
+
 import {
   ArrowRight,
   Award,
@@ -94,12 +94,12 @@ export default function DashboardPage() {
                             </span>
                           </div>
                           <h2 className="font-display text-xl sm:text-2xl font-bold leading-snug">
-                            <Link
-                              href={course.detailHref}
+                            <a
+                              href="/belajar/anti-gtm"
                               className="text-white hover:text-[#D5F1E8] no-underline transition-colors"
                             >
                               {course.shortTitle}
-                            </Link>
+                            </a>
                           </h2>
                           <p className="text-xs sm:text-sm text-[#D5F1E8] mt-1 leading-relaxed">
                             {course.subtitle}
@@ -146,21 +146,21 @@ export default function DashboardPage() {
 
                     {/* Actions: Enter Detailed Course Home OR Resume Last Lesson */}
                     <div className="border-t border-[#EFEEE8] bg-white px-5 sm:px-6 py-4 flex flex-wrap items-center gap-2.5">
-                      <Link
-                        href={course.detailHref}
+                      <a
+                        href="/belajar/anti-gtm"
                         className="km-btn-primary inline-flex min-h-[46px] flex-1 items-center justify-center gap-2 rounded-xl px-5 text-sm no-underline"
                       >
                         <BookOpen className="h-4 w-4" aria-hidden="true" />
                         <span>Buka Halaman Kelas</span>
-                      </Link>
+                      </a>
                       {isAntiGtm && (
-                        <Link
+                        <a
                           href={lessonHref(resumeLesson)}
                           className="inline-flex min-h-[46px] items-center justify-center gap-1.5 rounded-xl border border-[#E7E5DD] bg-[#F6F7F4] px-4 font-display text-xs sm:text-sm font-semibold text-[#1A2744] hover:bg-[#D5F1E8] hover:text-[#0E7C64] transition-colors no-underline"
                         >
                           <PlayCircle className="h-4 w-4" aria-hidden="true" />
                           <span>Lanjut {resumeLesson.id}</span>
-                        </Link>
+                        </a>
                       )}
                     </div>
                   </article>
@@ -186,20 +186,20 @@ export default function DashboardPage() {
               Setiap kelas di Kidomido dibeli terpisah sesuai kebutuhan usia si kecil. Jelajahi katalog kelas kami atau coba Preview Gratis Lesson 0 & 1.1 dari Kursus Anti-GTM terlebih dulu.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3">
-              <Link
-                href="/"
+              <a
+                href="/katalog"
                 className="km-btn-primary inline-flex min-h-[48px] items-center gap-2 rounded-[14px] px-6 text-sm no-underline"
               >
                 <Compass className="h-4 w-4" aria-hidden="true" />
                 <span>Jelajahi Katalog Kelas</span>
-              </Link>
-              <Link
+              </a>
+              <a
                 href="/kelas/anti-gtm"
                 className="inline-flex min-h-[48px] items-center gap-2 rounded-[14px] border border-[#E7E5DD] bg-[#F6F7F4] px-5 font-display text-sm font-semibold text-[#1A2744] hover:bg-[#E8EBF2] no-underline transition-colors"
               >
                 <PlayCircle className="h-4 w-4" aria-hidden="true" />
                 <span>Lihat Detail Kursus Anti-GTM</span>
-              </Link>
+              </a>
             </div>
           </section>
         )}
@@ -214,13 +214,13 @@ export default function DashboardPage() {
               Lihat katalog lengkap Kidomido (termasuk {comingSoonCount} kelas baru yang segera hadir dan bisa diikuti daftar tunggunya).
             </p>
           </div>
-          <Link
-            href="/#katalog"
+          <a
+            href="/katalog"
             className="inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-[#F6F7F4] border border-[#E7E5DD] px-5 font-display text-sm font-bold text-[#1A2744] hover:bg-[#D5F1E8] hover:text-[#0E7C64] transition-colors no-underline"
           >
             <span>Lihat Katalog Kelas</span>
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
-          </Link>
+          </a>
         </section>
       </main>
     </div>
