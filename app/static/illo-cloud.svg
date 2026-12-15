@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Calm cloud with heart — emotions and tantrums">
+  <circle cx="120" cy="124" r="96" fill="#FDE8E7"/>
+  <circle cx="46" cy="78" r="6" fill="#FCBF10"/>
+  <rect x="186" y="60" width="11" height="22" rx="4" fill="#FF5757" transform="rotate(24 191 71)"/>
+  <circle cx="196" cy="182" r="6" fill="#12977A"/>
+  <path d="M60 150 C44 150 36 132 48 120 C44 100 64 86 82 94 C88 70 118 62 134 80 C152 66 182 76 182 102 C200 104 206 128 192 140 C192 148 186 154 178 154 H66 C64 154 62 152 60 150 Z" fill="#fff"/>
+  <path d="M60 150 C52 148 48 142 48 136 C80 144 150 146 192 140 C192 148 186 154 178 154 H66 Z" fill="#E8EBF2"/>
+  <path d="M120 112 C114 102 98 104 98 116 C98 128 114 136 120 142 C126 136 142 128 142 116 C142 104 126 102 120 112 Z" fill="#D93B3B"/>
+  <path d="M82 170 l-6 14 M120 170 l-6 14 M158 170 l-6 14" stroke="#5B6B8F" stroke-width="6" stroke-linecap="round"/>
+  <path d="M150 184 c6 -10 18 -10 24 0" fill="none" stroke="#FCBF10" stroke-width="6" stroke-linecap="round"/>
+</svg>

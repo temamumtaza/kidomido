@@ -130,10 +130,38 @@ func TestIntegration(t *testing.T) {
 			t.Fatal(table, count, e)
 		}
 	}
-	db.Exec(ctx, "UPDATE entitlements SET extra=true")
+	check(request("/progress/1.1", "scope=other&completed=false"), 403)
+	check(request("/progress/1.1", "completed=false"), 204)
+	if !strings.Contains(request("/belajar", "").Body.String(), `data-done=""`) {
+		t.Fatal("completion not cleared")
+	}
+	check(request("/downloads/food-journal-7-hari.pdf", ""), 403)
+	check(request("/alat", ""), 403)
+	check(request("/kelas/anti-gtm/alat", ""), 403)
+	for _, extra := range []bool{false, true} {
+		if _, e := db.Exec(ctx, "UPDATE entitlements SET extra=$1", extra); e != nil {
+			t.Fatal(e)
+		}
+		check(request("/course-ui/member.js", ""), 200)
+		for _, l := range lessons {
+			page := request(l.Path, "")
+			check(page, 200)
+			if !strings.Contains(page.Body.String(), `data-page="`+l.ID+`"`) {
+				t.Fatal(l.Path)
+			}
+			unit := request("/course-ui/unit-"+l.ID+".js", "")
+			check(unit, 200)
+			if unit.Header().Get("Cache-Control") != "private, no-store" {
+				t.Fatal("cache policy")
+			}
+		}
+	}
+	check(request("/downloads/food-journal-7-hari.pdf", ""), 200)
+	check(request("/kelas/anti-gtm/alat", ""), 200)
 	check(request("/bonus/food-journal-7-hari.pdf", ""), 200)
 	check(request("/belajar", ""), 200)
 	check(request("/logout", "ok"), 303)
+	check(request("/course-ui/unit-1.1.js", ""), 401)
 	check(request("/materi/1.1", ""), 401)
 	check(request("/otp", email), 200)
 	again := request("/verify", email+"&code="+f.code)

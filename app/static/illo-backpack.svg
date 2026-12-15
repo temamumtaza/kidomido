@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="School backpack — school readiness">
+  <circle cx="120" cy="124" r="96" fill="#FFE4E0"/>
+  <circle cx="52" cy="186" r="6" fill="#5B6B8F"/>
+  <rect x="40" y="70" width="11" height="22" rx="4" fill="#12977A" transform="rotate(-24 45 81)"/>
+  <circle cx="194" cy="74" r="6" fill="#FF5757"/>
+  <path d="M96 64 C96 48 144 48 144 64" fill="none" stroke="#34446A" stroke-width="10" stroke-linecap="round"/>
+  <path d="M64 100 C64 78 82 62 104 62 H136 C158 62 176 78 176 100 V184 C176 194 168 202 158 202 H82 C72 202 64 194 64 184 Z" fill="#5B6B8F"/>
+  <path d="M64 100 C64 78 82 62 104 62 H136 C158 62 176 78 176 100 V108 C136 116 104 116 64 108 Z" fill="#fff" opacity=".16"/>
+  <rect x="82" y="132" width="76" height="52" rx="14" fill="#FCBF10"/>
+  <rect x="82" y="132" width="76" height="16" rx="8" fill="#C99300" opacity=".35"/>
+  <rect x="114" y="140" width="12" height="18" rx="4" fill="#fff"/>
+  <rect x="186" y="96" width="12" height="74" rx="4" fill="#12977A" transform="rotate(14 192 133)"/>
+  <path d="M190 172 l8 -2 l-2 14 Z" fill="#FF5757" transform="rotate(14 192 133)"/>
+</svg>

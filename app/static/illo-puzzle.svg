@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Puzzle pieces — play-based stimulation">
+  <circle cx="120" cy="124" r="96" fill="#FFF2C7"/>
+  <circle cx="52" cy="186" r="6" fill="#5B6B8F"/>
+  <rect x="40" y="70" width="11" height="22" rx="4" fill="#12977A" transform="rotate(-24 45 81)"/>
+  <circle cx="194" cy="74" r="6" fill="#FF5757"/>
+  <path d="M56 70 H92 C90 58 98 50 108 50 C118 50 126 58 124 70 H160 V106 C172 104 180 112 180 122 C180 132 172 140 160 138 V174 H56 Z" fill="#5B6B8F"/>
+  <path d="M56 70 H92 C90 58 98 50 108 50 C118 50 126 58 124 70 H160 V84 C120 90 90 90 56 86 Z" fill="#fff" opacity=".16"/>
+  <path d="M120 150 H150 C148 140 156 132 166 132 C176 132 184 140 182 150 H196 V200 H120 Z" fill="#FF5757" transform="rotate(10 158 176)"/>
+  <circle cx="92" cy="120" r="12" fill="#fff" opacity=".9"/>
+</svg>

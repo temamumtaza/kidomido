@@ -14,13 +14,12 @@ import (
 	"time"
 )
 
-//go:embed static views schema.sql lessons/content.json bonus
+//go:embed static views schema.sql course bonus
 var files embed.FS
 var views = template.Must(template.New("pages").Funcs(funcs()).ParseFS(files, "views/*"))
 
 type Lesson struct {
-	ID, Title      string
-	Lines, Summary []string
+	ID, Title, Path string
 }
 
 var lessons []Lesson
@@ -41,7 +40,7 @@ func read(p string) []byte {
 	return b
 }
 func init() {
-	if json.Unmarshal(read("lessons/content.json"), &lessons) != nil || len(lessons) != 27 {
+	if json.Unmarshal(read("course/routes.json"), &lessons) != nil || len(lessons) != 27 {
 		panic("lesson inventory")
 	}
 }
@@ -113,12 +112,19 @@ func (a *app) routes() http.Handler {
 			render(w, name, map[string]any{"Member": a.member, "Pixel": env("META_PIXEL_ID"), "Plan": r.URL.Query().Get("plan"), "Public": a.origin})
 		})
 	}
+	for path := range coursePages {
+		m.HandleFunc("GET "+path, a.learn)
+	}
 	m.HandleFunc("POST /otp", a.otp)
 	m.HandleFunc("POST /verify", a.verify)
 	m.HandleFunc("POST /logout", a.logout)
 	m.HandleFunc("POST /checkout", a.checkout)
 	m.HandleFunc("POST "+hook, a.notify)
-	for _, p := range []string{"GET /belajar", "GET /materi/{id}", "GET /video/{id}", "POST /progress/{id}", "GET /bonus/{id}"} {
+	m.Handle("GET /katalog", http.RedirectHandler(a.origin+"/#katalog", 302))
+	m.HandleFunc("GET /brand/{file}", func(w http.ResponseWriter, r *http.Request) {
+		http.ServeFileFS(w, r, files, "static/"+r.PathValue("file"))
+	})
+	for _, p := range []string{"GET /course-ui/{asset}", "GET /kelas/anti-gtm/{module}/{lesson}", "GET /downloads/{id}", "GET /materi/{id}", "GET /video/{id}", "POST /progress/{id}", "GET /bonus/{id}"} {
 		m.HandleFunc(p, a.learn)
 	}
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
@@ -142,13 +148,8 @@ func (a *app) routes() http.Handler {
 		}
 		if a.member != a.origin {
 			member := strings.TrimPrefix(a.member, "https://")
-			if r.Host == member && strings.HasPrefix(r.URL.Path, "/kelas/") {
+			if r.Host == member && r.URL.Path == "/kelas/anti-gtm" {
 				http.Redirect(w, r, a.origin+r.URL.Path, 302)
-				return
-			}
-			private := strings.HasPrefix(r.URL.Path, "/materi/") || strings.HasPrefix(r.URL.Path, "/video/") || strings.HasPrefix(r.URL.Path, "/bonus/") || strings.HasPrefix(r.URL.Path, "/progress/") || r.URL.Path == "/belajar"
-			if private && r.Host != member {
-				w.WriteHeader(404)
 				return
 			}
 		}

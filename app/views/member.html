@@ -1,4 +1,13 @@
-{{define "library"}}{{template "top" .}}<main class="narrow"><h2>Anti-GTM</h2><p>{{len .Done}} dari 27 bacaan selesai</p>
-{{if .Extra}}<script defer src="/static/alpine.js"></script><article><h3>Ekstra Tools</h3><details><summary>Jurnal makan dan jadwal</summary><form id="journal" x-data="{ saved: false }"><label>Jam makan berikutnya<input type="time" name="time" required></label><label>Catatan Bunda<textarea name="note" maxlength="800"></textarea></label><p>Catatan tersimpan pada perangkat ini hingga Bunda keluar.</p><button class="btn" type="submit" x-on:click="saved = true">Simpan di perangkat</button><span role="status"></span></form></details>{{range .PDF}}<a class="link" href="/bonus/{{.Name}}">{{.Name}}</a>{{end}}</article>{{end}}
-{{range .All}}<a class="row" href="/materi/{{.ID}}">{{.ID}} · {{.Title}} {{if index $.Done .ID}}<img alt="Selesai" src="/static/check.svg">{{end}}</a>{{end}}<form method="post" action="/logout"><button class="link">Keluar</button></form></main>{{end}}
-{{define "lesson"}}{{template "top" .}}<script defer src="/static/htmx.js"></script><main class="narrow" data-scope="{{.Scope}}"><a class="link" href="/belajar">← Semua materi</a><h2>{{.Lesson.Title}}</h2>{{if .Video}}<a href="/video/{{.Lesson.ID}}">Putar video</a>{{end}}{{range .Lesson.Lines}}<p>{{.}}</p>{{end}}<article class="tint"><h3>Ingat kembali</h3>{{range .Lesson.Summary}}<p>{{.}}</p>{{end}}</article><button class="btn" id="complete" hx-post="/progress/{{.Lesson.ID}}" hx-swap="none">Tandai selesai</button><p role="status"></p></main>{{end}}
+{{define "course"}}<!doctype html>
+<html lang="id"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kelas Anti-GTM · Kidomido</title>
+<link rel="stylesheet" href="/course-ui/member.css">
+<script type="module" src="/course-ui/member.js"></script>
+</head><body>
+<div id="course" data-page="{{.Page}}" data-uid="{{.UID}}" data-plan="{{.Plan}}" data-done="{{.Done}}" data-video="{{.Video}}">
+<noscript>Aktifkan JavaScript untuk membuka kelas interaktif.</noscript>
+</div>
+<form action="/logout" method="post" style="text-align:center;padding:2rem 0 6rem"><button type="submit">Keluar dari akun</button></form>
+</body></html>{{end}}

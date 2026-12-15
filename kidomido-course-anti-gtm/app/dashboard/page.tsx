@@ -59,7 +59,7 @@ export default function DashboardPage() {
               Halo Bunda & Ayah, siap lanjut belajar pelan-pelan hari ini?
             </h1>
             <p className="text-xs sm:text-sm text-[#4A546B] mt-1">
-              Progres belajar Anda tersimpan otomatis di perangkat ini. Pilih kelas yang sudah dimiliki untuk melihat daftar modul dan melanjutkan belajar.
+              Progres belajar Anda tersimpan otomatis. Pilih kelas yang sudah dimiliki untuk melihat daftar modul dan melanjutkan belajar.
             </p>
           </div>
 

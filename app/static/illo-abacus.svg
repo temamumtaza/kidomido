@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Abacus — reading, writing and counting">
+  <circle cx="120" cy="124" r="96" fill="#E8EBF2"/>
+  <circle cx="46" cy="78" r="6" fill="#FCBF10"/>
+  <rect x="186" y="60" width="11" height="22" rx="4" fill="#FF5757" transform="rotate(24 191 71)"/>
+  <circle cx="196" cy="182" r="6" fill="#12977A"/>
+  <rect x="52" y="56" width="136" height="12" rx="6" fill="#FF5757"/>
+  <rect x="52" y="176" width="136" height="12" rx="6" fill="#FF5757"/>
+  <rect x="52" y="56" width="12" height="148" rx="6" fill="#E5483F"/>
+  <rect x="176" y="56" width="12" height="148" rx="6" fill="#E5483F"/>
+  <rect x="64" y="94" width="112" height="4" rx="2" fill="#B8C0CF"/>
+  <rect x="64" y="122" width="112" height="4" rx="2" fill="#B8C0CF"/>
+  <rect x="64" y="150" width="112" height="4" rx="2" fill="#B8C0CF"/>
+  <g fill="#D93B3B"><circle cx="80" cy="96" r="11"/><circle cx="102" cy="96" r="11"/><circle cx="160" cy="96" r="11"/></g>
+  <g fill="#FCBF10"><circle cx="80" cy="124" r="11"/><circle cx="138" cy="124" r="11"/><circle cx="160" cy="124" r="11"/></g>
+  <g fill="#12977A"><circle cx="80" cy="152" r="11"/><circle cx="102" cy="152" r="11"/><circle cx="124" cy="152" r="11"/></g>
+</svg>

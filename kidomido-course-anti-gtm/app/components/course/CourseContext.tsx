@@ -35,14 +35,21 @@ interface CourseContextValue {
 
 const CourseContext = createContext<CourseContextValue | null>(null);
 
-export function CourseProvider({ children,uid,owned,plan }: { plan?:string|null, children: React.ReactNode,uid:string,owned:boolean }) {
+interface ProgressBridge {
+  load: () => string[];
+  save: (lesson: string, completed: boolean) => void;
+}
+
+export function CourseProvider({ children,uid,owned,plan,progress }: { progress?:ProgressBridge, plan?:string|null, children: React.ReactNode,uid:string,owned:boolean }) {
   const [state, setState] = useState<CourseState>(DEFAULT_COURSE_STATE);
   const [hydrated, setHydrated] = useState(false);
 
   useEffect(() => {
-    setState({...localCourseStorage(uid).load(),ownedCourses:owned?["anti-gtm"]:[]});
+    const initial = {...localCourseStorage(uid).load()};
+    if (progress) initial.completedLessons = progress.load();
+    setState({...initial,ownedCourses:owned?["anti-gtm"]:[]});
     setHydrated(true);
-  }, [uid,owned]);
+  }, [uid,owned,progress]);
 
   const updateState = useCallback((updater: (prev: CourseState) => CourseState) => {
     setState((prev) => {
@@ -59,6 +66,7 @@ export function CourseProvider({ children,uid,owned,plan }: { plan?:string|null,
 
   const toggleLessonComplete = useCallback(
     (lessonId: string) => {
+      progress?.save(lessonId, !state.completedLessons.includes(lessonId));
       updateState((prev) => {
         const exists = prev.completedLessons.includes(lessonId);
         return {
@@ -69,7 +77,7 @@ export function CourseProvider({ children,uid,owned,plan }: { plan?:string|null,
         };
       });
     },
-    [updateState]
+    [updateState, progress, state.completedLessons]
   );
 
   const markVisited = useCallback(

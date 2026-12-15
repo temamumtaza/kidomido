@@ -20,13 +20,8 @@ import { FoodChainBuilder } from "./FoodChainBuilder";
 import { Glossary, Timestamp } from "./GlossaryAndTimestamp";
 import { CaseStudy } from "./CaseStudy";
 
-export function slugifyHeading(text: string): string {
-  return text
-    .toLowerCase()
-    .replace(/[^a-z0-9\s-]/g, "")
-    .trim()
-    .replace(/\s+/g, "-");
-}
+import {slugifyHeading} from "@/lib/headings";
+export {slugifyHeading};
 
 function getTextFromNode(node: React.ReactNode): string {
   if (typeof node === "string" || typeof node === "number") return String(node);

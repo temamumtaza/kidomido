@@ -15,27 +15,3 @@ if(consent){consent.checked=localStorage.kmAds==='yes';consent.onchange=()=>{loc
 if(pixel)visit()
 if($('#marketing'))$('#marketing').value=localStorage.kmAds||'no'
 if($('#choose'))$('#choose').onclick=()=>{$('dialog').showModal();track('InitiateCheckout')}
-const journal=$('#journal')
-if(journal){
- const values=JSON.parse(sessionStorage.kmJournal||'{}')
- for(const key of ['note','time'])journal.elements[key].value=values[key]||''
- journal.onsubmit=e=>{e.preventDefault();sessionStorage.kmJournal=JSON.stringify(Object.fromEntries(new FormData(journal)));journal.querySelector('span').textContent='Tersimpan selama sesi ini.'}
-}
-$('form[action="/logout"]')?.addEventListener('submit',()=>sessionStorage.removeItem('kmJournal'))
-const complete=$('#complete')
-if(complete){
- const path=complete.getAttribute('hx-post'),status=$('[role=status]'),key='pending-'+$('[data-scope]').dataset.scope+'-'
- function result(ok){
- if(ok)localStorage.removeItem(key+path);else localStorage.setItem(key+path,'1')
- status.textContent=ok?'Progres tersimpan.':'Menunggu koneksi untuk menyimpan progres.'
- }
- complete.addEventListener('htmx:afterRequest',e=>result(e.detail.successful))
- complete.addEventListener('click',e=>{if(!navigator.onLine){e.stopImmediatePropagation();result(false)}},true)
- async function sync(){
- for(const item of Object.keys(localStorage).filter(i=>i.startsWith(key))){
- const url=item.slice(key.length)
- if(!/^\/progress\/\d+\.\d+$/.test(url))continue
- try{const res=await fetch(url,{method:'POST'});if(res.status===204){localStorage.removeItem(item);if(url===path)result(true)}}catch{}
- }}
- addEventListener('online',sync);sync()
-}

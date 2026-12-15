@@ -100,7 +100,7 @@ export function AntiGtmCourseDetailClient({plan}:{plan:string|null}) {
               {course.title}
             </h1>
             <p className="text-sm text-[#D5F1E8] mb-5 max-w-xl">
-              Progres belajar Anda tersimpan otomatis di perangkat ini. Lanjutkan tepat dari lesson terakhir atau pilih modul di bawah.
+              Progres belajar Anda tersimpan otomatis. Lanjutkan tepat dari lesson terakhir atau pilih modul di bawah.
             </p>
 
             <div className="mb-5 max-w-md">
