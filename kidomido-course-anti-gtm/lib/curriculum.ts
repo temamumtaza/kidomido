@@ -88,7 +88,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Trailer & Cara Belajar",
         subtitle: "Peta perjalanan belajar, disclaimer medis, dan pre-test singkat",
         durationRead: "5 menit",
-        durationVideo: "2:49",
+        durationVideo: "3:03",
         freePreview: true,
         video: {
           html: "/videos/l-0-0/index.html",
@@ -118,7 +118,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Apa itu GTM? Normal vs Bermasalah",
         subtitle: "Definisi operasional GTM dan bedanya dengan fase food neophobia",
         durationRead: "7 menit",
-        durationVideo: "3:33",
+        durationVideo: "3:35",
         freePreview: true,
         video: {
           html: "/videos/l-1-1/index.html",
@@ -136,7 +136,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Tiga Jebakan Pengasuhan",
         subtitle: "Suap paksa, makan sambil distraksi, dan kompensasi susu berlebih",
         durationRead: "8 menit",
-        durationVideo: "3:13",
+        durationVideo: "3:19",
         video: {
           html: "/videos/l-1-2/index.html",
           mp4: "/videos/l-1-2.mp4",
@@ -193,7 +193,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Suasana Meja Makan, Screen Time & Pola Pengasuh",
         subtitle: "Mengapa layar memicu makan pasif, dampak tekanan emosi, menyamakan aturan serumah, & Matriks 11 Pemicu",
         durationRead: "8 menit",
-        durationVideo: "4:30",
+        durationVideo: "4:36",
         isMedical: false,
         video: {
           html: "/videos/l-2-2/index.html",
@@ -252,7 +252,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Empat Pilar MPASI WHO & IDAI",
         subtitle: "Timely, Adequate, Safe, Properly Fed & tanda kesiapan oromotor 6 bulan",
         durationRead: "8 menit",
-        durationVideo: "4:19",
+        durationVideo: "3:53",
         video: {
           html: "/videos/l-3-1/index.html",
           mp4: "/videos/l-3-1.mp4",
@@ -269,7 +269,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Tangga Tekstur, Frekuensi & Porsi per Usia",
         subtitle: "Panduan praktis 6–8 bulan, 9–11 bulan, dan 12–23 bulan",
         durationRead: "9 menit",
-        durationVideo: "4:39",
+        durationVideo: "3:54",
         video: {
           html: "/videos/l-3-2/index.html",
           mp4: "/videos/l-3-2.mp4",
@@ -318,7 +318,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Tiga Pilar Feeding Rules & Ergonomi Duduk",
         subtitle: "Jadwal, lingkungan, prosedur 30 menit, dan postur high chair stabil",
         durationRead: "9 menit",
-        durationVideo: "4:00",
+        durationVideo: "3:49",
         video: {
           html: "/videos/l-4-1/index.html",
           mp4: "/videos/l-4-1.mp4",
@@ -335,7 +335,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Division of Responsibility + Protokol 7 Langkah",
         subtitle: "Membagi peran tanpa konflik dan langkah tenang saat anak menolak makan",
         durationRead: "10 menit",
-        durationVideo: "4:13",
+        durationVideo: "4:05",
         video: {
           html: "/videos/l-4-2/index.html",
           mp4: "/videos/l-4-2.mp4",
@@ -394,7 +394,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Red Flags Pertumbuhan & Klinis",
         subtitle: "Cara membaca kurva WHO/KMS dan mengenali tanda bahaya klinis",
         durationRead: "10 menit",
-        durationVideo: "4:33",
+        durationVideo: "4:07",
         isMedical: true,
         video: {
           html: "/videos/l-5-1/index.html",
