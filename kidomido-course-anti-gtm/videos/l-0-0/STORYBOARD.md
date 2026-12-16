@@ -41,7 +41,7 @@
 
 - still: boards/stills/frame-03.png
 - act: Act 2: Peta 5 Modul & Batas Edukasi
-- words: Di kelas ini, kita akan melangkah berurutan lewat lima modul. Di Modul 1, kita membedah fenomena GTM, tiga jebakan pengasuhan tersering, dan data ilmiahnya secara jujur. Lalu di Modul 2, kita jadi detektif tenang—menyaring akar medis seperti anemia, alergi, atau sembelit, sekaligus sebelas pemicu non-medis di rumah.
+- words: Di kelas ini, kita akan melangkah berurutan lewat lima modul. Di Modul 1, kita membedah fenomena GTM, tiga jebakan pengasuhan tersering, dan data ilmiahnya secara jujur. Lalu di Modul 2, kita jadi detektif tenang—memetakan sebelas pemicu non-medis di rumah, sekaligus menyaring akar medis seperti anemia, alergi, atau sembelit.
 - description: Panggung color-block Slate `#45557A` dengan angka hantu "01–02" di tepi bawah. Dua kartu putih bersudut membulat melayang bersudut 3D lembut dihubungkan garis orbit Teal: kiri bertajuk pill miring Slate "Modul 01 · Fenomena & Data Ilmiah" (ikon grafik batang mini + 3 ikon jebakan); kanan bertajuk pill miring Teal "Modul 02 · Detektif Akar Masalah" (ikon kaca pembesar dengan 4 titik orbit: medis, cerna, sensori, non-medis). Transisi keluar: kamera melakukan zoom-dive menembus lensa kaca pembesar Modul 02 menuju panggung terang Frame 5.
 - source_on_screen: Sumber: Kerangka Kurikulum Berbasis Pedoman WHO (2023) & IDAI (2015)
 

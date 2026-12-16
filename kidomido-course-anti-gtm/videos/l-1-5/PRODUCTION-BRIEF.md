@@ -63,7 +63,7 @@
 | **10.009 anak** | *"sepuluh ribu sembilan anak"* | Jangan dibaca *"sepuluh koma nol"* |
 | **15.348 anak** | *"lima belas ribu tiga ratus empat puluh delapan anak"* | Tenang & jelas |
 | **baduta** | *"ba-du-ta"* | Bawah dua tahun (6–24 bln — persis seperti sampel Pekanbaru!) |
-| **WHO / IDAI / MPASI / GTM** | *"we-ha-o"* / *"i-da-i"* / *"em-pe-a-si"* / *"ge-te-em"* | Ejaan baku Indonesia |
+| **WHO / IDAI / MPASI / GTM** | *"we-ha-o"* / *"i-de-a-i"* / *"em-pe-a-si"* / *"ge-te-em"* | Ejaan baku Indonesia |
 | **buang air besar** | Diucapkan utuh di VO (bukan singkatan *"BAB"* agar TTS tidak membacanya *"bab buku"*) | Di layar ditulis ringkas `Pola BAB` |
 | **Pérez-Escamilla / GERD / ISK / ADB** *(on-screen)* | Diucapkan natural dalam Bahasa Indonesia di VO (*"kerangka responsif"*, *"refluks"*, *"infeksi saluran kemih"*, *"anemia"*) | Istilah medis singkat tetap muncul di kartu layar |
 
@@ -90,7 +90,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
   --file videos/l-1-5/vo-script.txt \
   --out videos/l-1-5/assets/vo.wav \
   --voice Zephyr \
-  --instructions "Bacakan dalam Bahasa Indonesia yang sangat hangat, membebaskan rasa bersalah orang tua, tajam namun ramah saat menjelaskan literasi riset, dan penuh semangat tenang di penutup Modul 1. Tempo sekitar 128 kata per menit, artikulasi sangat jernih pada setiap persentase dan angka ribuan (10.009 dibaca sepuluh ribu sembilan; 15.348 dibaca lima belas ribu tiga ratus empat puluh delapan). Eja akronim Indonesia secara natural: GTM (ge-te-em), WHO (we-ha-o), IDAI (i-da-i), MPASI (em-pe-a-si). Lafalkan Feeding Rules, Elorriaga, dan responsive feeding dengan natural."
+  --instructions "Bacakan dalam Bahasa Indonesia yang sangat hangat, membebaskan rasa bersalah orang tua, tajam namun ramah saat menjelaskan literasi riset, dan penuh semangat tenang di penutup Modul 1. Tempo sekitar 128 kata per menit, artikulasi sangat jernih pada setiap persentase dan angka ribuan (10.009 dibaca sepuluh ribu sembilan; 15.348 dibaca lima belas ribu tiga ratus empat puluh delapan). Eja akronim Indonesia secara natural: GTM (ge-te-em), WHO (we-ha-o), IDAI (i-de-a-i), MPASI (em-pe-a-si). Lafalkan Feeding Rules, Elorriaga, dan responsive feeding dengan natural."
 ```
 
 ### Arahan Musik Bed (BGM) & Ducking
@@ -145,7 +145,7 @@ Di bawah video ini, luangkan **dua menit** mengisi **Audit Awal Kebiasaan Meja M
 
 ### [s08 · 2:50–3:09] Jembatan ke Modul 2 — Siapkan Tiga Bekal Detektif *(41 kata)*
 `[bersemangat lembut, memandu ke babak baru]`  
-Setelah ini, kita melangkah ke **Modul 2** menjadi **detektif tenang**, menyaring **anemia, alergi, sembelit, refluks**, atau **infeksi saluran kemih**, serta **sebelas pemicu non-medis**. `[jeda 0.3s]` Cukup siapkan catatan ringkas **pola buang air besar**, **volume susu harian**, dan **kurva berat badan** tiga bulan terakhir. `[jeda 0.4s]`
+Setelah ini, kita melangkah ke **Modul 2** menjadi **detektif tenang**, memetakan **sebelas pemicu non-medis** di rumah terlebih dulu, lalu menyaring **anemia, alergi, sembelit, refluks**, atau **infeksi saluran kemih**. `[jeda 0.3s]` Cukup siapkan catatan ringkas **pola buang air besar**, **volume susu harian**, dan **kurva berat badan** tiga bulan terakhir. `[jeda 0.4s]`
 
 ### [s09 · 3:09–3:25] Finale Modul 1 — Selamat, Bunda dan Ayah! *(33 kata)*
 `[penuh syukur, merayakan dengan hangat]`  
@@ -301,15 +301,15 @@ Setelah ini, kita melangkah ke **Modul 2** menjadi **detektif tenang**, menyarin
   1. Dasar: Off-white `#F6F7F4`.
   2. Bloom: Halo lembut Teal `#D5F1E8` di sisi kanan (mengelilingi kartu Modul 2).
   3. Lapisan Kedalaman: Teks hantu `"MODUL 2"` (`Fredoka 700`, `280px`, Navy `opacity 0.05`).
-- **Komposisi Layar (`1920×1080`):** Atas (`y: 120..560`): jalur progres besar `bridge-m1-to-m2.svg` — Kiri lencana selesai `Modul 1 ✓` (Slate-Teal) → panah menyala Teal → Kanan kartu besar `Modul 2 · Detektif Akar Medis & Non-Medis`. Bawah (`y: 650..870`): 3 chip bekal putih sejajar (`520×170px`, gap `45px`, tanpa left-border stripe).
+- **Komposisi Layar (`1920×1080`):** Atas (`y: 120..560`): jalur progres besar `bridge-m1-to-m2.svg` — Kiri lencana selesai `Modul 1 ✓` (Slate-Teal) → panah menyala Teal → Kanan kartu besar `Modul 2 · Detektif Akar Non-Medis & Medis`. Bawah (`y: 650..870`): 3 chip bekal putih sejajar (`520×170px`, gap `45px`, tanpa left-border stripe).
 - **Visual Hero:**
-  - **Kartu Besar `Modul 2`:** Ikon kaca pembesar datar + chip tag: `ADB (Anemia)`, `Alergi`, `Sembelit`, `GERD (Refluks)`, `ISK`, dan pill Star Yellow **`+ 11 Pemicu Non-Medis`**.
+  - **Kartu Besar `Modul 2`:** Ikon kaca pembesar datar + pill Star Yellow **`11 Pemicu Non-Medis (70%)`** di depan, diikuti chip tag saringan medis (`30%`): `ADB (Anemia)`, `Alergi`, `Sembelit`, `GERD (Refluks)`, `ISK`.
   - **3 Chip Bekal Detektif (Bawah):**
     1. Chip `#D5F1E8` (`clipboard-check`) — **`1. Pola BAB`** *(Konsistensi & frekuensi)*
     2. Chip `#FFF2C7` (`milk`) — **`2. Volume Susu 24 Jam`** *(Total mililiter harian)*
     3. Chip `#E8EBF2` (`trending-up`) — **`3. Kurva BB 3 Bulan Terakhir`** *(Buku KIA / WHO)*
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `Saat VO: "Modul 2 menjadi detektif tenang, menyaring anemia, alergi, sembelit, refluks, atau infeksi saluran kemih, serta sebelas pemicu non-medis"` (`2:56.8`) → Jalur panah menyala penuh dari `Modul 1 ✓` ke Kartu `Modul 2`; chip tag medis & `11 Pemicu Non-Medis` muncul beruntun.
+  - `Saat VO: "Modul 2 menjadi detektif tenang, memetakan sebelas pemicu non-medis di rumah terlebih dulu, lalu menyaring anemia, alergi, sembelit, refluks, atau infeksi saluran kemih"` (`2:56.8`) → Jalur panah menyala penuh dari `Modul 1 ✓` ke Kartu `Modul 2`; pill `11 Pemicu Non-Medis` muncul lebih dulu, diikuti chip tag saringan medis beruntun.
   - `Saat VO: "pola buang air besar, volume susu harian, dan kurva berat badan tiga bulan terakhir"` (`3:06.5`) → 3 kartu bekal bawah memantul masuk satu per satu.
 - **Sitasi Mikro di Layar:** Tidak ada (peta lanjutan kurikulum Modul 1 → Modul 2).
 - **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift `x: +12px → -12px`. **Transisi keluar (`3:08.2–3:09.0`):** Sapuan **diagonal blok Navy `#1A2744` + tepian tipis Teal `#12977A`** meluncur cepat dari kanan-bawah menutup kanvas menuju panggung finale `s09`.

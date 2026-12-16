@@ -80,8 +80,8 @@
 
 - still: boards/stills/frame-07.png
 - act: Act 3: Lepas Rasa Bersalah & Siap ke Modul 2
-- words: Setelah ini, kita melangkah ke Modul 2 menjadi detektif tenang—menyaring anemia, alergi, sembelit, refluks, atau infeksi saluran kemih, serta 11 pemicu non-medis. Cukup siapkan catatan ringkas pola BAB, volume susu harian, dan kurva berat badan 3 bulan terakhir.
-- description: Kanvas Off-white `#F6F7F4` dengan jalur progres besar: lencana selesai `Modul 1 ✓` (Slate-Teal) mengarah dengan panah menyala ke kartu besar `Modul 2 · Detektif Akar Medis & Non-Medis` (ikon kaca pembesar: ADB, alergi, sembelit, GERD, ISK, 11 pemicu). Di baris bawah tampil 3 chip bekal Teal tint: "Pola BAB", "Volume Susu 24 Jam", dan "Kurva BB 3 Bulan". Transisi keluar: sapuan diagonal Navy `#1A2744` meluncur menutup layar menuju finale Frame 9.
+- words: Setelah ini, kita melangkah ke Modul 2 menjadi detektif tenang—memetakan 11 pemicu non-medis di rumah terlebih dulu, lalu menyaring anemia, alergi, sembelit, refluks, atau infeksi saluran kemih. Cukup siapkan catatan ringkas pola BAB, volume susu harian, dan kurva berat badan 3 bulan terakhir.
+- description: Kanvas Off-white `#F6F7F4` dengan jalur progres besar: lencana selesai `Modul 1 ✓` (Slate-Teal) mengarah dengan panah menyala ke kartu besar `Modul 2 · Detektif Akar Non-Medis & Medis` (ikon kaca pembesar: 11 pemicu non-medis dulu, lalu saringan ADB, alergi, sembelit, GERD, ISK). Di baris bawah tampil 3 chip bekal Teal tint: "Pola BAB", "Volume Susu 24 Jam", dan "Kurva BB 3 Bulan". Transisi keluar: sapuan diagonal Navy `#1A2744` meluncur menutup layar menuju finale Frame 9.
 - source_on_screen: — (peta lanjutan kurikulum Modul 1 → Modul 2)
 
 ## Frame 9: Finale Modul 1 — Selamat, Bunda dan Ayah! (183–198s)
