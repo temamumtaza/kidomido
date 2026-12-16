@@ -83,7 +83,7 @@ Setiap unit dirancang sesuai kebutuhannya: **11 unit inti berformat video visual
 ### Modul 1 — Memahami GTM & Realitas di Rumah (3 Unit)
 Memahami apa itu GTM secara objektif, mengenali tiga jebakan pengasuhan tersering, serta melihat alasan pentingnya menata pola makan sedini mungkin tanpa panik.
 
-- **Lesson 1.1 — Apa itu GTM? Normal vs Bermasalah** *(Video 3:29 · Baca 7 menit · Preview Gratis)*
+- **Lesson 1.1 — Apa itu GTM? Normal vs Bermasalah** *(Video 3:33 · Baca 7 menit · Preview Gratis)*
   Definisi operasional GTM menurut IDAI (menutup mulut, memalingkan kepala, menyembur, mengemut, melepeh) dan perbedaannya dengan fase *food neophobia* normal.
 - **Lesson 1.2 — Tiga Jebakan Pengasuhan** *(Video 3:13 · Baca 8 menit)*
   Bedah bukti ilmiah di balik suap paksa (*pressuring feeding*), makan sambil distraksi/berkeliling, dan jebakan kompensasi susu yang memicu kenyang semu (*early satiety*) serta menekan asupan zat besi (rincian batas susu harian dan kalkulatornya dibedah tuntas di Modul 2).
@@ -96,7 +96,7 @@ Memahami apa itu GTM secara objektif, mengenali tiga jebakan pengasuhan terserin
 ### Modul 2 — Membedah Akar Masalah (4 Unit)
 Menelusuri akar penyebab GTM dengan tenang, ringkas, dan mudah dipahami — mulai dari 3 unit pemicu harian yang paling sering dialami keluarga, lalu ditutup 1 panduan skrining ringkas untuk kondisi kesehatan yang kerap menyamar sebagai GTM.
 
-- **Lesson 2.1 — Rasa, Tekstur, Oromotor & Tumbuh Gigi** *(Video 4:15 · Baca 7 menit)*
+- **Lesson 2.1 — Rasa, Tekstur, Oromotor & Tumbuh Gigi** *(Video 4:17 · Baca 7 menit)*
   Kenapa si kecil bosan rasa/suhu, mengemut (*pocketing*) vs melepeh, pentingnya naik tekstur tepat waktu sebelum usia 9–10 bulan (**Uji Penyet Dua Jari**), mengenali bercak putih kapur sebagai pemicu ngilu, serta panduan aman tumbuh gigi (termasuk larangan gel benzokain/lidokain AAP 2025 & FDA 2024).
 - **Lesson 2.2 — Suasana Meja Makan, Screen Time & Pola Pengasuh** *(Video 4:30 · Baca 8 menit)*
   Batas *screen time* WHO (2019), bukti Avery (2017) bahwa TV menyala tetap mengganggu makan bersama, rencana sapih layar bertahap 7 hari, memahami jam ngantuk, dorongan makan mandiri (*teknik dua sendok*), karakter *small eater*, skrip hangat menyamakan 3 aturan sederhana serumah, plus **Matriks Interaktif 11 Pemicu Harian**.
