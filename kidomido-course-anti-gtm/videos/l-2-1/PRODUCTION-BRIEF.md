@@ -1,4 +1,4 @@
-# Production Brief — Lesson 2.1: Pemicu Non-Medis 1 — Rasa, Tekstur, Sensori & Tumbuh Gigi
+# Production Brief — Lesson 2.1: Rasa, Tekstur, Sensori & Tumbuh Gigi
 
 > **Paket Produksi Siap Eksekusi (HyperFrames / Motion Graphics · Palette v1.1 "Teal Kalem")**
 > Dokumen ini adalah spesifikasi penyutradaraan, audio, koreografi visual, dan verifikasi medis lengkap untuk video **Lesson 2.1** Kursus Anti-GTM KidoMido (struktur baru Modul 2: **5 Non-Medis `2.1`–`2.5` → 2 Medis `2.6`–`2.7`**). Seluruh klaim, data, dan nuansa ilmiah telah disinkronkan 100% dengan `content/modul-02/02-01-pemicu-non-medis-sensori-gigi.mdx` dan `research/modul-02-evidence.md`.
@@ -10,7 +10,7 @@
 | Atribut | Spesifikasi |
 | :--- | :--- |
 | **ID Lesson / Folder** | `2.1` · `videos/l-2-1/` (HTML: `/videos/l-2-1/index.html`, MP4: `/videos/l-2-1.mp4`, Poster: `/videos/l-2-1.jpg`, Captions: `/videos/l-2-1.vtt`) |
-| **Judul & Subjudul** | **Pemicu Non-Medis 1: Rasa, Tekstur, Sensori & Tumbuh Gigi** — *Membedah kebosanan menu, mengemut (pocketing), kepekaan sensori, dan tumbuh gigi secara aman* |
+| **Judul & Subjudul** | **Rasa, Tekstur, Sensori & Tumbuh Gigi** — *Membedah kebosanan menu, mengemut (pocketing), kepekaan sensori, dan tumbuh gigi secara aman* |
 | **Sumber MDX & Evidence** | `content/modul-02/02-01-pemicu-non-medis-sensori-gigi.mdx` · `research/modul-02-evidence.md` · 8 sumber terverifikasi (`idai-2015-gtm`, `rsa-ugm-2025-gtm`, `idai-2020-nutrisi-bayi-batita`, `wilson-2021-oral-sensorimotor`, `coulthard-2018-sensory-play`, `aap-healthychildren-2025-teething`, `fda-2024-teething-benzocaine`, `aapd-2025-ecc-policy`) |
 | **Target Durasi & Frame** | **4:23** (`263 detik`, `7.890 frame` @ `30 fps`, resolusi `1920×1080`, HTML + CSS + GSAP 3 `window.__timelines`) |
 | **Jumlah Kata VO & Ritme** | **570 kata** (plain text eksak di `videos/l-2-1/vo-script.txt`), ritme hangat **~130,0 WPM** (rentang target `128–132 WPM`) |

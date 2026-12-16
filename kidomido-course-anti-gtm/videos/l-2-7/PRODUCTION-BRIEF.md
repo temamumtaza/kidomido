@@ -1,6 +1,6 @@
-# Production Brief — Lesson 2.7: Akar Medis Samar di Luar Pencernaan — ISK/Fimosis & Laringomalasia (`videos/l-2-7/`)
+# Production Brief — Lesson 2.7: ISK/Fimosis & Laringomalasia (`videos/l-2-7/`)
 
-Dokumen ini adalah panduan produksi menyeluruh (*all-out*) siap eksekusi untuk Motion Designer / HyperFrames Engineer dan Voice Director dalam memproduksi video **Lesson 2.7 — Akar Medis Samar di Luar Pencernaan: ISK/Fimosis & Laringomalasia** sebagai penutup **Modul 2** Kursus Anti-GTM KidoMido (jembatan menuju **Modul 3 — Lesson 3.1: Empat Pilar MPASI WHO & IDAI**).
+Dokumen ini adalah panduan produksi menyeluruh (*all-out*) siap eksekusi untuk Motion Designer / HyperFrames Engineer dan Voice Director dalam memproduksi video **Lesson 2.7 — ISK/Fimosis & Laringomalasia** sebagai penutup **Modul 2** Kursus Anti-GTM KidoMido (jembatan menuju **Modul 3 — Lesson 3.1: Empat Pilar MPASI WHO & IDAI**).
 
 ---
 
@@ -9,7 +9,7 @@ Dokumen ini adalah panduan produksi menyeluruh (*all-out*) siap eksekusi untuk M
 | Atribut | Spesifikasi |
 | :--- | :--- |
 | **ID Video & Folder** | `l-2-7` · `videos/l-2-7/` (Output: `public/videos/l-2-7.mp4`, `l-2-7.jpg`, `l-2-7.vtt`) |
-| **Judul & Subjudul** | **Akar Medis Samar di Luar Pencernaan: ISK/Fimosis & Laringomalasia** — *Tiga penyebab medis di luar lambung yang gejalanya kerap menyamar sebagai GTM biasa* |
+| **Judul & Subjudul** | **ISK/Fimosis & Laringomalasia** — *Tiga penyebab medis di luar lambung yang gejalanya kerap menyamar sebagai GTM biasa* |
 | **Sumber MDX & Evidence** | `content/modul-02/02-07-akar-medis-samar-isk-laringomalasia.mdx` · `research/modul-02-evidence.md` (`M2-C07`, `M2-C08`, rujukan silang BBD/konstipasi Lesson 2.6) |
 | **Resolusi & Mesin Render** | `1920×1080` (16:9), `30 fps`, HyperFrames (HTML + CSS + GSAP 3 `window.__timelines`, SVG inline murni) |
 | **Target Durasi** | **~4:24** (`264 detik` termasuk jeda transisi morfik ~0,6–0,9s/scene; kisaran bicara efektif `4:15–4:24`, tepat dalam target `4:15–4:30` & frontmatter `4:15`) |

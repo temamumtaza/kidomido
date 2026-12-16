@@ -105,13 +105,13 @@ Untuk setiap video `videos/l-X-Y/`:
 | **1.3** | `l-1-3` | Data Epidemiologi & Kenapa GTM Serius | 10 | 497 | `3:49` | `43.0 KB` | `videos/l-1-3/PRODUCTION-BRIEF.md` · `videos/l-1-3/vo-script.txt` |
 | **1.4** | `l-1-4` | Screen Time & Makan Pasif | 9 | 461 | `3:33` | `40.3 KB` | `videos/l-1-4/PRODUCTION-BRIEF.md` · `videos/l-1-4/vo-script.txt` |
 | **1.5** | `l-1-5` | Feeding Rules: Data Penerapannya di Indonesia | 9 | 449 | `3:27` | `41.5 KB` | `videos/l-1-5/PRODUCTION-BRIEF.md` · `videos/l-1-5/vo-script.txt` |
-| **2.1** | `l-2-1` | Pemicu Non-Medis 1: Rasa, Tekstur, Sensori & Tumbuh Gigi | 10 | 570 | `4:23` | `49.5 KB` | `videos/l-2-1/PRODUCTION-BRIEF.md` · `videos/l-2-1/vo-script.txt` |
-| **2.2** | `l-2-2` | Pemicu Non-Medis 2: Suasana Meja Makan, Emosi & Pengasuh | 10 | 580 | `4:28` | `49.0 KB` | `videos/l-2-2/PRODUCTION-BRIEF.md` · `videos/l-2-2/vo-script.txt` |
+| **2.1** | `l-2-1` | Rasa, Tekstur, Sensori & Tumbuh Gigi | 10 | 570 | `4:23` | `49.5 KB` | `videos/l-2-1/PRODUCTION-BRIEF.md` · `videos/l-2-1/vo-script.txt` |
+| **2.2** | `l-2-2` | Suasana Meja Makan, Emosi & Konsistensi Pengasuh | 10 | 580 | `4:28` | `49.0 KB` | `videos/l-2-2/PRODUCTION-BRIEF.md` · `videos/l-2-2/vo-script.txt` |
 | **2.3** | `l-2-3` | Sinyal Lapar–Kenyang Rusak: Grazing, Kontrol & Overfeeding Susu | 11 | 605 | `4:39` | `54.7 KB` | `videos/l-2-3/PRODUCTION-BRIEF.md` · `videos/l-2-3/vo-script.txt` |
 | **2.4** | `l-2-4` | Oromotor, Keterlambatan Tekstur & Kesehatan Gigi-Mulut | 10 | 646 | `4:58` | `50.3 KB` | `videos/l-2-4/PRODUCTION-BRIEF.md` · `videos/l-2-4/vo-script.txt` |
 | **2.5** | `l-2-5` | Peta Perilaku Makan: Picky Eater vs Problem Feeder & PFD | 11 | 666 | `5:07` | `54.1 KB` | `videos/l-2-5/PRODUCTION-BRIEF.md` · `videos/l-2-5/vo-script.txt` |
-| **2.6** | `l-2-6` | Akar Medis Tersering: ADB & Saluran Cerna (APSS, Konstipasi, GERD) | 11 | 629 | `4:50` | `53.0 KB` | `videos/l-2-6/PRODUCTION-BRIEF.md` · `videos/l-2-6/vo-script.txt` |
-| **2.7** | `l-2-7` | Akar Medis Samar di Luar Pencernaan: ISK/Fimosis & Laringomalasia | 10 | 561 | `4:19` | `45.8 KB` | `videos/l-2-7/PRODUCTION-BRIEF.md` · `videos/l-2-7/vo-script.txt` |
+| **2.6** | `l-2-6` | Anemia Defisiensi Besi (ADB) & Saluran Cerna (APSS, Konstipasi, GERD) | 11 | 629 | `4:50` | `53.0 KB` | `videos/l-2-6/PRODUCTION-BRIEF.md` · `videos/l-2-6/vo-script.txt` |
+| **2.7** | `l-2-7` | ISK/Fimosis & Laringomalasia | 10 | 561 | `4:19` | `45.8 KB` | `videos/l-2-7/PRODUCTION-BRIEF.md` · `videos/l-2-7/vo-script.txt` |
 | **3.1** | `l-3-1` | Empat Pilar MPASI WHO & IDAI | 10 | 570 | `4:23` | `46.1 KB` | `videos/l-3-1/PRODUCTION-BRIEF.md` · `videos/l-3-1/vo-script.txt` |
 | **3.2** | `l-3-2` | Tangga Tekstur, Frekuensi & Porsi per Usia | 10 | 619 | `4:46` | `45.1 KB` | `videos/l-3-2/PRODUCTION-BRIEF.md` · `videos/l-3-2/vo-script.txt` |
 | **3.3** | `l-3-3` | Kepadatan Energi & Komposisi Menu | 10 | 612 | `4:42` | `47.3 KB` | `videos/l-3-3/PRODUCTION-BRIEF.md` · `videos/l-3-3/vo-script.txt` |
