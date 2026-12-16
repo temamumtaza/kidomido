@@ -60,7 +60,7 @@ export function Glossary({
           </span>
           <span className="block text-xs leading-relaxed text-[#E6EEF8]">
             {entry?.shortDef ??
-              "Istilah klinis/gizi yang dibahas lebih lanjut di glosarium KidoMido."}
+              "Istilah klinis/gizi yang dibahas lebih lanjut di glosarium Kidomido."}
           </span>
         </span>
       )}

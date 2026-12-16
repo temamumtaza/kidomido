@@ -360,7 +360,7 @@ function HyperFramesRunnerInner() {
       />
       {status === "loading" && (
         <div className="absolute inset-0 flex items-center justify-center bg-[#0F1A30] text-white font-display text-sm">
-          Memuat video interaktif KidoMido...
+          Memuat video interaktif Kidomido...
         </div>
       )}
     </div>

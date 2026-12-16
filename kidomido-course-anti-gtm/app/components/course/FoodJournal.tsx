@@ -280,7 +280,7 @@ export function FoodJournal() {
         <div className="rounded-2xl bg-[#F6F7F4] p-6 text-center">
           <img
             src="/brand/illo-journal.svg"
-            alt="Ilustrasi buku jurnal makan KidoMido"
+            alt="Ilustrasi buku jurnal makan Kidomido"
             className="mx-auto mb-3 h-24 w-24"
           />
           <p className="font-display text-base font-bold text-[#1A2744] mb-1!">
