@@ -13,6 +13,8 @@
 | **Judul & Subjudul** | **Red Flags Pertumbuhan & Klinis** — *Cara membaca kurva WHO/KMS dan mengenali tanda bahaya klinis* |
 | **Sumber MDX & Evidence** | [05-01-red-flags-pertumbuhan-klinis.mdx](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/content/modul-05/05-01-red-flags-pertumbuhan-klinis.mdx) · [modul-05-evidence.md](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/research/modul-05-evidence.md) (`M5-C01`, `M5-C02`) · 10 sumber primer & pendukung terverifikasi (`kemenkes-2020-pmk2-antropometri`, `who-2009-growth-velocity`, `who-2009-weight-velocity-tables`, `nice-2017-ng75-faltering-growth`, `fkuns-kolegium-modul-gagal-tumbuh`, `kerzner-2015-feeding-difficulties`, `pergeline-2025-pfd-review`, `lee-2024-smj-feeding-problems`, `jung-2016-multidisciplinary-feeding`, `yang-2017-feeding-difficulties`) |
 | **Prinsip Narasi vs Visual** | **Presentasi Natural × Visual Detail Seimbang (*Voice Guides, Visual Details*)** — VO mengalir tenang dan hangat layaknya dokter/edukator parenting berbicara langsung di depan papan grafis interaktif (bebas dikte pasal Permenkes, deret gramasi kaku, cabang persentil gaya undang-undang, maupun daftar istilah medis beruntun), sementara layar menyajikan sumber & tahun lengkap, tabel *weight increment* P5 WHO (2009) 5 rentang, tangga persentil lengkap NICE NG75 (2017), dua kelompok penuh Kerzner (2015) + `65,5%` Jung (2016), dan triase IGD vs Sp.A secara bertahap (*progressive reveal* / *spotlight* / *scrubber*) sehingga tetap **bold kinetik, lega, anti-slide PowerPoint, dan anti-website** |
+| **Ritme Editing & Densitas Visual** | **Hyper-Editing / Kinetic Editing · Fast-Paced Rapid Cuts (Hampir Tiap Kata Ada Visualnya):** Tipografi bold Fredoka super kinetik dengan potongan cepat (`0.15s–0.28s` *snap-slam* / *whip-cut* / *match-cut* / *punch-in*), dan hampir setiap `1–3 kata` (`0.3–1.2 detik` mengikuti `vo-sXX.transcript.json`) wajib memicu kejadian visual nyata. Dilarang layar diam > `1.2 detik` saat VO berbicara. |
+| **Engine TTS & Urutan Terkunci** | **WAJIB BERURUTAN:** (1) Generate VO per scene **DULU** via **HeyGen TTS bawaan HyperFrames (`hf-media`, engine `Orca`, Bahasa Indonesia, suara `Putri – Soft & Friendly`)** + word timestamps `vo-sXX.transcript.json` → (2) Susun **Storyboard & Word-Level Beat Sheet** terkunci ke timestamp aktual VO → (3) Bangun komposisi HyperFrames sinkron tiap kata dengan BGM auto-ducking & SFX rapat. |
 | **Target Durasi & Frame** | **4:07** (`247 detik`, `7.410 frame` @ `30 fps`, resolusi `1920×1080`, HTML + CSS + GSAP 3 `window.__timelines`) |
 | **Jumlah Kata VO & Ritme** | **538 kata** (plain text di [vo-script.txt](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-5-1/vo-script.txt)), ritme efektif tenang-protektif **~130,7 WPM** (bicara aktif ~`135 WPM` + jeda napas antar-scene) |
 | **Jumlah Scene** | **10 Scene** (`s01`–`s10`), 4 Act terstruktur + jembatan ke Lesson `5.2` |
@@ -56,7 +58,7 @@
 
 ### Panduan Pelafalan Istilah Medis & Bahasa Inggris
 
-| Istilah | Pelafalan Panduan (Bahasa Indonesia / Gemini TTS) | Catatan |
+| Istilah | Pelafalan Panduan (Bahasa Indonesia / HeyGen Orca — Putri) | Catatan |
 | :--- | :--- | :--- |
 | *weight faltering* | **WEIT FOL-te-ring** | Jelas & lembut saat memperkenalkan alarm dini (`s02`) |
 | *Buku KIA* | **bu-ku ka-i-a** | Lancar natural Indonesia (`s02`) |
@@ -86,16 +88,14 @@
   - `s10`: Hangat dan mengarahkan mulus ke Lesson `5.2`.
 - **Target Mixing & Loudness:** VO **`-14 LUFS`** integrated (`true peak ≤ -1,0 dBTP`).
 
-### Perintah CLI OpenRouter TTS (Siap Copy-Paste)
+### Spesifikasi Generate VO Wajib (HeyGen TTS · `hf-media` · Engine `Orca`)
 
-```bash
-PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" \
-node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs \
-  --file videos/l-5-1/vo-script.txt \
-  --out videos/l-5-1/assets/vo.wav \
-  --voice Zephyr \
-  --instructions "Bacakan dalam Bahasa Indonesia yang sangat natural, hangat, tenang, dan terpercaya seperti dokter anak atau edukator parenting yang sedang mempresentasikan papan grafik interaktif langsung di depan Bunda dan Ayah — bukan gaya membaca buku teks, pasal peraturan, atau berita darurat. Jaga tempo santai sekitar 130 sampai 135 kata per menit dengan jeda napas alami; perlambat halus pada penjelasan dua tingkat urgensi IGD dan Dokter Spesialis Anak agar sangat jernih namun tetap menenangkan (anti-panik). Lafalkan istilah berikut dengan mulus dan ramah telinga: weight faltering (WEIT FOL-te-ring), Buku KIA (bu-ku ka-i-a), Kemenkes (ke-MEN-kes), Red Flag Checker (red fleg CE-ker), red flag / red flags (red fleg / red flegs), feeding rules (FI-ding ruls), sDOR (es-dor), Food Journal (fud JUR-nal), IGD (i-ge-de), dan Dental Home (DEN-tal HOUM)."
-```
+- **Engine TTS Wajib:** **HeyGen TTS bawaan HyperFrames (`hf-media`, engine `Orca`)**
+- **Bahasa & Suara Wajib:** **Bahasa Indonesia (`id`) — `Putri – Soft & Friendly`** (seragam di seluruh 11 video inti Kidomido)
+- **Input Naskah:** `videos/l-5-1/vo-script.txt` (pecah tepat **10 paragraf = `s01`–`s10`**, 100% plain text bebas markdown/emoji)
+- **Output Wajib per Scene:** `public/videos/l-5-1/assets/audio/vo-s01.mp3`..`vo-s10.mp3` beserta word-level timestamps `vo-s01.transcript.json`..`vo-s10.transcript.json`
+- **Urutan Produksi Terkunci (JANGAN LOMPAT!):** **(1) Generate VO dulu** untuk seluruh 10 scene + ukur durasi aktual tiap clip via `ffprobe` → **(2) Susun Storyboard & Word-Level Beat Sheet (`STORYBOARD-BEATS.md`)** yang memetakan **hampir setiap `1–3 kata` (`0.3–1.2 detik`)** ke visual *Hyper-Editing / Rapid Cuts* → **(3) Bangun komposisi HTML/GSAP** dengan Track 2 `voiceover` sudah terpasang sejak preview pertama.
+- **Catatan Intonasi & Pelafalan (QC Audio / Talent Opsional):** *"Bacakan dalam Bahasa Indonesia yang sangat natural, hangat, tenang, dan terpercaya seperti dokter anak atau edukator parenting yang sedang mempresentasikan papan grafik interaktif langsung di depan Bunda dan Ayah — bukan gaya membaca buku teks, pasal peraturan, atau berita darurat. Jaga tempo santai sekitar 130 sampai 135 kata per menit dengan jeda napas alami; perlambat halus pada penjelasan dua tingkat urgensi IGD dan Dokter Spesialis Anak agar sangat jernih namun tetap menenangkan (anti-panik). Lafalkan istilah berikut dengan mulus dan ramah telinga: weight faltering (WEIT FOL-te-ring), Buku KIA (bu-ku ka-i-a), Kemenkes (ke-MEN-kes), Red Flag Checker (red fleg CE-ker), red flag / red flags (red fleg / red flegs), feeding rules (FI-ding ruls), sDOR (es-dor), Food Journal (fud JUR-nal), IGD (i-ge-de), dan Dental Home (DEN-tal HOUM)."*
 
 ### Arahan Musik Bed (BGM) & Ducking
 - **Karakter Musik:** *Calm Clinical Clarity* — **86 BPM**, kunci **D Mayor** (bergeser halus ke **B Minor** lembut di `s05`–`s06` dan *low cello/strings pad* stabil di `s09`), instrumen *warm felt piano*, *muted cello pulse*, *subtle mallet tick*, dan *airy pad*.

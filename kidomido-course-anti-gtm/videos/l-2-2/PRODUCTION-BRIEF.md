@@ -17,6 +17,8 @@
 | **Jumlah Kata VO & Ritme** | **604 kata** (plain text eksak di [vo-script.txt](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-2-2/vo-script.txt)) · Ritme presenter natural **~131,3 WPM** (rentang ideal `130–135 WPM` + jeda antar-scene) |
 | **Jumlah Scene** | **10 Scene** (`s01`–`s10`) dalam 4 Act |
 | **Prinsip Narasi vs Visual** | **Presentasi Natural × Visual Detail Seimbang (*Voice Guides, Visual Details*):** VO berfungsi sebagai pemandu obrolan yang hangat, bebas menghakimi, dan tidak terasa membacakan makalah (*"Bahkan riset menunjukkan, makan bersama keluarga pun tetap terganggu kalau televisi dibiarkan menyala"*), sementara layar menghadirkan detail ilmiah & praktis secara bertahap (*progressive reveal* / *spotlight* / *scrubber*): `Avery et al., 2017 · 13 studi (n = 61.674)`, batas `WHO (2019)` (`< 2 thn: 0 · 2–4 thn: ≤ 1 jam/hari`), kurva & tahapan rinci `Sapih Layar 7 Hari`, skrip komunikasi 3 pihak keluarga, dan peta `11 Pemicu Harian` — tetap **BOLD KINETIK, lega, anti-website, dan anti-slide PowerPoint**. |
+| **Ritme Editing & Densitas Visual** | **Hyper-Editing / Kinetic Editing · Fast-Paced Rapid Cuts (Hampir Tiap Kata Ada Visualnya):** Tipografi bold Fredoka super kinetik dengan potongan cepat (`0.15s–0.28s` *snap-slam* / *whip-cut* / *match-cut* / *punch-in*), dan hampir setiap `1–3 kata` (`0.3–1.2 detik` mengikuti `vo-sXX.transcript.json`) wajib memicu kejadian visual nyata. Dilarang layar diam > `1.2 detik` saat VO berbicara. |
+| **Engine TTS & Urutan Terkunci** | **WAJIB BERURUTAN:** (1) Generate VO per scene **DULU** via **HeyGen TTS bawaan HyperFrames (`hf-media`, engine `Orca`, Bahasa Indonesia, suara `Putri – Soft & Friendly`)** + word timestamps `vo-sXX.transcript.json` → (2) Susun **Storyboard & Word-Level Beat Sheet** terkunci ke timestamp aktual VO → (3) Bangun komposisi HyperFrames sinkron tiap kata dengan BGM auto-ducking & SFX rapat. |
 | **Arc Emosi** | **Empati Lelah Tanpa Menyalahkan** (`s01`) → **Paham Batas WHO 2019, Temuan Avery 2017 & Zona Bebas Layar** (`s02`) → **Optimis Sapih Layar Bertahap 7 Hari + Tenang di Fase 3–5 Hari** (`s03`) → **Lega Melepas Tekanan Emosi dengan Makan Responsif & Peka 3 Pemicu Harian** (`s04–s05`) → **Harmonis Menyatukan 3 Aturan Sederhana Serumah Tanpa Konflik** (`s06–s07`) → **Praktis Memilih 1–2 Pemicu di Matriks & Checklist** (`s08`) → **Sigap Kriteria ke Dokter & Penasaran ke Lesson 2.3** (`s09–s10`) |
 | **Tipografi** | **Fredoka** (`600–700`, `public/fonts/Fredoka.woff2`, *sentence-case*, `font-variant-numeric: tabular-nums`) untuk headline kinetik, angka, & slab pill · **Poppins** (`400–600`) untuk rincian kartu, skrip hangat, & sitasi mikro (`24–26px`, rasio kontras ≥ 4.5:1) |
 
@@ -57,7 +59,7 @@
 
 ### Panduan Pelafalan Istilah Medis & Bahasa Inggris
 
-| Tertulis di VO / Layar | Cara Pelafalan Natural (Bahasa Indonesia / Gemini TTS) | Catatan |
+| Tertulis di VO / Layar | Cara Pelafalan Natural (Bahasa Indonesia / HeyGen Orca — Putri) | Catatan |
 | :--- | :--- | :--- |
 | **GTM** | *"ge-te-em"* | Lembut, jeda mikro natural |
 | **WHO** | *"we-ha-o"* | Ejaan baku Indonesia |
@@ -86,16 +88,14 @@
   - `s09`: Jernih, tenang, dan protektif tanpa nada menakuti.
   - `s10`: Hangat dan memantik rasa ingin tahu menuju Lesson 2.3.
 
-### Perintah CLI Generate VO (Siap Copy-Paste)
+### Spesifikasi Generate VO Wajib (HeyGen TTS · `hf-media` · Engine `Orca`)
 
-```bash
-PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" \
-node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs \
-  --file videos/l-2-2/vo-script.txt \
-  --out videos/l-2-2/assets/vo.wav \
-  --voice Zephyr \
-  --instructions "Bacakan dalam Bahasa Indonesia yang sangat hangat, natural, empatik, dan santai namun terpercaya, layaknya presenter edukasi parenting yang berbicara akrab di depan layar visual interaktif bersama Bunda dan Ayah. Hindari nada kaku seperti membacakan makalah ilmiah; jaga tempo percakapan nyaman sekitar 131 kata per menit dengan jeda napas halus di akhir kalimat dan antar-paragraf. Eja akronim secara jernih dan baku Indonesia: WHO (we-ha-o), i-de-a-i, KIA (ka-i-a). Lafalkan istilah Inggris dengan natural dan ringan: screen time (skrin taim), finger food (FING-ger fud), small eater (smol I-ter), checklist (CEK-lis). Gunakan nada menyatukan penuh hormat saat membicarakan pasangan, kakek, nenek, dan pengasuh, serta nada tenang protektif saat membacakan tanda konsultasi dokter spesialis anak."
-```
+- **Engine TTS Wajib:** **HeyGen TTS bawaan HyperFrames (`hf-media`, engine `Orca`)**
+- **Bahasa & Suara Wajib:** **Bahasa Indonesia (`id`) — `Putri – Soft & Friendly`** (seragam di seluruh 11 video inti Kidomido)
+- **Input Naskah:** `videos/l-2-2/vo-script.txt` (pecah tepat **10 paragraf = `s01`–`s10`**, 100% plain text bebas markdown/emoji)
+- **Output Wajib per Scene:** `public/videos/l-2-2/assets/audio/vo-s01.mp3`..`vo-s10.mp3` beserta word-level timestamps `vo-s01.transcript.json`..`vo-s10.transcript.json`
+- **Urutan Produksi Terkunci (JANGAN LOMPAT!):** **(1) Generate VO dulu** untuk seluruh 10 scene + ukur durasi aktual tiap clip via `ffprobe` → **(2) Susun Storyboard & Word-Level Beat Sheet (`STORYBOARD-BEATS.md`)** yang memetakan **hampir setiap `1–3 kata` (`0.3–1.2 detik`)** ke visual *Hyper-Editing / Rapid Cuts* → **(3) Bangun komposisi HTML/GSAP** dengan Track 2 `voiceover` sudah terpasang sejak preview pertama.
+- **Catatan Intonasi & Pelafalan (QC Audio / Talent Opsional):** *"Bacakan dalam Bahasa Indonesia yang sangat hangat, natural, empatik, dan santai namun terpercaya, layaknya presenter edukasi parenting yang berbicara akrab di depan layar visual interaktif bersama Bunda dan Ayah. Hindari nada kaku seperti membacakan makalah ilmiah; jaga tempo percakapan nyaman sekitar 131 kata per menit dengan jeda napas halus di akhir kalimat dan antar-paragraf. Eja akronim secara jernih dan baku Indonesia: WHO (we-ha-o), i-de-a-i, KIA (ka-i-a). Lafalkan istilah Inggris dengan natural dan ringan: screen time (skrin taim), finger food (FING-ger fud), small eater (smol I-ter), checklist (CEK-lis). Gunakan nada menyatukan penuh hormat saat membicarakan pasangan, kakek, nenek, dan pengasuh, serta nada tenang protektif saat membacakan tanda konsultasi dokter spesialis anak."*
 
 ### Arahan Musik Bed (BGM) & Audio Ducking
 - **Karakter Musik:** *Warm Modern Acoustic-Editorial* (`92 BPM`, kunci **D Mayor**).
