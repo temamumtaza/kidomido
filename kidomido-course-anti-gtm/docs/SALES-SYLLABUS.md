@@ -3,7 +3,7 @@
 > **Dokumen Acuan Halaman Penjualan, Landing Page & Materi Promosi**
 > - **Brand:** KidoMido (`@kidomido`)
 > - **Identitas Visual:** Master Design System Palette v1.1 "Teal Kalem" (Navy `#1A2744`, Teal `#12977A`, Coral `#FF5757`, Star Yellow `#FCBF10`, Slate `#5B6B8F`, Alert Crimson `#D93B3B`, Off-white `#F6F7F4`) · Tipografi `Fredoka` + `Poppins` · Tanpa maskot, tanpa emoji, tanpa garis tepi kiri tebal (*left-border stripe*).
-> - **Total Unit Belajar:** **27 unit** (Lesson 0 Trailer + 25 Lesson Inti dalam 5 Modul + 1 Penutup Aksi 14 Hari, Post-Test & Sertifikat).
+> - **Total Unit Belajar:** **26 unit** (Lesson 0 Trailer + 24 Lesson Inti dalam 5 Modul + 1 Penutup Aksi 14 Hari, Post-Test & Sertifikat).
 > - **Status Review Klinis:** `PENDING — butuh review Sp.A` (seluruh klaim telah melalui audit sumber primer 106 referensi ilmiah pada `research/bibliography.json` dan `qa/verification-log.md`, namun tetap memerlukan peninjauan akhir Dokter Spesialis Anak sebelum rilis komersial penuh).
 
 ---
@@ -35,11 +35,11 @@ Mengikuti pola tipografi Master Design System KidoMido, kata kerja utama diberi 
 - **CTA Sekunder (Netral):** `Lihat Silabus 5 Modul`
 
 ### Varian B — Fokus Empati & Anti-Cemas (Iklan / Media Sosial)
-- **Eyebrow Badge:** `PANDUAN BERBASIS BUKTI UNTUK BUN & AYAH`
+- **Eyebrow Badge:** `PANDUAN BERBASIS BUKTI UNTUK BUNDA & AYAH`
 - **Headline:**
   > Saatnya `<span style="color:#FF5757">berhenti menebak</span>`, `<span style="color:#5B6B8F">kenali sinyal tubuh</span>` si kecil, dan `<span style="color:#12977A">pulihkan jam makan tenang</span>` dalam 14 hari.
 - **Subheadline:**
-  > Bukan soal anak "nakal" atau orang tua "gagal masak". Dalam 27 unit belajar ringkas (video 2–6 menit + bacaan interaktif + 4 worksheet siap cetak), Bunda dan Ayah mendapat peta jelas dari pencegahan MPASI hingga langkah konsultasi ke dokter anak.
+  > Bukan soal anak "nakal" atau orang tua "gagal masak". Dalam 26 unit belajar ringkas (video 2–5 menit + bacaan interaktif + 4 worksheet siap cetak), Bunda dan Ayah mendapat peta jelas dari pencegahan MPASI hingga langkah konsultasi ke dokter anak.
 - **CTA Primer (Teal `#12977A`):** `Coba Gratis Lesson 0 & Lesson 1.1`
 
 ### Varian C — Fokus Data & Kesiapan MPASI (Orang Tua Bayi 5–12 Bulan)
@@ -70,7 +70,7 @@ KidoMido meletakkan keselamatan si kecil di atas segalanya. Segera bawa si kecil
 
 ---
 
-## 4. Silabus Lengkap: 27 Unit Belajar & Hasil Konkret per Modul
+## 4. Silabus Lengkap: 26 Unit Belajar & Hasil Konkret per Modul
 
 Setiap lesson memadukan **video visual generatif ringkas (2:47–5:30 menit)**, **bacaan interaktif terstruktur (5–12 menit)** dengan sitasi inline dan glosarium, **komponen praktik interaktif**, dan **kuis evaluasi**.
 
@@ -98,26 +98,24 @@ Memahami apa itu GTM secara objektif, mengenali tiga jebakan pengasuhan terserin
 
 ---
 
-### Modul 2 — Membedah Akar Masalah: Medis, Saluran Cerna & Non-Medis (8 Unit)
-Menjadi "detektif tenang" untuk menyaring akar medis samar, keluhan saluran cerna, 11 pemicu non-medis harian, kerusakan sinyal lapar–kenyang, klasifikasi klinis, dan kendala oromotor. *(Seluruh unit Modul 2 dilengkapi disclaimer medis dan kotak "Kapan Harus ke Dokter?").*
+### Modul 2 — Membedah Akar Masalah: Non-Medis (70%) → Medis (30%) (7 Unit)
+Menjadi "detektif tenang" dimulai dari penyebab tersering sehari-hari (**5 unit non-medis = 71%**: 11 pemicu harian, kerusakan sinyal lapar–kenyang & *overfeeding* susu, oromotor/tekstur, peta perilaku PFD), lalu dilanjutkan **2 unit skrining akar medis ringkas (29%)** yang sering menyamar sebagai GTM. *(Seluruh unit Modul 2 dilengkapi disclaimer medis dan kotak "Kapan Harus ke Dokter?").*
 
-- **Lesson 2.1 — Anemia Defisiensi Besi & Hormon Lapar** *(Video 4:30 · Baca 9 menit)*
-  Mengapa gejala awal ADB sering samar jauh sebelum pucat, konteks data anemia balita Indonesia (SKI 2023 `23,8%` — hampir 1 dari 4 balita; Riskesdas 2018 `38,5%`; SKRT 2001 historis), serta kaitan kekurangan zat besi dengan hormon lapar (*ghrelin*) pada studi anak.
-- **Lesson 2.2 — Alergi Susu Sapi & Konstipasi Fungsional** *(Video 4:45 · Baca 10 menit)*
-  Mengenali reaksi saluran cerna lambat APSS (`48–72 jam`), peringatan ESPGHAN 2024 agar menghindari *overdiagnosis* tanpa uji eliminasi–provokasi dokter, serta siklus menahan BAB (*stool withholding*) pada konstipasi fungsional (Rome IV `≥1 bulan`) yang memicu cepat kenyang.
-- **Lesson 2.3 — GERD/Refluks & Overfeeding Susu** *(Video 4:00 · Baca 8 menit)*
-  Membedakan gumoh fisiologis dengan tanda nyeri refluks/GERD (NASPGHAN/ESPGHAN) dan dampak susu berlebih terhadap ruang lambung padat serta risiko ADB.
-- **Lesson 2.4 — ISK/Fimosis & Laringomalasia** *(Video 4:30 · Baca 9 menit)*
-  Gejala samar Infeksi Saluran Kemih pada bayi di bawah 1 tahun, panduan urologi anak IAUI (2022) mengenai fimosis fisiologis vs indikasi evaluasi, serta pengenalan *stridor* dan risiko aspirasi pada kasus laringomalasia bergejala.
-- **Lesson 2.5 — Matriks Pemicu Non-Medis** *(Video 5:00 · Baca 11 menit)*
-  Matriks interaktif **11 pemicu non-medis** sehari-hari (bosan, mengemut, ingin makan sendiri, distraksi, tumbuh gigi, trauma paksa, kebersihan mulut, variasi rasa, eksplorasi sensori, jadwal tidur/kenyang, karakter *small eater*) beserta solusi aman (termasuk larangan gel benzokain oleh AAP/FDA).
-- **Lesson 2.6 — Sinyal Lapar–Kenyang yang Rusak** *(Video 4:00 · Baca 8 menit)*
-  Bagaimana kebiasaan mengemil terus-menerus (*grazing*) menciptakan kenyang semu, dampak kontrol berlebih, dan bukti uji acak terkontrol (*Recipe 4 Success*) bahwa regulasi diri anak dapat dilatih ulang.
-- **Lesson 2.7 — Klasifikasi Klinis & Picky vs Problem Feeder** *(Video 5:30 · Baca 12 menit)*
-  Mengenal peta klinis Chatoor, matriks perilaku dan gaya pengasuh Kerzner (2015), definisi 4 domain *Pediatric Feeding Disorder* (Goday, 2019 — durasi `≥2 minggu`), serta kuesioner reflektif non-diagnostik *Picky Eater* vs *Problem Feeder* (SOS Approach).
-- **Lesson 2.8 — Oromotor, Tekstur & Kesehatan Gigi-Mulut** *(Video 4:15 · Baca 9 menit)*
-  Jendela kritis pengenalan tekstur bergumpal (*lumpy solids*) pada usia `≤9 bulan` dan dampaknya hingga usia 7 tahun (kohort ALSPAC, `n = 7.821`), pengaruh diet lunak berkepanjangan pada kerja otot pengunyahan dan pertumbuhan rahang, serta nyeri gigi tersembunyi.
-- **Hasil konkret Modul 2:** Bunda/Ayah mampu memetakan dugaan penyebab GTM si kecil secara sistematis — tahu gejala medis mana yang perlu dicek dokter dan pemicu rumah mana yang bisa langsung diperbaiki.
+- **Lesson 2.1 — Pemicu Non-Medis 1: Rasa, Tekstur, Sensori & Tumbuh Gigi** *(Video 4:15 · Baca 10 menit)*
+  Membedah penyebab GTM tersering di rumah: bosan rasa/suhu/menu, kebiasaan mengemut (*pocketing*) vs dilepeh (dengan kejujuran *scoping review* Wilson 2021), kepekaan sensori & *messy play* buah (Coulthard 2018), serta panduan aman tumbuh gigi (*teething*) termasuk larangan keras gel benzokain/lidokain (AAP 2025 & FDA 2024).
+- **Lesson 2.2 — Pemicu Non-Medis 2: Suasana Meja Makan, Emosi & Konsistensi Pengasuh** *(Video 4:30 · Baca 10 menit)*
+  Mengurai jadwal acak/mengantuk, karakter *small eater*, tekanan emosional meja makan, skrip hangat menyamakan 3 aturan sederhana bersama pasangan/nenek/pengasuh, plus **Matriks Interaktif 11 Pemicu Non-Medis** lengkap.
+- **Lesson 2.3 — Sinyal Lapar–Kenyang yang Rusak: Grazing, Kontrol Berlebih & Overfeeding Susu** *(Video 4:30 · Baca 10 menit)*
+  Menggabungkan bahaya *grazing* (ngemil sela terus-menerus), *overfeeding* susu (larangan susu sapi utuh `<12 bulan` CDC 2026; batas `≥12 bulan` IDAI `500–600 mL`, ESPGHAN `<500 mL`, RWJF-HER/AAP `~473–710 mL`; klarifikasi WHO 2023 vs WHO 2005), dampak kontrol berlebih, serta bukti RCT *Recipe 4 Success* (`d = 0,95`) bahwa regulasi diri dapat dilatih ulang.
+- **Lesson 2.4 — Oromotor, Keterlambatan Tekstur & Kesehatan Gigi-Mulut** *(Video 4:15 · Baca 9 menit)*
+  Jendela kritis pengenalan tekstur bergumpal (*lumpy solids*) pada usia `≤9 bulan` dan dampaknya hingga usia 7 tahun (kohort ALSPAC, `n = 7.821`), pengaruh diet lunak berkepanjangan pada otot rahang (*masseter*) dan kesehatan gigi (plak/karies), serta deteksi nyeri gigi tersembunyi.
+- **Lesson 2.5 — Peta Perilaku Makan: Picky Eater vs Problem Feeder & Klasifikasi PFD** *(Video 4:45 · Baca 11 menit)*
+  Kerangka Chatoor, matriks perilaku dan 4 gaya pengasuh Kerzner (2015), definisi 4 domain *Pediatric Feeding Disorder* (Goday, 2019 — durasi `≥2 minggu`), serta kuesioner reflektif non-diagnostik *Picky Eater* vs *Problem Feeder* (SOS Approach) sebagai jembatan kapan perlu menengok akar medis.
+- **Lesson 2.6 — Akar Medis Tersering: Anemia Defisiensi Besi (ADB) & Saluran Cerna (APSS, Konstipasi, GERD)** *(Video 4:45 · Baca 11 menit)*
+  Skrining ringkas dan anti-panik untuk 4 kondisi medis tersering yang menyamar sebagai GTM: tren ADB Indonesia (SKI 2023 `23,8%`; Riskesdas 2018 `38,5%`; SKRT 2001 historis) & hormon lapar (*ghrelin* anak), reaksi lambat APSS (`48–72 jam`) + cegah *overdiagnosis* (ESPGHAN 2024), konstipasi fungsional (Rome IV `≥1 bulan`, *stool withholding*, mBSFS-C), serta membedakan gumoh normal (*happy spitter*) vs GERD (NASPGHAN/ESPGHAN 2018).
+- **Lesson 2.7 — Akar Medis Samar di Luar Pencernaan: ISK/Fimosis & Laringomalasia** *(Video 4:15 · Baca 9 menit)*
+  Gejala samar Infeksi Saluran Kemih bayi usia 1 bulan–1 tahun (IDAI 2015 & IAUI 2022), fimosis primer fisiologis dan larangan menarik paksa kulup (IAUI 2022), serta pengenalan *stridor* dan pembacaan proporsional kasus laringomalasia bergejala (Irace 2019).
+- **Hasil konkret Modul 2:** Bunda/Ayah mampu membereskan 70% pemicu non-medis harian terlebih dahulu dengan tenang, sekaligus memiliki radar klinis yang tajam untuk mengenali 30% akar medis yang perlu dievaluasi dokter anak.
 
 ---
 
@@ -235,7 +233,7 @@ Bisa, Bunda/Ayah. Kebiasaan makan pasif (*mindless eating*) dan sinyal lapar–k
 Kelas ini berfokus pada **akar masalah, komposisi gizi seimbang, tekstur, kepadatan energi, dan strategi meja makan** — bukan kumpulan ratusan resep semata. Sesuai kebijakan netralitas ilmiah KidoMido, kami **tidak menyebutkan atau mempromosikan merek komersial** susu formula, suplemen zat besi, vitamin, maupun makanan bayi kemasan. Bila anak dicurigai membutuhkan suplementasi zat besi atau formula khusus, keputusan dan dosisnya selalu berada di tangan Sp.A.
 
 ### 5. Berapa lama waktu yang dibutuhkan untuk menyelesaikan seluruh kelas?
-Total ada **27 unit belajar** yang dirancang ramah untuk jadwal orang tua sibuk. Setiap unit terdiri dari video ringkas **2:47–5:30 menit** dan bacaan interaktif **5–12 menit**. Jika Bunda/Ayah belajar santai **1 unit per hari** (sekitar 15 menit saat si kecil tidur siang atau malam), seluruh kurikulum bisa tuntas dalam **3–4 minggu** sambil langsung mempraktikkan alatnya di rumah.
+Total ada **26 unit belajar** yang dirancang ramah untuk jadwal orang tua sibuk. Setiap unit terdiri dari video ringkas **2:47–5:30 menit** dan bacaan interaktif **5–12 menit**. Jika Bunda/Ayah belajar santai **1 unit per hari** (sekitar 15 menit saat si kecil tidur siang atau malam), seluruh kurikulum bisa tuntas dalam **3–4 minggu** sambil langsung mempraktikkan alatnya di rumah.
 
 ### 6. Bagaimana kalau di rumah si kecil juga diasuh nenek/kakek atau pengasuh, sehingga aturan makan sering berbeda-beda?
 Situasi ini sangat umum dialami keluarga di Indonesia. Karena itu, kelas ini menyediakan **4 Worksheet PDF siap cetak** (termasuk *Panduan Jadwal Makan per Usia* dan *Tracker Rencana Aksi 14 Hari*) dengan bahasa yang ramah, visual jelas, dan tidak menggurui — sangat praktis ditempel di kulkas sebagai panduan bersama agar seluruh pengasuh berjalan seirama.
