@@ -13,9 +13,10 @@
 | **ID Video & Lesson** | `l-2-2` · Modul 2 — Lesson `2.2` (`videos/l-2-2/`: HTML `/videos/l-2-2/index.html`, MP4 `/videos/l-2-2.mp4`, Poster `/videos/l-2-2.jpg`, Captions `/videos/l-2-2.vtt`) |
 | **Judul & Subjudul** | **Suasana Meja Makan, Screen Time & Pola Pengasuh** — *Mengapa layar memicu makan pasif, dampak tekanan emosi, menyamakan aturan serumah, & Matriks 11 Pemicu* |
 | **Sumber MDX & Evidence** | [02-02-suasana-screen-time-pengasuh.mdx](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/content/modul-02/02-02-suasana-screen-time-pengasuh.mdx) · 13 sumber terverifikasi (`idai-2015-gtm`, `rsa-ugm-2025-gtm`, `who-2019-screen-time-under5`, `aap-2016-media-young-minds`, `aap-healthychildren-media-free-meals`, `calcaterra-2026-mindless-eating`, `avery-2017-tv-meals-sr`, `dewi-2025-screentime-gtm`, `who-2023-cf`, `galloway-2006-pressure`, `wang-2022-bidirectional-feeding-srma`, `kerzner-2015-feeding-difficulties`, `goday-2019-pfd-consensus`) |
-| **Target Durasi & Frame** | **4:30** (`270 detik` · `8.100 frame` pada `30 fps`, resolusi `1920×1080`, HTML + CSS + GSAP 3 `window.__timelines`) |
-| **Jumlah Kata VO & Ritme** | **583 kata** (plain text eksak di [vo-script.txt](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-2-2/vo-script.txt)) · Ritme hangat & komunikatif **~129,6 WPM** (rentang ideal `128–132 WPM`) |
+| **Target Durasi & Frame** | **4:36** (`276 detik` · `8.280 frame` pada `30 fps`, resolusi `1920×1080`, HTML + CSS + GSAP 3 `window.__timelines`) |
+| **Jumlah Kata VO & Ritme** | **604 kata** (plain text eksak di [vo-script.txt](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-2-2/vo-script.txt)) · Ritme presenter natural **~131,3 WPM** (rentang ideal `130–135 WPM` + jeda antar-scene) |
 | **Jumlah Scene** | **10 Scene** (`s01`–`s10`) dalam 4 Act |
+| **Prinsip Narasi vs Visual** | **Presentasi Natural × Visual Detail Seimbang (*Voice Guides, Visual Details*):** VO berfungsi sebagai pemandu obrolan yang hangat, bebas menghakimi, dan tidak terasa membacakan makalah (*"Bahkan riset menunjukkan, makan bersama keluarga pun tetap terganggu kalau televisi dibiarkan menyala"*), sementara layar menghadirkan detail ilmiah & praktis secara bertahap (*progressive reveal* / *spotlight* / *scrubber*): `Avery et al., 2017 · 13 studi (n = 61.674)`, batas `WHO (2019)` (`< 2 thn: 0 · 2–4 thn: ≤ 1 jam/hari`), kurva & tahapan rinci `Sapih Layar 7 Hari`, skrip komunikasi 3 pihak keluarga, dan peta `11 Pemicu Harian` — tetap **BOLD KINETIK, lega, anti-website, dan anti-slide PowerPoint**. |
 | **Arc Emosi** | **Empati Lelah Tanpa Menyalahkan** (`s01`) → **Paham Batas WHO 2019, Temuan Avery 2017 & Zona Bebas Layar** (`s02`) → **Optimis Sapih Layar Bertahap 7 Hari + Tenang di Fase 3–5 Hari** (`s03`) → **Lega Melepas Tekanan Emosi dengan Makan Responsif & Peka 3 Pemicu Harian** (`s04–s05`) → **Harmonis Menyatukan 3 Aturan Sederhana Serumah Tanpa Konflik** (`s06–s07`) → **Praktis Memilih 1–2 Pemicu di Matriks & Checklist** (`s08`) → **Sigap Kriteria ke Dokter & Penasaran ke Lesson 2.3** (`s09–s10`) |
 | **Tipografi** | **Fredoka** (`600–700`, `public/fonts/Fredoka.woff2`, *sentence-case*, `font-variant-numeric: tabular-nums`) untuk headline kinetik, angka, & slab pill · **Poppins** (`400–600`) untuk rincian kartu, skrip hangat, & sitasi mikro (`24–26px`, rasio kontras ≥ 4.5:1) |
 
@@ -45,12 +46,12 @@
    - `illo-journal.svg` — Ikon daftar centang / checklist sapih layar 7 hari (`s08`).
 2. **Aset Flat-Vector SVG Kustom Wajib Dibangun (`stroke-linecap: round`, `stroke-linejoin: round`):**
    - `phone-and-rules-tension.svg` — Komposisi datar ponsel menyala kuning di kanan memancarkan cahaya ke arah mangkuk meredup di kiri + 2 kartu sinyal aturan bertabrakan di bawah (`Disuapi Keliling`, `Dibujuk Keras`) (`s01`).
-   - `who-avery-screen-board.svg` — Papan 3 kartu batas layar & fakta TV sinkron dengan MDX (`WHO 2019: < 2 Thn = 0 Menit`, `WHO 2019: 2–4 Thn ≤ 1 Jam/Hari`, `Avery 2017: Makan Bersama ≠ Hilangkan Efek TV Menyala`) dilengkapi tombol **Power** TV di ujung kanan (`s02`).
+   - `who-avery-screen-board.svg` — Papan 3 kartu batas layar & fakta TV sinkron dengan MDX (`WHO 2019: < 2 Thn = 0 Menit`, `WHO 2019: 2–4 Thn ≤ 1 Jam/Hari`, `Avery et al., 2017 · 13 Studi (n = 61.674): Makan Bersama ≠ Hilangkan Efek TV Menyala`) dilengkapi tombol **Power** TV di ujung kanan (`s02`).
    - `wean-7day-and-curve.svg` — Pita lintasan 7 hari bertonggak 4 fase (`Hari 1–2`, `Hari 3`, `Hari 4–5`, `Hari 6–7`) + grafik mini kurva adaptasi wajar `Hari 3–5` (turun tipis lalu naik stabil) (`s03`).
    - `bidirectional-to-responsive-scale.svg` — Kiri: lingkaran panah dua arah empatik (`Anak Menolak ⇄ Cemas & Tekanan → Makin Defensif`); kanan: neraca keseimbangan **Makan Responsif** yang berayun mantap ke posisi horizontal (`Orang Tua: Siapkan Menu & Suasana Tenang` vs `Si Kecil: Pilih Seberapa Banyak Tanpa Paksaan` + tag rujuk `Lesson 4.2`) (`s04`).
    - `three-daily-triggers-trio.svg` — 3 objek vektor bersih berdampingan: dial jam + bulan (mepet tidur & jadwal acak), teknik 2 sendok + potongan wortel lunak (*finger food* `9–18 bln`), dan mangkuk mungil bercahaya 3 gizi (`Karbo · Protein · Lemak` *small eater*) (`s05`).
    - `rules-clash-to-3rules.svg` — Komparasi kiri-kanan sinkron MDX: blok Coral `Aturan Bertabrakan` (Tenang vs Memaksa vs Serba Menuruti) → panah Teal → blok Teal `3 Aturan Sederhana Serumah` (`1. Bebas Layar & Mainan Saat Makan`, `2. Tanpa Paksaan/Ancaman/Iming-Iming`, `3. Sepakat Jadwal & Porsi yang Sama`) (`s06`).
-   - `warm-caregiver-scripts.svg` — Papan magnet kulkas mini di puncak terhubung ke 3 kartu komunikasi hangat tanpa wajah (`Untuk Pasangan`, `Untuk Kakek & Nenek`, `Untuk Pengasuh / ART`) dengan chip strategi masing-masing (`s07`).
+   - `warm-caregiver-scripts.svg` — Papan magnet kulkas mini di puncak terhubung ke 3 kartu komunikasi hangat tanpa wajah (`Untuk Pasangan`, `Untuk Kakek & Nenek`, `Untuk Pengasuh / ART`) dengan chip strategi & cuplikan kalimat masing-masing (`s07`).
    - `matrix-11-and-checklist-preview.svg` — Kiri: Peta 4 Klaster berhub **`11 Pemicu Harian`** (`Menu & Rasa`, `Oral & Sensori`, `Jadwal & Fisik`, `Emosi & Lingkungan`) dengan cincin sorotan kuning `Pilih 1–2 Situasi`; kanan: kartu miniatur checklist `Sapih Layar 7 Hari` tercentang rapi (`s08`).
 3. **Ikon UI Standar — Lucide Icons (`stroke-width: 2px`, dalam chip tint-100):** `Smartphone`, `SmartphoneOff`, `Tv`, `Power`, `Zap`, `Clock`, `Moon`, `Utensils`, `Scale`, `RefreshCw`, `Users`, `MessageCircle`, `ClipboardCheck`, `SlidersHorizontal`, `AlertTriangle`, `TrendingDown`, `Stethoscope`, `ArrowRight`.
 
@@ -60,30 +61,28 @@
 | :--- | :--- | :--- |
 | **GTM** | *"ge-te-em"* | Lembut, jeda mikro natural |
 | **WHO** | *"we-ha-o"* | Ejaan baku Indonesia |
-| **AAP** | *"a-a-pe"* | Ejaan baku Indonesia |
-| **IDAI / i-de-a-i** | *"i-de-a-i"* | Wajib ejaan per huruf Indonesia (`i-de-a-i` di VO) |
-| **Avery** | *"EI-ve-ri"* | Ringan dan natural saat menyebut tinjauan TV saat makan bersama |
+| **i-de-a-i** | *"i-de-a-i"* | Wajib ejaan per huruf Indonesia (`i-de-a-i` di VO) |
 | **KIA** | *"ka-i-a"* | Buku KIA — jelas dan akrab |
 | **screen time** | *"skrin taim"* | Natural Inggris-Indonesia di `s02` |
 | **finger food** | *"FING-ger fud"* | Ringan dan natural |
 | **small eater** | *"smol I-ter"* | Ramah, tanpa stigma |
 | **checklist** | *"CEK-lis"* | Akrab di telinga orang tua Indonesia |
-| **mindless eating / media-free meals** *(on-screen)* | Di VO disampaikan dalam Bahasa Indonesia sehari-hari (*"makan pasif"*, *"meja makan bebas layar"*) | Istilah asli tampil bersih di grafis & sitasi layar |
+| **Avery et al. (2017) / AAP / mindless eating / media-free meals** *(on-screen)* | Di VO disampaikan secara natural dalam Bahasa Indonesia (*"riset menunjukkan"*, *"pedoman internasional"*, *"makan pasif"*, *"meja makan wajib bebas layar"*) | Sumber, angka `n = 61.674`, dan istilah asli tampil rapi di grafis progresif layar |
 
 ---
 
 ## 2. Arahan Suara (TTS / Voice Talent) & Desain Audio
 
 ### Profil Vokal & Delivery
-- **Persona:** Pendamping parenting yang **hangat, empatik, ringan dicerna, bebas menghakimi, dan menyatukan keluarga** — terasa seperti obrolan menenangkan di ruang keluarga, bukan kuliah akademis yang berat.
+- **Persona:** Presenter edukasi parenting yang **hangat, natural, santai namun terpercaya, bebas menghakimi, dan menyatukan keluarga** — seperti berbicara akrab di depan layar visual interaktif, bukan membacakan kutipan makalah atau aturan kaku. Arahkan perhatian penonton secara ringan ke rincian layar pada momen kunci (*"Detail studinya bisa dilihat di layar"*, *"Tahap hariannya tersusun di layar"*, *"Contoh kalimat hangatnya ada di layar"*).
 - **Sapaan Wajib:** Konsisten **"Bunda dan Ayah"** di VO dan **"Bunda/Ayah"** atau **"Bunda & Ayah"** di teks layar (nol singkatan informal).
-- **Tempo & Loudness Target:** Ritme percakapan stabil **~129,6 WPM** (total `583 kata` dalam `4:30`), VO dinormalisasi ke **`-14 LUFS`** integrated (`true peak ≤ -1,0 dBTP`), *high-pass* lembut `80 Hz`, *de-esser* ringan `6–8 kHz`.
+- **Tempo & Loudness Target:** Ritme percakapan presenter stabil **~131,3 WPM** (total `604 kata` dalam `4:36`), VO dinormalisasi ke **`-14 LUFS`** integrated (`true peak ≤ -1,0 dBTP`), *high-pass* lembut `80 Hz`, *de-esser* ringan `6–8 kHz`.
 - **Dinamika Emosi per Babak:**
   - `s01`: Akrab, merangkul rasa lelah orang tua (*"karena lelah dan niat baik, bukan gagal mengasuh"*).
-  - `s02–s03`: Jernih, jujur, dan optimis — memberi pegangan batas WHO 2019 & fakta Avery 2017 tanpa menyudutkan, lalu menyemangati langkah 7 hari & menenangkan fase adaptasi 3–5 hari.
+  - `s02–s03`: Jernih, jujur, dan optimis — memberi pegangan batas WHO & fakta TV secara luwes tanpa menyudutkan, lalu menyemangati langkah 7 hari & menenangkan fase adaptasi 3–5 hari.
   - `s04–s05`: Melegakan saat melepas rasa bersalah atas tekanan dua arah lewat makan responsif hangat, lalu terstruktur-ringan pada 3 pemicu harian.
   - `s06–s07`: Diplomatis dan menyatukan keluarga — nada penuh hormat saat berbicara tentang pasangan, kakek dan nenek, serta pengasuh.
-  - `s08`: Praktis dan meringankan beban (*"tak perlu membereskan semuanya sekaligus"*).
+  - `s08`: Praktis dan meringankan beban (*"Tidak perlu membereskan semuanya sekaligus"*).
   - `s09`: Jernih, tenang, dan protektif tanpa nada menakuti.
   - `s10`: Hangat dan memantik rasa ingin tahu menuju Lesson 2.3.
 
@@ -95,17 +94,17 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
   --file videos/l-2-2/vo-script.txt \
   --out videos/l-2-2/assets/vo.wav \
   --voice Zephyr \
-  --instructions "Bacakan dalam Bahasa Indonesia yang sangat hangat, empatik, praktis, dan bebas menyalahkan orang tua (Bunda dan Ayah). Hindari nada kaku atau terlalu akademis; jaga tempo percakapan nyaman sekitar 130 kata per menit dengan jeda napas halus di akhir kalimat dan antar-paragraf. Eja akronim secara jernih dan baku Indonesia: WHO (we-ha-o), AAP (a-a-pe), i-de-a-i, KIA (ka-i-a). Lafalkan istilah Inggris dengan natural dan ringan: screen time (skrin taim), Avery (EI-ve-ri), finger food (FING-ger fud), small eater (smol I-ter), checklist (CEK-lis). Gunakan nada menyatukan penuh hormat saat membicarakan pasangan, kakek, nenek, dan pengasuh, serta nada tenang protektif saat membacakan tanda konsultasi dokter spesialis anak."
+  --instructions "Bacakan dalam Bahasa Indonesia yang sangat hangat, natural, empatik, dan santai namun terpercaya, layaknya presenter edukasi parenting yang berbicara akrab di depan layar visual interaktif bersama Bunda dan Ayah. Hindari nada kaku seperti membacakan makalah ilmiah; jaga tempo percakapan nyaman sekitar 131 kata per menit dengan jeda napas halus di akhir kalimat dan antar-paragraf. Eja akronim secara jernih dan baku Indonesia: WHO (we-ha-o), i-de-a-i, KIA (ka-i-a). Lafalkan istilah Inggris dengan natural dan ringan: screen time (skrin taim), finger food (FING-ger fud), small eater (smol I-ter), checklist (CEK-lis). Gunakan nada menyatukan penuh hormat saat membicarakan pasangan, kakek, nenek, dan pengasuh, serta nada tenang protektif saat membacakan tanda konsultasi dokter spesialis anak."
 ```
 
 ### Arahan Musik Bed (BGM) & Audio Ducking
 - **Karakter Musik:** *Warm Modern Acoustic-Editorial* (`92 BPM`, kunci **D Mayor**).
   - **`s01`–`s02` (Nuansa Layar Aktif):** *Felt piano* dipadu tekstur *subtle muted synth pulse* tipis yang mewakili distraksi layar.
-  - **Momen Transisi "Power Off TV" (`0:56.2–0:57.0`):** *Synth pulse* berhenti seketika dengan **`0.4s` *audio breath*** bersamaan bunyi klik tombol power mati (`sfx_tv_power_off.wav`), lalu **seluruh sisa video (`s03`–`s10`) mengalir dalam akustik murni yang hangat** (*felt piano* + petikan gitar akustik lembut + *soft wooden marimba* + *warm upright bass*).
+  - **Momen Transisi "Power Off TV" (`0:58.2–0:59.0`):** *Synth pulse* berhenti seketika dengan **`0.4s` *audio breath*** bersamaan bunyi klik tombol power mati (`sfx_tv_power_off.wav`), lalu **seluruh sisa video (`s03`–`s10`) mengalir dalam akustik murni yang hangat** (*felt piano* + petikan gitar akustik lembut + *soft wooden marimba* + *warm upright bass*).
   - **`s04`–`s05`:** *Warm strings pad* halus masuk saat neraca makan responsif mengunci seimbang.
   - **`s06`–`s08`:** Gitar akustik dan marimba berdetak ringan teratur menyemangati kekompakan serumah & alat bantu praktis.
   - **`s09` (Blok Alert Crimson):** Perkusi & marimba keluar total, menyisakan *calm low pad* protektif (`-19 dB`).
-  - **`s10` (Outro):** Akor D Mayor hangat masuk kembali, *swell* lembut ke **`-10 dB`** (`data-volume="0.38"`) di `4:26–4:30` lalu *fade out* alami.
+  - **`s10` (Outro):** Akor D Mayor hangat masuk kembali, *swell* lembut ke **`-10 dB`** (`data-volume="0.38"`) di `4:32–4:36` lalu *fade out* alami.
 - **Aturan Audio Ducking:**
   - **Saat VO aktif:** Ducking adaptif **`-16` s.d. `-18 dB`** (`data-volume="0.17"` s.d. `"0.20"` / sekitar `-31 LUFS`).
   - **Jeda antar-scene (`0.6–0.8s`):** *Swell* halus `+3 dB` agar transisi morfik terasa bernapas.
@@ -124,37 +123,37 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 
 ## 3. Naskah VO Lengkap — Director's Read (Beranotasi)
 
-> **Sinkronisasi 100% Kata-per-Kata:** Seluruh teks lisan di bawah ini (apabila tanda arahan `[...]` dan penekanan `**` dilepas) **100% identik karakter-per-karakter (583 kata, 10 paragraf)** dengan plain text siap TTS di [vo-script.txt](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-2-2/vo-script.txt).
+> **Sinkronisasi 100% Kata-per-Kata:** Seluruh teks lisan di bawah ini (apabila tanda arahan `[...]` dan penekanan `**` dilepas) **100% identik karakter-per-karakter (604 kata, 10 paragraf)** dengan plain text siap TTS di [vo-script.txt](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-2-2/vo-script.txt).
 
-### [s01 · 0:00–0:26] Hook Empati "Cuma Mau Mangap Kalau Ada Ponsel" & Catatan Edukasi *(56 kata)*
-[hangat, akrab, sangat empatik] Bunda dan Ayah, pernahkah si kecil baru mau **mangap** kalau ada **ponsel**, lalu siangnya bersama nenek atau pengasuh ia **disuapi keliling rumah** dan **dibujuk keras** supaya habis? [jeda 0.35s] [lembut menenangkan] **Tarik napas dulu ya.** Hampir semua keluarga melakukannya karena **lelah dan niat baik**, bukan gagal mengasuh. [jeda 0.3s] [jernih] Panduan ini membantu menata suasana rumah, bukan pengganti **evaluasi langsung dokter spesialis anak**.
+### [s01 · 0:00–0:26] Hook Empati "Cuma Mau Mangap Kalau Ada Ponsel" & Catatan Edukasi *(58 kata)*
+[hangat, akrab, sangat empatik] Bunda dan Ayah, pernah mengalami ini? Si kecil baru mau **mangap** kalau ada **ponsel**, lalu siangnya bersama nenek atau pengasuh ia **disuapi keliling rumah** dan **dibujuk keras** supaya habis. [jeda 0.35s] [lembut menenangkan] **Tarik napas dulu, ya.** Hampir semua keluarga melakukannya karena **lelah dan niat baik**, bukan gagal mengasuh. [jeda 0.3s] [jernih] Panduan ini membantu menata suasana rumah, bukan pengganti **evaluasi langsung dokter spesialis anak**.
 
-### [s02 · 0:26–0:57] Pengingat Makan Pasif → Batas WHO (2019), Temuan Avery (2017) & Zona Bebas Layar *(66 kata)*
-[memahami, lalu jernih] Seperti dibahas di **Lesson satu titik dua**, layar saat makan memicu **makan pasif** yang memutus kesadaran rasa dan kenyang. [informatif, tegas lembut] **WHO** tidak menyarankan **screen time duduk diam di bawah dua tahun**, dan membatasinya maksimal **satu jam sehari** pada usia **dua sampai empat tahun**. Tinjauan **Avery** juga membuktikan **makan bersama keluarga tidak menghilangkan dampak buruk televisi menyala**. Maka **WHO, AAP, dan i-de-a-i** sepakat **meja makan wajib bebas layar**.
+### [s02 · 0:26–0:59] Pengingat Makan Pasif → Batas WHO (2019), Fakta TV Menyala & Zona Bebas Layar *(72 kata)*
+[memahami, lalu jernih] Seperti di **Lesson satu titik dua**, layar saat makan memicu **makan pasif** yang memutus kesadaran rasa dan kenyang. [informatif, presenter luwes] **WHO** tidak menyarankan **screen time duduk diam di bawah dua tahun**, dan membatasinya maksimal **satu jam sehari** di usia **dua sampai empat tahun**. Bahkan **riset menunjukkan**, **makan bersama keluarga pun tetap terganggu** kalau **televisi dibiarkan menyala**. **Detail studinya bisa dilihat di layar.** Karena itu, **pedoman internasional dan i-de-a-i** sepakat **meja makan wajib bebas layar**.
 
-### [s03 · 0:57–1:28] Rencana Sapih Layar Bertahap 7 Hari & Fase Adaptasi 3–5 Hari *(68 kata)*
-[cerah, praktis, menyemangati] Kabar baiknya, layar bisa **disapih bertahap dalam tujuh hari tanpa drama**. Buat **tempat parkir ponsel** bagi semua orang dewasa di luar ruang makan dan **matikan televisi**. **Beri tahu si kecil saat sedang ceria**, ganti tontonan dengan **memegang sendok sendiri dan obrolan hangat**, lalu **makan bersama**. [jeda 0.35s] [tenang menguatkan] Wajar bila **tiga sampai lima hari pertama** ia sempat protes atau makan lebih sedikit. Tetap tenang, **akhiri sesi netral** tanpa menyalakan layar lagi.
+### [s03 · 0:59–1:31] Rencana Sapih Layar Bertahap 7 Hari & Fase Adaptasi 3–5 Hari *(71 kata)*
+[cerah, praktis, menyemangati] Kabar baiknya, layar bisa **disapih bertahap dalam tujuh hari tanpa drama**. Buat **tempat parkir ponsel** di luar ruang makan bagi semua orang dewasa dan **matikan televisi**. **Beri tahu si kecil saat ceria**, ganti tontonan dengan **memegang sendok sendiri**, **obrolan hangat**, dan **makan bersama**. **Tahap hariannya tersusun di layar.** [jeda 0.35s] [tenang menguatkan] Wajar bila **tiga sampai lima hari pertama** ia sempat protes atau makan lebih sedikit. Tetap tenang, **akhiri sesi netral** tanpa menyalakan layar lagi.
 
-### [s04 · 1:28–1:58] Tekanan Emosi Dua Arah & Makan Responsif Hangat *(65 kata)*
-[lembut, membebaskan rasa bersalah] Selain layar, **suasana emosi** di meja makan sangat menentukan. Seperti di **Lesson satu titik dua**, **tekanan dan bujukan keras** justru membuat anak makin defensif dalam **pola dua arah** yang **bukan salah Bunda dan Ayah**. [jeda 0.3s] Kuncinya adalah **makan responsif**: orang tua menyiapkan **menu dan suasana tenang**, sementara si kecil memilih **seberapa banyak yang dimakan tanpa paksaan**. Pembagian peran resminya kita bedah di **Lesson empat titik dua**.
+### [s04 · 1:31–2:01] Tekanan Emosi Dua Arah & Makan Responsif Hangat *(65 kata)*
+[lembut, membebaskan rasa bersalah] Selain layar, **suasana emosi** di meja makan juga sangat menentukan. Seperti di **Lesson satu titik dua**, **tekanan dan bujukan keras** justru bikin anak makin defensif dalam **pola dua arah** yang **bukan salah Bunda dan Ayah**. [jeda 0.3s] Kuncinya **makan responsif**: orang tua menyiapkan **menu dan suasana tenang**, sementara si kecil memilih **seberapa banyak yang dimakan tanpa paksaan**. Pembagian peran resminya kita bedah di **Lesson empat titik dua**.
 
-### [s05 · 1:58–2:27] Jam Mengantuk, Makan Mandiri (9–18 Bulan) & Tipe *Small Eater* *(62 kata)*
-[rapi, ringan, mudah dibayangkan] Cek juga **tiga pemicu harian lain**. Pertama, **makan mepet jam tidur** membuat tubuh lelah mengunyah, dan **jadwal acak** bikin anak bingung. [jeda 0.3s] Kedua, usia **sembilan sampai delapan belas bulan**, anak yang menepis sendok sering **ingin mandiri**; **i-de-a-i** menganjurkan **sendok bayi, finger food lunak, atau teknik dua sendok**. [jeda 0.3s] Ketiga, untuk tipe **small eater** yang aktif sehat, sajikan **porsi kecil padat energi** teratur tanpa paksaan.
+### [s05 · 2:01–2:31] Jam Mengantuk, Makan Mandiri (9–18 Bulan) & Tipe *Small Eater* *(66 kata)*
+[rapi, ringan, mudah dibayangkan] Cek juga **tiga pemicu harian lain**. Pertama, **makan mepet jam tidur** bikin tubuh lelah mengunyah, dan **jadwal acak** membuat anak bingung. [jeda 0.3s] Kedua, usia **sembilan sampai delapan belas bulan**, anak yang menepis sendok sering **ingin mandiri**. Sesuai anjuran **i-de-a-i**, beri ruang lewat **sendok bayi, finger food lunak, atau teknik dua sendok**. [jeda 0.3s] Ketiga, untuk tipe **small eater** yang aktif sehat, sajikan **porsi kecil padat energi** teratur tanpa paksaan.
 
-### [s06 · 2:27–2:52] Dari Aturan Bertabrakan ke 3 Aturan Sederhana Serumah *(55 kata)*
-[akrab memahami rumah Indonesia, lalu terstruktur] Tantangan khas rumah kita lainnya adalah **beda cara menyuapi** antara Bunda dan Ayah, kakek, nenek, dan pengasuh. Saat **aturan bertabrakan**, si kecil bingung dan makin selektif. [jeda 0.3s] Solusinya cukup menyepakati **tiga aturan sederhana serumah**: **bebas layar dan mainan saat makan**, **tanpa paksaan, ancaman, atau iming-iming**, serta **sepakat jadwal dan porsi ramah yang sama** antar semua pengasuh.
+### [s06 · 2:31–2:56] Dari Aturan Bertabrakan ke 3 Aturan Sederhana Serumah *(55 kata)*
+[akrab memahami rumah Indonesia, lalu terstruktur] Tantangan khas rumah kita lainnya adalah **beda cara menyuapi** antara Bunda dan Ayah, kakek, nenek, dan pengasuh. Saat **aturan bertabrakan**, si kecil bingung dan makin selektif. [jeda 0.3s] Solusinya cukup menyepakati **tiga aturan sederhana serumah**: **bebas layar dan mainan saat makan**, **tanpa paksaan, ancaman, atau iming-iming**, serta **sepakat jadwal dan porsi ramah yang sama** untuk semua pengasuh.
 
-### [s07 · 2:52–3:21] Cara Hangat Menyamakan Aturan Bersama Keluarga & Pengasuh Tanpa Konflik *(63 kata)*
-[diplomatis, hangat, penuh apresiasi] Agar harmonis tanpa konflik, **hargai rasa sayang keluarga dulu** lalu ajak bicara santai **di luar jam makan**. Dengan **pasangan**, saling ingatkan pelan saat mulai panik. Kepada **kakek dan nenek**, ucapkan terima kasih dan ajak kompak menjaga **makan bebas layar tanpa paksaan** agar cucu makin lahap bersama Eyang. Untuk **pengasuh**, bebaskan dari **rasa takut ditegur** bila porsi tak habis, lalu **tempel jadwal di kulkas**.
+### [s07 · 2:56–3:27] Cara Hangat Menyamakan Aturan Bersama Keluarga & Pengasuh Tanpa Konflik *(69 kata)*
+[diplomatis, hangat, penuh apresiasi] Agar harmonis tanpa konflik, **hargai rasa sayang keluarga dulu** lalu ajak ngobrol santai **di luar jam makan**. Dengan **pasangan**, saling ingatkan pelan saat mulai panik. Kepada **kakek dan nenek**, ucapkan terima kasih dan ajak kompak menjaga **makan bebas layar tanpa paksaan** agar cucu makin lahap bersama Eyang. Untuk **pengasuh**, bebaskan dari **rasa takut ditegur** bila porsi tak habis, lalu **tempel jadwal di kulkas**. **Contoh kalimat hangatnya ada di layar.**
 
-### [s08 · 3:21–3:47] Buka Matriks Interaktif 11 Pemicu Harian & Checklist 7 Hari *(56 kata)*
-[meringankan beban, mengajak praktik langsung] Seluruh pemicu harian dari **Lesson dua titik satu dan dua titik dua** kami rangkum dalam **Matriks Interaktif sebelas pemicu harian** di halaman bacaan. Tak perlu membereskan semuanya sekaligus. [jeda 0.3s] Setelah video ini, buka matriksnya, pilih **satu sampai dua situasi paling mirip** di rumah minggu ini, dan centang juga **checklist sapih layar tujuh hari** agar perubahan terasa ringan.
+### [s08 · 3:27–3:52] Buka Matriks Interaktif 11 Pemicu Harian & Checklist 7 Hari *(54 kata)*
+[meringankan beban, mengajak praktik langsung] Seluruh pemicu dari **Lesson dua titik satu dan dua titik dua** kami rangkum dalam **Matriks Interaktif sebelas pemicu harian** di halaman bacaan. Tidak perlu membereskan semuanya sekaligus. [jeda 0.3s] Setelah video ini, buka matriksnya, pilih **satu sampai dua situasi paling mirip** di rumah minggu ini, lalu centang **checklist sapih layar tujuh hari** agar perubahan terasa ringan.
 
-### [s09 · 3:47–4:09] Kapan Harus ke Dokter Spesialis Anak? (Blok Alert Crimson) *(48 kata)*
-[tenang, jernih, protektif tanpa menakuti] **Segera konsultasikan ke dokter spesialis anak** bila tiga aturan bebas layar sudah kompak berjalan **dua minggu** namun penolakan belum membaik, bila si kecil **ketakutan hebat, panik, atau muntah** melihat kursi makan, atau bila anak **small eater tampak lesu** dan **kurva berat badannya mendatar atau turun** di buku **KIA**.
+### [s09 · 3:52–4:14] Kapan Harus ke Dokter Spesialis Anak? (Blok Alert Crimson) *(49 kata)*
+[tenang, jernih, protektif tanpa menakuti] **Segera konsultasikan ke dokter spesialis anak** bila muncul tanda berikut. Tiga aturan bebas layar sudah kompak berjalan **dua minggu**, namun penolakan belum membaik. Si kecil **ketakutan hebat, panik, atau muntah** melihat kursi makan. Atau anak **small eater tampak lesu** dan **kurva berat badannya mendatar atau turun** di buku **KIA**.
 
-### [s10 · 4:09–4:30] Penutup Hangat & Jembatan ke Lesson 2.3 *(44 kata)*
-[hangat, membuka rasa ingin tahu] Meja makan sudah tenang dan keluarga kompak, tetapi mengapa si kecil tetap terasa **belum lapar** saat waktunya makan? Kita lanjut ke **Lesson dua titik tiga** tentang **jebakan ngemil sela, batas susu harian, dan peta perilaku anak**. Coba kuisnya di bawah ya, **Bunda dan Ayah**.
+### [s10 · 4:14–4:36] Penutup Hangat & Jembatan ke Lesson 2.3 *(45 kata)*
+[hangat, membuka rasa ingin tahu] Meja makan sudah tenang dan keluarga kompak, tapi kenapa ya si kecil tetap terasa **belum lapar** saat waktunya makan? Kita lanjut ke **Lesson dua titik tiga** tentang **jebakan ngemil sela, batas susu harian, dan peta perilaku anak**. Coba kuisnya di bawah ya, **Bunda dan Ayah**.
 
 ---
 
@@ -179,8 +178,9 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 - **Teks On-Screen & Kinetic Word-Sync:**
   - `0:02.0` Saat VO: *"baru mau mangap kalau ada ponsel"* → Ponsel kanan menyala kuning; mangkuk kiri meredup.
   - `0:07.5` Saat VO: *"disuapi keliling rumah dan dibujuk keras supaya habis"* → 2 chip gangguan Coral memantul masuk bergantian (`stagger 0.3s`).
-  - `0:12.5` Saat VO: *"Tarik napas dulu ya... karena lelah dan niat baik, bukan gagal mengasuh"* → Pill Teal lembut `#12977A` miring `-2deg` meluncur di tengah: **`Lelah & Niat Baik · Bukan Gagal Mengasuh`**.
+  - `0:12.5` Saat VO: *"Tarik napas dulu, ya... karena lelah dan niat baik, bukan gagal mengasuh"* → Pill Teal lembut `#12977A` miring `-2deg` meluncur di tengah: **`Lelah & Niat Baik · Bukan Gagal Mengasuh`**.
   - `0:19.5` Saat VO: *"bukan pengganti evaluasi langsung dokter spesialis anak"* → Strip catatan medis bawah menyala tenang.
+- **Detail Visual di Luar VO (Balanced Presentation):** Di bawah judul atas, 4 mini-tag roadmap muncul halus (*progressive reveal* 1 baris lega) agar penonton tahu isi lesson sejak detik awal: **`WHO 2019`** · **`Sapih 7 Hari`** · **`3 Aturan Serumah`** · **`Matriks 11 Pemicu`**, sementara pada diagram ponsel-vs-mangkuk tersemat mikro-label *"Pagi: duduk manis tanpa HP"* vs *"Siang: keliling + bujukan keras"* untuk memperjelas kontras aturan bertabrakan tanpa menambah panjang VO.
 - **Sitasi Mikro (`source_on_screen`):** `Catatan edukasi Lesson 2.2 · Evaluasi klinis tetap melalui Dokter Spesialis Anak (Sp.A)` (`Poppins 400 · 24px`, `#E8EBF2`, `left: 120px; bottom: 38px`).
 - **Gerak Kamera (`#world` drift) & Transisi Morfik:** `#world` drift `scale: 1.00 → 1.03`. **Transisi keluar (`0:25.2–0:26.0`):** bingkai persegi panjang ponsel di kanan membesar meluas (*frame-expand morph*, fill `#F6F7F4`) berubah menjadi kanvas 3 kartu batas layar **Off-white** di `s02`.
 - **Cue Musik & SFX:** `0:00` BGM hybrid (`felt piano + subtle synth pulse`, `92 BPM`) masuk di `0.28` → duck ke `0.18` di `0:00.8`. `0:02.0` `sfx_phone_chime_soft.wav`; `0:07.5` & `0:09.0` `sfx_wood_tick.wav`; `0:25.2` `sfx_soft_whoosh.wav`.
@@ -188,7 +188,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 ---
 
 ### Scene `s02` — Pengingat Makan Pasif → Batas WHO (2019), Temuan Avery (2017) & Zona Bebas Layar
-- **Timing & Durasi + Act/Beat:** `0:26–0:57` (`31s` · frame `780–1.710`) · **Act 1** · Beat 2 (Batas WHO 2019, Temuan Avery 2017 & Konsensus Zona Bebas Layar).
+- **Timing & Durasi + Act/Beat:** `0:26–0:59` (`33s` · frame `780–1.770`) · **Act 1** · Beat 2 (Batas WHO 2019, Temuan Avery 2017 & Konsensus Zona Bebas Layar).
 - **Stage & Layer Permukaan (3 lapis):**
   1. Dasar: **Off-white** `#F6F7F4`.
   2. Grid Teknis: Dot-grid halus Slate `#E8EBF2` (`spacing 40px`).
@@ -198,23 +198,24 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
   - Tengah (`y: 230..590`): `who-avery-screen-board.svg` — 3 kartu besar sejajar (`520×340px`, gap `45px`, `rx: 24px`, border keliling `2px`, nol *left-border stripe*, sinkron `<Diagram>` MDX):
     1. Tint `#FFE4E0` (`SmartphoneOff`): **`WHO (2019) · < 2 Tahun`** → **`0 Menit`** *(screen time duduk diam tidak disarankan)*
     2. Tint `#FFF2C7` (`Clock`): **`WHO (2019) · 2–4 Tahun`** → **`≤ 1 Jam/Hari`** *(lebih sedikit lebih baik; bukan saat jam makan)*
-    3. Fill Navy `#1A2744` teks putih (`Tv`): **`Avery et al. (2017)`** → **`Makan Bersama Keluarga TIDAK Menghilangkan Efek Buruk TV Menyala`** *(13 studi: konsumsi sayur & buah ikut turun)*
+    3. Fill Navy `#1A2744` teks putih (`Tv`): **`Avery et al. (2017)`** → **`Makan Bersama Keluarga TIDAK Menghilangkan Efek Buruk TV Menyala`** *(13 studi, n = 61.674 · 7/8 studi sayur & buah turun)*
   - Bawah (`y: 645..880`): Pita Konsensus 3 Lembaga (`1680×210px`, kartu putih border `#12977A`, `rx: 24px`, nol *left-border stripe*) + tombol bulat **Power TV** merah-teal di kanan:
     - **WHO (2019), AAP (2016, 2024) & IDAI (2015):** **Meja makan zona bebas layar** untuk seluruh anggota keluarga *(matikan TV latar & simpan ponsel orang tua)*.
-- **Visual Hero:** `who-avery-screen-board.svg` (sinkron 100% dengan `<Diagram>` baru di MDX) + tombol Power TV yang berkedip siap dimatikan di akhir scene.
+- **Visual Hero:** `who-avery-screen-board.svg` (sinkron 100% dengan `<Diagram>` MDX) + tombol Power TV yang berkedip siap dimatikan di akhir scene.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `0:27.5` Saat VO: *"Seperti dibahas di Lesson satu titik dua, layar saat makan memicu makan pasif"* → Sub-tag pengingat di kanan-atas menyala singkat.
-  - `0:34.0` Saat VO: *"WHO tidak menyarankan screen time duduk diam di bawah dua tahun, dan membatasinya maksimal satu jam sehari pada usia dua sampai empat tahun"* → Kartu 1 (`0 Menit`) lalu Kartu 2 (`≤ 1 Jam/Hari`) memantul masuk berurutan.
-  - `0:44.0` Saat VO: *"Tinjauan Avery juga membuktikan makan bersama keluarga tidak menghilangkan dampak buruk televisi menyala"* → Kartu 3 Navy (`Avery 2017`) menyala tegas dengan sorotan kuning-coral.
-  - `0:50.5` Saat VO: *"WHO, AAP, dan i-de-a-i sepakat meja makan wajib bebas layar"* → Pita Konsensus di bawah naik penuh; tombol **Power** di kanan berdenyut di `0:55.5`.
-- **Sitasi Mikro (`source_on_screen`):** `Sumber: Calcaterra et al. (2026); WHO (2019); Avery et al. (2017); Dewi et al. (2025); AAP (2016, 2024); IDAI (2015); RSA UGM (2025)` (`Poppins 400 · 24px`, `#45557A`, `left: 120px; bottom: 38px`).
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Pan mikro kiri → kanan (`x: +14px → -14px`). **Transisi keluar (`0:56.2–0:57.0`):** tombol **Power TV** diklik — seluruh layar menyusut vertikal menjadi satu garis cahaya putih tipis lalu padam (*classic TV power-off morph*), membuka panggung tenang **Deep Teal `#0E7C64`** di `s03`!
-- **Cue Musik & SFX:** `0:34.0` & `0:44.0` `sfx_wood_tick.wav`; `0:56.2` `sfx_tv_power_off.wav` + **`0.4s` *audio breath*** mematikan *synth pulse* → felt piano & gitar akustik hangat murni masuk bersih di `s03`!
+  - `0:27.5` Saat VO: *"Seperti di Lesson satu titik dua, layar saat makan memicu makan pasif"* → Sub-tag pengingat di kanan-atas menyala singkat.
+  - `0:33.5` Saat VO: *"WHO tidak menyarankan screen time duduk diam di bawah dua tahun, dan membatasinya maksimal satu jam sehari di usia dua sampai empat tahun"* → Kartu 1 (`0 Menit`) lalu Kartu 2 (`≤ 1 Jam/Hari`) memantul masuk berurutan.
+  - `0:43.5` Saat VO: *"Bahkan riset menunjukkan, makan bersama keluarga pun tetap terganggu kalau televisi dibiarkan menyala. Detail studinya bisa dilihat di layar"* → Kartu 3 Navy (`Avery et al., 2017`) menyala tegas dengan sorotan kuning-coral.
+  - `0:52.0` Saat VO: *"pedoman internasional dan i-de-a-i sepakat meja makan wajib bebas layar"* → Pita Konsensus di bawah naik penuh; tombol **Power** di kanan berdenyut di `0:57.5`.
+- **Detail Visual di Luar VO (Balanced Presentation):** Saat VO berbicara natural tanpa menyebut nama penulis studi, layar menampilkan secara presisi & progresif (*spotlight* per kartu): Kartu 1–2 **`WHO Guidelines (2019)`** (`< 2 thn: 0 mnt` · `2–4 thn: ≤ 1 jam/hari, bukan saat makan`), Kartu 3 **`Avery et al., 2017 · Systematic Review 13 Studi (n = 61.674 anak)`** dengan badge statistik mikro **`7 dari 8 studi: asupan sayur & buah turun`**, sub-tag **`Calcaterra et al. (2026): Mindless Eating`** & catatan jujur **`Dewi et al. (2025, n = 83): korelasi, bukan sebab tunggal`**, serta kutipan singkat konsensus **`AAP (2024): "Make your meals media-free"`** bersama **`IDAI (2015)`** & **`RSA UGM (2025)`**.
+- **Sitasi Mikro (`source_on_screen`):** `Sumber: Calcaterra et al. (2026); WHO (2019); Avery et al. (2017, 13 studi, n = 61.674); Dewi et al. (2025); AAP (2016, 2024); IDAI (2015); RSA UGM (2025)` (`Poppins 400 · 22px`, `#45557A`, `left: 120px; bottom: 38px`).
+- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Pan mikro kiri → kanan (`x: +14px → -14px`). **Transisi keluar (`0:58.2–0:59.0`):** tombol **Power TV** diklik — seluruh layar menyusut vertikal menjadi satu garis cahaya putih tipis lalu padam (*classic TV power-off morph*), membuka panggung tenang **Deep Teal `#0E7C64`** di `s03`!
+- **Cue Musik & SFX:** `0:33.5` & `0:43.5` `sfx_wood_tick.wav`; `0:58.2` `sfx_tv_power_off.wav` + **`0.4s` *audio breath*** mematikan *synth pulse* → felt piano & gitar akustik hangat murni masuk bersih di `s03`!
 
 ---
 
 ### Scene `s03` — Rencana Sapih Layar Bertahap 7 Hari & Fase Adaptasi 3–5 Hari
-- **Timing & Durasi + Act/Beat:** `0:57–1:28` (`31s` · frame `1.710–2.640`) · **Act 1** · Beat 3 (Langkah Praktis 7 Hari & Kurva Adaptasi Wajar).
+- **Timing & Durasi + Act/Beat:** `0:59–1:31` (`32s` · frame `1.770–2.730`) · **Act 1** · Beat 3 (Langkah Praktis 7 Hari & Kurva Adaptasi Wajar).
 - **Stage & Layer Permukaan (3 lapis):**
   1. Dasar: Color-block **Deep Teal** `#0E7C64`.
   2. Pita Lintasan & Tekstur: Jalur rel melengkung lembut Teal `#12977A` (`stroke-width: 12px`) + dot-grid halus `#D5F1E8` (`opacity 0.14`).
@@ -229,19 +230,20 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
   - Bawah (`y: 635..915`): Kartu putih lebar (`1668×255px`, `rx: 24px`, nol *left-border stripe*) menampilkan **Kurva Adaptasi Wajar `Hari 3–5`** di kiri (garis Star Yellow `#FCBF10` turun tipis di zona `Hari 3–5: Protes / Makan Lebih Sedikit — Wajar`, lalu naik stabil di `Hari 6–7+`) berpasangan dengan 2 pill kunci kanan: **`Akhiri Sesi Secara Netral`** & **`Tanpa Menyalakan Layar Lagi`**.
 - **Visual Hero:** `wean-7day-and-curve.svg` — menyatukan rencana aksi 7 hari dengan ekspektasi realistis hari ke-3 hingga ke-5 agar Bunda/Ayah tidak patah semangat.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `1:01.0` Saat VO: *"tempat parkir ponsel bagi semua orang dewasa di luar ruang makan dan matikan televisi"* → Tonggak `Hari 1–2` menyala + tercentang.
-  - `1:07.0` Saat VO: *"Beri tahu si kecil saat sedang ceria"* → Garis lintasan memanjang ke `Hari 3` + tercentang.
-  - `1:10.0` Saat VO: *"ganti tontonan dengan memegang sendok sendiri dan obrolan hangat, lalu makan bersama"* → `Hari 4–5` & `Hari 6–7` menyala beruntun + tercentang.
-  - `1:17.0` Saat VO: *"tiga sampai lima hari pertama ia sempat protes atau makan lebih sedikit"* → Kartu kurva bawah tergambar mulus dari kiri ke kanan, menyorot lembah wajar `Hari 3–5`.
-  - `1:23.0` Saat VO: *"Tetap tenang, akhiri sesi netral tanpa menyalakan layar lagi"* → 2 pill kunci di kanan-bawah memantul masuk.
+  - `1:03.0` Saat VO: *"tempat parkir ponsel di luar ruang makan bagi semua orang dewasa dan matikan televisi"* → Tonggak `Hari 1–2` menyala + tercentang.
+  - `1:09.0` Saat VO: *"Beri tahu si kecil saat ceria"* → Garis lintasan memanjang ke `Hari 3` + tercentang.
+  - `1:12.0` Saat VO: *"ganti tontonan dengan memegang sendok sendiri, obrolan hangat, dan makan bersama. Tahap hariannya tersusun di layar"* → `Hari 4–5` & `Hari 6–7` menyala beruntun + tercentang.
+  - `1:20.0` Saat VO: *"tiga sampai lima hari pertama ia sempat protes atau makan lebih sedikit"* → Kartu kurva bawah tergambar mulus dari kiri ke kanan, menyorot lembah wajar `Hari 3–5`.
+  - `1:26.0` Saat VO: *"Tetap tenang, akhiri sesi netral tanpa menyalakan layar lagi"* → 2 pill kunci di kanan-bawah memantul masuk.
+- **Detail Visual di Luar VO (Balanced Presentation):** Saat VO mengarahkan *"Tahap hariannya tersusun di layar"*, scrubber lintasan 7 hari menampilkan rincian konkret tiap tonggak yang tidak dideklamasi panjang di VO: **`H1`** Sepakat pasangan & pengasuh · **`H2`** Parkir HP & TV mati sebelum duduk · **`H3`** Kalimat lembut *"HP-nya istirahat dulu ya, kita makan bareng"* · **`H4–H5`** Pegang sendok, sentuh lauk, ngobrol warna/rasa · **`H6`** Makan menu serupa `≥ 1×/hari` agar anak meniru · **`H7`** Rayakan kemajuan kecil (mis. duduk 10 menit tenang), plus label di lembah kurva **`Hari 3–5`**: *"Otak sedang belajar ulang mengenali lapar & makanan nyata"*.
 - **Sitasi Mikro (`source_on_screen`):** `Sumber: Penerapan Media-Free Meals AAP (2024), Responsive Feeding IDAI (2015) & Checklist Sapih Layar 7 Hari MDX 2.2` (`Poppins 400 · 24px`, `#D5F1E8`, `left: 120px; bottom: 38px`).
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift tenang kiri → kanan lalu turun lembut ke kurva bawah. **Transisi keluar (`1:27.2–1:28.0`):** kartu `Hari 4–5` ("Tetap Tenang") membesar meluncur penuh (*card-zoom takeover*) berubah menjadi panggung **Navy `#1A2744`** untuk `s04`.
+- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift tenang kiri → kanan lalu turun lembut ke kurva bawah. **Transisi keluar (`1:30.2–1:31.0`):** kartu `Hari 4–5` ("Tetap Tenang") membesar meluncur penuh (*card-zoom takeover*) berubah menjadi panggung **Navy `#1A2744`** untuk `s04`.
 - **Cue Musik & SFX:** BGM akustik hangat murni `0.18`. 4 denting `sfx_check_bell.wav` pada 4 tonggak; 2 ketukan `sfx_wood_tick.wav` pada pill kunci; `sfx_soft_whoosh.wav` ke `s04`.
 
 ---
 
 ### Scene `s04` — Tekanan Emosi Dua Arah & Makan Responsif Hangat
-- **Timing & Durasi + Act/Beat:** `1:28–1:58` (`30s` · frame `2.640–3.540`) · **Act 2: Emosi Meja Makan, Makan Responsif & 3 Pemicu Harian** · Beat 1 (Lingkaran Dua Arah & Neraca Makan Responsif).
+- **Timing & Durasi + Act/Beat:** `1:31–2:01` (`30s` · frame `2.730–3.630`) · **Act 2: Emosi Meja Makan, Makan Responsif & 3 Pemicu Harian** · Beat 1 (Lingkaran Dua Arah & Neraca Makan Responsif).
 - **Stage & Layer Permukaan (3 lapis):**
   1. Dasar: **Navy** `#1A2744`.
   2. Grid & Aura: Blueprint grid halus Teal `#12977A` (`opacity 0.11`) + dual glow lembut (Coral `#FF5757` `opacity 0.13` kiri; Teal `#12977A` `opacity 0.18` kanan).
@@ -259,18 +261,19 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
       - Sub-label bawah Teal: **`Pembagian Peran Resminya Dibedah di Lesson 4.2 →`** *(WHO 2023 · IDAI 2015)*.
 - **Visual Hero:** `bidirectional-to-responsive-scale.svg` — mengubah ketegangan lingkaran cemas menjadi rasa lega tanpa membocorkan istilah teknis `sDOR` sebelum Lesson 4.2.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `1:32.0` Saat VO: *"Seperti di Lesson satu titik dua, tekanan dan bujukan keras justru membuat anak makin defensif"* → Panah dua arah kiri berputar menyala hangat.
-  - `1:39.0` Saat VO: *"pola dua arah yang bukan salah Bunda dan Ayah"* → Pill Star Yellow `Bukan Salah Orang Tua` terkunci tenang.
-  - `1:44.0` Saat VO: *"Kuncinya adalah makan responsif: orang tua menyiapkan menu dan suasana tenang, sementara si kecil memilih seberapa banyak yang dimakan tanpa paksaan"* → Kartu kanan menyala penuh; neraca berayun mengunci horizontal seimbang.
-  - `1:53.0` Saat VO: *"Pembagian peran resminya kita bedah di Lesson empat titik dua"* → Sub-label rujuk silang **`Lesson 4.2`** menyala halus.
+  - `1:35.0` Saat VO: *"Seperti di Lesson satu titik dua, tekanan dan bujukan keras justru bikin anak makin defensif"* → Panah dua arah kiri berputar menyala hangat.
+  - `1:42.0` Saat VO: *"pola dua arah yang bukan salah Bunda dan Ayah"* → Pill Star Yellow `Bukan Salah Orang Tua` terkunci tenang.
+  - `1:47.0` Saat VO: *"Kuncinya makan responsif: orang tua menyiapkan menu dan suasana tenang, sementara si kecil memilih seberapa banyak yang dimakan tanpa paksaan"* → Kartu kanan menyala penuh; neraca berayun mengunci horizontal seimbang.
+  - `1:56.0` Saat VO: *"Pembagian peran resminya kita bedah di Lesson empat titik dua"* → Sub-label rujuk silang **`Lesson 4.2`** menyala halus.
+- **Detail Visual di Luar VO (Balanced Presentation):** Di Kartu Kiri tercantum chip rujukan ringkas **`Pengingat Lesson 1.2 · Galloway et al. (2006) & Wang et al. (2022)`** (tanpa mengulang angka sampel studi Lesson 1.2) plus contoh perilaku defensif (*menutup mulut / memalingkan kepala*). Di Kartu Kanan, neraca **Makan Responsif (*Responsive Feeding*)** menampilkan lencana pedoman **`WHO (2023) & IDAI (2015)`** serta anotasi mikro *"Suasana nyaman → anak lebih terbuka mencoba"* dan panah rujuk **`Pendalaman Pembagian Peran → Lesson 4.2`** (tanpa menyebut `sDOR`).
 - **Sitasi Mikro (`source_on_screen`):** `Sumber: Pengingat Lesson 1.2 (Galloway 2006; Wang 2022) · WHO (2023) · IDAI (2015) · Pendalaman peran di Lesson 4.2` (`Poppins 400 · 24px`, `#D5F1E8`, `left: 120px; bottom: 38px`).
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Subtle zoom-in ke neraca makan responsif (`scale 1.00 → 1.025`). **Transisi keluar (`1:57.2–1:58.0`):** piringan Star Yellow neraca meluas menyapu layar (*radial yellow bloom*) menjadi Color-block **Warm Yellow Cream `#FFF2C7`** di `s05`.
-- **Cue Musik & SFX:** *Warm strings pad* masuk lembut. `1:45.5` `sfx_scale_settle.wav`; `1:57.2` `sfx_soft_whoosh.wav`.
+- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Subtle zoom-in ke neraca makan responsif (`scale 1.00 → 1.025`). **Transisi keluar (`2:00.2–2:01.0`):** piringan Star Yellow neraca meluas menyapu layar (*radial yellow bloom*) menjadi Color-block **Warm Yellow Cream `#FFF2C7`** di `s05`.
+- **Cue Musik & SFX:** *Warm strings pad* masuk lembut. `1:48.5` `sfx_scale_settle.wav`; `2:00.2` `sfx_soft_whoosh.wav`.
 
 ---
 
 ### Scene `s05` — Jam Mengantuk, Makan Mandiri (9–18 Bulan) & Tipe *Small Eater*
-- **Timing & Durasi + Act/Beat:** `1:58–2:27` (`29s` · frame `3.540–4.410`) · **Act 2** · Beat 2 (3 Pemicu Harian Meja Makan).
+- **Timing & Durasi + Act/Beat:** `2:01–2:31` (`30s` · frame `3.630–4.530`) · **Act 2** · Beat 2 (3 Pemicu Harian Meja Makan).
 - **Stage & Layer Permukaan (3 lapis):**
   1. Dasar: Color-block **Warm Yellow Cream** `#FFF2C7`.
   2. Grid Geometris: Pola kotak halus Star Yellow `#FCBF10` (`opacity 0.20`, `spacing 44px`).
@@ -287,17 +290,18 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
        - `illo-bowl.svg` ukuran mungil bercahaya Star Yellow dengan 3 chip gizi (`Karbo · Protein · Lemak Sehat`) + badge Teal **`Aktif & Sehat`** → **`Porsi Kecil Padat Energi · Teratur · Tanpa Paksaan`**.
 - **Visual Hero:** `three-daily-triggers-trio.svg` — 3 pilar visual ringan yang langsung bisa dicek di rumah hari ini.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `2:00.5` Saat VO: *"makan mepet jam tidur membuat tubuh lelah mengunyah, dan jadwal acak bikin anak bingung"* → Kartu 1 naik penuh; ikon bulan berdenyut & pill jadwal acak menyala.
-  - `2:08.5` Saat VO: *"usia sembilan sampai delapan belas bulan ... ingin mandiri; i-de-a-i menganjurkan sendok bayi, finger food lunak, atau teknik dua sendok"* → Kartu 2 menyala; badge `9–18 Bln` & ikon 2 sendok bergerak ringan.
-  - `2:18.5` Saat VO: *"tipe small eater yang aktif sehat, sajikan porsi kecil padat energi teratur tanpa paksaan"* → Kartu 3 menyala; 3 chip gizi jatuh masuk ke mangkuk mungil.
+  - `2:03.5` Saat VO: *"makan mepet jam tidur bikin tubuh lelah mengunyah, dan jadwal acak membuat anak bingung"* → Kartu 1 naik penuh; ikon bulan berdenyut & pill jadwal acak menyala.
+  - `2:11.5` Saat VO: *"usia sembilan sampai delapan belas bulan ... ingin mandiri. Sesuai anjuran i-de-a-i, beri ruang lewat sendok bayi, finger food lunak, atau teknik dua sendok"* → Kartu 2 menyala; badge `9–18 Bln` & ikon 2 sendok bergerak ringan.
+  - `2:22.0` Saat VO: *"tipe small eater yang aktif sehat, sajikan porsi kecil padat energi teratur tanpa paksaan"* → Kartu 3 menyala; 3 chip gizi jatuh masuk ke mangkuk mungil.
+- **Detail Visual di Luar VO (Balanced Presentation):** Setiap kartu menyalakan micro-detail bertahap (*spotlight* 1 per 1): Kartu 1 menyertakan sumber **`Goday et al., 2019`** + sub-chip **`Jarak makan & grazing → Lesson 2.3`**; Kartu 2 menambahkan penjelasan visual singkat **`Teknik Dua Sendok (IDAI, 2015)`** (*"1 sendok dipegang anak untuk latihan + 1 sendok dipegang orang tua bergantian santai"*); Kartu 3 menampilkan label klinis **`Limited Appetite / Small Eater (Kerzner et al., 2015)`** + penegasan *"Kapasitas porsi kecil ≠ bermasalah selama aktif & kurva KIA baik"*.
 - **Sitasi Mikro (`source_on_screen`):** `Sumber: Goday et al. (2019); IDAI (2015); Kerzner et al. (2015)` (`Poppins 400 · 24px`, `#1A2744`, `left: 120px; bottom: 38px`).
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Pan lembut kiri → kanan mengikuti 3 kartu (`x: +16px → -16px`). **Transisi keluar (`2:26.2–2:27.0`):** ketiga kartu putih melipat geser menjadi 2 panel rumah berdampingan (*split-panel morph*) di atas Color-block **Deep Slate `#45557A`** untuk `s06`.
+- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Pan lembut kiri → kanan mengikuti 3 kartu (`x: +16px → -16px`). **Transisi keluar (`2:30.2–2:31.0`):** ketiga kartu putih melipat geser menjadi 2 panel rumah berdampingan (*split-panel morph*) di atas Color-block **Deep Slate `#45557A`** untuk `s06`.
 - **Cue Musik & SFX:** BGM akustik `0.18`. 3 ketukan `sfx_wood_tick.wav` saat tiap kartu aktif; `sfx_soft_whoosh.wav` ke `s06`.
 
 ---
 
 ### Scene `s06` — Dari Aturan Bertabrakan ke 3 Aturan Sederhana Serumah
-- **Timing & Durasi + Act/Beat:** `2:27–2:52` (`25s` · frame `4.410–5.160`) · **Act 3: Kekompakan Pengasuh & Alat Bantu Praktis** · Beat 1 (Transformasi Menuju 3 Aturan Sederhana).
+- **Timing & Durasi + Act/Beat:** `2:31–2:56` (`25s` · frame `4.530–5.280`) · **Act 3: Kekompakan Pengasuh & Alat Bantu Praktis** · Beat 1 (Transformasi Menuju 3 Aturan Sederhana).
 - **Stage & Layer Permukaan (3 lapis):**
   1. Dasar: Color-block **Deep Slate** `#45557A`.
   2. Pola Arsitektur: Garis diagonal lembut `#5B6B8F` (`opacity 0.25`) + vignette Navy `#1A2744` sangat tipis di tepi.
@@ -316,17 +320,18 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
       - Footer Deep Teal: **`Anak Merasa Aman & Suasana Hangat`**.
 - **Visual Hero:** `rules-clash-to-3rules.svg` — perbandingan sebelum/sesudah yang sangat jelas dan langsung dapat dicontoh seluruh keluarga.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `2:28.5` Saat VO: *"beda cara menyuapi antara Bunda dan Ayah, kakek, nenek, dan pengasuh. Saat aturan bertabrakan, si kecil bingung dan makin selektif"* → Panel kiri `Aturan Bertabrakan` & 3 sub-kartunya menyala berurutan.
-  - `2:38.0` Saat VO: *"menyepakati tiga aturan sederhana serumah"* → Panah Teal tengah melesat ke kanan membuka panel `3 Aturan Sederhana Serumah`.
-  - `2:41.0`–`2:50.5` Saat VO menyebut `bebas layar dan mainan saat makan`, `tanpa paksaan, ancaman, atau iming-iming`, `sepakat jadwal dan porsi ramah yang sama` → Kartu `01`, `02`, `03` tercentang satu per satu (`stagger 0.35s`).
+  - `2:32.5` Saat VO: *"beda cara menyuapi antara Bunda dan Ayah, kakek, nenek, dan pengasuh. Saat aturan bertabrakan, si kecil bingung dan makin selektif"* → Panel kiri `Aturan Bertabrakan` & 3 sub-kartunya menyala berurutan.
+  - `2:42.0` Saat VO: *"menyepakati tiga aturan sederhana serumah"* → Panah Teal tengah melesat ke kanan membuka panel `3 Aturan Sederhana Serumah`.
+  - `2:45.0`–`2:54.5` Saat VO menyebut `bebas layar dan mainan saat makan`, `tanpa paksaan, ancaman, atau iming-iming`, `sepakat jadwal dan porsi ramah yang sama` → Kartu `01`, `02`, `03` tercentang satu per satu (`stagger 0.35s`).
+- **Detail Visual di Luar VO (Balanced Presentation):** Di bawah Panel Kiri tampil anotasi kerangka gaya pengasuh **`Kerzner et al. (2015)`** secara ringkas (*4 gaya: responsive vs controlling vs indulgent vs neglectful*) agar penonton memahami akar benturan pola tanpa membuat VO akademis, sementara Panel Kanan menyorot sub-teks aksi konkret di bawah tiap aturan (`TV & HP disimpan`, `Menolak → akhiri netral`, `Jam & porsi ramah seragam` — nol angka 30 menit).
 - **Sitasi Mikro (`source_on_screen`):** `Sumber: Kerzner et al. (2015); IDAI (2015); WHO (2023)` (`Poppins 400 · 24px`, `#E8EBF2`, `left: 120px; bottom: 38px`).
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Pan lembut kiri → kanan menuju panel Teal. **Transisi keluar (`2:51.2–2:52.0`):** panel `3 Aturan Sederhana Serumah` meluncur ke puncak layar (*board-slide-up morph*) berubah menjadi pita header di atas kanvas terang **Off-white `#F6F7F4`** untuk `s07`.
+- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Pan lembut kiri → kanan menuju panel Teal. **Transisi keluar (`2:55.2–2:56.0`):** panel `3 Aturan Sederhana Serumah` meluncur ke puncak layar (*board-slide-up morph*) berubah menjadi pita header di atas kanvas terang **Off-white `#F6F7F4`** untuk `s07`.
 - **Cue Musik & SFX:** Gitar akustik hangat berdetak teratur; `sfx_check_bell.wav` × 3 pada 3 aturan; `sfx_soft_whoosh.wav` ke `s07`.
 
 ---
 
 ### Scene `s07` — Cara Hangat Menyamakan Aturan Bersama Keluarga & Pengasuh Tanpa Konflik
-- **Timing & Durasi + Act/Beat:** `2:52–3:21` (`29s` · frame `5.160–6.030`) · **Act 3** · Beat 2 (Skrip Komunikasi Hangat untuk 3 Pihak).
+- **Timing & Durasi + Act/Beat:** `2:56–3:27` (`31s` · frame `5.280–6.210`) · **Act 3** · Beat 2 (Skrip Komunikasi Hangat untuk 3 Pihak).
 - **Stage & Layer Permukaan (3 lapis):**
   1. Dasar: **Off-white** `#F6F7F4`.
   2. Grid & Glow: Dot-grid halus Slate `#E8EBF2` (`36px`) + halo lembut Teal Tint `#D5F1E8` (`opacity 0.45`) di puncak.
@@ -345,18 +350,19 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
        - Poin inti: *"Tidak akan dimarahi bila porsi tak habis · cukup 3 aturan & tempel jadwal tertulis di kulkas"*.
 - **Visual Hero:** `warm-caregiver-scripts.svg` + ikon papan jadwal magnet kulkas berkilau di Kartu 3 (sinkron 100% dengan `<Tabs>` MDX).
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `2:53.5` Saat VO: *"hargai rasa sayang keluarga dulu lalu ajak bicara santai di luar jam makan"* → Pita header Teal di atas menyala hangat.
-  - `2:59.0` Saat VO: *"Dengan pasangan, saling ingatkan pelan saat mulai panik"* → Kartu 1 memantul naik & chip obrolan menyala.
-  - `3:04.5` Saat VO: *"Kepada kakek dan nenek, ucapkan terima kasih dan ajak kompak menjaga makan bebas layar tanpa paksaan"* → Kartu 2 memantul naik.
-  - `3:13.0` Saat VO: *"Untuk pengasuh, bebaskan dari rasa takut ditegur bila porsi tak habis, lalu tempel jadwal di kulkas"* → Kartu 3 memantul naik + ikon jadwal kulkas berkilau lembut.
+  - `2:57.5` Saat VO: *"hargai rasa sayang keluarga dulu lalu ajak ngobrol santai di luar jam makan"* → Pita header Teal di atas menyala hangat.
+  - `3:03.0` Saat VO: *"Dengan pasangan, saling ingatkan pelan saat mulai panik"* → Kartu 1 memantul naik & chip obrolan menyala.
+  - `3:08.5` Saat VO: *"Kepada kakek dan nenek, ucapkan terima kasih dan ajak kompak menjaga makan bebas layar tanpa paksaan"* → Kartu 2 memantul naik.
+  - `3:17.5` Saat VO: *"Untuk pengasuh, bebaskan dari rasa takut ditegur bila porsi tak habis, lalu tempel jadwal di kulkas. Contoh kalimat hangatnya ada di layar"* → Kartu 3 memantul naik + ikon jadwal kulkas berkilau lembut + cuplikan skrip menyala.
+- **Detail Visual di Luar VO (Balanced Presentation):** Saat masing-masing kartu peran disorot (*spotlight* progresif), kotak kutipan di bagian bawah kartu menampilkan cuplikan kalimat siap pakai langsung dari `<Tabs>` MDX: **`Pasangan:`** *"Yuk minggu ini kompak 3 aturan kecil... kalau aku mulai panik, tolong ingatkan pelan ya"* · **`Kakek/Nenek:`** *"Makasih banyak sudah telaten... boleh bantu 2 minggu ini pakai jadwal sama biar makin lahap bareng Eyang"* · **`Pengasuh/ART:`** *"Tidak usah takut aku tegur kalau makan adek tak habis ya... cukup 3 aturan & ikuti jadwal di kulkas"* — tetap lega dengan spasi napas lebar.
 - **Sitasi Mikro (`source_on_screen`):** `Sumber: Strategi Penyelarasan Keluarga Lesson 2.2 (Kerzner et al., 2015; WHO 2023) · Cek 3 skrip lengkap di tab bacaan` (`Poppins 400 · 24px`, `#45557A`, `left: 120px; bottom: 38px`).
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Pan lembut kiri → kanan (`x: +14px → -14px`). **Transisi keluar (`3:20.2–3:21.0`):** ketiga kartu peran mengorbit menyatu ke pusat layar (*orbital-hub convergence*) membentuk lingkaran hub **`11 Pemicu`** di atas panggung **Navy `#1A2744`** untuk `s08`.
+- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Pan lembut kiri → kanan (`x: +14px → -14px`). **Transisi keluar (`3:26.2–3:27.0`):** ketiga kartu peran mengorbit menyatu ke pusat layar (*orbital-hub convergence*) membentuk lingkaran hub **`11 Pemicu`** di atas panggung **Navy `#1A2744`** untuk `s08`.
 - **Cue Musik & SFX:** 3 ketukan `sfx_wood_tick.wav` pada 3 kartu; `sfx_soft_whoosh.wav` ke `s08`.
 
 ---
 
 ### Scene `s08` — Buka Matriks Interaktif 11 Pemicu Harian & Checklist 7 Hari
-- **Timing & Durasi + Act/Beat:** `3:21–3:47` (`26s` · frame `6.030–6.810`) · **Act 3** · Beat 3 (Alat Bantu Praktis di Halaman Bacaan).
+- **Timing & Durasi + Act/Beat:** `3:27–3:52` (`25s` · frame `6.210–6.960`) · **Act 3** · Beat 3 (Alat Bantu Praktis di Halaman Bacaan).
 - **Stage & Layer Permukaan (3 lapis):**
   1. Dasar: **Navy** `#1A2744`.
   2. Grid & Jalur Radial: Dot-grid halus `#E8EBF2` (`opacity 0.08`) + 4 garis radial putus-putus memusat di sisi kiri.
@@ -376,17 +382,18 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
       - 4 baris mini tercentang animatif Teal (`H1 Sepakat · H2 Parkir HP · H3–H4 Ceria & Sendok · H5–H7 Tenang & Rayakan`) + pill **`Ringan & Konsisten`**.
 - **Visual Hero:** `matrix-11-and-checklist-preview.svg` — memperlihatkan langsung dua komponen interaktif di halaman bacaan agar orang tua tergerak memakainya setelah menonton.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `3:23.0` Saat VO: *"Lesson dua titik satu dan dua titik dua ... Matriks Interaktif sebelas pemicu harian"* → Hub `11 Pemicu` menyala; 4 kuadran klaster pop-in beruntun (`stagger 0.2s`).
-  - `3:32.5` Saat VO: *"pilih satu sampai dua situasi paling mirip di rumah minggu ini"* → Cincin kuning melingkari 2 item contoh + lencana `Pilih 1–2 Situasi` menyala.
-  - `3:39.0` Saat VO: *"centang juga checklist sapih layar tujuh hari agar perubahan terasa ringan"* → Kartu kanan terangkat; 4 kotak centang menyala Teal berurutan.
+  - `3:29.0` Saat VO: *"Lesson dua titik satu dan dua titik dua ... Matriks Interaktif sebelas pemicu harian"* → Hub `11 Pemicu` menyala; 4 kuadran klaster pop-in beruntun (`stagger 0.2s`).
+  - `3:38.5` Saat VO: *"pilih satu sampai dua situasi paling mirip di rumah minggu ini"* → Cincin kuning melingkari 2 item contoh + lencana `Pilih 1–2 Situasi` menyala.
+  - `3:45.0` Saat VO: *"centang checklist sapih layar tujuh hari agar perubahan terasa ringan"* → Kartu kanan terangkat; 4 kotak centang menyala Teal berurutan.
+- **Detail Visual di Luar VO (Balanced Presentation):** Di saat VO menjaga pesan tetap ringan (*"Tidak perlu membereskan semuanya sekaligus"*), peta kiri menampilkan rincian lengkap **ke-11 item dalam 4 klaster** (`Menu & Rasa [2]`, `Oral & Sensori [4]`, `Jadwal & Fisik [2]`, `Emosi & Lingkungan [3]`) dengan cincin sorotan animatif (*spotlight ring*) yang memilih 2 contoh item (mis. `Distraksi Layar` + `Bosan Monoton`), sementara kartu kanan menunjukkan status simpan otomatis (`Checklist 7 Hari · Tersimpan di Halaman Bacaan`).
 - **Sitasi Mikro (`source_on_screen`):** `Alat bantu interaktif halaman bacaan Lesson 2.2 · Rangkuman terpadu Lesson 2.1 & 2.2` (`Poppins 400 · 24px`, `#D5F1E8`, `left: 120px; bottom: 38px`).
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Subtle pull-back melihat kedua alat bantu utuh (`scale 1.02 → 1.00`). **Transisi keluar (`3:46.2–3:47.0`):** tirai **Alert Crimson Deep `#B82B2B`** menyapu naik penuh (*bottom-up curtain sweep*) untuk `s09`.
+- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Subtle pull-back melihat kedua alat bantu utuh (`scale 1.02 → 1.00`). **Transisi keluar (`3:51.2–3:52.0`):** tirai **Alert Crimson Deep `#B82B2B`** menyapu naik penuh (*bottom-up curtain sweep*) untuk `s09`.
 - **Cue Musik & SFX:** `sfx_wood_tick.wav` × 4 pada 4 klaster; `sfx_check_bell.wav` pada checklist; `sfx_caution_pulse.wav` lembut membuka `s09`.
 
 ---
 
 ### Scene `s09` — Kapan Harus ke Dokter Spesialis Anak? (Blok Alert Crimson)
-- **Timing & Durasi + Act/Beat:** `3:47–4:09` (`22s` · frame `6.810–7.470`) · **Act 4: Keselamatan Klinis & Jembatan Lesson 2.3** · Beat 1 (3 Tanda Evaluasi Sp.A).
+- **Timing & Durasi + Act/Beat:** `3:52–4:14` (`22s` · frame `6.960–7.620`) · **Act 4: Keselamatan Klinis & Jembatan Lesson 2.3** · Beat 1 (3 Tanda Evaluasi Sp.A).
 - **Stage & Layer Permukaan (3 lapis):**
   1. Dasar: **Alert Crimson Deep** `#B82B2B`.
   2. Pola Geometris: Garis diagonal lembut `#D93B3B` (`opacity 0.34`).
@@ -399,17 +406,18 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
     3. **Kartu 3 (`TrendingDown`):** **`Small Eater Lesu / Kurva BB Turun`** — *"Tampak kurang aktif/lesu atau kurva berat badan mendatar maupun menurun di buku KIA"*.
 - **Visual Hero:** 3 pilar keselamatan klinis berkontras tinggi yang jernih dipindai orang tua tanpa kesan menakut-nakuti.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `3:51.0` Saat VO: *"sudah kompak berjalan dua minggu namun penolakan belum membaik"* → Kartu 1 pop-in; **`2 Minggu`** membesar tipis (`tabular-nums`).
-  - `3:57.5` Saat VO: *"ketakutan hebat, panik, atau muntah melihat kursi makan"* → Kartu 2 pop-in.
-  - `4:03.0` Saat VO: *"small eater tampak lesu dan kurva berat badannya mendatar atau turun di buku KIA"* → Kartu 3 pop-in; ikon grafik turun di buku KIA menyala.
+  - `3:56.0` Saat VO: *"Tiga aturan bebas layar sudah kompak berjalan dua minggu, namun penolakan belum membaik"* → Kartu 1 pop-in; **`2 Minggu`** membesar tipis (`tabular-nums`).
+  - `4:02.5` Saat VO: *"Si kecil ketakutan hebat, panik, atau muntah melihat kursi makan"* → Kartu 2 pop-in.
+  - `4:07.5` Saat VO: *"anak small eater tampak lesu dan kurva berat badannya mendatar atau turun di buku KIA"* → Kartu 3 pop-in; ikon grafik turun di buku KIA menyala.
+- **Detail Visual di Luar VO (Balanced Presentation):** Di bawah tiap judul pilar muncul rincian kriteria klinis penuh dari `<Callout type="doctor">` MDX (`Kartu 1: suasana tenang + bebas layar + 3 aturan konsisten ≥ 2 minggu`, `Kartu 2: menangis panik atau muntah antisipatif tiap melihat kursi makan atau makanan`, `Kartu 3: tampak kurang aktif/lesu atau kurva BB Buku KIA mendatar/turun · Kerzner et al., 2015`) sehingga Bunda/Ayah dapat memindai checklist evaluasi secara tuntas dan tenang.
 - **Sitasi Mikro (`source_on_screen`):** `Sumber: Kriteria Evaluasi Klinis Lesson 2.2 · Kerzner et al. (2015) & Evaluasi Langsung Dokter Spesialis Anak (Sp.A)` (`Poppins 400 · 24px`, `#FDECEC`, `left: 120px; bottom: 38px`).
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Kamera tenang terkendali (`scale 1.00 → 1.015`). **Transisi keluar (`4:08.2–4:09.0`):** ketiga kartu alarm melakukan **3D flip (`rotateY 0→180deg`)** membuka panggung hangat **Navy `#1A2744`** untuk `s10`.
+- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Kamera tenang terkendali (`scale 1.00 → 1.015`). **Transisi keluar (`4:13.2–4:14.0`):** ketiga kartu alarm melakukan **3D flip (`rotateY 0→180deg`)** membuka panggung hangat **Navy `#1A2744`** untuk `s10`.
 - **Cue Musik & SFX:** Perkusi & marimba off; *calm low pad* protektif (`-19 dB`); 3 ketukan teredam saat 3 kartu muncul; akor D Mayor resolusi saat 3D flip ke `s10`.
 
 ---
 
 ### Scene `s10` — Penutup Hangat & Jembatan ke Lesson 2.3
-- **Timing & Durasi + Act/Beat:** `4:09–4:30` (`21s` · frame `7.470–8.100`) · **Act 4** · Beat 2 (Penutup Hangat & Preview Lesson 2.3).
+- **Timing & Durasi + Act/Beat:** `4:14–4:36` (`22s` · frame `7.620–8.280`) · **Act 4** · Beat 2 (Penutup Hangat & Preview Lesson 2.3).
 - **Stage & Layer Permukaan (3 lapis):**
   1. Dasar: **Navy** `#1A2744`.
   2. Dual Bloom: Radial glow Teal `#12977A` (`opacity 0.24`, kiri) + Star Yellow `#FCBF10` (`opacity 0.14`, kanan).
@@ -422,12 +430,13 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
     - **Kanan (Fill `#0F1A30`, border keliling `2px` `#12977A`):** Chip `ArrowRight` Star Yellow — **`Berikutnya · Lesson 2.3 →`** · **`Sinyal Lapar–Kenyang, Susu Berlebih & Pola Perilaku Anak`** *(Jebakan ngemil sela, batas susu harian, & peta perilaku makan anak)*.
 - **Visual Hero:** 2 kartu aksi sejajar dengan animasi gelombang sinyal lapar–kenyang tipis di kartu preview Lesson 2.3.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `4:11.0` Saat VO: *"Meja makan sudah tenang dan keluarga kompak"* → 3 centang & headline utama memantul masuk.
-  - `4:16.5` Saat VO: *"Lesson dua titik tiga tentang jebakan ngemil sela, batas susu harian, dan peta perilaku anak"* → Kartu kanan preview Lesson 2.3 menyala tegas dengan gelombang Teal halus.
-  - `4:25.0` Saat VO: *"Coba kuisnya di bawah ya, Bunda dan Ayah"* → Kartu kiri CTA berdenyut lembut; hold bersih `2.5s` hingga akhir musik.
+  - `4:16.0` Saat VO: *"Meja makan sudah tenang dan keluarga kompak"* → 3 centang & headline utama memantul masuk.
+  - `4:22.0` Saat VO: *"Lesson dua titik tiga tentang jebakan ngemil sela, batas susu harian, dan peta perilaku anak"* → Kartu kanan preview Lesson 2.3 menyala tegas dengan gelombang Teal halus.
+  - `4:30.5` Saat VO: *"Coba kuisnya di bawah ya, Bunda dan Ayah"* → Kartu kiri CTA berdenyut lembut; hold bersih `2.5s` hingga akhir musik.
+- **Detail Visual di Luar VO (Balanced Presentation):** 3 centang Teal di atas headline menampilkan label rekap padat (`Bebas Layar WHO 2019` · `Sapih 7 Hari` · `3 Aturan Kompak`), Kartu Kiri merinci seluruh komponen interaktif halaman 2.2 (`Checklist 7 Hari · Matriks 11 Pemicu · Studi Kasus Keluarga · Kuis 2.2`), dan Kartu Kanan menyertakan 3 tag pratinjau Lesson 2.3 (`Grazing · Batas Susu IDAI/ESPGHAN/AAP · Picky vs Problem Feeder`).
 - **Sitasi Mikro (`source_on_screen`):** `—` *(penutup & jembatan ke Lesson 2.3)*.
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift tenang `scale 1.02 → 1.00` dengan *ambient glow breathing* hingga `4:30`.
-- **Cue Musik & SFX:** `sfx_check_bell.wav` di `4:25.0`; BGM akustik hangat *swell* ke `0.38` di `4:26.5–4:28.5` lalu *fade out* bersih di `4:30.0`.
+- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift tenang `scale 1.02 → 1.00` dengan *ambient glow breathing* hingga `4:36`.
+- **Cue Musik & SFX:** `sfx_check_bell.wav` di `4:30.5`; BGM akustik hangat *swell* ke `0.38` di `4:32.5–4:34.5` lalu *fade out* bersih di `4:36.0`.
 
 ---
 
@@ -435,12 +444,12 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 
 ### Tabel Verifikasi Angka & Klaim (`l-2-2`)
 
-> **Prinsip Penyajian Versi Ringkas & Hangat:** Rincian statistik studi (`n = 83; r = 0,751`, `13 studi; n = 61.674`, 4 label gaya Kerzner) tetap dijaga akurat di blok akordeon ilmiah MDX (`id="dasar-ilmiah-2-2"`), sementara studi tekanan makan (`Galloway 2006`, `Wang 2022`) cukup dirujuk singkat ke Lesson 1.2 tanpa pengulangan angka, dan **VO difokuskan pada pegangan praktis WHO 2019, Avery 2017, Sapih Layar 7 Hari, serta 3 Aturan Sederhana Serumah**.
+> **Prinsip Penyajian Presentasi Natural × Visual Detail Seimbang:** Rincian statistik studi (`Avery et al., 2017 · 13 studi, n = 61.674`, `Dewi et al., 2025 · n = 83`, 4 gaya Kerzner 2015) tersaji rapi secara progresif di grafis layar dan blok akordeon ilmiah MDX (`id="dasar-ilmiah-2-2"`), studi tekanan makan (`Galloway 2006`, `Wang 2022`) cukup dirujuk singkat ke Lesson 1.2 tanpa pengulangan angka, dan **VO mengalir santai sebagai pemandu cerita pada batas WHO 2019, fakta TV saat makan bersama, Sapih Layar 7 Hari, serta 3 Aturan Sederhana Serumah**.
 
 | Klaim / Angka di Video (`sXX`) | Cocok dengan MDX (`02-02`)? | Sumber Primer & Kekuatan Bukti | Catatan Kalibrasi |
 | :--- | :--- | :--- | :--- |
-| Pengingat Lesson 1.2: layar saat makan memicu **makan pasif (*mindless eating*)** yang memutus kesadaran rasa & kenyang (`s02`) | Ya (100% cocok) | `calcaterra-2026-mindless-eating` (`PMC13406753`, `edukasi_klinis`) | Ringkas 1–2 kalimat agar tidak mengulang panjang Lesson 1.2 |
-| **WHO (2019):** tidak menyarankan layar duduk diam (`0 menit`) untuk `< 2 tahun`, dan maks. **`1 jam/hari`** untuk usia `2–4 tahun`; **Avery et al. (2017):** **makan bersama keluarga tidak menghilangkan dampak buruk TV yang tetap menyala**; **AAP & IDAI:** meja makan zona bebas layar (`s02`) | Ya (100% cocok) | `who-2019-screen-time-under5` (`pedoman`), `avery-2017-tv-meals-sr` (`PMC6866147`, `systematic_review`, 13 studi), `aap-2016-media-young-minds` (`pedoman`), `aap-healthychildren-media-free-meals`, `idai-2015-gtm`, `rsa-ugm-2025-gtm`, `dewi-2025-screentime-gtm` | Materi BARU utama `s02`; tetap jujur layar bukan satu-satunya sebab |
+| Pengingat Lesson 1.2: layar saat makan memicu **makan pasif (*mindless eating*)** yang memutus kesadaran rasa & kenyang (`s02`) | Ya (100% cocok) | `calcaterra-2026-mindless-eating` (`PMC13406753`, `edukasi_klinis`) | Ringkas 1 kalimat agar tidak mengulang panjang Lesson 1.2 |
+| **WHO (2019):** tidak menyarankan layar duduk diam (`0 menit`) untuk `< 2 tahun`, dan maks. **`1 jam/hari`** untuk usia `2–4 tahun`; **Avery et al. (2017 · 13 studi, `n = 61.674`):** **makan bersama keluarga tidak menghilangkan dampak buruk TV yang tetap menyala**; **AAP & IDAI:** meja makan zona bebas layar (`s02`) | Ya (100% cocok) | `who-2019-screen-time-under5` (`pedoman`), `avery-2017-tv-meals-sr` (`PMC6866147`, `systematic_review`, 13 studi), `aap-2016-media-young-minds` (`pedoman`), `aap-healthychildren-media-free-meals`, `idai-2015-gtm`, `rsa-ugm-2025-gtm`, `dewi-2025-screentime-gtm` | Materi BARU utama `s02`; VO mengalir natural tanpa membaca kutipan makalah, sementara detail lengkap tampil di papan 3 kartu layar; tetap jujur layar bukan satu-satunya sebab |
 | **Rencana Sapih Layar Bertahap 7 Hari** + fase adaptasi wajar **`3–5 hari pertama`** (protes/makan lebih sedikit, akhiri sesi secara netral tanpa menyalakan layar lagi) (`s03`) | Ya (100% cocok) | `aap-healthychildren-media-free-meals`, `idai-2015-gtm`, `<Checklist id="sapih-layar-7-hari">` & `<Accordion id="adaptasi-3-5-hari">` | Nol premature spoiler `"30 menit"` maupun *grazing* |
 | Tekanan/bujukan keras bersifat **dua arah & bukan salah orang tua** (rujuk Lesson 1.2); solusi lewat **makan responsif** hangat (orang tua siapkan menu & suasana tenang, anak memilih seberapa banyak tanpa paksaan; pembagian peran resminya di **Lesson 4.2**) (`s04`) | Ya (100% cocok) | `galloway-2006-pressure` (`rct`), `wang-2022-bidirectional-feeding-srma` (`systematic_review`), `who-2023-cf` (`pedoman`), `idai-2015-gtm` | Tunda istilah teknis `sDOR` ke Lesson 4.2 agar 0 premature spoiler |
 | Makan mepet jam tidur membuat tubuh lelah mengunyah; jadwal acak membuat anak bingung (`s05`) | Ya (100% cocok) | `goday-2019-pfd-consensus` (`PMC6314510`, `pedoman`) | Pembahasan penuh *grazing* disimpan untuk Rumah Utamanya di Lesson 2.3 |
@@ -452,7 +461,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 
 ### Daftar Keras DO NOT SAY / DO NOT SHOW (`l-2-2`)
 1. **DILARANG** menyalahkan, menyudutkan, atau meremehkan orang tua, pasangan, kakek/nenek, maupun pengasuh/ART karena pernah memakai layar, membujuk keras, atau menyuapi keliling — selalu awali dengan empati dan apresiasi rasa sayang.
-2. **DILARANG** mengklaim layar/gawai adalah satu-satunya penyebab GTM, atau mengulang detail studi `n=27` (Galloway 2006) & `14 kohort n=15.348` (Wang 2022) yang sudah diulas di Lesson 1.2.
+2. **DILARANG** mengklaim layar/gawai adalah satu-satunya penyebab GTM, membacakan kutipan makalah secara kaku di VO, atau mengulang detail studi `n=27` (Galloway 2006) & `14 kohort n=15.348` (Wang 2022) yang sudah diulas di Lesson 1.2.
 3. **DILARANG** membocorkan prematur istilah **`sDOR`** (milik Lesson 4.2), angka **`maksimal 30 menit`** (milik Lesson 4.1), maupun pembahasan panjang ***grazing* / biskuit sebelum makan** (milik Lesson 2.3).
 4. **DILARANG** melabeli anak *small eater* yang aktif-sehat sebagai anak "bermasalah" atau menyarankan paksaan menghabiskan mangkuk besar.
 5. **DILARANG** memakai sapaan informal yang menyingkat kata "Bunda" (wajib utuh **"Bunda dan Ayah"** di VO dan **"Bunda/Ayah"** atau **"Bunda & Ayah"** di layar), label kiasan penyidik/penyelidik, klaim peninjauan pihak ketiga yang tidak terverifikasi, maupun merek komersial (merek biskuit, susu, gawai, atau saluran tontonan).
@@ -479,10 +488,10 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 
 | Bagian / Heading MDX Baru (`02-02-suasana-screen-time-pengasuh.mdx`) | Saran Tag `<Timestamp />` | Konteks Sinkronisasi |
 | :--- | :--- | :--- |
-| `## 1. Batas Screen Time, TV saat Makan Bersama & Sapih Layar 7 Hari` | `<Timestamp t="0:26" label="Batas screen time WHO 2019 & fakta TV menyala saat makan bersama" />` | `s02` — Batas WHO 2019, temuan Avery 2017 & zona bebas layar |
-| Tepat di atas `<Checklist id="sapih-layar-7-hari">` | `<Timestamp t="0:57" label="Rencana sapih layar 7 hari & adaptasi 3–5 hari pertama" />` | `s03` — 4 tonggak 7 hari + kurva wajar 3–5 hari |
-| `## 2. Suasana Emosi, Jam Ngantuk, Kemandirian & *Small Eater*` | `<Timestamp t="1:28" label="Tekanan emosi dua arah, makan responsif & 3 pemicu harian" />` | `s04`–`s05` — Pola dua arah, makan responsif, ngantuk, mandiri `9–18 bln`, *small eater* |
-| `## 3. Menyamakan 3 Aturan Sederhana Serumah` | `<Timestamp t="2:27" label="Dari aturan bertabrakan menuju 3 aturan sederhana serumah" />` | `s06` — Perbandingan aturan bertabrakan vs 3 aturan kunci |
-| Tepat di atas `<Tabs>` (Pasangan, Kakek & Nenek, Pengasuh / ART) | `<Timestamp t="2:52" label="Cara hangat ngobrol dengan pasangan, kakek/nenek & pengasuh" />` | `s07` — 3 pendekatan komunikasi tanpa konflik |
-| `## 4. Alat Bantu Praktis: Matriks Interaktif 11 Pemicu Harian` | `<Timestamp t="3:21" label="Cara pakai Matriks 11 Pemicu & Checklist 7 Hari" />` | `s08` — Peta 4 klaster, pilih 1–2 pemicu dominan, & checklist |
-| Tepat di atas `<Callout type="doctor" title="Kapan Harus ke Dokter?">` | `<Timestamp t="3:47" label="3 tanda wajib evaluasi ke Dokter Spesialis Anak" />` | `s09` — Layar Alert Crimson 3 kriteria rujukan Sp.A |
+| `## 1. Batas Screen Time, TV saat Makan Bersama & Sapih Layar 7 Hari` | `<Timestamp t="0:26" label="Batas screen time WHO 2019 & fakta TV menyala saat makan bersama" />` | `s02` — Batas WHO 2019, temuan Avery 2017 (`13 studi, n = 61.674`) & zona bebas layar |
+| Tepat di atas `<Checklist id="sapih-layar-7-hari">` | `<Timestamp t="0:59" label="Rencana sapih layar 7 hari & adaptasi 3–5 hari pertama" />` | `s03` — 4 tonggak 7 hari + kurva wajar 3–5 hari |
+| `## 2. Suasana Emosi, Jam Ngantuk, Kemandirian & *Small Eater*` | `<Timestamp t="1:31" label="Tekanan emosi dua arah, makan responsif & 3 pemicu harian" />` | `s04`–`s05` — Pola dua arah, makan responsif, ngantuk, mandiri `9–18 bln`, *small eater* |
+| `## 3. Menyamakan 3 Aturan Sederhana Serumah` | `<Timestamp t="2:31" label="Dari aturan bertabrakan menuju 3 aturan sederhana serumah" />` | `s06` — Perbandingan aturan bertabrakan vs 3 aturan kunci |
+| Tepat di atas `<Tabs>` (Pasangan, Kakek & Nenek, Pengasuh / ART) | `<Timestamp t="2:56" label="Cara hangat ngobrol dengan pasangan, kakek/nenek & pengasuh" />` | `s07` — 3 pendekatan komunikasi tanpa konflik & contoh kalimat |
+| `## 4. Alat Bantu Praktis: Matriks Interaktif 11 Pemicu Harian` | `<Timestamp t="3:27" label="Cara pakai Matriks 11 Pemicu & Checklist 7 Hari" />` | `s08` — Peta 4 klaster, pilih 1–2 pemicu dominan, & checklist |
+| Tepat di atas `<Callout type="doctor" title="Kapan Harus ke Dokter?">` | `<Timestamp t="3:52" label="3 tanda wajib evaluasi ke Dokter Spesialis Anak" />` | `s09` — Layar Alert Crimson 3 kriteria rujukan Sp.A |

@@ -1,5 +1,7 @@
 # Storyboard — Lesson 1.2: Tiga Jebakan Pengasuhan (Kidomido Course Anti-GTM)
 
+> **Catatan Sinkronisasi (Prinsip *Voice Guides, Visual Details*):** Dokumen ini adalah arsip storyboard konsep awal (10 frame sebelum matriks batas mL susu dipindahkan ke Lesson 2.3). Naskah VO natural terbaru (`438 kata` · target `3:19`), struktur final 8 scene (`s01`–`s08` yang menahan tabel mL susu untuk Lesson 2.3), serta spesifikasi **Detail Visual di Luar VO (Balanced Presentation)** mengacu penuh pada [PRODUCTION-BRIEF.md](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-1-2/PRODUCTION-BRIEF.md) dan [vo-script.txt](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-1-2/vo-script.txt).
+
 ## Style Brief (HyperFrames Kinetic × Motion Graphic × Data Explainer — Palette v1.1 "Teal Kalem")
 
 - **Resolusi & Mesin:** `1920×1080`, 30 fps, HTML + CSS + GSAP 3 (`window.__timelines`), 100% orisinal dan tersinkronisasi penuh dengan `research/modul-01-evidence.md` dan `01-02-tiga-jebakan-pengasuhan.mdx`.
