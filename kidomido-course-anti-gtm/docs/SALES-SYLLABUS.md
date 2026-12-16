@@ -71,10 +71,10 @@ KidoMido meletakkan keselamatan si kecil di atas segalanya. Segera bawa si kecil
 
 ## 4. Silabus Lengkap: 21 Unit Belajar & Hasil Konkret per Modul
 
-Setiap unit dirancang sesuai kebutuhannya: **11 unit inti berformat video visual generatif ringkas (2:47–5:00 menit) + bacaan interaktif**, dan **10 unit berformat panduan interaktif cepat (7–9 menit)** lengkap dengan diagram, alat praktik, ceklis, sitasi inline, glosarium, dan kuis evaluasi.
+Setiap unit dirancang sesuai kebutuhannya: **11 unit inti berformat video visual generatif ringkas (2:49–4:39 menit) + bacaan interaktif**, dan **10 unit berformat panduan interaktif cepat (7–9 menit)** lengkap dengan diagram, alat praktik, ceklis, sitasi inline, glosarium, dan kuis evaluasi.
 
 ### Modul 0 — Orientasi & Pengenalan (1 Unit · Preview Gratis)
-- **Lesson 0.0 — Trailer & Cara Belajar** *(Video 2:47 · Baca 5 menit · Preview Gratis)*
+- **Lesson 0.0 — Trailer & Cara Belajar** *(Video 2:49 · Baca 5 menit · Preview Gratis)*
   Peta perjalanan 5 modul Anti-GTM, alur belajar paling efektif di sela rutinitas mengasuh, batas tegas antara edukasi dan konsultasi medis, serta Pre-test 5 soal tanpa menghakimi untuk memetakan kondisi awal si kecil.
 - **Hasil konkret:** Bunda/Ayah memahami arah belajar, mengenal batas aman edukasi vs rujukan medis, dan mengetahui titik awal kebiasaan makan di rumah.
 
@@ -83,10 +83,10 @@ Setiap unit dirancang sesuai kebutuhannya: **11 unit inti berformat video visual
 ### Modul 1 — Memahami GTM & Realitas di Rumah (3 Unit)
 Memahami apa itu GTM secara objektif, mengenali tiga jebakan pengasuhan tersering, serta melihat alasan pentingnya menata pola makan sedini mungkin tanpa panik.
 
-- **Lesson 1.1 — Apa itu GTM? Normal vs Bermasalah** *(Video 3:30 · Baca 7 menit · Preview Gratis)*
+- **Lesson 1.1 — Apa itu GTM? Normal vs Bermasalah** *(Video 3:29 · Baca 7 menit · Preview Gratis)*
   Definisi operasional GTM menurut IDAI (menutup mulut, memalingkan kepala, menyembur, mengemut, melepeh) dan perbedaannya dengan fase *food neophobia* normal.
-- **Lesson 1.2 — Tiga Jebakan Pengasuhan** *(Video 4:15 · Baca 8 menit)*
-  Bedah bukti ilmiah di balik suap paksa (*pressuring feeding*), makan sambil distraksi/berkeliling, dan kompensasi susu berlebih (termasuk kalibrasi ketat usia `<12 bulan` vs `≥12 bulan`: IDAI `500–600 mL/hari`, ESPGHAN `<500 mL/hari`, RWJF-HER/AAP `~473–710 mL/hari`, serta klarifikasi WHO 2023).
+- **Lesson 1.2 — Tiga Jebakan Pengasuhan** *(Video 3:13 · Baca 8 menit)*
+  Bedah bukti ilmiah di balik suap paksa (*pressuring feeding*), makan sambil distraksi/berkeliling, dan jebakan kompensasi susu yang memicu kenyang semu (*early satiety*) serta menekan asupan zat besi (rincian batas susu harian dan kalkulatornya dibedah tuntas di Modul 2).
 - **Lesson 1.3 — Kenapa GTM Perlu Ditangani Serius** *(Panduan Interaktif · Baca 8 menit)*
   Membaca data gizi dan masalah makan secara kritis — memisahkan data survei nasional resmi Kemenkes (SKI 2023: `21,5%` stunting, `15,9%` underweight, `8,5%` wasting), meta-analisis global masalah makan anak ≤30 bulan (`~22%`), dan studi lokal terbatas — serta memahami mengapa usia **6–23 bulan** adalah jendela kritis pertumbuhan dan perkembangan kognitif.
 - **Hasil konkret Modul 1:** Bunda/Ayah mampu membedakan adaptasi makan normal dari pola GTM yang perlu ditata ulang, berhenti menyalahkan diri sendiri, dan menghentikan 3 jebakan utama di meja makan.
@@ -94,16 +94,16 @@ Memahami apa itu GTM secara objektif, mengenali tiga jebakan pengasuhan terserin
 ---
 
 ### Modul 2 — Membedah Akar Masalah (4 Unit)
-Menelusuri akar penyebab GTM dengan tenang, ringkas, dan mudah dipahami — mulai dari 3 unit pemicu harian yang paling sering dialami keluarga, lalu ditutup 1 panduan skrining ringkas untuk kondisi kesehatan yang kerap menyamar sebagai GTM. *(Seluruh unit Modul 2 dilengkapi disclaimer medis dan kotak "Kapan Harus ke Dokter?").*
+Menelusuri akar penyebab GTM dengan tenang, ringkas, dan mudah dipahami — mulai dari 3 unit pemicu harian yang paling sering dialami keluarga, lalu ditutup 1 panduan skrining ringkas untuk kondisi kesehatan yang kerap menyamar sebagai GTM.
 
 - **Lesson 2.1 — Rasa, Tekstur, Oromotor & Tumbuh Gigi** *(Video 4:15 · Baca 7 menit)*
-  Kenapa si kecil bosan rasa/suhu, mengemut (*pocketing*) vs melepeh, pentingnya naik tekstur tepat waktu sebelum usia 9–10 bulan bagi keterampilan mengunyah & kesehatan gigi-mulut, serta panduan aman tumbuh gigi (termasuk larangan gel benzokain/lidokain AAP 2025 & FDA 2024).
+  Kenapa si kecil bosan rasa/suhu, mengemut (*pocketing*) vs melepeh, pentingnya naik tekstur tepat waktu sebelum usia 9–10 bulan (**Uji Penyet Dua Jari**), mengenali bercak putih kapur sebagai pemicu ngilu, serta panduan aman tumbuh gigi (termasuk larangan gel benzokain/lidokain AAP 2025 & FDA 2024).
 - **Lesson 2.2 — Suasana Meja Makan, Screen Time & Pola Pengasuh** *(Video 4:30 · Baca 8 menit)*
-  Mengapa layar memicu makan pasif (*mindless eating*) + rencana sapih layar 7 hari, dampak tekanan emosi meja makan, memahami jam ngantuk dan karakter *small eater*, skrip hangat menyamakan 3 aturan sederhana serumah, plus **Matriks Interaktif 11 Pemicu Harian**.
+  Batas *screen time* WHO (2019), bukti Avery (2017) bahwa TV menyala tetap mengganggu makan bersama, rencana sapih layar bertahap 7 hari, memahami jam ngantuk, dorongan makan mandiri (*teknik dua sendok*), karakter *small eater*, skrip hangat menyamakan 3 aturan sederhana serumah, plus **Matriks Interaktif 11 Pemicu Harian**.
 - **Lesson 2.3 — Sinyal Lapar–Kenyang, Susu Berlebih & Pola Perilaku Anak** *(Video 4:30 · Baca 8 menit)*
-  Cara ngemil sela (*grazing*) dan susu berlebih mematikan rasa lapar, kalkulator batas aman susu & jarak makan, kabar baik bahwa sinyal lapar bisa dilatih ulang, serta cara simpel membedakan pilih-pilih wajar vs pola makan yang perlu bantuan ahli (refleksi non-diagnostik).
+  Cara ngemil sela (*grazing*) dan susu berlebih mematikan rasa lapar, **rumah utama kalibrasi batas susu harian `<12 bln` vs `≥12 bln`** (IDAI `500–600 mL`, ESPGHAN `<500 mL`, RWJF-HER/AAP `~473–710 mL`, klarifikasi WHO 2023) lengkap dengan kalkulator susu & jarak makan, kabar baik pemulihan sinyal lapar, serta refleksi non-diagnostik pilih-pilih wajar vs perlu bantuan ahli.
 - **Lesson 2.4 — Kondisi Kesehatan yang Sering Menyamar Jadi GTM** *(Panduan Interaktif · Baca 9 menit)*
-  Peta skrining ringkas anti-panik untuk 6 kondisi kesehatan yang kerap luput — **Anemia Defisiensi Besi (ADB), Alergi Protein Susu Sapi (APSS), Sembelit/Konstipasi + Skala BAB anak mBSFS-C, Gumoh Normal vs Refluks (GERD), ISK samar & Fimosis (jangan tarik paksa!), serta Laringomalasia** — lengkap dengan ciri di rumah dan batas kapan harus ke dokter.
+  Peta skrining ringkas anti-panik untuk 6 kondisi kesehatan yang kerap luput — **Anemia Defisiensi Besi (ADB), Alergi Protein Susu Sapi (APSS), Sembelit/Konstipasi (*stool withholding*), Gumoh Normal vs Refluks (GERD), ISK samar & Fimosis (jangan tarik paksa!), serta Laringomalasia** — lengkap dengan ciri di rumah dan batas kapan harus ke dokter.
 - **Hasil konkret Modul 2:** Bunda/Ayah memahami pemicu harian di rumah secara jernih sekaligus memiliki peta skrining tenang untuk mengenali kondisi kesehatan yang perlu dievaluasi dokter anak.
 
 ---
@@ -111,45 +111,45 @@ Menelusuri akar penyebab GTM dengan tenang, ringkas, dan mudah dipahami — mula
 ### Modul 3 — Fondasi MPASI & Pencegahan Sejak Dini (4 Unit)
 Menyusun teknik pemberian MPASI yang tepat waktu, adekuat, aman, dan responsif sesuai pedoman WHO (2023) dan IDAI (2018–2020).
 
-- **Lesson 3.1 — Empat Pilar MPASI WHO & IDAI** *(Video 3:45 · Baca 8 menit)*
+- **Lesson 3.1 — Empat Pilar MPASI WHO & IDAI** *(Video 4:19 · Baca 8 menit)*
   Prinsip *Timely, Adequate, Safe, Properly Fed*, kesenjangan energi dan zat besi ASI setelah 6 bulan, tanda kesiapan oromotor memulai MPASI, dan higiene penyimpanan makanan.
-- **Lesson 3.2 — Tangga Tekstur, Frekuensi & Porsi per Usia** *(Video 4:15 · Baca 9 menit)*
-  Panduan rinci 3 rentang usia sesuai tabel IDAI dan WHO:
+- **Lesson 3.2 — Tangga Tekstur, Frekuensi & Porsi per Usia** *(Video 4:39 · Baca 9 menit)*
+  Panduan rinci 3 rentang usia sesuai tabel IDAI dan WHO (termasuk **Uji Penyet Dua Jari** dan penyelarasan ritme `3× utama + 2× selingan`):
   - **6–8 bulan:** `200 kkal/hari`, 2–3× makan utama + 1–2× selingan, `2–3 sdm → ~125 mL`, tekstur bubur kental/lumat.
   - **9–11 bulan:** `300 kkal/hari`, 3–4× makan utama + 1–2× selingan, `~125 mL` (½ mangkuk 250 mL, tabel IDAI), tekstur cincang halus/kasar & *finger food*.
   - **12–23 bulan:** `550 kkal/hari`, 3–4× makan utama + 1–2× selingan, `~150–250 mL`, makanan keluarga, rasio **70% MPASI : 30% ASI/susu**.
 - **Lesson 3.3 — Kepadatan Energi & Komposisi Menu** *(Panduan Interaktif · Baca 8 menit)*
-  Proporsi makronutrien IDAI (2020) — **Karbohidrat 35–60%, Protein 10–15% (utamakan protein hewani kaya zat besi heme), Lemak 30–45%** — dan penjelasan ilmiah mengapa tren *double protein* ekstrem yang memangkas karbohidrat serta lemak justru berisiko mengganggu kepadatan energi dan metabolisme jangka panjang.
+  Proporsi makronutrien IDAI (2020) — **Karbohidrat 35–60%, Protein 10–15% (utamakan protein hewani kaya zat besi heme), Lemak 30–45%** — penjelasan bahaya tren *double protein* ekstrem, serta **panduan praktis gula & garam di dapur MPASI (`< 1 tahun` vs `1–2 tahun`, termasuk larangan madu `< 1 tahun`)**.
 - **Lesson 3.4 — Pengenalan Alergen Dini** *(Panduan Interaktif · Baca 9 menit)*
   Perubahan paradigma berbasis bukti (uji klinis LEAP, LEAP-On, EAT, serta panduan AAP/APAPARI/NIAID): tidak menunda pengenalan alergen melewati usia 1 tahun, skrining bayi berisiko tinggi (eksim berat/alergi telur), dan aturan mutlak anti-tersedak (tanpa kacang utuh `<5 tahun`, tanpa selai kacang kental langsung dari sendok `<4 tahun`).
-- **Hasil konkret Modul 3:** Bunda/Ayah mampu merancang porsi, tekstur, kepadatan kalori, dan pengenalan alergen yang tepat sesuai usia tanpa bingung oleh informasi simpang siur di media sosial.
+- **Hasil konkret Modul 3:** Bunda/Ayah mampu merancang porsi, tekstur, kepadatan kalori, bumbu dapur, dan pengenalan alergen yang tepat sesuai usia tanpa bingung oleh informasi simpang siur di media sosial.
 
 ---
 
 ### Modul 4 — Tatalaksana Praktis di Rumah (5 Unit)
 Panduan operasional harian di meja makan agar teori langsung berubah menjadi rutinitas yang konsisten.
 
-- **Lesson 4.1 — Tiga Pilar Feeding Rules & Ergonomi Duduk** *(Video 4:30 · Baca 9 menit)*
-  Penerapan penuh 3 Pilar IDAI (**Jadwal, Lingkungan, Prosedur**), durasi sesi **maksimal 30 menit** (konsensus PFD Goday 2019), aturan berhenti tenang pada **10–15 menit** bila tetap menolak, urutan *solid first, fluid last*, serta postur duduk stabil dengan penopang kaki (*footrest*).
-- **Lesson 4.2 — Division of Responsibility + Protokol 7 Langkah** *(Video 5:00 · Baca 10 menit)*
-  Pembagian peran Ellyn Satter (sDOR: orang tua mengatur *apa, kapan, di mana*; anak mengatur *mau atau tidak* dan *seberapa banyak*) serta alur tenang 7 langkah saat menghadapi penolakan atau lepeh di meja makan.
+- **Lesson 4.1 — Tiga Pilar Feeding Rules & Ergonomi Duduk** *(Video 4:00 · Baca 9 menit)*
+  Penerapan penuh 3 Pilar IDAI (**Jadwal, Lingkungan, Prosedur**), durasi sesi **maksimal 30 menit** (konsensus PFD Goday 2019), aturan berhenti tenang pada **10–15 menit** bila tetap menolak, urutan *solid first, fluid last*, serta postur duduk stabil `90–90–90` dengan penopang kaki (*footrest*).
+- **Lesson 4.2 — Division of Responsibility + Protokol 7 Langkah** *(Video 4:13 · Baca 10 menit)*
+  Pembagian peran Ellyn Satter (**sDOR**: orang tua mengatur *apa, kapan, di mana*; anak mengatur *mau atau tidak* dan *seberapa banyak*), nuansa bertahap per usia (`0–6 bln` → `6–12 bln` → `1–3 thn+`), validasi *extinction burst*, serta alur tenang 7 langkah saat menghadapi penolakan di meja makan.
 - **Lesson 4.3 — Food Journaling & Skala BAB mBSFS-C** *(Panduan Interaktif · Baca 8 menit)*
-  Cara mencatat 3 lapis data objektif (asupan & susu, reaksi fisik `48–72 jam` & konsistensi BAB menggunakan skala anak 5 tipe **mBSFS-C** Lane et al. 2011, serta respons perilaku) sebagai evaluasi mandiri sekaligus bekal ke dokter.
+  Cara mencatat 3 lapis data objektif (asupan & susu, reaksi fisik `48–72 jam`, serta konsistensi BAB memakai **rumah utama skala anak 5 tipe mBSFS-C** Lane et al. 2011 — diamati orang tua untuk `< 6 tahun`) berdampingan dengan `<FoodJournal>` digital sebagai evaluasi mandiri sekaligus bekal ke dokter.
 - **Lesson 4.4 — Food Chaining & Paparan Berulang** *(Panduan Interaktif · Baca 9 menit)*
-  Prinsip *repeated exposure* berbasis tinjauan sistematis USDA/NESR (Spill et al., 2019; 21 studi termasuk 14 RCT, `Grade: Moderate`: **8–10 hari paparan** efektif usia 4–24 bulan) dipadukan dengan teknik jembatan bertahap *Food Chaining* (dengan penjelasan jujur mengenai keterbatasan studi retrospektif klinisnya) dan eksplorasi sensori di luar jam makan.
+  Prinsip *repeated exposure* berbasis tinjauan sistematis USDA/NESR (Spill et al., 2019: **8–10+ hari paparan** tanpa paksaan) dipadukan dengan teknik jembatan 1-perubahan *Food Chaining* memakai bahan lokal Indonesia dan eksplorasi sensori di luar jam makan.
 - **Lesson 4.5 — Latihan Oromotor & Kebersihan Gigi-Mulut** *(Panduan Interaktif · Baca 8 menit)*
-  Stimulasi mengunyah aman via *finger food* anti-tersedak serta pencegahan karies dini (*Early Childhood Caries*/ECC) sesuai revisi kebijakan AAPD (2025): sikat gigi sejak gigi pertama 2×/hari dengan pasta berfluoride **1.000 ppm** (selapis tipis sebutir beras `<3 tahun`, sebiji kacang polong `3–6 tahun`), hentikan botol malam `>12 bulan`, dan tanpa gula tambahan `<2 tahun`.
+  **"Gym Oromotor Alami"** (gerak lidah lateral, rapatkan bibir, gelas terbuka/sedotan, potongan *finger food* aman **Uji Penyet Dua Jari**) serta **rumah utama rutinitas perawatan gigi harian** sesuai AAPD (2025): sikat gigi 2×/hari pasta berfluoride **1.000 ppm** (sebutir beras `<3 thn`, kacang polong `3–6 thn`, *minimal rinsing*), empati menyusui malam `>12 bln`, dan nol gula tambahan `<2 thn`.
 - **Hasil konkret Modul 4:** Bunda/Ayah memiliki sistem meja makan harian yang bisa langsung dipraktikkan bersama seluruh pengasuh di rumah tanpa drama, tanpa layar, dan tanpa suap paksa.
 
 ---
 
 ### Modul 5 — Red Flags, Evaluasi Pertumbuhan & Kapan Rujuk (3 Unit)
-Menetapkan batas klinis yang jernih agar Bunda/Ayah tidak terlambat mencari bantuan profesional, sekaligus tidak mudah panik. *(Seluruh unit Modul 5 dilengkapi disclaimer medis dan kotak "Kapan Harus ke Dokter?").*
+Menetapkan batas klinis yang jernih agar Bunda/Ayah tidak terlambat mencari bantuan profesional, sekaligus tidak mudah panik.
 
-- **Lesson 5.1 — Red Flags Pertumbuhan & Klinis** *(Video 5:00 · Baca 10 menit)*
-  Cara membaca arah tren kurva Buku KIA/KMS sesuai **Permenkes RI No. 2/2020** (identik hingga gram dengan **P5 WHO Growth Velocity 2009** untuk usia 0–24 bulan) serta ambang ruang persentil **NICE NG75 (2017)**, ditambah pemetaan lengkap **2 kelompok Red Flags klinis Kerzner (2015)** — 7 tanda Organik/Medis dan 5 tanda Perilaku (melengkapi ringkasan 8 poin Pergeline 2025).
+- **Lesson 5.1 — Red Flags Pertumbuhan & Klinis** *(Video 4:33 · Baca 10 menit)*
+  Cara membaca arah tren kurva Buku KIA/KMS sesuai **Permenkes RI No. 2/2020** (tabel lengkap Laki-Laki & Perempuan P5 **WHO Growth Velocity 2009** 0–24 bulan) serta ambang ruang persentil **NICE NG75 (2017)**, ditambah pemetaan lengkap **2 kelompok Red Flags klinis Kerzner (2015)** — 7 tanda Organik/Medis dan 5 tanda Perilaku.
 - **Lesson 5.2 — Evaluasi Gigi & Rongga Mulut (Dental Home)** *(Panduan Interaktif · Baca 7 menit)*
-  Konsep *Dental Home* AAPD (kunjungan pertama dokter gigi dalam 6 bulan pascaerupsi gigi pertama dan paling lambat usia 12 bulan), apa yang diperiksa dokter gigi anak, serta persiapan kunjungan bebas trauma.
+  Fokus pada **kunjungan pertama & pemeriksaan klinis Sp.KGA** (dalam 6 bulan pascaerupsi gigi pertama / paling lambat usia 12 bulan): *Caries-Risk Assessment* (CRA) & *fluoride varnish* (`5% NaF`), pemeriksaan sariawan/jaringan lunak, evaluasi frenulum berbasis fungsi, posisi ***knee-to-knee***, serta persiapan kunjungan bebas trauma.
 - **Lesson 5.3 — Jalur Kolaborasi Tenaga Kesehatan** *(Panduan Interaktif · Baca 8 menit)*
   Memetakan peran 4 domain tim penanganan kesulitan makan (**Sp.A**, **Sp.KFR + Terapis Wicara/Okupasi**, **Sp.KGA**, **Ahli Gizi**, dan **Psikolog Anak**) serta menyusun "Paket Bekal Konsultasi 15 Menit Efektif".
 - **Hasil konkret Modul 5:** Bunda/Ayah memiliki kompas triase objektif untuk membedakan kasus yang aman dipantau di rumah vs wajib segera dirujuk, dan datang ke dokter dengan data yang siap pakai.
@@ -158,7 +158,7 @@ Menetapkan batas klinis yang jernih agar Bunda/Ayah tidak terlambat mencari bant
 
 ### Penutup — Rencana Aksi 14 Hari, Post-Test & Sertifikat (1 Unit)
 - **Lesson 6.0 — Rencana Aksi 14 Hari + Post-Test + Sertifikat** *(Panduan Interaktif · Baca 8 menit)*
-  Roadmap bertahap 4 fase selama 14 hari (Hari 1–3 jadwal & bebas layar → Hari 4–7 ergonomi & sDOR → Hari 8–11 Food Journal & kepadatan energi → Hari 12–14 Food Chaining & Evaluasi Keputusan Hari ke-14), **Post-Test komprehensif 10 soal**, tautan unduh 4 Worksheet PDF, dan pembukaan **Sertifikat Kelulusan KidoMido** (syarat skor Post-Test `≥75%`).
+  Roadmap bertahap 4 fase selama 14 hari (Hari 1–3 jadwal & bebas layar → Hari 4–7 ergonomi & sDOR → Mulai Hari 8–14 Food Journal 4–7 hari & kepadatan energi → Hari 12–14 Food Chaining & Evaluasi Keputusan Hari ke-14), **Post-Test komprehensif 10 soal** seimbang lintas 5 modul, tautan unduh 4 Worksheet PDF, dan pembukaan **Sertifikat Kelulusan KidoMido** (syarat skor Post-Test `≥75%`).
 - **Hasil konkret:** Seluruh materi tersusun menjadi aksi nyata 2 minggu yang ringan, terukur, dan diakhiri keputusan evaluasi berbasis data.
 
 ---
