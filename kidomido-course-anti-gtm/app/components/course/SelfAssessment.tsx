@@ -7,6 +7,7 @@ export interface AssessmentQuestion {
   id: string;
   text: string;
   weight?: number;
+  redFlag?: boolean;
 }
 
 export interface AssessmentBand {
@@ -40,10 +41,18 @@ export function SelfAssessment({
     (sum, q) => sum + (selected.includes(q.id) ? (q.weight ?? 1) : 0),
     0
   );
+  const hasRedFlag = questions.some((q) => q.redFlag && selected.includes(q.id));
 
   const sortedBands = [...bands].sort((a, b) => b.minScore - a.minScore);
-  const activeBand =
+  const scoreBand =
     sortedBands.find((b) => score >= b.minScore) ?? sortedBands[sortedBands.length - 1];
+  const escalatedBand =
+    hasRedFlag && scoreBand?.tone === "teal"
+      ? sortedBands.find((b) => b.tone === "yellow") ??
+        sortedBands.find((b) => b.tone === "crimson") ??
+        scoreBand
+      : scoreBand;
+  const activeBand = escalatedBand;
 
   const toneStyle = {
     teal: "bg-[#D5F1E8] border border-[#12977A]/30 text-[#0F1A30]",
