@@ -1,9 +1,9 @@
-# Storyboard — Lesson 0.0: Trailer & Cara Belajar (KidoMido Course Anti-GTM)
+# Storyboard — Lesson 0.0: Trailer & Cara Belajar (Kidomido Course Anti-GTM)
 
 ## Style Brief (HyperFrames Kinetic × Motion Graphic × Data Explainer — Palette v1.1 "Teal Kalem")
 
-- **Resolusi & Mesin:** `1920×1080`, 30 fps, HTML + CSS + GSAP 3 (`window.__timelines`), 100% orisinal untuk Kursus Anti-GTM KidoMido.
-- **Tema & Rasa:** Edukasi parenting Anti-GTM dari **KidoMido** — *hangat, menenangkan, jujur pada data, tanpa menyalahkan*.
+- **Resolusi & Mesin:** `1920×1080`, 30 fps, HTML + CSS + GSAP 3 (`window.__timelines`), 100% orisinal untuk Kursus Anti-GTM Kidomido.
+- **Tema & Rasa:** Edukasi parenting Anti-GTM dari **Kidomido** — *hangat, menenangkan, jujur pada data, tanpa menyalahkan*.
 - **Palet Resmi v1.1 "Teal Kalem":** Navy `#1A2744` / `#0F1A30` (panggung gelap, teks utama, wordmark), Teal `#12977A` / `#0E7C64` / `#D5F1E8` (ketenangan, solusi, CTA primer), Kidomido Red `#FF5757` / `#E5483F` / `#FFE4E0` (sorotan masalah terkontrol), Star Yellow `#FCBF10` / `#FFF2C7` (sorotan energi, halo, kutipan), Slate `#5B6B8F` / `#45557A` / `#E8EBF2` (data ilmiah & sitasi), Alert Crimson `#D93B3B` / `#B82B2B` / `#FDECEC` (khusus Red Flags & peringatan klinis), Off-white `#F6F7F4` / `#FFFFFF` (kanvas terang).
 - **Aturan Visual Keras:** **Tanpa maskot, tanpa wajah/karakter manusia, tanpa emoji.** Kehangatan hadir dari objek flat-vector SVG (mangkuk hangat `illo-bowl`, jam meja, buku KIA, tangga MPASI, jurnal `illo-journal`, stetoskop datar), ikon bergaya Lucide (stroke `2px`) di dalam chip tint-100, serta confetti geometris datar.
 - **Tipografi:** **Fredoka** (`600`–`700`, display kinetik sentence-case + `font-variant-numeric: tabular-nums` untuk angka) + **Poppins** (`400`–`600`, label instrumen & sitasi mikro `24px–28px` di pojok bawah layar).
@@ -17,8 +17,8 @@
 
 - still: boards/stills/frame-00.png
 - act: Act 1: Empati & Realitas Tanpa Menyalahkan
-- words: Halo Bunda, halo Ayah… selamat datang di Kursus Anti-GTM dari KidoMido. Sebelum kita mulai belajar, tarik napas pelan dulu, ya.
-- description: Panggung Navy gelap `#0F1A30` dengan radial mesh glow Teal `#12977A` dan halo tipis Star Yellow `#FCBF10`, plus kata hantu raksasa "TENANG" di kedalaman. Ilustrasi flat-vector mangkuk hangat (`illo-bowl` motif) dan sendok melayang lembut di pusat, disusul slab pill miring `-2.5deg` bertuliskan "Kursus Anti-GTM" dan wordmark KidoMido (`logo-mark.svg`, tanpa maskot). Transisi keluar: lingkaran piring di bawah mangkuk membesar cepat menjadi iris wipe Off-white `#F6F7F4` yang membuka Frame 2.
+- words: Halo Bunda, halo Ayah… selamat datang di Kursus Anti-GTM dari Kidomido. Sebelum kita mulai belajar, tarik napas pelan dulu, ya.
+- description: Panggung Navy gelap `#0F1A30` dengan radial mesh glow Teal `#12977A` dan halo tipis Star Yellow `#FCBF10`, plus kata hantu raksasa "TENANG" di kedalaman. Ilustrasi flat-vector mangkuk hangat (`illo-bowl` motif) dan sendok melayang lembut di pusat, disusul slab pill miring `-2.5deg` bertuliskan "Kursus Anti-GTM" dan wordmark Kidomido (`logo-mark.svg`, tanpa maskot). Transisi keluar: lingkaran piring di bawah mangkuk membesar cepat menjadi iris wipe Off-white `#F6F7F4` yang membuka Frame 2.
 - source_on_screen: — (pembuka orientasi, tanpa klaim statistik)
 
 ## Frame 2: Validasi Meja Makan — Bukan Anak Nakal, Bukan Gagal Masak (10–32s)
@@ -59,7 +59,7 @@
 - act: Act 2: Peta 5 Modul & Batas Edukasi
 - words: Dan di Modul 5, kita belajar mengenali Red Flags atau tanda bahaya—kapan masalah makan cukup diatur di rumah, dan kapan harus segera rujuk ke Dokter Spesialis Anak. Penting diingat, kelas ini bersifat edukasi ilmiah, bukan pengganti pemeriksaan dokter, tapi menjadi bekal data objektif saat Bunda dan Ayah berkonsultasi.
 - description: Layar terbelah diagonal kontras tinggi: sisi kiri terang Off-white `#F6F7F4` beraksen Teal ("Atur di Rumah · Pantau Kurva KIA"), poros tengah badge miring Navy "Modul 05", dan sisi kanan Alert Crimson `#B82B2B` dengan stetoskop flat-vector putih ("RED FLAGS · Segera ke Sp.A"). Di bagian bawah membentang pita Navy tegas dengan teks Poppins bersih: "Catatan Medis: Materi Edukatif · Bukan Pengganti Pemeriksaan Dokter Spesialis Anak". Transisi keluar: pita Navy bawah naik penuh seperti tirai menyapu layar ke Frame 7.
-- source_on_screen: Sumber: Standar Edukasi Klinis KidoMido — Evaluasi Langsung ke Sp.A bila Ada Red Flags
+- source_on_screen: Sumber: Standar Edukasi Klinis Kidomido — Evaluasi Langsung ke Sp.A bila Ada Red Flags
 
 ## Frame 7: Cara Belajar Ringan — Ritme 15 Menit per Lesson (118–137s)
 
@@ -81,6 +81,6 @@
 
 - still: boards/stills/frame-08.png
 - act: Act 3: Cara Belajar & Langkah Pertama
-- words: Ingat Bunda, ingat Ayah: memperbaiki pola makan si kecil itu proses, bukan sulap. Satu kebiasaan kecil dengan hati tenang jauh lebih bermakna. Yuk, mulai perjalanan kita bareng KidoMido sekarang!
-- description: Panggung finale Luminous Teal `#12977A` berlapis radial terang `#0E7C64` di tepi dan confetti geometris datar (lingkaran, kapsul, bintang kecil; tanpa maskot). Kalimat pembuka kinetik besar dalam Fredoka putih "Proses, bukan sulap." digarisbawahi swoosh Star Yellow `#FCBF10`, diikuti tombol pill Navy `#1A2744` bertuliskan "Kerjakan Pre-Test & Mulai Modul 1 →" serta wordmark KidoMido.
+- words: Ingat Bunda, ingat Ayah: memperbaiki pola makan si kecil itu proses, bukan sulap. Satu kebiasaan kecil dengan hati tenang jauh lebih bermakna. Yuk, mulai perjalanan kita bareng Kidomido sekarang!
+- description: Panggung finale Luminous Teal `#12977A` berlapis radial terang `#0E7C64` di tepi dan confetti geometris datar (lingkaran, kapsul, bintang kecil; tanpa maskot). Kalimat pembuka kinetik besar dalam Fredoka putih "Proses, bukan sulap." digarisbawahi swoosh Star Yellow `#FCBF10`, diikuti tombol pill Navy `#1A2744` bertuliskan "Kerjakan Pre-Test & Mulai Modul 1 →" serta wordmark Kidomido.
 - source_on_screen: — (penutup motivasi & ajakan mulai belajar)

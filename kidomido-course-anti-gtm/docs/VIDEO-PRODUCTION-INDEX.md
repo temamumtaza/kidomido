@@ -1,6 +1,6 @@
-# Master Video Production Playbook & Index — Kursus Anti-GTM KidoMido
+# Master Video Production Playbook & Index — Kursus Anti-GTM Kidomido
 
-Dokumen ini adalah pusat kendali untuk memproduksi **11 video inti** Kursus Anti-GTM KidoMido (dari total **21 unit**: **11 unit video inti + 10 unit panduan interaktif tanpa video**) satu per satu secara konsisten — baik memakai **HyperFrames** (HTML + CSS + GSAP `1920×1080`, 30 fps) maupun studio motion graphic (*After Effects / DaVinci / Motion*).
+Dokumen ini adalah pusat kendali untuk memproduksi **11 video inti** Kursus Anti-GTM Kidomido (dari total **21 unit**: **11 unit video inti + 10 unit panduan interaktif tanpa video**) satu per satu secara konsisten — baik memakai **HyperFrames** (HTML + CSS + GSAP `1920×1080`, 30 fps) maupun studio motion graphic (*After Effects / DaVinci / Motion*).
 
 - **Total Video Inti:** **11 video** (`l-0-0`, `l-1-1`, `l-1-2`, `l-2-1`, `l-2-2`, `l-2-3`, `l-3-1`, `l-3-2`, `l-4-1`, `l-4-2`, `l-5-1`)
 - **Total Adegan (*Scenes*):** **107 scene**
@@ -18,7 +18,7 @@ Dokumen ini adalah pusat kendali untuk memproduksi **11 video inti** Kursus Anti
 | :--- | :--- | :--- |
 | **Navy (Panggung Gelap & Teks Utama)** | `#1A2744` · `#0F1A30` | Latar panggung gelap, teks headline terang, wordmark, kontras tinggi |
 | **Teal (Ketenangan, Solusi, CTA Primer)** | `#12977A` · `#0E7C64` · `#D5F1E8` | Satu-satunya warna CTA primer, panggung solusi, centang, highlight sehat |
-| **KidoMido Red (Masalah Terkontrol & Aksen Brand)** | `#FF5757` · `#E5483F` · `#FFE4E0` | Sorotan masalah pengasuhan/mitos, elemen mark logo |
+| **Kidomido Red (Masalah Terkontrol & Aksen Brand)** | `#FF5757` · `#E5483F` · `#FFE4E0` | Sorotan masalah pengasuhan/mitos, elemen mark logo |
 | **Star Yellow (Sorotan Energi & Kutipan)** | `#FCBF10` · `#FFF2C7` | Halo hangat, jendela kritis/poin emas, highlight angka penting |
 | **Slate (Data Ilmiah & Sitasi)** | `#5B6B8F` · `#45557A` · `#E8EBF2` | Panggung blok data, diagram ilmiah, chip metadata & sumber |
 | **Alert Crimson (Khusus Red Flags & IGD)** | `#D93B3B` · `#B82B2B` · `#FDECEC` | **Hanya** untuk tanda bahaya klinis/pertumbuhan, larangan bahaya, & Kapan ke Dokter |
@@ -31,7 +31,7 @@ Dokumen ini adalah pusat kendali untuk memproduksi **11 video inti** Kursus Anti
 4. **Selang-Seling Permukaan (≥ 2 lapis per scene):** Jangan pernah menaruh dua scene berturutan dengan permukaan latar identik. Gunakan rotasi panggung gelap (`#0F1A30`/`#1A2744`) ↔ terang (`#F6F7F4`) ↔ *color-block* (`#12977A`/`#45557A`/`#D93B3B`), selalu diperkaya lapis latar (*dot-grid*, mesh glow lembut, teks/angka hantu `opacity 0.05–0.08`).
 5. **Tanda Tangan Gerak (Zero Generic Fade-Slide):** Gunakan *slab pill* miring (`-2deg` s.d. `-3deg`), drift kamera `#world` bernapas halus, *kinetic word-sync*, dan **transisi morfik bermotivasi** (iris wipe, split, zoom-dive, card flip 3D, morph batang ke kurva, ribbon pan, curtain rise).
 6. **Sitasi Mikro Wajib di Layar (`source_on_screen`):** Setiap angka statistik, batas porsi/susu, atau rekomendasi pedoman yang muncul di layar wajib disertai sitasi kecil (`Poppins 24–28px`) di sudut bawah layar pada momen angka itu tampil, dan nilainya harus **100% identik** dengan bacaan `.mdx` dan `research/modul-0X-evidence.md`.
-7. **Nol Reuse Mentah `KidoMido Intro`:** Proyek `KidoMido Intro` hanya menjadi acuan teknis/rasa gerak, bukan dipakai mentah (dan klaim `>60%` nasional tidak boleh digunakan di mana pun).
+7. **Nol Reuse Mentah `Kidomido Intro`:** Proyek `Kidomido Intro` hanya menjadi acuan teknis/rasa gerak, bukan dipakai mentah (dan klaim `>60%` nasional tidak boleh digunakan di mana pun).
 
 ---
 

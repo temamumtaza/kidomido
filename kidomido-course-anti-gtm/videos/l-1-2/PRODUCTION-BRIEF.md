@@ -1,7 +1,7 @@
 # Production Brief — Lesson 1.2: Tiga Jebakan Pengasuhan (`l-1-2`)
 
 > **Status:** Siap Produksi Penuh (HyperFrames `1920×1080` · 30 fps · HTML + CSS + GSAP 3 `window.__timelines`).  
-> **Peringatan Orisinalitas:** 100% produksi orisinal Kursus Anti-GTM KidoMido — **DILARANG** mendaur ulang aset/komposisi `KidoMido Intro`.
+> **Peringatan Orisinalitas:** 100% produksi orisinal Kursus Anti-GTM Kidomido — **DILARANG** mendaur ulang aset/komposisi `Kidomido Intro`.
 
 ---
 
@@ -23,7 +23,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **Panggung Gelap & Teks Utama** | Navy | `#1A2744` | `#0F1A30` | `#E8EBF2` |
 | **Responsive Feeding & Solusi Tenang** | Teal | `#12977A` | `#0E7C64` | `#D5F1E8` |
-| **Sorotan 3 Jebakan & Distraksi** | KidoMido Red | `#FF5757` | `#E5483F` | `#FFE4E0` |
+| **Sorotan 3 Jebakan & Distraksi** | Kidomido Red | `#FF5757` | `#E5483F` | `#FFE4E0` |
 | **Kenyang Semu & Sorotan Positif** | Star Yellow | `#FCBF10` | `#C99300` | `#FFF2C7` |
 | **Data Ilmiah, IDAI & Sitasi** | Slate | `#5B6B8F` | `#45557A` | `#E8EBF2` |
 | **Larangan Susu Sapi < 12 Bln** | Alert Crimson | `#D93B3B` | `#B82B2B` | `#FDECEC` |
@@ -35,7 +35,7 @@
 > **TANPA maskot, TANPA wajah atau karakter manusia, TANPA emoji, TANPA garis tepi kiri tebal (*left-border stripe*) pada kartu.** Semua kategori kartu ditandai memakai **ikon Lucide (stroke `2px`) di dalam chip tint-100** atau **slab pill badge**.
 
 1. **Aset Brand Eksisting (`public/brand/`):**
-   - `logo-mark.svg` — Wordmark KidoMido (`s01`, `s08`).
+   - `logo-mark.svg` — Wordmark Kidomido (`s01`, `s08`).
    - `illo-bowl.svg` — Mangkuk makan & perbandingan kondisi dipaksa vs tanpa paksa (`s01`, `s02`).
    - `illo-video.svg` — Motif layar/video untuk jebakan distraksi (`s01`, `s04`).
    - `illo-heart.svg` — Aksen kehangatan tanpa menyalahkan (`s01`, `s03`).
@@ -148,7 +148,7 @@ Mengenali **tiga jebakan** ini sudah jadi **kemenangan besar**, karena perubahan
 - **Timing & Durasi + Act/Beat:** `0:00–0:21` (`21s` · frame `0–630`) · **Act 1: Empati & Peta 3 Jebakan** · Beat 1 (Validasi & Pengenalan 3 Jebakan).
 - **Stage & Layer Permukaan (3 lapis):**
   1. Dasar: Dark Navy `#0F1A30`.
-  2. Mesh Glow: Radial glow KidoMido Red `#FF5757` (`opacity 0.16`, kiri-tengah) + Star Yellow `#FCBF10` (`opacity 0.12`, kanan-atas).
+  2. Mesh Glow: Radial glow Kidomido Red `#FF5757` (`opacity 0.16`, kiri-tengah) + Star Yellow `#FCBF10` (`opacity 0.12`, kanan-atas).
   3. Lapisan Kedalaman: Angka hantu raksasa `"03"` (`Fredoka 700 tabular-nums`, `380px`, putih `opacity 0.05`, pusat belakang).
 - **Komposisi Layar (`1920×1080`):** Atas (`y: 72px`): badge `MODUL 1 · LESSON 1.2` + `logo-mark.svg`. Tengah (`y: 250..670`): 3 kartu ikon datar melayang miring (`-2deg`, `0deg`, `+2deg`) berjajar horizontal (`lebar 480px`, gap `60px`, tanpa left-border stripe). Bawah (`y: 770..900`): slab pill penenang Teal.
 - **Visual Hero:** 3 kartu Navy-cerah (`#1A2744`, border `2px solid #45557A`, `rx: 26px`) masing-masing dengan chip ikon tint-100 `72×72px`:
@@ -170,7 +170,7 @@ Mengenali **tiga jebakan** ini sudah jadi **kemenangan besar**, karena perubahan
   1. Dasar: Off-white `#F6F7F4`.
   2. Sapuan Samping: Bidang lengkung tipis Coral tint `#FFE4E0` di kiri (`opacity 0.65`) & Teal tint `#D5F1E8` di kanan (`opacity 0.50`).
   3. Lapisan Kedalaman: Angka hantu `"#01"` (`Fredoka 700 tabular-nums`, `340px`, Navy `opacity 0.05`, kiri bawah).
-- **Komposisi Layar (`1920×1080`):** Atas (`y: 96px`): slab pill miring `-2.5deg` KidoMido Red `#FF5757` `"JEBAKAN #1 · SUAP PAKSA"`. Tengah (`y: 230..840`): dua kartu perbandingan besar berdampingan (`pressure-vs-calm-scale.svg`, tanpa left-border stripe).
+- **Komposisi Layar (`1920×1080`):** Atas (`y: 96px`): slab pill miring `-2.5deg` Kidomido Red `#FF5757` `"JEBAKAN #1 · SUAP PAKSA"`. Tengah (`y: 230..840`): dua kartu perbandingan besar berdampingan (`pressure-vs-calm-scale.svg`, tanpa left-border stripe).
 - **Visual Hero (`pressure-vs-calm-scale.svg`):**
   - **Kartu Kiri (Dipaksa — Coral tint `#FFE4E0`):** `illo-bowl.svg` + gelembung dialog datar `"5 suap lagi ya, biar BB naik!"` → indikator panah mendatar Coral: **`Berat Badan Tidak Terbukti Naik`** & `Suasana Tegang`.
   - **Kartu Kanan (Tanpa Paksa — Teal tint `#D5F1E8`):** `illo-bowl.svg` hangat dengan aura bintang → indikator naik Teal: **`Makan Lebih Nyaman & Lebih Banyak`** & `Komentar Negatif Turun`.
@@ -199,13 +199,13 @@ Mengenali **tiga jebakan** ini sudah jadi **kemenangan besar**, karena perubahan
   - `Saat VO: "anak menolak ... cemas lalu menekan ... meja makan terasa menegangkan ... kenikmatan makan makin menurun"` (`0:45.5–0:53.5`) → Keempat kuadran dan panah penghubung menyala berurutan searah jarum jam.
   - `Saat VO: "we-ha-o dan i-de-a-i menganjurkan responsive feeding. Cara memutusnya dimulai dari kita"` (`0:55.0`) → Panah merah meredup; kapsul Teal pusat membesar mantap (`scale: 0.4 → 1.0`, `back.out(1.4)`).
 - **Sitasi Mikro di Layar:** `Poppins 400 · 24px`, `#E8EBF2`, `left: 96px; bottom: 40px`: `"Sumber: Wang et al. (2022), WHO Guideline (2023), Elorriaga et al. (2021) & IDAI (2015)"` — tampil `0:46.0`.
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift `scale: 1.00 → 1.02`. **Transisi keluar (`1:05.2–1:06.0`):** Kapsul Teal pusat meluncur cepat ke kanan berubah warna menjadi KidoMido Red `#E5483F` yang menyapu kanvas ke panggung Jebakan #2 `s04`.
+- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift `scale: 1.00 → 1.02`. **Transisi keluar (`1:05.2–1:06.0`):** Kapsul Teal pusat meluncur cepat ke kanan berubah warna menjadi Kidomido Red `#E5483F` yang menyapu kanvas ke panggung Jebakan #2 `s04`.
 - **Cue Musik & SFX:** BGM `0.18`, swell singkat `0.28` di `1:05.2`. `0:56.0` `sfx-cycle-lock.wav`; `1:05.2` `sfx-soft-whoosh.wav`.
 
 ### Scene `s04` — Jebakan #2: Makan Sambil Bermain, Keliling, atau Layar
 - **Timing & Durasi + Act/Beat:** `1:06–1:28` (`22s` · frame `1980–2640`) · **Act 3: Bedah Jebakan #2 & #3** · Beat 1 (Larangan Distraksi & 3 Dampak).
 - **Stage & Layer Permukaan (3 lapis):**
-  1. Dasar: Color-block KidoMido Red `#E5483F`.
+  1. Dasar: Color-block Kidomido Red `#E5483F`.
   2. Tekstur: Garis diagonal lembut putih (`opacity 0.07`, spacing `56px`).
   3. Lapisan Kedalaman: Angka hantu `"#02"` (`Fredoka 700 tabular-nums`, `360px`, putih `opacity 0.08`, kiri).
 - **Komposisi Layar (`1920×1080`):** Puncak (`y: 96px`): slab pill Navy `"JEBAKAN #2 · MAKAN SAMBIL DISTRAKSI"`. Tengah (`y: 230..640`): 4 kartu putih sejajar (larangan tertulis IDAI 2015) + 1 kartu perluasan berbingkai Star Yellow di kanan (`Layar Ponsel / Gawai`). Bawah (`y: 720..880`): 3 pill Navy dampak.
@@ -316,7 +316,7 @@ Mengenali **tiga jebakan** ini sudah jadi **kemenangan besar**, karena perubahan
 - **DILARANG** menjejali VO dengan hafalan angka sampel peneliti atau matriks 6 pedoman mL susu (rumah utamanya berada di **Lesson 2.3**).
 - **DILARANG** meminta orang tua menghentikan layar secara mendadak hari ini sebelum strategi **Sapih Layar 7 Hari** diajarkan di **Lesson 2.2**.
 - **DILARANG** mencampur aturan susu bayi `< 12 bulan` dengan batita `≥ 12 bulan` atau menyebut merek susu/suplemen komersial apa pun.
-- **DILARANG** menyebut angka prevalensi sekunder viral yang belum terverifikasi sebagai data GTM nasional atau provinsi resmi, atau mendaur ulang `KidoMido Intro`.
+- **DILARANG** menyebut angka prevalensi sekunder viral yang belum terverifikasi sebagai data GTM nasional atau provinsi resmi, atau mendaur ulang `Kidomido Intro`.
 - **DILARANG** menampilkan maskot, wajah/karakter manusia, emoji, atau *left-border stripe* pada kartu.
 - **DILARANG** memakai transisi *fade-slide* generik.
 
@@ -325,10 +325,10 @@ Mengenali **tiga jebakan** ini sudah jadi **kemenangan besar**, karena perubahan
 ## 6. Brief Thumbnail / Poster (`1920×1080`) & Peta Saran `<Timestamp>` MDX
 
 ### Brief Poster / Thumbnail (`public/videos/l-1-2.jpg` · `1920×1080`)
-- **Latar:** Dark Navy `#0F1A30` dengan glow KidoMido Red `#FF5757` tipis di kiri-bawah dan Teal `#12977A` di kanan-atas; angka hantu `"03"` `opacity 0.06`.
+- **Latar:** Dark Navy `#0F1A30` dengan glow Kidomido Red `#FF5757` tipis di kiri-bawah dan Teal `#12977A` di kanan-atas; angka hantu `"03"` `opacity 0.06`.
 - **Kiri (`x: 110..1040`):**
   - Badge pill Coral tint `#FFE4E0` (`Poppins 600 · 28px`, `#B82B2B`): `"MODUL 1 · LESSON 1.2"`
-  - Judul besar 2 baris (`Fredoka 700 · 92px`, putih): `"3 Jebakan"` / slab pill miring `-2.5deg` KidoMido Red `#FF5757` `"Pengasuhan"`
+  - Judul besar 2 baris (`Fredoka 700 · 92px`, putih): `"3 Jebakan"` / slab pill miring `-2.5deg` Kidomido Red `#FF5757` `"Pengasuhan"`
   - Sub-label (`Poppins 500 · 32px`, `#D5F1E8`): `"Suap Paksa · Distraksi · Susu Berlebih"`
   - Pojok kiri bawah: `logo-mark.svg` versi terang.
 - **Kanan (`x: 1100..1810`):** Susunan 3 kartu ikon flat-vector miring bertingkat (sendok, layar TV/gawai, gelas susu) di atas pita Teal `"Putus Siklus dengan Tenang"` — **nol wajah/maskot, nol emoji**.

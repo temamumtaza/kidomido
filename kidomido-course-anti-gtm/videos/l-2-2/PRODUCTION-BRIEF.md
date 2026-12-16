@@ -1,8 +1,8 @@
 # Production Brief — Lesson 2.2: Suasana Meja Makan, Screen Time & Pola Pengasuh (`l-2-2`)
 
 > **Paket Produksi Siap Eksekusi (HyperFrames `1920×1080` · 30 fps · HTML + CSS + GSAP 3 `window.__timelines` · Palette v1.1 "Teal Kalem")**  
-> Dokumen ini adalah spesifikasi penyutradaraan, audio, koreografi visual, dan verifikasi medis lengkap untuk video **Lesson 2.2** Kursus Anti-GTM KidoMido versi ringkas & hangat (menggabungkan *Screen Time* dan Suasana Meja Makan/Pengasuh). Seluruh narasi, alat bantu interaktif, skrip komunikasi keluarga, dan sitasi layar telah disinkronkan 100% dengan [02-02-suasana-screen-time-pengasuh.mdx](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/content/modul-02/02-02-suasana-screen-time-pengasuh.mdx).  
-> **Peringatan Orisinalitas:** 100% produksi orisinal Kursus Anti-GTM KidoMido — **DILARANG** mendaur ulang aset atau komposisi `KidoMido Intro`.
+> Dokumen ini adalah spesifikasi penyutradaraan, audio, koreografi visual, dan verifikasi medis lengkap untuk video **Lesson 2.2** Kursus Anti-GTM Kidomido versi ringkas & hangat (menggabungkan *Screen Time* dan Suasana Meja Makan/Pengasuh). Seluruh narasi, alat bantu interaktif, skrip komunikasi keluarga, dan sitasi layar telah disinkronkan 100% dengan [02-02-suasana-screen-time-pengasuh.mdx](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/content/modul-02/02-02-suasana-screen-time-pengasuh.mdx).  
+> **Peringatan Orisinalitas:** 100% produksi orisinal Kursus Anti-GTM Kidomido — **DILARANG** mendaur ulang aset atau komposisi `Kidomido Intro`.
 
 ---
 
@@ -25,7 +25,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **Panggung Pembuka, Emosi & Penutup** | Navy | `#1A2744` | `#0F1A30` | `#E8EBF2` |
 | **Zona Bebas Layar, Sapih 7 Hari & 3 Aturan** | Teal | `#12977A` | `#0E7C64` | `#D5F1E8` |
-| **Layar Menyala, Tekanan & Aturan Bertabrakan** | KidoMido Red | `#FF5757` | `#E5483F` | `#FFE4E0` |
+| **Layar Menyala, Tekanan & Aturan Bertabrakan** | Kidomido Red | `#FF5757` | `#E5483F` | `#FFE4E0` |
 | **Sorotan Pemicu Harian, Adaptasi & Poin Kunci** | Star Yellow | `#FCBF10` | `#C99300` | `#FFF2C7` |
 | **Struktur Rumah & Pengasuhan Bersama** | Slate | `#5B6B8F` | `#45557A` | `#E8EBF2` |
 | **Blok Kriteria Rujukan Dokter Anak** | Alert Crimson | `#D93B3B` | `#B82B2B` | `#FDECEC` |
@@ -37,7 +37,7 @@
 > **TANPA maskot, TANPA wajah atau karakter manusia (termasuk saat menggambarkan pasangan, kakek/nenek, pengasuh/ART, atau anak — gunakan chip peran, ikon obrolan, dan siluet objek meja makan geometris!), TANPA emoji, TANPA merek komersial, dan TANPA garis tepi kiri tebal (*left-border stripe*) pada kartu.** Seluruh kartu wajib menggunakan sudut membulat penuh (`rx: 20–24px`), border keliling tipis seragam (`1.5–2px`) atau permukaan tint penuh, serta ikon Lucide (`stroke-width: 2px`) di dalam chip tint-100 (`56×56px`).
 
 1. **Aset Brand Eksisting (`/public/brand/`):**
-   - `logo-mark.svg` — Wordmark KidoMido sudut kanan-atas di `s01`, `s10`, dan thumbnail poster (`56×56px`, `opacity 0.92`).
+   - `logo-mark.svg` — Wordmark Kidomido sudut kanan-atas di `s01`, `s10`, dan thumbnail poster (`56×56px`, `opacity 0.92`).
    - `illo-bowl.svg` — Mangkuk makan yang meredup di samping ponsel (`s01`) serta mangkuk porsi kecil padat energi *small eater* (`s05`).
    - `illo-video.svg` — Motif layar video pembuka (`s01`) dan tahap awal makan pasif (`s02`).
    - `illo-moon.svg` — Ikon jam kantuk/tidur pada kartu jadwal makan (`s05`).
@@ -194,7 +194,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
   2. Grid Teknis: Dot-grid halus Slate `#E8EBF2` (`spacing 40px`).
   3. Lapisan Kedalaman: Teks hantu `"0 MENIT"` (`Fredoka 700 tabular-nums`, `280px`, `#1A2744`, `opacity 0.05`, kanan-bawah).
 - **Komposisi Layar (`1920×1080`):**
-  - Atas (`y: 92px`): slab pill miring `-2deg` KidoMido Red `#FF5757` teks putih: **`BATAS SCREEN TIME & TV SAAT MAKAN BERSAMA`** + sub-tag Slate Tint `#E8EBF2` di kanan: `Pengingat Lesson 1.2: Layar → Makan Pasif`.
+  - Atas (`y: 92px`): slab pill miring `-2deg` Kidomido Red `#FF5757` teks putih: **`BATAS SCREEN TIME & TV SAAT MAKAN BERSAMA`** + sub-tag Slate Tint `#E8EBF2` di kanan: `Pengingat Lesson 1.2: Layar → Makan Pasif`.
   - Tengah (`y: 230..590`): `who-avery-screen-board.svg` — 3 kartu besar sejajar (`520×340px`, gap `45px`, `rx: 24px`, border keliling `2px`, nol *left-border stripe*, sinkron `<Diagram>` MDX):
     1. Tint `#FFE4E0` (`SmartphoneOff`): **`WHO (2019) · < 2 Tahun`** → **`0 Menit`** *(screen time duduk diam tidak disarankan)*
     2. Tint `#FFF2C7` (`Clock`): **`WHO (2019) · 2–4 Tahun`** → **`≤ 1 Jam/Hari`** *(lebih sedikit lebih baik; bukan saat jam makan)*
@@ -472,7 +472,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
     - Baris 3: **`& KOMPAK SERUMAH`** (`#D5F1E8`)
   - Sub-pill bawah (`#FFF2C7` fill, `#1A2744` teks, `Poppins 600 · 26px`): **`WHO 2019 · Sapih 7 Hari · 3 Aturan · 11 Pemicu`**
 - **Zona Kanan (`x: 1060..1810`):** Komposisi flat-vector bersih: ponsel berikon `Power-Off` Teal di atas + mangkuk `illo-bowl.svg` bercahaya hangat di tengah + papan mini **`3 Aturan`** bercentang Teal & cincin **`11 Pemicu`** di bawahnya.
-- **Branding:** `logo-mark.svg` KidoMido di pojok kanan-atas (`64×64px`). **Nol maskot, nol wajah/karakter manusia, nol emoji, nol merek komersial, nol *left-border stripe*.**
+- **Branding:** `logo-mark.svg` Kidomido di pojok kanan-atas (`64×64px`). **Nol maskot, nol wajah/karakter manusia, nol emoji, nol merek komersial, nol *left-border stripe*.**
 
 ### Peta Saran `<Timestamp />` untuk `content/modul-02/02-02-suasana-screen-time-pengasuh.mdx`
 *(Saran penempatan setelah video dirender — jangan mengubah file MDX pada tahap pembaruan brief produksi ini)*

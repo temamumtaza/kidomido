@@ -1,7 +1,7 @@
 # Production Brief — Lesson 3.2: Tangga Tekstur, Frekuensi & Porsi per Usia
 
 > **Paket Produksi Siap Eksekusi (HyperFrames / Motion Graphics · Palette v1.1 "Teal Kalem")**
-> Dokumen ini adalah spesifikasi penyutradaraan, audio, koreografi visual, dan verifikasi medis lengkap untuk video Lesson `3.2` Kursus Anti-GTM KidoMido. Seluruh angka kalori (`200 / 300 / 550 kkal/hari`), klarifikasi porsi 9–11 bulan tabel resmi IDAI (`125 mL`), penyelarasan ritme makan (`3× utama + 2× selingan` dalam rentang `3–4× + 1–2×`), rasio energi (`70:30 → 50:50 → 30:70`), teknik dapur (`uji sendok miring`, `75:25`, `Uji Penyet Dua Jari`), dan batas susu batita selaras Lesson `2.3` telah disinkronkan 100% dengan `content/modul-03/03-02-tangga-tekstur-porsi.mdx` dan `research/modul-03-evidence.md` (`M3-C02`).
+> Dokumen ini adalah spesifikasi penyutradaraan, audio, koreografi visual, dan verifikasi medis lengkap untuk video Lesson `3.2` Kursus Anti-GTM Kidomido. Seluruh angka kalori (`200 / 300 / 550 kkal/hari`), klarifikasi porsi 9–11 bulan tabel resmi IDAI (`125 mL`), penyelarasan ritme makan (`3× utama + 2× selingan` dalam rentang `3–4× + 1–2×`), rasio energi (`70:30 → 50:50 → 30:70`), teknik dapur (`uji sendok miring`, `75:25`, `Uji Penyet Dua Jari`), dan batas susu batita selaras Lesson `2.3` telah disinkronkan 100% dengan `content/modul-03/03-02-tangga-tekstur-porsi.mdx` dan `research/modul-03-evidence.md` (`M3-C02`).
 
 ---
 
@@ -16,7 +16,7 @@
 | **Jumlah Kata VO & Ritme** | **600 kata** (plain text di `videos/l-3-2/vo-script.txt`), ritme jernih-praktis **~129,0 WPM** (rentang target `128–132 WPM`) |
 | **Jumlah Scene** | **10 Scene** (`s01`–`s10`), 4 Act terstruktur + jembatan ke Lesson `3.3` |
 | **Arc Emosi** | Empati hangat ("takut tersedak & bingung takaran") → Lega mendapat peta angka presisi 3 anak tangga (`200 / 300 / 550 kkal`) → Teliti di tiap jenjang usia (termasuk campuran `75:25`, penyelarasan ritme `3× + 2×`, & klarifikasi `125 mL` IDAI) → Terbuka matanya melihat pergeseran rasio `70:30` agar tidak terbalik di usia 1 tahun → Percaya diri naik tekstur dengan Uji Penyet Dua Jari → Sigap konsultasi Sp.A & siap masuk Lesson `3.3` |
-| **Palet Dominan (v1.1 "Teal Kalem")** | Navy `#1A2744` / `#0F1A30` · Teal `#12977A` / `#0E7C64` / `#D5F1E8` · KidoMido Red `#FF5757` / `#E5483F` / `#FFE4E0` · Star Yellow `#FCBF10` / `#FFF2C7` · Slate `#5B6B8F` / `#45557A` / `#E8EBF2` · Alert Crimson `#D93B3B` / `#B82B2B` / `#FDECEC` · Off-white `#F6F7F4` / `#FFFFFF` |
+| **Palet Dominan (v1.1 "Teal Kalem")** | Navy `#1A2744` / `#0F1A30` · Teal `#12977A` / `#0E7C64` / `#D5F1E8` · Kidomido Red `#FF5757` / `#E5483F` / `#FFE4E0` · Star Yellow `#FCBF10` / `#FFF2C7` · Slate `#5B6B8F` / `#45557A` / `#E8EBF2` · Alert Crimson `#D93B3B` / `#B82B2B` / `#FDECEC` · Off-white `#F6F7F4` / `#FFFFFF` |
 | **Tipografi** | **Fredoka** (`600`–`700`, `font-variant-numeric: tabular-nums`) untuk angka energi (`200`, `300`, `550 kkal`), volume (`125 mL`, `150–250 mL`), rasio (`70:30`, `50:50`), & slab pill · **Poppins** (`400`–`600`) untuk rincian tekstur, catatan akurasi, & sitasi mikro (`24–28px`) |
 
 ### Daftar Aset SVG & Brand Wajib
@@ -356,7 +356,7 @@ PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temam
   - Lapis 2: Tri-tone warm glow lembut (**Teal** `#12977A` 20%, **Star Yellow** `#FCBF10` 15%, **Coral** `#FF5757` 10%).
 - **Komposisi Layar (`1920×1080`):**
   - Teks hantu latar: `03.3` (`Fredoka 700 tabular-nums`, `280px`, `#FFFFFF`, `opacity 0.06`).
-  - Pojok kanan-atas: `logo-mark.svg` KidoMido (`56×56px`).
+  - Pojok kanan-atas: `logo-mark.svg` Kidomido (`56×56px`).
   - Tengah-atas (`y: 175`): 3 badge angka presisi sejajar (`200 kkal` → `300 kkal` → `550 kkal`) + pill Star Yellow **`70% Padat : 30% Susu (12–23 Bln)`**.
   - Tengah-bawah (`y: 540`): `next-lesson-density-bridge.svg` — dua kartu langkah berikutnya (`rx: 22px`):
     - Kiri (`#0E7C64`): **`Kerjakan Kuis Lesson 3.2`** (`4 pertanyaan cek pemahaman`).
@@ -406,7 +406,7 @@ PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temam
     - Baris 3: **`6–23 BULAN`** (`#D5F1E8`)
   - Sub-pill bawah miring `-2deg` (`#FFF2C7` fill, `#1A2744` teks): `200 → 300 → 550 kkal · Porsi 125 mL · Rasio 70:30`.
 - **Zona Kanan (`x: 1020–1810`):** Visual hero `three-step-texture-ladder.svg` (3 anak tangga bercahaya + mangkuk ukur `125 mL` dan pita `70% MPASI`).
-- **Branding:** `logo-mark.svg` KidoMido di pojok kanan-atas (`64×64px`). **Nol wajah manusia, nol maskot, nol emoji.**
+- **Branding:** `logo-mark.svg` Kidomido di pojok kanan-atas (`64×64px`). **Nol wajah manusia, nol maskot, nol emoji.**
 
 ### Peta Saran `<Timestamp>` untuk `content/modul-03/03-02-tangga-tekstur-porsi.mdx`
 

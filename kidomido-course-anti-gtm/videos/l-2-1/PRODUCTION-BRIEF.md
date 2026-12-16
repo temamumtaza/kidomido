@@ -1,7 +1,7 @@
 # Production Brief — Lesson 2.1: Rasa, Tekstur, Oromotor & Tumbuh Gigi
 
 > **Paket Produksi Siap Eksekusi (HyperFrames / Motion Graphics · Palette v1.1 "Teal Kalem")**
-> Dokumen ini adalah spesifikasi penyutradaraan, audio, koreografi visual, dan verifikasi medis lengkap untuk video **Lesson 2.1** Kursus Anti-GTM KidoMido (struktur Modul 2: **3 Fondasi Non-Medis Harian `2.1`–`2.3` → 1 Pelajaran Kondisi Kesehatan `2.4`**). Seluruh isi, nada hangat-praktis, dan kalibrasi ilmiahnya telah disinkronkan 100% dengan `content/modul-02/02-01-rasa-tekstur-oromotor-gigi.mdx`.
+> Dokumen ini adalah spesifikasi penyutradaraan, audio, koreografi visual, dan verifikasi medis lengkap untuk video **Lesson 2.1** Kursus Anti-GTM Kidomido (struktur Modul 2: **3 Fondasi Non-Medis Harian `2.1`–`2.3` → 1 Pelajaran Kondisi Kesehatan `2.4`**). Seluruh isi, nada hangat-praktis, dan kalibrasi ilmiahnya telah disinkronkan 100% dengan `content/modul-02/02-01-rasa-tekstur-oromotor-gigi.mdx`.
 
 ---
 
@@ -24,7 +24,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **Panggung Gelap & Teks Utama** | Navy | `#1A2744` | `#0F1A30` | `#E8EBF2` |
 | **Ketenangan, Solusi & Kebiasaan Sehat** | Teal | `#12977A` | `#0E7C64` | `#D5F1E8` |
-| **Sorotan Tantangan & Perilaku Makan** | KidoMido Red | `#FF5757` | `#E5483F` | `#FFE4E0` |
+| **Sorotan Tantangan & Perilaku Makan** | Kidomido Red | `#FF5757` | `#E5483F` | `#FFE4E0` |
 | **Sorotan Lemak Sehat, Jendela Emas & Highlight** | Star Yellow | `#FCBF10` | `#C99300` | `#FFF2C7` |
 | **Info Sekunder, Jalur Alternatif & Sitasi** | Slate | `#5B6B8F` | `#45557A` | `#E8EBF2` |
 | **Larangan Keras & Tanda Bahaya Klinis** | Alert Crimson | `#D93B3B` | `#B82B2B` | `#FDECEC` |
@@ -440,7 +440,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
     - Baris 3: **`CEK PIRING & MULUT`** (`#D5F1E8`)
   - Sub-pill bawah (`#FDECEC` fill, `#B82B2B` teks, `Poppins 600 28px`): `Lemak 30–45% · Naik Tekstur <10 Bln · Tanpa Gel Benzokain`.
 - **Zona Kanan (`x: 1030–1810`):** Komposisi flat-vector kontras tinggi: cincin lemak sehat `30–45%` + kubus lunak "Uji Penyet Dua Jari" + ikon kain dingin vs siluet tube gel polos dicoret Alert Crimson (100% geometris bersih).
-- **Branding:** `logo-mark.svg` KidoMido di pojok kanan-atas (`64×64px`). **Nol wajah manusia, nol maskot, nol emoji, nol left-border stripe.**
+- **Branding:** `logo-mark.svg` Kidomido di pojok kanan-atas (`64×64px`). **Nol wajah manusia, nol maskot, nol emoji, nol left-border stripe.**
 
 ### Peta Saran `<Timestamp />` untuk `content/modul-02/02-01-rasa-tekstur-oromotor-gigi.mdx`
 *(Saran penempatan setelah video dirender — jangan mengubah file MDX pada tahap brief produksi ini)*

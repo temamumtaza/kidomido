@@ -1,7 +1,7 @@
 # Production Brief — Lesson 4.2: Division of Responsibility + Protokol 7 Langkah (`l-4-2`)
 
 > **Status:** Siap Produksi Penuh (HyperFrames `1920×1080` · 30 fps · HTML + CSS + GSAP 3 `window.__timelines`).  
-> **Peringatan Orisinalitas:** 100% produksi orisinal Kursus Anti-GTM KidoMido — **DILARANG** mendaur ulang aset/komposisi `KidoMido Intro`.
+> **Peringatan Orisinalitas:** 100% produksi orisinal Kursus Anti-GTM Kidomido — **DILARANG** mendaur ulang aset/komposisi `Kidomido Intro`.
 
 ---
 
@@ -35,7 +35,7 @@
 > **TANPA maskot, TANPA wajah atau karakter manusia, TANPA emoji, TANPA garis tepi kiri tebal (*left-border stripe*) pada kartu.** Semua kategori kartu ditandai memakai **ikon Lucide (stroke `2px`) di dalam chip tint-100** atau **slab pill badge miring (`-2deg` s.d. `-3deg`)**. Zero merek komersial.
 
 1. **Aset Brand Eksisting (`public/brand/`):**
-   - `logo-mark.svg` — Wordmark KidoMido (`s01`, `s11`).
+   - `logo-mark.svg` — Wordmark Kidomido (`s01`, `s11`).
    - `illo-bowl.svg` — Mangkuk makan & sendok netral (`s01`, `s06`).
    - `illo-heart.svg` — Aksen kehangatan & ketenangan emosi pengasuh (`s09`, `s11`).
    - `illo-moon.svg` — Kesiapan tidur–makan pada Langkah 3 (`s06`).
@@ -45,7 +45,7 @@
    - `sdor-split-board.svg` — Papan dua wilayah berhadapan: Kiri Navy (`WHAT · WHEN · WHERE`) vs Kanan Teal (`WHETHER · HOW MUCH`) dengan garis pembatas berdenyut (`s02`).
    - `rf-evidence-twinbars.svg` — Dua instrumen data meta-analisis Elorriaga (2021): panah turun `Penolakan Makan Menurun` & batang naik `> +14% Suapan Makan Mandiri` (`s03`).
    - `sdor-age-timeline.svg` — Garis waktu 3 tahap usia (`0–6 bln On-Demand` → `6–12 bln Transisi` → `1–3 thn+ sDOR Penuh`) + kartu kalibrasi `Nol Dessert Manis <2 Thn` (`s04`).
-   - `synthesis-3badges-bridge.svg` — Tiga lencana sumber (`IDAI 2015/2016` + `sDOR Ellyn Satter` + `WHO 2023`) menyatu ke kapsul `Protokol 7 Langkah KidoMido` (`s05`).
+   - `synthesis-3badges-bridge.svg` — Tiga lencana sumber (`IDAI 2015/2016` + `sDOR Ellyn Satter` + `WHO 2023`) menyatu ke kapsul `Protokol 7 Langkah Kidomido` (`s05`).
    - `protocol-steps-1to4.svg` — 4 blok langkah berurutan horizontal berpanah (`Jeda 2–3 Jam` → `Tanda Lapar` → `Tidak Mengantuk` → `Duduk & Porsi Kecil + 1–2 Familier`) (`s06`).
    - `decision-timer-10to15.svg` — Stopwatch melingkar `tabular-nums` menampilkan zona aman berhenti dini (`5–7 mnt` bila tegas menolak/stres), patokan stop IDAI (`10–15 mnt`), dan batas total (`30 mnt`) (`s07`).
    - `rejection-branch-6to7.svg` — Diagram bercabang 2 kolom observasi awal Langkah 6 (`6A: 1–2 Suap Dilepeh` vs `6B: Langsung Menolak`) menyatu ke Langkah 7 (`Tutup Netral · Tanpa Menu Darurat`) (`s08`).
@@ -133,11 +133,11 @@ Menghormati sinyal lapar dan kenyang ini adalah inti **responsive feeding** anju
 
 ### [s04 · 1:10–1:50] Nuansa Usia sDOR & Kalibrasi Dessert < 2 Tahun *(86 kata)*
 `[terstruktur, sangat jelas pada batas usia]`  
-Ingat, **sDOR berubah bertahap sesuai usia**. Bayi **0 sampai 6 bulan** sebelum MPASI masih **on demand**, orang tua hanya menentukan **apa** berupa ASI atau formula. Usia **6 sampai 12 bulan** setelah mulai MPASI adalah **masa transisi**, barulah **sDOR penuh** berlaku di usia **1 sampai 3 tahun ke atas** setiap **2 sampai 3 jam**. `[jeda 0.4s]` `[penekanan lembut]` KidoMido juga **tidak mengadopsi** saran **dessert manis** bersamaan makan untuk anak **di bawah 2 tahun** agar selaras **WHO 2023** dan **AAPD** soal **nol gula tambahan**. Ganti saja dengan buah segar atau lauk familier. `[jeda 0.4s]`
+Ingat, **sDOR berubah bertahap sesuai usia**. Bayi **0 sampai 6 bulan** sebelum MPASI masih **on demand**, orang tua hanya menentukan **apa** berupa ASI atau formula. Usia **6 sampai 12 bulan** setelah mulai MPASI adalah **masa transisi**, barulah **sDOR penuh** berlaku di usia **1 sampai 3 tahun ke atas** setiap **2 sampai 3 jam**. `[jeda 0.4s]` `[penekanan lembut]` Kidomido juga **tidak mengadopsi** saran **dessert manis** bersamaan makan untuk anak **di bawah 2 tahun** agar selaras **WHO 2023** dan **AAPD** soal **nol gula tambahan**. Ganti saja dengan buah segar atau lauk familier. `[jeda 0.4s]`
 
-### [s05 · 1:50–2:01] Dari Prinsip ke Praktik — Protokol 7 Langkah KidoMido *(23 kata)*
+### [s05 · 1:50–2:01] Dari Prinsip ke Praktik — Protokol 7 Langkah Kidomido *(23 kata)*
 `[hangat, praktis, bersahabat]`  
-Agar mudah dijalankan setiap hari, **KidoMido** menyatukan **Feeding Rules i-de-a-i**, **sDOR**, dan **responsive feeding WHO 2023** ke dalam **Protokol 7 Langkah Meja Makan**. `[jeda 0.3s]`
+Agar mudah dijalankan setiap hari, **Kidomido** menyatukan **Feeding Rules i-de-a-i**, **sDOR**, dan **responsive feeding WHO 2023** ke dalam **Protokol 7 Langkah Meja Makan**. `[jeda 0.3s]`
 
 ### [s06 · 2:01–2:21] Langkah 1 sampai 4 — Persiapan Singkat Sebelum Suapan Pertama *(44 kata)*
 `[ritmis, praktis, teratur]`  
@@ -230,12 +230,12 @@ Melepas kendali jumlah suapan justru mengembalikan nafsu makan si kecil. Di **Le
   1. Dasar: Off-white `#F6F7F4`.
   2. Pattern: Dot-grid halus Slate `#E8EBF2`.
   3. Lapisan Kedalaman: Teks hantu `"USIA"` (`Fredoka 700`, `320px`, Navy `opacity 0.05`, kanan atas).
-- **Komposisi Layar (`1920×1080`):** Atas (`y: 76px`): slab pill miring `-2deg` Navy `"NUANSA USIA sDOR · TIDAK KAKU SEJAK LAHIR"`. Tengah (`y: 200..560`): `sdor-age-timeline.svg` — 3 kartu tahap usia berpanah horizontal (`lebar 520px`, gap `50px`, tanpa left-border stripe). Bawah (`y: 620..880`): kartu kalibrasi KidoMido beraksen Coral tint `#FFE4E0` & Teal `#D5F1E8`.
+- **Komposisi Layar (`1920×1080`):** Atas (`y: 76px`): slab pill miring `-2deg` Navy `"NUANSA USIA sDOR · TIDAK KAKU SEJAK LAHIR"`. Tengah (`y: 200..560`): `sdor-age-timeline.svg` — 3 kartu tahap usia berpanah horizontal (`lebar 520px`, gap `50px`, tanpa left-border stripe). Bawah (`y: 620..880`): kartu kalibrasi Kidomido beraksen Coral tint `#FFE4E0` & Teal `#D5F1E8`.
 - **Visual Hero (`sdor-age-timeline.svg`):**
   1. **`0–6 Bulan (Sebelum MPASI)`** (chip `#E8EBF2`): **`On-Demand`** — *Orang tua HANYA tentukan WHAT (ASI/formula); bayi tentukan kapan–seberapa banyak*.
   2. **`6–12 Bulan (Mulai MPASI)`** (chip `#FFF2C7`): **`Masa Transisi`** — *Sebagian on-demand, sebagian mulai jadwal MPASI*.
   3. **`1–3 Tahun ke Atas`** (chip `#D5F1E8`): **`sDOR Penuh`** — *Jadwal tiap 2–3 jam · What/When/Where vs Whether/How Much*.
-  - **Kartu Bawah Kalibrasi KidoMido (chip `#FFE4E0`):** **`Kalibrasi < 2 Tahun: Tidak Mengadopsi Dessert Manis`** — dicoret halus *"Dessert manis di makan utama"* → diganti pill Teal `"Buah Segar / Lauk Familier (Nol Gula Tambahan · WHO 2023 & AAPD)"`.
+  - **Kartu Bawah Kalibrasi Kidomido (chip `#FFE4E0`):** **`Kalibrasi < 2 Tahun: Tidak Mengadopsi Dessert Manis`** — dicoret halus *"Dessert manis di makan utama"* → diganti pill Teal `"Buah Segar / Lauk Familier (Nol Gula Tambahan · WHO 2023 & AAPD)"`.
 - **Teks On-Screen & Kinetic Word-Sync:**
   - `Saat VO: "0 sampai 6 bulan sebelum MPASI masih on demand"` (`1:14.0`) → Kartu tahap 1 menyala Slate.
   - `Saat VO: "6 sampai 12 bulan setelah mulai MPASI adalah masa transisi"` (`1:22.0`) → Kartu tahap 2 menyala Star Yellow.
@@ -245,7 +245,7 @@ Melepas kendali jumlah suapan justru mengembalikan nafsu makan si kecil. Di **Le
 - **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift `scale: 1.00 → 1.02`. **Transisi keluar (`1:49.2–1:50.0`):** Tiga kartu tahap usia melipat menumpuk ke pusat lalu mekar menjadi **3 lencana landasan praktis** di panggung Slate `s05`.
 - **Cue Musik & SFX:** BGM `0.18`, swell singkat `0.28` di `1:49.2`. 3 ketukan `sfx-wood-pop.wav`; `1:36.5` `sfx-stamp-soft.wav`; `1:49.2` `sfx-soft-whoosh.wav`.
 
-### Scene `s05` — Dari Prinsip ke Praktik: Protokol 7 Langkah KidoMido
+### Scene `s05` — Dari Prinsip ke Praktik: Protokol 7 Langkah Kidomido
 - **Timing & Durasi + Act/Beat:** `1:50–2:01` (`11s` · frame `3300–3630`) · **Act 3: Protokol 7 Langkah Meja Makan** · Beat 1 (Jembatan Sintesis 3 Landasan).
 - **Stage & Layer Permukaan (3 lapis):**
   1. Dasar: Color-block Slate `#45557A`.
@@ -254,7 +254,7 @@ Melepas kendali jumlah suapan justru mengembalikan nafsu makan si kecil. Di **Le
 - **Komposisi Layar (`1920×1080`):** Atas (`y: 86px`): pill Star Yellow `"DARI PRINSIP KE PRAKTIK HARIAN"`. Tengah (`y: 230..840`): `synthesis-3badges-bridge.svg` — 3 kartu sumber di atas menyatu melalui garis penghubung ke kapsul besar Navy di bawah.
 - **Visual Hero (`synthesis-3badges-bridge.svg`):**
   - 3 Lencana Landasan (kartu putih, tanpa left-border stripe): **`1. Feeding Rules IDAI`** + **`2. sDOR (Ellyn Satter)`** + **`3. Responsive Feeding WHO (2023)`**.
-  - Panah menyatu ke kapsul besar Navy `#0F1A30`: **`Protokol 7 Langkah Meja Makan KidoMido`** + sub-pill Teal `"Panduan Operasional Praktis Sehari-hari"`.
+  - Panah menyatu ke kapsul besar Navy `#0F1A30`: **`Protokol 7 Langkah Meja Makan Kidomido`** + sub-pill Teal `"Panduan Operasional Praktis Sehari-hari"`.
 - **Teks On-Screen & Kinetic Word-Sync:**
   - `Saat VO: "Feeding Rules i-de-a-i, sDOR, dan responsive feeding WHO 2023"` (`1:52.5`) → Ketiga lencana sumber menyala dan mengalirkan garis ke bawah.
   - `Saat VO: "Protokol 7 Langkah Meja Makan"` (`1:57.0`) → Kapsul utama tengah menyala terang.
@@ -323,7 +323,7 @@ Melepas kendali jumlah suapan justru mengembalikan nafsu makan si kecil. Di **Le
   - `Saat VO: "1 sampai 2 suap dilepeh, cek tekstur, suhu, atau gusi"` (`2:54.5`) → Cabang `6A` memantul menyala.
   - `Saat VO: "langsung menolak seketika, cek aroma, tampilan baru, atau belum lapar"` (`2:59.0`) → Cabang `6B` memantul menyala; tag sariawan/nyeri mulut muncul lembut.
   - `Saat VO: "Langkah 7: tutup netral ... tidak langsung memberi susu atau camilan darurat"` (`3:06.5`) → Blok Langkah 7 terangkat; stempel menu darurat dicoret rapi.
-- **Sitasi Mikro di Layar:** `Poppins 400 · 24px`, `#D5F1E8`, `left: 96px; bottom: 40px`: `"Sumber: Panduan operasional KidoMido (IDAI 2015/2016 & sDOR 2026)"` — tampil `2:54.0`.
+- **Sitasi Mikro di Layar:** `Poppins 400 · 24px`, `#D5F1E8`, `left: 96px; bottom: 40px`: `"Sumber: Panduan operasional Kidomido (IDAI 2015/2016 & sDOR 2026)"` — tampil `2:54.0`.
 - **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift `scale: 1.00 → 1.02`. **Transisi keluar (`3:16.2–3:17.0`):** Panah `"Ulangi Paparan Tenang"` di kanan bawah melesat memanjang menjadi **kurva *extinction burst*** di kanvas terang `s09`.
 - **Cue Musik & SFX:** BGM `0.17`, swell halus `0.28` di `3:16.2`. `2:54.5` & `2:59.0` `sfx-branch-click.wav`; `3:10.0` `sfx-stamp-soft.wav`; `3:16.2` `sfx-soft-whoosh.wav`.
 
@@ -393,13 +393,13 @@ Melepas kendali jumlah suapan justru mengembalikan nafsu makan si kecil. Di **Le
 | sDOR: tugas orang tua = *what, when, where*; tugas anak = *whether, how much* (`s02`) | 100% cocok (`04-02` & `M4-C02`) | **Ellyn Satter Institute (2026)** (`satter-2026-sdor`) (`edukasi_klinis`) |
 | *Responsive feeding* (WHO 2023): meta-analisis **`26` RCT (>10.000 anak, 6–23 bln)** nyata menurunkan penolakan makan & meningkatkan suapan mandiri **> +14%** (`+14,42%`, kepastian tinggi); detail CI & konteks studi ada di Accordion MDX (`s03`) | 100% cocok (`04-02` & `M4-C02`) | **Elorriaga et al. (2021)** (SRMA WHO) & **WHO Guideline (2023)** (`systematic_review` & `pedoman`) |
 | Nuansa usia sDOR: `0–6 bln` (sebelum MPASI) = *on demand* (orang tua hanya *what*); `6–12 bln` mulai MPASI = masa transisi; **`1–3 thn ke atas`** = sDOR penuh tiap `2–3 jam`; protes awal (*extinction burst*) sempat menguat bila sebelumnya sering dipaksa (`s04`, `s09`) | 100% cocok (`04-02` & `M4-C02`) | **Ellyn Satter Institute (2026)** (`satter-2026-feeding-ages`) (`edukasi_klinis`) |
-| Kalibrasi KidoMido: TIDAK mengadopsi saran *dessert* manis bersamaan makan utama untuk anak **`< 2 tahun`** (nol gula tambahan `< 2 tahun`) (`s04`) | 100% cocok (`04-02` & `M4-C02`) | **WHO (2023)** & **AAPD ECC Policy (2025)** (`pedoman`) |
-| **Protokol 7 Langkah Meja Makan** = panduan operasional KidoMido yang memadukan IDAI (2015/2016) + sDOR + *responsive feeding* WHO (2023); penjelasan asal sintesis ditaruh di Accordion MDX (`s05`) | 100% cocok (`04-02` & `M4-C02`) | Sintesis operasional KidoMido (`M4-C02`) |
+| Kalibrasi Kidomido: TIDAK mengadopsi saran *dessert* manis bersamaan makan utama untuk anak **`< 2 tahun`** (nol gula tambahan `< 2 tahun`) (`s04`) | 100% cocok (`04-02` & `M4-C02`) | **WHO (2023)** & **AAPD ECC Policy (2025)** (`pedoman`) |
+| **Protokol 7 Langkah Meja Makan** = panduan operasional Kidomido yang memadukan IDAI (2015/2016) + sDOR + *responsive feeding* WHO (2023); penjelasan asal sintesis ditaruh di Accordion MDX (`s05`) | 100% cocok (`04-02` & `M4-C02`) | Sintesis operasional Kidomido (`M4-C02`) |
 | Langkah 5: patokan resmi **IDAI** tawarkan netral & akhiri setelah **`10–15 menit`** bila tetap menolak (maks total **30 menit**); selaras sDOR boleh lebih awal (`5–7 mnt`) bila anak tegas menolak/stres (`s07`) | 100% cocok (`04-02` & `M4-C02`) | **IDAI (2015 & 2016)** & **Ellyn Satter Institute (2026)** (`edukasi_klinis`) |
 | Langkah 6 (1–2 suap dilepeh vs langsung menolak) = panduan observasi awal di rumah sambil tetap mewaspadai sariawan/nyeri mulut (`s08`) | 100% cocok (`04-02` & `M4-C02`) | Kalibrasi klinis `M4-C02` |
 
 ### Daftar DO NOT SAY / DO NOT SHOW (Wajib Dipatuhi)
-- **DILARANG** menyebut "Protokol 7 Langkah" sebagai pedoman resmi bernama "7 Langkah WHO" — selalu posisikan sebagai panduan praktis KidoMido yang menyatukan IDAI, sDOR, dan WHO 2023.
+- **DILARANG** menyebut "Protokol 7 Langkah" sebagai pedoman resmi bernama "7 Langkah WHO" — selalu posisikan sebagai panduan praktis Kidomido yang menyatukan IDAI, sDOR, dan WHO 2023.
 - **DILARANG** menyamaratakan sDOR jadwal kaku pada bayi `0–6 bulan` (sebelum MPASI wajib tetap *on demand*) atau menimbulkan tumpang tindih rentang usia (`6–12 bln transisi → 1–3 thn ke atas sDOR penuh`).
 - **DILARANG** menganjurkan penyajian *dessert* manis bersamaan makan utama pada anak `< 2 tahun`.
 - **DILARANG** mengganti patokan resmi IDAI `10–15 menit` dengan aturan kaku `"5–10 menit"` tanpa menyebut `10–15 menit` sebagai patokan IDAI (dan `5–7 menit` sebagai kelonggaran berhenti lebih awal bila anak tegas menolak/stres).
@@ -426,7 +426,7 @@ Melepas kendali jumlah suapan justru mengembalikan nafsu makan si kecil. Di **Le
 | `<Timestamp t="0:24" label="Pembagian peran sDOR: wilayah orang tua vs anak" />` | What, When, Where vs Whether, How Much | `## Peta Pembagian Peran sDOR & Landasan Responsive Feeding` |
 | `<Timestamp t="0:46" label="Bukti 26 RCT WHO: penolakan turun, mandiri naik" />` | Elorriaga (2021) & WHO (2023) | Paragraf *Responsive Feeding* |
 | `<Timestamp t="1:10" label="Nuansa usia sDOR & kalibrasi nol dessert <2 tahun" />` | 0–6 bln on demand → 6–12 bln transisi → 1–3 thn+ penuh | `### Nuansa Usia sDOR yang Sering Disalahpahami!` |
-| `<Timestamp t="1:50" label="Protokol 7 Langkah Meja Makan KidoMido" />` | Paduan IDAI + sDOR + WHO 2023 | `## Protokol 7 Langkah Meja Makan KidoMido` |
+| `<Timestamp t="1:50" label="Protokol 7 Langkah Meja Makan Kidomido" />` | Paduan IDAI + sDOR + WHO 2023 | `## Protokol 7 Langkah Meja Makan Kidomido` |
 | `<Timestamp t="2:01" label="Langkah 1–4: persiapan singkat & 1–2 lauk familier" />` | Jeda 2–3 jam, lapar, tidak mengantuk, familier | Daftar Langkah 1–4 & Flowchart |
 | `<Timestamp t="2:21" label="Langkah 5: stop netral 10–15 mnt & izin 5–7 mnt bila stres" />` | Tawarkan netral & opsi berhenti lebih awal | Langkah 5 & `<CaseStudy>` |
 | `<Timestamp t="2:51" label="Langkah 6–7: observasi awal & tanpa menu darurat" />` | Cek tekstur/aroma & tutup netral | Langkah 6–7 |
