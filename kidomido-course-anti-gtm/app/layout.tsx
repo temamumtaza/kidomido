@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Poppins } from "next/font/google";
 import "./globals.css";
 import { CourseProvider } from "./components/course/CourseContext";
+import { MetaPixel } from "./components/course/MetaPixel";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -24,6 +25,7 @@ export default function RootLayout({
   return (
     <html lang="id" className={poppins.variable}>
       <body className="min-h-screen antialiased bg-[#F6F7F4] text-[#1A2744]">
+        <MetaPixel />
         <CourseProvider>{children}</CourseProvider>
       </body>
     </html>

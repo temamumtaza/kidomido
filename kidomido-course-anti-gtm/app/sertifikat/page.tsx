@@ -7,9 +7,9 @@ import { useCourse } from "../components/course/CourseContext";
 import { CourseHeader } from "../components/course/CourseHeader";
 
 export default function CertificatePage() {
-  const { state, setCertificateName } = useCourse();
+  const { state, isCourseOwned, setCertificateName } = useCourse();
   const posttest = state.quizScores["posttest-gtm"];
-  const unlocked = Boolean(posttest?.passed);
+  const unlocked = isCourseOwned("anti-gtm") && Boolean(posttest?.passed);
 
   const displayName = state.certificateName.trim() || "Bunda / Ayah Hebat";
   const completedDate = posttest?.completedAt

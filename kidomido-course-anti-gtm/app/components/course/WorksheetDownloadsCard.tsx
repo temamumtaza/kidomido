@@ -9,7 +9,7 @@ import {
 
 const WORKSHEET_PDFS = [
   {
-    href: "/downloads/food-journal-7-hari.pdf",
+    href: "/api/downloads/food-journal-7-hari.pdf",
     title: "Food Journal 7 Hari & Skala BAB (mBSFS-C)",
     desc: "Lembar catat 3 lapis (asupan, reaksi 48–72 jam, respons anak) siap dibawa ke Sp.A.",
     pages: "2 hal A4",
@@ -17,7 +17,7 @@ const WORKSHEET_PDFS = [
     chipClass: "bg-[#D5F1E8] text-[#0E7C64]",
   },
   {
-    href: "/downloads/checklist-red-flags.pdf",
+    href: "/api/downloads/checklist-red-flags.pdf",
     title: "Checklist Red Flags Pertumbuhan & Klinis",
     desc: "Triase tenang acuan PMK No. 2/2020 (P5 WHO 2009), NICE NG75, dan 2 kelompok Kerzner (2015).",
     pages: "2 hal A4",
@@ -25,7 +25,7 @@ const WORKSHEET_PDFS = [
     chipClass: "bg-[#FDECEC] text-[#B82B2B]",
   },
   {
-    href: "/downloads/jadwal-makan-per-usia.pdf",
+    href: "/api/downloads/jadwal-makan-per-usia.pdf",
     title: "Jadwal Makan, Porsi & Tekstur (6–23 Bulan)",
     desc: "Panduan tempel kulkas lengkap dengan 3 Pilar Feeding Rules IDAI & grid rutinitas harian.",
     pages: "2 hal A4",
@@ -33,7 +33,7 @@ const WORKSHEET_PDFS = [
     chipClass: "bg-[#FFF2C7] text-[#8A5F00]",
   },
   {
-    href: "/downloads/rencana-aksi-14-hari.pdf",
+    href: "/api/downloads/rencana-aksi-14-hari.pdf",
     title: "Tracker Rencana Aksi 14 Hari Anti-GTM",
     desc: "Peta bertahap 4 fase dua minggu, komposisi menu IDAI (2020), & matriks evaluasi Hari ke-14.",
     pages: "2 hal A4",

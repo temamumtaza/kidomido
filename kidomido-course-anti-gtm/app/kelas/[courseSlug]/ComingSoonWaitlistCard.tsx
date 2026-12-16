@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import { Bell, BellRing, CheckCircle2, Lock } from "lucide-react";
 import { useCourse } from "@/app/components/course/CourseContext";
+import { trackMetaPixel } from "@/app/components/course/MetaPixel";
 
 export function ComingSoonWaitlistCard({
   slug,
@@ -35,10 +36,26 @@ export function ComingSoonWaitlistCard({
 
   const effectiveContact = contactInput || state.waitlistContact;
 
-  const handleJoin = (e: React.FormEvent) => {
+  const handleJoin = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (effectiveContact.trim()) {
-      setWaitlistContact(effectiveContact.trim());
+    const cleaned = effectiveContact.trim();
+    if (cleaned) {
+      setWaitlistContact(cleaned);
+      try {
+        const res = await fetch("/api/waitlist", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ courseSlug: slug, contact: cleaned }),
+        });
+        const data = (await res.json().catch(() => ({}))) as { eventId?: string };
+        trackMetaPixel(
+          "Lead",
+          { content_ids: [slug], content_type: "product" },
+          data.eventId
+        );
+      } catch {
+        // Fallback local save still succeeds cleanly
+      }
     }
     if (!waitlisted) {
       toggleWaitlist(slug);

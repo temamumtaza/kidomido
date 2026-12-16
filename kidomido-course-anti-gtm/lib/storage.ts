@@ -36,6 +36,7 @@ export interface CourseState {
   foodJournal: FoodJournalEntry[];
   certificateName: string;
   ownedCourses: string[];
+  extraToolsCourses: string[];
   waitlistCourses: string[];
   waitlistContact: string;
   hiddenTools: string[];
@@ -48,7 +49,8 @@ export const DEFAULT_COURSE_STATE: CourseState = {
   notes: {},
   foodJournal: [],
   certificateName: "",
-  ownedCourses: ["anti-gtm"],
+  ownedCourses: [],
+  extraToolsCourses: [],
   waitlistCourses: [],
   waitlistContact: "",
   hiddenTools: [],
@@ -86,9 +88,8 @@ export const localCourseStorage: CourseStorageAdapter = {
           typeof parsed.certificateName === "string"
             ? parsed.certificateName
             : "",
-        ownedCourses: Array.isArray(parsed.ownedCourses)
-          ? parsed.ownedCourses
-          : DEFAULT_COURSE_STATE.ownedCourses,
+        ownedCourses: [],
+        extraToolsCourses: [],
         waitlistCourses: Array.isArray(parsed.waitlistCourses)
           ? parsed.waitlistCourses
           : [],

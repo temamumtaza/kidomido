@@ -33,6 +33,8 @@ import { useCourse } from "./CourseContext";
 import { LessonProvider } from "./LessonContext";
 import { VideoPlayer } from "./VideoPlayer";
 import { CourseHeader } from "./CourseHeader";
+import { CheckoutModal } from "./CheckoutModal";
+import { getLmsHref, getMarketingHref } from "@/lib/domains";
 
 export function LessonShell({
   lesson,
@@ -41,6 +43,7 @@ export function LessonShell({
   prevLesson,
   nextLesson,
   isAuthored,
+  serverUnlocked,
   children,
 }: {
   lesson: LessonMeta;
@@ -49,6 +52,7 @@ export function LessonShell({
   prevLesson: LessonMeta | null;
   nextLesson: LessonMeta | null;
   isAuthored: boolean;
+  serverUnlocked?: boolean;
   children: React.ReactNode;
 }) {
   const {
@@ -59,13 +63,18 @@ export function LessonShell({
     markVisited,
     saveNote,
     isCourseOwned,
-    setCourseOwned,
   } = useCourse();
 
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [rightTab, setRightTab] = useState<"toc" | "notes">("toc");
+  const [checkoutOpen, setCheckoutOpen] = useState(false);
 
-  const antiGtmOwned = hydrated ? isCourseOwned("anti-gtm") : true;
+  const antiGtmOwned =
+    serverUnlocked !== undefined
+      ? serverUnlocked
+      : hydrated
+      ? isCourseOwned("anti-gtm")
+      : false;
   const isLessonUnlocked = antiGtmOwned || Boolean(lesson.freePreview);
 
   useEffect(() => {
@@ -313,7 +322,7 @@ export function LessonShell({
                     MATERI TERKUNCI · KURSUS ANTI-GTM
                   </span>
                   <span className="rounded-full bg-white/10 px-3 py-1 font-display text-xs font-medium text-[#D5F1E8]">
-                    Beli terpisah · Rp 249.000 (akses selamanya)
+                    Beli terpisah · Mulai Rp 109.000 (akses selamanya)
                   </span>
                 </div>
                 <h2 className="font-display text-xl sm:text-2xl font-bold mb-2">
@@ -327,18 +336,24 @@ export function LessonShell({
                 <div className="flex flex-wrap items-center gap-3">
                   <button
                     type="button"
-                    onClick={() => setCourseOwned("anti-gtm", true)}
+                    onClick={() => setCheckoutOpen(true)}
                     className="km-btn-primary inline-flex min-h-[48px] items-center gap-2 rounded-[14px] px-6 text-sm cursor-pointer"
                   >
                     <Unlock className="h-4 w-4" aria-hidden="true" />
-                    <span>Buka Akses Kelas Anti-GTM (Simulasi Beli)</span>
+                    <span>Beli Kursus Anti-GTM</span>
                   </button>
+                  <a
+                    href={getLmsHref("/login")}
+                    className="inline-flex min-h-[48px] items-center gap-2 rounded-[14px] border border-white/25 bg-white/10 px-5 font-display text-sm font-semibold text-white hover:bg-white/20 no-underline transition-colors"
+                  >
+                    <span>Sudah Beli? Masuk</span>
+                  </a>
                   <Link
                     href="/kelas/anti-gtm/modul-01/apa-itu-gtm"
                     className="inline-flex min-h-[48px] items-center gap-2 rounded-[14px] border border-white/25 bg-white/10 px-5 font-display text-sm font-semibold text-white hover:bg-white/20 no-underline transition-colors"
                   >
                     <PlayCircle className="h-4 w-4" aria-hidden="true" />
-                    <span>Buka Preview Gratis (Lesson 1.1)</span>
+                    <span>Preview Gratis (1.1)</span>
                   </Link>
                 </div>
               </div>
@@ -452,18 +467,18 @@ export function LessonShell({
                 <div className="flex flex-wrap items-center justify-center gap-3">
                   <button
                     type="button"
-                    onClick={() => setCourseOwned("anti-gtm", true)}
+                    onClick={() => setCheckoutOpen(true)}
                     className="km-btn-primary inline-flex min-h-[46px] items-center gap-2 rounded-xl px-5 text-sm cursor-pointer"
                   >
                     <Unlock className="h-4 w-4" aria-hidden="true" />
-                    <span>Buka Akses Kelas Anti-GTM</span>
+                    <span>Beli Kursus Anti-GTM</span>
                   </button>
-                  <Link
-                    href="/kelas/anti-gtm"
+                  <a
+                    href={getMarketingHref("/kelas/anti-gtm")}
                     className="inline-flex min-h-[46px] items-center rounded-xl border border-[#E7E5DD] bg-[#F6F7F4] px-5 font-display text-sm font-semibold text-[#1A2744] hover:bg-[#E8EBF2] no-underline"
                   >
-                    Lihat Detail & Silabus
-                  </Link>
+                    Lihat Detail &amp; Silabus
+                  </a>
                 </div>
               </section>
             )}
@@ -498,14 +513,21 @@ export function LessonShell({
                   <span>{completed ? "Sudah selesai — Bunda hebat!" : "Tandai selesai"}</span>
                 </button>
               ) : (
-                <button
-                  type="button"
-                  onClick={() => setCourseOwned("anti-gtm", true)}
-                  className="km-btn-primary inline-flex min-h-[48px] items-center gap-2 rounded-xl px-5 font-display text-sm font-bold cursor-pointer"
-                >
-                  <Unlock className="h-4 w-4" />
-                  <span>Buka Akses Kelas Ini</span>
-                </button>
+                <>
+                  <button
+                    type="button"
+                    onClick={() => setCheckoutOpen(true)}
+                    className="km-btn-primary inline-flex min-h-[48px] items-center gap-2 rounded-xl px-5 font-display text-sm font-bold cursor-pointer"
+                  >
+                    <Unlock className="h-4 w-4" />
+                    <span>Beli Kursus Anti-GTM</span>
+                  </button>
+                  <CheckoutModal
+                    open={checkoutOpen}
+                    onClose={() => setCheckoutOpen(false)}
+                    initialPlan="extra"
+                  />
+                </>
               )}
 
               <div>

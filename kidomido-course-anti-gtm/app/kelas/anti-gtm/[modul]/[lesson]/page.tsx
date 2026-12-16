@@ -1,19 +1,15 @@
 import React from "react";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import {
   getAdjacentLessons,
-  getAllLessons,
   getLessonMeta,
 } from "@/lib/curriculum";
 import { loadLessonMdx } from "@/lib/mdx";
+import { isDatabaseConfigured } from "@/lib/server/db";
+import { getSessionUser } from "@/lib/server/auth";
 import { LessonShell } from "@/app/components/course/LessonShell";
 
-export function generateStaticParams() {
-  return getAllLessons().map((l) => ({
-    modul: l.moduleSlug,
-    lesson: l.slug,
-  }));
-}
+export const dynamic = "force-dynamic";
 
 export async function generateMetadata({
   params,
@@ -38,7 +34,22 @@ export default async function LessonPage({
   const meta = getLessonMeta(modul, lessonSlug);
   if (!meta) notFound();
 
-  const compiled = await loadLessonMdx(meta);
+  const dbReady = isDatabaseConfigured();
+  const user = dbReady ? await getSessionUser() : null;
+
+  if (user?.mustSetPassword && !meta.freePreview) {
+    redirect("/atur-password");
+  }
+
+  // Server-side paywall:
+  // - Free Preview lessons (0.0 & 1.1) are always readable publicly.
+  // - Paid lessons (1.2 - 6.0) ONLY load & send MDX content when the authenticated
+  //   member has an active PostgreSQL entitlement for "anti-gtm".
+  const serverUnlocked =
+    Boolean(meta.freePreview) ||
+    Boolean(user?.ownedCourses.includes("anti-gtm"));
+
+  const compiled = serverUnlocked ? await loadLessonMdx(meta) : null;
   const { prev, next } = getAdjacentLessons(meta.id);
 
   return (
@@ -49,6 +60,7 @@ export default async function LessonPage({
       prevLesson={prev}
       nextLesson={next}
       isAuthored={Boolean(compiled)}
+      serverUnlocked={serverUnlocked}
     >
       {compiled?.content ?? null}
     </LessonShell>
