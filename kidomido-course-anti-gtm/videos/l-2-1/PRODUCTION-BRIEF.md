@@ -15,7 +15,7 @@
 | **Target Durasi & Frame** | **4:23** (`263 detik`, `7.890 frame` @ `30 fps`, resolusi `1920×1080`, HTML + CSS + GSAP 3 `window.__timelines`) |
 | **Jumlah Kata VO & Ritme** | **570 kata** (plain text eksak di `videos/l-2-1/vo-script.txt`), ritme hangat **~130,0 WPM** (rentang target `128–132 WPM`) |
 | **Jumlah Scene** | **10 Scene** (`s01`–`s10`), 4 Act terstruktur |
-| **Arc Emosi** | Empati menenangkan (pembuka Modul 2 anti-panik: mulai dari 5 fondasi non-medis tersering sesuai IDAI 2015) → Keteraturan detektif (peta 4 area dekat piring & mulut) → Praktis & jujur sains (lemak 30–45% IDAI vs rempah kuliner, audit Wilson 2021 `52%` CP, pilot RCT Coulthard 2018 khusus buah) → Kewaspadaan tegas protektif (Alert Crimson AAP 2025 & FDA 2024 larangan benzokain/lidokain & tumbuh gigi ≠ demam tinggi/diare) → Berdaya (Audit 3 Hari & tanda jelas ke dokter) → Antusias menuju Lesson 2.2 |
+| **Arc Emosi** | Empati menenangkan (pembuka Modul 2 anti-panik: mulai dari 5 fondasi non-medis tersering sesuai IDAI 2015) → Keteraturan pengamatan (peta 4 area dekat piring & mulut) → Praktis & jujur sains (lemak 30–45% IDAI vs rempah kuliner, audit Wilson 2021 `52%` CP, pilot RCT Coulthard 2018 khusus buah) → Kewaspadaan tegas protektif (Alert Crimson AAP 2025 & FDA 2024 larangan benzokain/lidokain & tumbuh gigi ≠ demam tinggi/diare) → Berdaya (Audit 3 Hari & tanda jelas ke dokter) → Antusias menuju Lesson 2.2 |
 | **Palet Dominan (v1.1 "Teal Kalem")** | Navy `#1A2744` / `#0F1A30` · Teal `#12977A` / `#0E7C64` / `#D5F1E8` · Kidomido Red `#FF5757` / `#E5483F` / `#FFE4E0` · Star Yellow `#FCBF10` / `#C99300` / `#FFF2C7` · Slate `#5B6B8F` / `#45557A` / `#E8EBF2` · Alert Crimson `#D93B3B` / `#B82B2B` / `#FDECEC` · Off-white `#F6F7F4` / `#FFFFFF` |
 | **Tipografi** | **Fredoka** (`600`–`700`, `font-variant-numeric: tabular-nums`) untuk headline kinetik, angka, & slab pill · **Poppins** (`400`–`600`) untuk label kartu, instrumen data, & sitasi mikro (`24–26px`, rasio kontras ≥ 4.5:1) |
 
@@ -81,7 +81,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
   - **Tempo & Nuansa:** `88 BPM`, kunci **G Mayor** (*warm acoustic-editorial*), instrumen *felt piano*, *muted marimba*, petikan *nylon guitar* ringan, dan *soft upright bass*.
   - **Dinamika & Ducking:** Ducking otomatis **`-17 dB`** di bawah VO (`-31 LUFS` saat bicara), *swell* halus `+3,5 dB` pada jeda transisi morfik `0.6–0.8s`.
   - **Modulasi Babak:**
-    - `s01`–`s02`: felt piano + marimba hangat (menurunkan cemas, membuka peta detektif Modul 2).
+    - `s01`–`s02`: felt piano + marimba hangat (menurunkan cemas, membuka peta penelusuran Modul 2).
     - `s03`–`s07`: gitar nylon masuk teratur (eksplorasi 4 area secara ceria-ilmiah).
     - `s08` (Alert Crimson — Peringatan Keras AAP/FDA): perkusi dan marimba berhenti total; tersisa *calm low pad/cello* protektif (`-19 dB`, bukan horor).
     - `s09`: felt piano hangat kembali mengiringi Audit 3 Hari dengan aksen terukur saat masuk kriteria ke dokter.
@@ -111,7 +111,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 ### [s04 · 1:24–1:52] Area 2a — Mengemut (*Pocketing*) & Kejujuran Bukti Wilson 2021 *(60 kata)*
 [rasa ingin tahu, lalu tegas meluruskan] Kedua, makanan **diemut atau pocketing**. Hati-hati klaim bahwa tekstur renyah terbukti klinis menyembuhkan pocketing. [jeda 0.3s] Scoping review **Wilson** atas **dua puluh satu studi** mencatat **lima puluh dua persen** risetnya khusus pada anak **cerebral palsy**, hanya **satu studi kasus** anak tipikal, dan **belum ada pedoman konsensus baku**. [praktis, menenangkan] Jadi mengecek lapar, menyesuaikan tekstur, dan memperkecil suapan adalah **strategi praktis harian**, bukan terapi ajaib.
 
-### [s05 · 1:52–2:15] Area 2b — Bagan Cepat Detektif: Diemut vs Dilepeh *(49 kata)*
+### [s05 · 1:52–2:15] Area 2b — Bagan Cepat: Diemut vs Dilepeh *(49 kata)*
 [ritme teratur, membantu langsung] Pakai **bagan cepat** di meja makan. Jika **diemut**, cek **jeda lapar dua sampai tiga jam**, tekstur, dan ukuran suapan. [jeda 0.3s] Jika langsung **dilepeh di suapan pertama**, cek suhu, rasa, atau bahan baru. Bila dilepeh sambil **meringis**, intip mulutnya. Bila dilepeh setelah makan banyak, hormati sebagai **sinyal kenyang alami** dengan tenang.
 
 ### [s06 · 2:15–2:44] Area 3 — Kepekaan Sensori & Pilot RCT *Messy Play* Coulthard 2018 *(63 kata)*
@@ -232,7 +232,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 
 ---
 
-### Scene `s05` — Area 2b: Bagan Cepat Detektif — Diemut vs Dilepeh
+### Scene `s05` — Area 2b: Bagan Cepat — Diemut vs Dilepeh
 - **Timing & Act:** `1:52–2:15` (`23s`) · Act 2: Triase Tenang di Meja Makan
 - **Stage & Layer Permukaan:**
   - Lapis 1: **Off-white** `#F6F7F4`.
@@ -360,7 +360,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
   - Pojok kanan-atas: `logo-mark.svg` (`56×56px`).
   - Tengah-atas (`y: 235`): Headline kinetik besar `Fredoka 700`, `64px`, `#FFFFFF`: **`Piring & Mulut Tercek — Kini Cek Suasana Meja Makan`**.
   - Tengah-bawah (`y: 470`): 2 kartu aksi sejajar (`rx: 22px`, border keliling `1.5px`, nol *left-border stripe*):
-    - Kiri (`#0E7C64` fill): **`Coba Simulasi Detektif, Mitos vs Fakta & Kuis 2.1`** (`di halaman bacaan`).
+    - Kiri (`#0E7C64` fill): **`Coba Simulasi Kasus, Mitos vs Fakta & Kuis 2.1`** (`di halaman bacaan`).
     - Kanan (`#1A2744` fill, border `#12977A`): **`Lanjut: Lesson 2.2 →`** — *Suasana Meja Makan, Emosi, Konsistensi Pengasuh & Matriks 11 Pemicu*.
 - **Visual Hero:** 4 titik centang mini (Area 1–4) berbaris menyala Teal di atas judul, terhubung panah halus ke kartu jembatan `Lesson 2.2`.
 - **Teks On-Screen & Kinetic Word-Sync:**

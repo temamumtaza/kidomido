@@ -413,7 +413,7 @@ PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temam
     - Kiri (`#0E7C64`, `510px`): **`Refleksi & Kuis Lesson 2.5`** — *Kompas awal non-diagnostik di bacaan bawah*.
     - Tengah (`#0F1A30`, border `#FF5757`, `525px`): **`Lesson 2.6 →`** — *ADB & Saluran Cerna* (`Anemia Defisiensi Besi, APSS, Konstipasi, GERD`).
     - Kanan (`#0F1A30`, border `#FCBF10`, `525px`): **`Lesson 2.7 →`** — *Akar Medis Samar* (`Infeksi Saluran Kemih, Fimosis & Laringomalasia`).
-- **Visual Hero:** `nonmedis-to-medis-bridge.svg` memvisualisasikan secara jernih dan menenangkan alur detektif Modul 2 dari 5 fondasi non-medis (`2.1–2.5`) melalui roda gigi `Domain Medis` menuju 2 lesson penyaringan akar medis (`2.6–2.7`).
+- **Visual Hero:** `nonmedis-to-medis-bridge.svg` memvisualisasikan secara jernih dan menenangkan alur penelusuran Modul 2 dari 5 fondasi non-medis (`2.1–2.5`) melalui roda gigi `Domain Medis` menuju 2 lesson penyaringan akar medis (`2.6–2.7`).
 - **Teks On-Screen & Kinetic Word-Sync:**
   - Saat VO: *"Selamat, lima fondasi non-medis yang menjadi mayoritas pemicu harian kini tuntas!"* → 5 chip Teal `2.1–2.5 ✓` menyala berurutan (`stagger 0.12s`) + lencana `5/5 Tuntas ✓`.
   - Saat VO: *"ingat roda gigi pertama PFD: domain medis"* → Roda gigi tengah menyala & berputar membuka jalur panah ke kanan.

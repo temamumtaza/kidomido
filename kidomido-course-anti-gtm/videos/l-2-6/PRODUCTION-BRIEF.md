@@ -41,7 +41,7 @@ Dokumen ini adalah panduan produksi menyeluruh (*all-out*) siap eksekusi untuk M
   - `public/brand/illo-potty.svg` (ikon aksen *toilet training* lembut di `s06`)
   - `public/brand/illo-journal.svg` (ikon catatan observasi 7 hari di `s09`)
 - **Instrumen & Objek Flat-Vector SVG Custom (100% Geometris, `stroke-linecap: round`):**
-  1. `svg-four-pillar-lens`: Mangkuk MPASI (`illo-bowl.svg`) di pusat dengan lensa detektif Teal `#12977A` memunculkan 4 sektor kondisi medis tersering (`1. ADB`, `2. APSS`, `3. Konstipasi`, `4. GERD`) (`s01`).
+  1. `svg-four-pillar-lens`: Mangkuk MPASI (`illo-bowl.svg`) di pusat dengan lensa pengamatan Teal `#12977A` memunculkan 4 sektor kondisi medis tersering (`1. ADB`, `2. APSS`, `3. Konstipasi`, `4. GERD`) (`s01`).
   2. `svg-medical-shield`: Perisai kesehatan datar Teal & Navy + simbol stetoskop minimalis Lucide 2px + 3 pill larangan mandiri Coral-100 (`s02`).
   3. `svg-adb-trend-and-stages`: Diagram dua panel adaptasi crisp dari `<Diagram>` MDX `02-06` — Panel Kiri grafik 3 survei nasional (`SKRT 2001 historis: 64,8% & 48,1%` → `Riskesdas 2018: 38,5%` → `SKI 2023: 23,8%` + pill batas Hb WHO 2024 + piktogram `≈ 1 dari 4 Balita`); Panel Kanan 3 tangki ringkas Stadium I–II–III (`Feritin` vs `Hb`) menunjukkan pucat baru muncul di Stadium III (`s03`).
   4. `svg-ghrelin-and-heme`: Neraca hormon datar (kapsul Star Yellow *Ghrelin* ↑ vs Slate *Leptin* ↓) + 2 mini kartu studi anak (`Kucuk 2019 · n=19` & `Dogan 2013 · 30 vs 28`) + pita Navy kejujuran bukti + strip bawah besi heme hewani, `+ Vit C`, palang teh/susu, & badge `Skrining ~12 Bln` (`s04`).

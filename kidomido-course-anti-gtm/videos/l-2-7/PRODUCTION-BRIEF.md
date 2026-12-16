@@ -15,7 +15,7 @@ Dokumen ini adalah panduan produksi menyeluruh (*all-out*) siap eksekusi untuk M
 | **Target Durasi** | **~4:24** (`264 detik` termasuk jeda transisi morfik ~0,6–0,9s/scene; kisaran bicara efektif `4:15–4:24`, tepat dalam target `4:15–4:30` & frontmatter `4:15`) |
 | **Jumlah Kata VO & Ritme** | **561 kata** (eksak di `vo-script.txt`), ritme bicara hangat **`~130 WPM`** (`~2,18 kata/detik` + jeda napas antar-scene) |
 | **Jumlah Scene** | **10 Scene** (`s01` s.d. `s10`, 4 Act) |
-| **Arc Emosi** | Kepekaan detektif terhadap sinyal di luar pencernaan (demam tanpa batuk-pilek & napas berbunyi halus) → Terbuka wawasan (ISK bayi `1 bln–1 thn` tanpa nyeri pipis khas) → Sangat menenangkan & anti-panik (fimosis bayi itu fisiologis! Jangan tarik paksa! Lini pertama salep steroid `> 80%`) → Rasional & proporsional membaca laringomalasia + *silent aspiration* (`35,9%` subkelompok tersier `142/395`) → Tegas & jelas (IGD vs Sp.A) → Lega & bangga menuntaskan seluruh Modul 2 (5 Non-Medis + 2 Medis) → Antusias melangkah ke Modul 3 (Lesson 3.1) |
+| **Arc Emosi** | Kepekaan pengamatan terhadap sinyal di luar pencernaan (demam tanpa batuk-pilek & napas berbunyi halus) → Terbuka wawasan (ISK bayi `1 bln–1 thn` tanpa nyeri pipis khas) → Sangat menenangkan & anti-panik (fimosis bayi itu fisiologis! Jangan tarik paksa! Lini pertama salep steroid `> 80%`) → Rasional & proporsional membaca laringomalasia + *silent aspiration* (`35,9%` subkelompok tersier `142/395`) → Tegas & jelas (IGD vs Sp.A) → Lega & bangga menuntaskan seluruh Modul 2 (5 Non-Medis + 2 Medis) → Antusias melangkah ke Modul 3 (Lesson 3.1) |
 
 ### 1.1 Palet Resmi v1.1 "Teal Kalem" (Exact Hex)
 - **Navy (Panggung Gelap & Teks Utama):** `#1A2744` (`--navy`), `#0F1A30` (`--navy-900`)
@@ -40,7 +40,7 @@ Dokumen ini adalah panduan produksi menyeluruh (*all-out*) siap eksekusi untuk M
   - `public/brand/illo-journal.svg` (catatan observasi & Buku KIA di `s08`)
   - `public/brand/illo-puzzle.svg` & `public/brand/illo-sprout.svg` (rekap tuntas Modul 2 & jembatan Modul 3 Empat Pilar MPASI di `s10`)
 - **Instrumen & Objek Flat-Vector SVG Custom (100% Geometris, `stroke-linecap: round`):**
-  1. `svg-radar-outside-gut`: Radar detektif 3 sektor menyala halus (`Saluran Kemih · ISK`, `Maturasi Alami · Fimosis`, `Jalan Napas · Laringomalasia`) mengelilingi ikon termometer & gelombang napas halus (`s01`).
+  1. `svg-radar-outside-gut`: Radar pengamatan 3 sektor menyala halus (`Saluran Kemih · ISK`, `Maturasi Alami · Fimosis`, `Jalan Napas · Laringomalasia`) mengelilingi ikon termometer & gelombang napas halus (`s01`).
   2. `svg-medical-shield`: Perisai medis datar + 3 pill larangan/batas aman Coral-100 (`Jangan Tarik Paksa Kulup`, `Jangan Tunda Demam Tanpa Sebab`, `Jangan Antibiotik Tanpa Resep`) (`s02`).
   3. `svg-uti-age-split`: Dua kartu kontras ISK — Kiri Coral (`Bayi 1 Bln–1 Thn · Gejala Samar Tanpa Nyeri Pipis`) vs Kanan Slate (`Anak Lebih Besar · Gejala Lokal Jelas`) + pita bawah Teal (`E. coli 60–80% · Urinalisis & Kultur Urine Steril · Cek Anatomi & Konstipasi/BBD ↔ Lesson 2.6`) (`s03`).
   4. `svg-phimosis-maturation-curve`: Grafik kurva naik bertahap warna Teal menunjukkan retraksi alami kulup berdasarkan usia (`1 thn: ~50%` → `3 thn: ~89%`; sub-catatan `6–7 thn: 8% · 16–18 thn: 1%`) + kartu peringatan larangan tegas Coral `"JANGAN Ditarik Paksa → Robekan · Skar · Parafimosis"` — **100% diagram data, nol anatomi** (`s04`).
@@ -76,7 +76,7 @@ Dokumen ini adalah panduan produksi menyeluruh (*all-out*) siap eksekusi untuk M
 ## 2. Arahan Suara (TTS / Voice Talent) & Desain Audio
 
 ### 2.1 Karakter Suara & Delivery
-- **Persona:** Sangat tenang, hangat, detektif yang membawa kelegaan — terutama pada dua momen yang paling rawan memicu kepanikan orang tua: **fimosis bayi** (`s04`–`s05`, tegaskan penuh ketenangan "Tenang dulu, Bunda dan Ayah — ini fisiologis alias normal!") dan **angka `90,1% / 98,3%` laringomalasia** (`s07`, tekankan penuh empati bahwa angka itu khusus `35,9%` subkelompok rujukan tersier bergejala berulang).
+- **Persona:** Sangat tenang, hangat, teliti dan membawa kelegaan — terutama pada dua momen yang paling rawan memicu kepanikan orang tua: **fimosis bayi** (`s04`–`s05`, tegaskan penuh ketenangan "Tenang dulu, Bunda dan Ayah — ini fisiologis alias normal!") dan **angka `90,1% / 98,3%` laringomalasia** (`s07`, tekankan penuh empati bahwa angka itu khusus `35,9%` subkelompok rujukan tersier bergejala berulang).
 - **Sapaan Wajib:** **"Bunda dan Ayah"** di audio (`vo-script.txt`) dan **"Bunda/Ayah"** / **"Bunda dan Ayah"** di teks visual; menyebut anak sebagai **"si kecil"**. *(Dilarang keras memakai bentuk "Bun/Ayah", "Bun & Ayah", "Bun dan Ayah", atau "Bun, Ayah".)*
 - **Tempo & Intonasi:** Rata-rata **`~130 WPM`** (`~2,18 kata/detik`), melambat tipis pada `s07` (corong populasi `395 → 142 = 35,9%` sebelum `90,1% / 42,3% / 98,3%`) dan `s09` (pemisahan tegas IGD vs Dokter Spesialis Anak).
 
@@ -151,7 +151,7 @@ Di rumah, catat **demam tanpa batuk pilek** dan popok basah, bersihkan genital l
 ## 4. Shot Sheet & Koreografi Visual Scene-by-Scene (`s01`–`s10`)
 
 ### `s01` — Pembuka: Saat Masalahnya di Luar Pencernaan
-- **Timing & Durasi + Act/Beat:** `0:00–0:26` (`26s`) · Act 1: Memperluas Radar Detektif · Beat: Dua skenario samar di luar lambung → 3 topik penutup Modul 2 (`ISK`, `Fimosis`, `Laringomalasia`).
+- **Timing & Durasi + Act/Beat:** `0:00–0:26` (`26s`) · Act 1: Memperluas Pengamatan di Luar Pencernaan · Beat: Dua skenario samar di luar lambung → 3 topik penutup Modul 2 (`ISK`, `Fimosis`, `Laringomalasia`).
 - **Stage & Layer Permukaan:** Base **Navy-900 `#0F1A30`** + Lapis 2 lingkaran radar halus Teal `#12977A` (`opacity: 0.14`) & Star Yellow `#FCBF10` (`opacity: 0.12`) + Lapis 3 dot-grid `opacity: 0.06`.
 - **Komposisi Layar (`1920×1080`, safe area `120px/88px`):** Teks hantu `"02.7 · SAMAR"` (`Fredoka 700 250px`, `opacity: 0.06`). Logo mark KidoMido (`44×44px`) di pojok kanan-atas. Tengah: `svg-radar-outside-gut` — dua kartu skenario melayang di atas, lalu 3 chip sektor (`ISK`, `Fimosis`, `Laringomalasia`) terkunci di bawah *slab pill* miring `-2deg` Teal `"LESSON 2.7 · PENUTUP MODUL 2"`.
 - **Visual Hero:** Objek flat-vector termometer naik-turun (`Demam Tanpa Batuk/Pilek`) + gelombang suara lembut (`Napas Berbunyi Halus`) + radar menyapu 3 titik sektor. **Nol wajah manusia/maskot/emoji.**
@@ -321,7 +321,7 @@ Di rumah, catat **demam tanpa batuk pilek** dan popok basah, bersihkan genital l
 - **Komposisi (Rule of Thirds, terbaca jelas pada ukuran kartu `320px`):**
   - Kiri-Atas: Pill badge miring `-2deg` Teal `#12977A` `"MODUL 2 · LESSON 2.7"` + `logo-mark.svg` kecil di kanan-atas.
   - Kiri-Tengah: Judul besar 2 baris (`Fredoka 700 76px`, putih): **"Akar Medis Samar"** / **"Di Luar Pencernaan"** (3 pill kecil di bawahnya: `"ISK Bayi"`, `"Fimosis"`, `"Laringomalasia"`).
-  - Kanan: Komposisi flat-vector bersih — radar detektif Teal melingkari 3 ikon Lucide (`Thermometer`, `TrendingUp`, `Wind`) + badge putih `"IDAI · IAUI 2022 · StatPearls"`.
+  - Kanan: Komposisi flat-vector bersih — radar pengamatan Teal melingkari 3 ikon Lucide (`Thermometer`, `TrendingUp`, `Wind`) + badge putih `"IDAI · IAUI 2022 · StatPearls"`.
   - **Aturan Keras:** Nol wajah manusia, nol anatomi genital, nol maskot/emoji, nol *left-border stripe*.
 
 ### 6.2 Peta Saran `<Timestamp>` untuk `content/modul-02/02-07-akar-medis-samar-isk-laringomalasia.mdx`
