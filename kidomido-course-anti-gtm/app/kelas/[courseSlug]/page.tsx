@@ -195,7 +195,7 @@ export default async function ComingSoonCoursePage({
               Sambil menunggu rilis, mulai dari Kursus Anti-GTM sekarang
             </h2>
             <p className="text-sm text-[#D5F1E8] max-w-xl mb-5">
-              26 unit belajar lengkap, 6 alat praktik interaktif, 4 worksheet PDF A4, dan 106 referensi terverifikasi WHO/IDAI — tersedia Preview Gratis Lesson 0 & 1.1.
+              21 unit belajar ringkas (11 video inti + 10 panduan interaktif), 6 alat praktik, 4 worksheet PDF A4, dan 106 referensi terverifikasi WHO/IDAI — tersedia Preview Gratis Lesson 0 & 1.1.
             </p>
             <div className="flex flex-wrap items-center gap-3">
               <Link

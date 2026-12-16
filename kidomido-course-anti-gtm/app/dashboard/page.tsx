@@ -26,7 +26,7 @@ export default function DashboardPage() {
 
   const allLessons = getAllLessons();
   const antiGtmOwned = hydrated ? isCourseOwned("anti-gtm") : true;
-  const doneTotal = state.completedLessons.length;
+  const doneTotal = allLessons.filter((l) => isLessonCompleted(l.id)).length;
   const pctTotal = Math.round((doneTotal / allLessons.length) * 100);
   const posttestPassed = Boolean(state.quizScores["posttest-gtm"]?.passed);
 

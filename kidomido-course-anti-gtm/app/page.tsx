@@ -66,7 +66,7 @@ const PLATFORM_FAQS = [
   },
   {
     q: "Kelas apa saja yang sudah bisa langsung diikuti hari ini?",
-    a: "Saat ini Kursus Anti-GTM (26 unit belajar, 6 alat praktik interaktif, 4 worksheet PDF A4, dan 106 sumber ilmiah terverifikasi) sudah terbuka penuh. Lima kelas lainnya (MPASI Pertama, Tidur Nyenyak, Bicara Dini, Toilet Training, dan Emosi & Disiplin Positif) sedang dalam tahap kurasi dan dapat diikuti waitlist-nya.",
+    a: "Saat ini Kursus Anti-GTM (21 unit belajar ringkas: 11 video inti + 10 panduan interaktif, 6 alat praktik, 4 worksheet PDF A4, dan 106 sumber ilmiah terverifikasi) sudah terbuka penuh. Lima kelas lainnya (MPASI Pertama, Tidur Nyenyak, Bicara Dini, Toilet Training, dan Emosi & Disiplin Positif) sedang dalam tahap kurasi dan dapat diikuti waitlist-nya.",
   },
   {
     q: "Bisakah saya mencoba materi dulu sebelum membeli kelas?",
@@ -176,7 +176,7 @@ export default function HomePage() {
               <div className="grid grid-cols-3 gap-2 text-center mb-5">
                 <div className="rounded-2xl bg-white p-2.5 shadow-xs">
                   <div className="font-display text-lg font-bold tabular-nums text-[#1A2744]">
-                    26
+                    21
                   </div>
                   <div className="text-[11px] font-medium text-[#4A546B]">
                     Unit belajar

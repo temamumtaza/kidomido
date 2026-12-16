@@ -33,10 +33,10 @@ export interface LessonMeta {
   title: string;
   subtitle: string;
   durationRead: string;
-  durationVideo: string;
+  durationVideo?: string;
   freePreview?: boolean;
   isMedical?: boolean;
-  video: VideoAssetConfig;
+  video?: VideoAssetConfig;
 }
 
 export interface ModuleMeta {
@@ -58,7 +58,7 @@ export interface LessonFrontmatter {
   title: string;
   subtitle: string;
   duration_read: string;
-  duration_video: string;
+  duration_video?: string;
   free_preview?: boolean;
   video?: VideoAssetConfig;
   objectives?: string[];
@@ -103,10 +103,10 @@ export const COURSE_MODULES: ModuleMeta[] = [
     number: 1,
     slug: "modul-01",
     code: "01",
-    title: "Problem, Realitas di Rumah & Data Ilmiah GTM",
-    shortTitle: "Fenomena & Data GTM",
+    title: "Memahami GTM & Realitas di Rumah",
+    shortTitle: "Memahami GTM",
     description:
-      "Memahami apa itu GTM secara objektif, mengenali tiga jebakan pengasuhan tersering, serta data ilmiah di balik urgency penanganan GTM.",
+      "Memahami apa itu GTM secara objektif, mengenali tiga jebakan pengasuhan tersering, dan alasan pentingnya menata pola makan sedini mungkin.",
     color: "blue",
     lessons: [
       {
@@ -150,50 +150,9 @@ export const COURSE_MODULES: ModuleMeta[] = [
         moduleSlug: "modul-01",
         slug: "data-epidemiologi-gtm",
         fileName: "01-03-data-epidemiologi-gtm.mdx",
-        title: "Data Epidemiologi & Kenapa GTM Serius",
-        subtitle: "Prevalensi, jendela kritis 6–23 bulan, growth faltering & dampak kognitif",
+        title: "Kenapa GTM Perlu Ditangani Serius",
+        subtitle: "Prevalensi, jendela kritis 6–23 bulan, growth faltering & dampak jangka panjang",
         durationRead: "8 menit",
-        durationVideo: "4:00",
-        video: {
-          html: "/videos/l-1-3/index.html",
-          mp4: "/videos/l-1-3.mp4",
-          poster: "/videos/l-1-3.jpg",
-          captions: "/videos/l-1-3.vtt",
-        },
-      },
-      {
-        id: "1.4",
-        module: 1,
-        moduleSlug: "modul-01",
-        slug: "screen-time-makan-pasif",
-        fileName: "01-04-screen-time-makan-pasif.mdx",
-        title: "Screen Time & Makan Pasif",
-        subtitle: "Korelasi durasi layar dengan GTM dan mekanisme mindless eating",
-        durationRead: "7 menit",
-        durationVideo: "3:45",
-        video: {
-          html: "/videos/l-1-4/index.html",
-          mp4: "/videos/l-1-4.mp4",
-          poster: "/videos/l-1-4.jpg",
-          captions: "/videos/l-1-4.vtt",
-        },
-      },
-      {
-        id: "1.5",
-        module: 1,
-        moduleSlug: "modul-01",
-        slug: "data-feeding-rules-indonesia",
-        fileName: "01-05-data-feeding-rules-indonesia.mdx",
-        title: "Feeding Rules: Data Penerapannya di Indonesia",
-        subtitle: "Apa kata penelitian lokal tentang aturan makan dan status gizi anak",
-        durationRead: "7 menit",
-        durationVideo: "3:30",
-        video: {
-          html: "/videos/l-1-5/index.html",
-          mp4: "/videos/l-1-5.mp4",
-          poster: "/videos/l-1-5.jpg",
-          captions: "/videos/l-1-5.vtt",
-        },
       },
     ],
   },
@@ -204,18 +163,18 @@ export const COURSE_MODULES: ModuleMeta[] = [
     title: "Membedah Akar Masalah",
     shortTitle: "Akar Penyebab GTM",
     description:
-      "Menelusuri penyebab GTM dengan tenang dari faktor sehari-hari tersering dulu — rasa, suasana meja makan, sinyal lapar & susu, oromotor, dan pola perilaku — hingga kondisi kesehatan seperti ADB, saluran cerna, ISK, dan laringomalasia.",
+      "Menelusuri akar penyebab GTM dengan tenang dan ringkas — dari rasa, tekstur, layar, suasana pengasuh, sinyal lapar & susu, hingga kondisi kesehatan yang sering menyamar jadi GTM.",
     color: "teal",
     lessons: [
       {
         id: "2.1",
         module: 2,
         moduleSlug: "modul-02",
-        slug: "pemicu-non-medis-sensori-gigi",
-        fileName: "02-01-pemicu-non-medis-sensori-gigi.mdx",
-        title: "Rasa, Tekstur, Sensori & Tumbuh Gigi",
-        subtitle: "Membedah kebosanan menu, mengemut (pocketing), kepekaan sensori, dan tumbuh gigi secara aman",
-        durationRead: "10 menit",
+        slug: "rasa-tekstur-oromotor-gigi",
+        fileName: "02-01-rasa-tekstur-oromotor-gigi.mdx",
+        title: "Rasa, Tekstur, Oromotor & Tumbuh Gigi",
+        subtitle: "Kenapa si kecil bosan, mengemut, kesulitan mengunyah, atau menolak makan saat tumbuh gigi",
+        durationRead: "7 menit",
         durationVideo: "4:15",
         isMedical: false,
         video: {
@@ -229,11 +188,11 @@ export const COURSE_MODULES: ModuleMeta[] = [
         id: "2.2",
         module: 2,
         moduleSlug: "modul-02",
-        slug: "pemicu-non-medis-lingkungan-pengasuh",
-        fileName: "02-02-pemicu-non-medis-lingkungan-pengasuh.mdx",
-        title: "Suasana Meja Makan, Emosi & Konsistensi Pengasuh",
-        subtitle: "Mengurai kelelahan, suasana makan penuh tekanan, beda aturan antar-pengasuh, & Matriks 11 Pemicu",
-        durationRead: "10 menit",
+        slug: "suasana-screen-time-pengasuh",
+        fileName: "02-02-suasana-screen-time-pengasuh.mdx",
+        title: "Suasana Meja Makan, Screen Time & Pola Pengasuh",
+        subtitle: "Mengapa layar memicu makan pasif, dampak tekanan emosi, menyamakan aturan serumah, & Matriks 11 Pemicu",
+        durationRead: "8 menit",
         durationVideo: "4:30",
         isMedical: false,
         video: {
@@ -247,11 +206,11 @@ export const COURSE_MODULES: ModuleMeta[] = [
         id: "2.3",
         module: 2,
         moduleSlug: "modul-02",
-        slug: "sinyal-lapar-kenyang-overfeeding-susu",
-        fileName: "02-03-sinyal-lapar-kenyang-overfeeding-susu.mdx",
-        title: "Sinyal Lapar–Kenyang yang Rusak: Grazing, Kontrol Berlebih & Overfeeding Susu",
-        subtitle: "Mengapa ngemil sela dan susu berlebih mematikan rasa lapar, serta bukti self-regulation bisa dilatih ulang",
-        durationRead: "10 menit",
+        slug: "sinyal-lapar-susu-perilaku",
+        fileName: "02-03-sinyal-lapar-susu-perilaku.mdx",
+        title: "Sinyal Lapar–Kenyang, Susu Berlebih & Pola Perilaku Anak",
+        subtitle: "Cara ngemil sela dan susu berlebih mematikan lapar, batas aman susu harian, serta membedakan pilih-pilih wajar vs perlu bantuan ahli",
+        durationRead: "8 menit",
         durationVideo: "4:30",
         isMedical: false,
         video: {
@@ -265,73 +224,12 @@ export const COURSE_MODULES: ModuleMeta[] = [
         id: "2.4",
         module: 2,
         moduleSlug: "modul-02",
-        slug: "oromotor-tekstur-gigi",
-        fileName: "02-04-oromotor-tekstur-gigi.mdx",
-        title: "Oromotor, Keterlambatan Tekstur & Kesehatan Gigi-Mulut",
-        subtitle: "Jendela kritis ≤9 bulan, pertumbuhan rahang, dan nyeri gigi tersembunyi",
+        slug: "kondisi-kesehatan-pemicu-gtm",
+        fileName: "02-04-kondisi-kesehatan-pemicu-gtm.mdx",
+        title: "Kondisi Kesehatan yang Sering Menyamar Jadi GTM",
+        subtitle: "Panduan skrining ringkas anti-panik untuk 6 kondisi medis yang kerap luput: ADB, alergi susu, sembelit, refluks, ISK/fimosis, & laringomalasia",
         durationRead: "9 menit",
-        durationVideo: "4:15",
-        isMedical: false,
-        video: {
-          html: "/videos/l-2-4/index.html",
-          mp4: "/videos/l-2-4.mp4",
-          poster: "/videos/l-2-4.jpg",
-          captions: "/videos/l-2-4.vtt",
-        },
-      },
-      {
-        id: "2.5",
-        module: 2,
-        moduleSlug: "modul-02",
-        slug: "klasifikasi-perilaku-pfd",
-        fileName: "02-05-klasifikasi-perilaku-pfd.mdx",
-        title: "Peta Perilaku Makan: Picky Eater vs Problem Feeder & Klasifikasi PFD",
-        subtitle: "Kerangka Chatoor, Kerzner, Goday (PFD), dan kuesioner reflektif SOS sebelum skrining medis",
-        durationRead: "11 menit",
-        durationVideo: "4:45",
-        isMedical: false,
-        video: {
-          html: "/videos/l-2-5/index.html",
-          mp4: "/videos/l-2-5.mp4",
-          poster: "/videos/l-2-5.jpg",
-          captions: "/videos/l-2-5.vtt",
-        },
-      },
-      {
-        id: "2.6",
-        module: 2,
-        moduleSlug: "modul-02",
-        slug: "akar-medis-adb-saluran-cerna",
-        fileName: "02-06-akar-medis-adb-saluran-cerna.mdx",
-        title: "Anemia Defisiensi Besi (ADB) & Saluran Cerna (APSS, Konstipasi, GERD)",
-        subtitle: "Skrining tenang 4 kondisi medis tersering yang menyamar sebagai GTM: petunjuk di rumah & kapan ke Sp.A",
-        durationRead: "11 menit",
-        durationVideo: "4:45",
         isMedical: true,
-        video: {
-          html: "/videos/l-2-6/index.html",
-          mp4: "/videos/l-2-6.mp4",
-          poster: "/videos/l-2-6.jpg",
-          captions: "/videos/l-2-6.vtt",
-        },
-      },
-      {
-        id: "2.7",
-        module: 2,
-        moduleSlug: "modul-02",
-        slug: "akar-medis-samar-isk-laringomalasia",
-        fileName: "02-07-akar-medis-samar-isk-laringomalasia.mdx",
-        title: "ISK/Fimosis & Laringomalasia",
-        subtitle: "Tiga penyebab medis di luar lambung yang gejalanya kerap menyamar sebagai GTM biasa",
-        durationRead: "9 menit",
-        durationVideo: "4:15",
-        isMedical: true,
-        video: {
-          html: "/videos/l-2-7/index.html",
-          mp4: "/videos/l-2-7.mp4",
-          poster: "/videos/l-2-7.jpg",
-          captions: "/videos/l-2-7.vtt",
-        },
       },
     ],
   },
@@ -388,13 +286,6 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Kepadatan Energi & Komposisi Menu",
         subtitle: "Proporsi makronutrien IDAI dan risiko double protein ekstrem",
         durationRead: "8 menit",
-        durationVideo: "4:00",
-        video: {
-          html: "/videos/l-3-3/index.html",
-          mp4: "/videos/l-3-3.mp4",
-          poster: "/videos/l-3-3.jpg",
-          captions: "/videos/l-3-3.vtt",
-        },
       },
       {
         id: "3.4",
@@ -405,13 +296,6 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Pengenalan Alergen Dini",
         subtitle: "Bukti studi LEAP, LEAP-On, EAT & panduan AAP/APAPARI",
         durationRead: "9 menit",
-        durationVideo: "4:30",
-        video: {
-          html: "/videos/l-3-4/index.html",
-          mp4: "/videos/l-3-4.mp4",
-          poster: "/videos/l-3-4.jpg",
-          captions: "/videos/l-3-4.vtt",
-        },
       },
     ],
   },
@@ -468,13 +352,6 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Food Journaling & Skala BAB mBSFS-C",
         subtitle: "Mencatat data emas harian untuk evaluasi mandiri dan konsultasi dokter",
         durationRead: "8 menit",
-        durationVideo: "4:00",
-        video: {
-          html: "/videos/l-4-3/index.html",
-          mp4: "/videos/l-4-3.mp4",
-          poster: "/videos/l-4-3.jpg",
-          captions: "/videos/l-4-3.vtt",
-        },
       },
       {
         id: "4.4",
@@ -485,13 +362,6 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Food Chaining & Paparan Berulang",
         subtitle: "Memperluas variasi makanan secara bertahap tanpa tekanan",
         durationRead: "9 menit",
-        durationVideo: "4:30",
-        video: {
-          html: "/videos/l-4-4/index.html",
-          mp4: "/videos/l-4-4.mp4",
-          poster: "/videos/l-4-4.jpg",
-          captions: "/videos/l-4-4.vtt",
-        },
       },
       {
         id: "4.5",
@@ -502,13 +372,6 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Latihan Oromotor & Kebersihan Gigi-Mulut",
         subtitle: "Stimulasi mengunyah aman dan pencegahan karies dini (ECC)",
         durationRead: "8 menit",
-        durationVideo: "4:00",
-        video: {
-          html: "/videos/l-4-5/index.html",
-          mp4: "/videos/l-4-5.mp4",
-          poster: "/videos/l-4-5.jpg",
-          captions: "/videos/l-4-5.vtt",
-        },
       },
     ],
   },
@@ -549,14 +412,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Evaluasi Gigi & Rongga Mulut (Dental Home)",
         subtitle: "Mengapa kunjungan pertama dokter gigi dimulai sebelum usia 12 bulan",
         durationRead: "7 menit",
-        durationVideo: "3:30",
         isMedical: true,
-        video: {
-          html: "/videos/l-5-2/index.html",
-          mp4: "/videos/l-5-2.mp4",
-          poster: "/videos/l-5-2.jpg",
-          captions: "/videos/l-5-2.vtt",
-        },
       },
       {
         id: "5.3",
@@ -564,17 +420,10 @@ export const COURSE_MODULES: ModuleMeta[] = [
         moduleSlug: "modul-05",
         slug: "jalur-kolaborasi-multidisiplin",
         fileName: "05-03-jalur-kolaborasi-multidisiplin.mdx",
-        title: "Jalur Kolaborasi Multidisiplin",
+        title: "Jalur Kolaborasi Tenaga Kesehatan",
         subtitle: "Siapa ditemui untuk masalah apa dan cara menyiapkan bekal konsultasi",
         durationRead: "8 menit",
-        durationVideo: "4:00",
         isMedical: true,
-        video: {
-          html: "/videos/l-5-3/index.html",
-          mp4: "/videos/l-5-3.mp4",
-          poster: "/videos/l-5-3.jpg",
-          captions: "/videos/l-5-3.vtt",
-        },
       },
     ],
   },
@@ -597,13 +446,6 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Rencana Aksi 14 Hari + Post-Test + Sertifikat",
         subtitle: "Langkah terukur 2 minggu pertama dan evaluasi akhir pemahaman",
         durationRead: "8 menit",
-        durationVideo: "3:00",
-        video: {
-          html: "/videos/l-6-0/index.html",
-          mp4: "/videos/l-6-0.mp4",
-          poster: "/videos/l-6-0.jpg",
-          captions: "/videos/l-6-0.vtt",
-        },
       },
     ],
   },

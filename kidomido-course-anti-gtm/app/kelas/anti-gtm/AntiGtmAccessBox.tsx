@@ -6,6 +6,7 @@ import {
   ArrowLeft,
   ArrowRight,
   Award,
+  BookOpen,
   BookOpenCheck,
   CheckCircle2,
   ClipboardList,
@@ -86,7 +87,7 @@ const FAQS = [
   },
   {
     q: "Berapa lama waktu belajar yang dibutuhkan per hari?",
-    a: "Setiap lesson dirancang ringkas (video 2–5 menit + bacaan interaktif 5–12 menit) sehingga nyaman dipelajari 1 unit per hari saat si kecil tidur siang atau malam.",
+    a: "Setiap unit dirancang ringkas — video 3–5 menit untuk topik inti atau panduan bacaan interaktif 7–10 menit — sehingga nyaman dipelajari 1 unit per hari saat si kecil tidur siang atau malam.",
   },
 ];
 
@@ -102,7 +103,7 @@ export function AntiGtmCourseDetailClient() {
   const course = getCourseBySlug("anti-gtm")!;
   const owned = hydrated ? isCourseOwned("anti-gtm") : true;
   const allLessons = getAllLessons();
-  const doneTotal = state.completedLessons.length;
+  const doneTotal = allLessons.filter((l) => isLessonCompleted(l.id)).length;
   const pctTotal = Math.round((doneTotal / allLessons.length) * 100);
   const posttestPassed = Boolean(state.quizScores["posttest-gtm"]?.passed);
 
@@ -155,7 +156,7 @@ export function AntiGtmCourseDetailClient() {
                 KELASKU · KURSUS ANTI-GTM
               </span>
               <span className="rounded-full bg-white/10 px-3 py-1 font-display text-xs font-medium text-[#E8EBF2]">
-                6–36 Bulan · 5 Modul · 26 Unit
+                6–36 Bulan · 5 Modul · 21 Unit (11 Video + 10 Panduan)
               </span>
             </div>
 
@@ -339,8 +340,18 @@ export function AntiGtmCourseDetailClient() {
                                   {l.title}
                                 </span>
                               </span>
-                              <span className="shrink-0 text-[11px] text-[#8A91A3] hidden sm:inline">
-                                {l.durationRead}
+                              <span className="shrink-0 hidden sm:inline-flex items-center gap-1.5 text-[11px] text-[#8A91A3]">
+                                {l.video ? (
+                                  <>
+                                    <PlayCircle className="h-3 w-3 text-[#12977A]" aria-hidden="true" />
+                                    <span>{l.durationVideo}</span>
+                                  </>
+                                ) : (
+                                  <>
+                                    <BookOpen className="h-3 w-3 text-[#5B6B8F]" aria-hidden="true" />
+                                    <span>{l.durationRead}</span>
+                                  </>
+                                )}
                               </span>
                             </Link>
                           </li>
@@ -428,7 +439,7 @@ export function AntiGtmCourseDetailClient() {
                   href="#silabus"
                   className="inline-flex min-h-[50px] items-center gap-2 rounded-[14px] border border-[#E7E5DD] bg-[#F6F7F4] px-5 font-display text-sm sm:text-base font-semibold text-[#1A2744] hover:bg-[#E8EBF2] no-underline transition-colors"
                 >
-                  <span>Lihat 26 Unit Silabus</span>
+                  <span>Lihat 21 Unit Silabus</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </a>
               </div>
@@ -439,7 +450,7 @@ export function AntiGtmCourseDetailClient() {
                     className="h-4 w-4 text-[#12977A]"
                     aria-hidden="true"
                   />
-                  5 Modul + 26 Unit Belajar
+                  5 Modul + 21 Unit Belajar (11 Video Inti)
                 </span>
                 <span className="inline-flex items-center gap-1.5">
                   <CheckCircle2
@@ -498,7 +509,7 @@ export function AntiGtmCourseDetailClient() {
                     className="km-btn-primary inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-[14px] px-5 text-sm cursor-pointer"
                   >
                     <Unlock className="h-4 w-4" aria-hidden="true" />
-                    <span>Beli Kelas Ini · Buka Semua 26 Unit</span>
+                    <span>Beli Kelas Ini · Buka Semua 21 Unit</span>
                   </button>
                   <Link
                     href="/kelas/anti-gtm/modul-00/trailer-cara-belajar"
@@ -620,10 +631,17 @@ export function AntiGtmCourseDetailClient() {
                         {l.title}
                       </div>
                       <div className="flex items-center gap-3 text-[11px] text-[#8A91A3] mt-0.5">
-                        <span className="inline-flex items-center gap-1">
-                          <PlayCircle className="h-3 w-3" aria-hidden="true" />{" "}
-                          {l.durationVideo}
-                        </span>
+                        {l.video ? (
+                          <span className="inline-flex items-center gap-1 text-[#0E7C64] font-medium">
+                            <PlayCircle className="h-3 w-3" aria-hidden="true" />{" "}
+                            Video {l.durationVideo}
+                          </span>
+                        ) : (
+                          <span className="inline-flex items-center gap-1 text-[#5B6B8F] font-medium">
+                            <BookOpen className="h-3 w-3" aria-hidden="true" />{" "}
+                            Panduan interaktif
+                          </span>
+                        )}
                         <span className="inline-flex items-center gap-1">
                           <Clock className="h-3 w-3" aria-hidden="true" />{" "}
                           {l.durationRead}
