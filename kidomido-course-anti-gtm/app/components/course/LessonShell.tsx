@@ -299,7 +299,7 @@ export function LessonShell({
                   Buka akses penuh Kursus Anti-GTM untuk menonton video & bacaan lesson ini
                 </h2>
                 <p className="text-sm text-[#D5F1E8] max-w-2xl mb-5 leading-relaxed">
-                  Lesson <strong>{lesson.id} — {frontmatter?.title ?? lesson.title}</strong> adalah bagian dari 27 unit lengkap Kursus Anti-GTM. Di Kidomido, setiap kelas dibeli terpisah satu kali tanpa langganan bulanan.
+                  Lesson <strong>{lesson.id} — {frontmatter?.title ?? lesson.title}</strong> adalah bagian dari 26 unit lengkap Kursus Anti-GTM. Di Kidomido, setiap kelas dibeli terpisah satu kali tanpa langganan bulanan.
                 </p>
                 <div className="flex flex-wrap items-center gap-3">
                   <button
@@ -424,7 +424,7 @@ export function LessonShell({
                   Bacaan interaktif & kuis lesson ini terkunci
                 </h3>
                 <p className="text-sm text-[#4A546B] max-w-md mx-auto mb-5">
-                  Aktifkan akses penuh Kursus Anti-GTM untuk membuka seluruh 27 bacaan interaktif, 6 alat praktik, kuis, dan sertifikat kelulusan.
+                  Aktifkan akses penuh Kursus Anti-GTM untuk membuka seluruh 26 bacaan interaktif, 6 alat praktik, kuis, dan sertifikat kelulusan.
                 </p>
                 <div className="flex flex-wrap items-center justify-center gap-3">
                   <button
