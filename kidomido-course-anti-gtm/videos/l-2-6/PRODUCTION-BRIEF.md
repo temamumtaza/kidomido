@@ -1,6 +1,6 @@
-# Production Brief — Lesson 2.6: Akar Medis Tersering — Anemia Defisiensi Besi (ADB) & Saluran Cerna (APSS, Konstipasi, GERD) (`videos/l-2-6/`)
+# Production Brief — Lesson 2.6: Anemia Defisiensi Besi (ADB) & Saluran Cerna (APSS, Konstipasi, GERD) (`videos/l-2-6/`)
 
-Dokumen ini adalah panduan produksi menyeluruh (*all-out*) siap eksekusi untuk Motion Designer / HyperFrames Engineer dan Voice Director dalam memproduksi video **Lesson 2.6 — Akar Medis Tersering: Anemia Defisiensi Besi (ADB) & Saluran Cerna (APSS, Konstipasi, GERD)** untuk Kursus Anti-GTM KidoMido (babak skrining medis ringkas anti-panik Modul 2 setelah 5 lesson non-medis `2.1`–`2.5`).
+Dokumen ini adalah panduan produksi menyeluruh (*all-out*) siap eksekusi untuk Motion Designer / HyperFrames Engineer dan Voice Director dalam memproduksi video **Lesson 2.6 — Anemia Defisiensi Besi (ADB) & Saluran Cerna (APSS, Konstipasi, GERD)** untuk Kursus Anti-GTM KidoMido (babak skrining medis ringkas anti-panik Modul 2 setelah 5 lesson non-medis `2.1`–`2.5`).
 
 ---
 
@@ -9,7 +9,7 @@ Dokumen ini adalah panduan produksi menyeluruh (*all-out*) siap eksekusi untuk M
 | Atribut | Spesifikasi |
 | :--- | :--- |
 | **ID Video & Folder** | `l-2-6` · `videos/l-2-6/` (Output: `public/videos/l-2-6.mp4`, `l-2-6.jpg`, `l-2-6.vtt`) |
-| **Judul & Subjudul** | **Akar Medis Tersering: Anemia Defisiensi Besi (ADB) & Saluran Cerna (APSS, Konstipasi, GERD)** — *Skrining tenang 4 kondisi medis tersering yang menyamar sebagai GTM: petunjuk di rumah dan kapan ke Sp.A* |
+| **Judul & Subjudul** | **Anemia Defisiensi Besi (ADB) & Saluran Cerna (APSS, Konstipasi, GERD)** — *Skrining tenang 4 kondisi medis tersering yang menyamar sebagai GTM: petunjuk di rumah dan kapan ke Sp.A* |
 | **Sumber MDX & Evidence** | `content/modul-02/02-06-akar-medis-adb-saluran-cerna.mdx` · `research/modul-02-evidence.md` (`M2-C01`–`M2-C05`, rujukan silang `M2-C06` / Lesson 2.3 & `M4-C03` mBSFS-C) |
 | **Resolusi & Mesin Render** | `1920×1080` (16:9), `30 fps`, HyperFrames (HTML + CSS + GSAP 3 `window.__timelines`, SVG inline murni) |
 | **Target Durasi** | **~4:54** (`294 detik` termasuk jeda transisi morfik ~0,6–0,9s/scene; kisaran bicara efektif `4:44–4:54`, sesuai target `4:40–4:55` & frontmatter `4:45`) |

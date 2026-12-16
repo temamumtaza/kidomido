@@ -1,4 +1,4 @@
-# Production Brief — Lesson 2.2: Pemicu Non-Medis 2 — Suasana Meja Makan, Emosi & Konsistensi Pengasuh
+# Production Brief — Lesson 2.2: Suasana Meja Makan, Emosi & Konsistensi Pengasuh
 
 > **Paket Produksi Siap Eksekusi (HyperFrames / Motion Graphics · Palette v1.1 "Teal Kalem")**
 > Dokumen ini adalah spesifikasi penyutradaraan, audio, koreografi visual, dan verifikasi medis lengkap untuk video **Lesson 2.2** Kursus Anti-GTM KidoMido (struktur Modul 2: **5 Non-Medis `2.1`–`2.5` → 2 Medis `2.6`–`2.7`**). Seluruh klaim, data penelitian, dan skrip komunikasi keluarga telah disinkronkan 100% dengan `content/modul-02/02-02-pemicu-non-medis-lingkungan-pengasuh.mdx` dan `research/modul-02-evidence.md`.
@@ -10,7 +10,7 @@
 | Atribut | Spesifikasi |
 | :--- | :--- |
 | **ID Lesson / Folder** | `2.2` · `videos/l-2-2/` (HTML: `/videos/l-2-2/index.html`, MP4: `/videos/l-2-2.mp4`, Poster: `/videos/l-2-2.jpg`, Captions: `/videos/l-2-2.vtt`) |
-| **Judul & Subjudul** | **Pemicu Non-Medis 2: Suasana Meja Makan, Emosi & Konsistensi Pengasuh** — *Mengurai kelelahan, suasana makan penuh tekanan, beda aturan antar-pengasuh, & Matriks 11 Pemicu* |
+| **Judul & Subjudul** | **Suasana Meja Makan, Emosi & Konsistensi Pengasuh** — *Mengurai kelelahan, suasana makan penuh tekanan, beda aturan antar-pengasuh, & Matriks 11 Pemicu* |
 | **Sumber MDX & Evidence** | `content/modul-02/02-02-pemicu-non-medis-lingkungan-pengasuh.mdx` · `research/modul-02-evidence.md` · 9 sumber terverifikasi (`idai-2015-gtm`, `who-2023-cf`, `galloway-2006-pressure`, `wang-2022-bidirectional-feeding-srma`, `satter-sdor`, `goday-2019-pfd-consensus`, `kerzner-2015-feeding-difficulties`, `dewi-2025-screentime-gtm`, `rsa-ugm-2025-gtm`) |
 | **Target Durasi & Frame** | **4:26** (`266 detik`, `7.980 frame` @ `30 fps`, resolusi `1920×1080`, HTML + CSS + GSAP 3 `window.__timelines`) |
 | **Jumlah Kata VO & Ritme** | **580 kata** (plain text eksak di `videos/l-2-2/vo-script.txt`), ritme hangat **~130,8 WPM** (rentang target `128–132 WPM`) |
