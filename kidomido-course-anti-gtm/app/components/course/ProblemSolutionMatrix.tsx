@@ -59,15 +59,15 @@ const TRIGGERS: TriggerRow[] = [
     trigger: "Trauma dipaksa makan",
     category: "Emosi & Lingkungan",
     solution:
-      "Hentikan suap paksa segera, netralkan emosi di meja makan, dan terapkan pembagian tanggung jawab (sDOR).",
-    sourceLabel: "Ellyn Satter Institute",
+      "Hentikan suap paksa segera dan netralkan emosi di meja makan agar anak kembali merasa aman (pembagian peran makan resminya kita latih di Lesson 4.2).",
+    sourceLabel: "IDAI / Wang et al., 2022",
   },
   {
     id: "mulut-kotor",
     trigger: "Mulut kotor / nyeri gigi",
     category: "Oral & Sensori",
     solution:
-      "Sikat gigi 2× sehari sejak gigi pertama tumbuh memakai pasta gigi berfluoride 1.000 ppm (selapis tipis sebutir beras <3 thn; kacang polong 3–6 thn) dan jadwalkan dental home ≤12 bulan.",
+      "Cek apakah ada bercak putih kapur, plak, atau sariawan yang bikin ngilu saat mengunyah; rutinitas sikat gigi harian dibahas di Lesson 4.5 dan kunjungan dokter gigi di Lesson 5.2.",
     sourceLabel: "AAPD (2025)",
   },
   {
@@ -91,8 +91,8 @@ const TRIGGERS: TriggerRow[] = [
     trigger: "Masih kenyang / terlalu lapar / mengantuk",
     category: "Jadwal & Fisik",
     solution:
-      "Tegakkan rutinitas jadwal makan–susu–tidur (jeda 2–3 jam) sejak awal MPASI dan hentikan kebiasaan grazing di sela waktu makan.",
-    sourceLabel: "Goday et al.",
+      "Sesuaikan jam makan agar tidak mepet jam tidur dan pastikan si kecil datang tidak dalam kondisi masih kenyang camilan/susu (strategi jeda makan kita bedah di Lesson 2.3 & 4.1).",
+    sourceLabel: "IDAI / Goday et al.",
   },
   {
     id: "small-eater",
@@ -127,7 +127,7 @@ export function ProblemSolutionMatrix() {
         </span>
         <div>
           <span className="block font-display text-xs font-semibold uppercase tracking-[0.14em] text-[#0E7C64]">
-            MATRIKS INTERAKTIF · 11 PEMICU NON-MEDIS
+            MATRIKS INTERAKTIF · 11 PEMICU HARIAN
           </span>
           <h4 className="font-display text-lg font-bold text-[#1A2744]">
             Pilih Situasi yang Paling Mirip dengan si Kecil
