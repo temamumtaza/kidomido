@@ -1,0 +1,456 @@
+{
+  "audio": "assets/audio/vo-s06.mp3",
+  "language": "id",
+  "words": [
+    {
+      "text": "Menurut",
+      "start": 0.36,
+      "end": 0.7,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "edukasi",
+      "start": 0.78,
+      "end": 1.22,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "RSA",
+      "start": 1.36,
+      "end": 1.72,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "UGM",
+      "start": 1.78,
+      "end": 2.32,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "dan",
+      "start": 2.4,
+      "end": 2.56,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "tinjauan",
+      "start": 2.62,
+      "end": 3.16,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "sembilan",
+      "start": 3.2,
+      "end": 3.52,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "belas",
+      "start": 3.54,
+      "end": 3.78,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "studi",
+      "start": 3.82,
+      "end": 4.04,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "internasional,",
+      "start": 4.1,
+      "end": 4.88,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "food",
+      "start": 5.46,
+      "end": 5.66,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "neophobia",
+      "start": 5.72,
+      "end": 6.42,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "wajar",
+      "start": 6.5,
+      "end": 6.86,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "terjadi",
+      "start": 6.92,
+      "end": 7.38,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 7.42,
+      "end": 7.5,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "usia",
+      "start": 7.56,
+      "end": 7.9,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "dua",
+      "start": 7.96,
+      "end": 8.22,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "sampai",
+      "start": 8.34,
+      "end": 8.6,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "enam",
+      "start": 8.62,
+      "end": 8.84,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "tahun,",
+      "start": 8.92,
+      "end": 9.26,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "puncaknya",
+      "start": 9.68,
+      "end": 10.22,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 10.26,
+      "end": 10.38,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "dua",
+      "start": 10.44,
+      "end": 10.66,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "sampai",
+      "start": 10.76,
+      "end": 11.02,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "lima",
+      "start": 11.06,
+      "end": 11.24,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "tahun,",
+      "start": 11.32,
+      "end": 11.66,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "lalu",
+      "start": 12.06,
+      "end": 12.32,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "pelan-pelan",
+      "start": 12.46,
+      "end": 13.02,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "mereda.",
+      "start": 13.06,
+      "end": 13.5,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "Selera",
+      "start": 14.02,
+      "end": 14.3,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "makan",
+      "start": 14.36,
+      "end": 14.64,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 14.68,
+      "end": 14.78,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "naik",
+      "start": 14.82,
+      "end": 15.04,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "turun",
+      "start": 15.08,
+      "end": 15.46,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "sesekali",
+      "start": 15.52,
+      "end": 15.98,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "juga",
+      "start": 16.02,
+      "end": 16.2,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "masih",
+      "start": 16.239,
+      "end": 16.44,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "wajar.",
+      "start": 16.48,
+      "end": 16.94,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "Bedanya",
+      "start": 17.5,
+      "end": 17.84,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "gampang.",
+      "start": 17.88,
+      "end": 18.36,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "Pada",
+      "start": 18.82,
+      "end": 19.02,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "neophobia,",
+      "start": 19.06,
+      "end": 19.86,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 20.26,
+      "end": 20.38,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "ditolak",
+      "start": 20.4,
+      "end": 20.8,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "cuma",
+      "start": 20.84,
+      "end": 21.02,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "makanan",
+      "start": 21.06,
+      "end": 21.42,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "baru.",
+      "start": 21.46,
+      "end": 21.76,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "Menu",
+      "start": 22.24,
+      "end": 22.46,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 22.5,
+      "end": 22.62,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "sudah",
+      "start": 22.66,
+      "end": 22.84,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "dia",
+      "start": 22.88,
+      "end": 23.02,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "kenal",
+      "start": 23.06,
+      "end": 23.34,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "tetap",
+      "start": 23.38,
+      "end": 23.64,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "mau.",
+      "start": 23.68,
+      "end": 24,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "Kalau",
+      "start": 24.5,
+      "end": 24.72,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "picky",
+      "start": 24.82,
+      "end": 25.1,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "eating",
+      "start": 25.14,
+      "end": 25.54,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "atau",
+      "start": 25.6,
+      "end": 25.78,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "GTM",
+      "start": 25.82,
+      "end": 26.16,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "bermasalah,",
+      "start": 26.2,
+      "end": 26.82,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "menu",
+      "start": 27.28,
+      "end": 27.48,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "baru",
+      "start": 27.52,
+      "end": 27.92,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "dan",
+      "start": 27.96,
+      "end": 28.1,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "menu",
+      "start": 28.12,
+      "end": 28.3,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "lama",
+      "start": 28.34,
+      "end": 28.66,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "sama-sama",
+      "start": 28.72,
+      "end": 29.1,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "ditolak",
+      "start": 29.12,
+      "end": 29.6,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "sampai",
+      "start": 30.04,
+      "end": 30.32,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "pilihan",
+      "start": 30.38,
+      "end": 30.7,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "makanannya",
+      "start": 30.74,
+      "end": 31.2,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "menyempit",
+      "start": 31.22,
+      "end": 31.78,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "dan",
+      "start": 32.06,
+      "end": 32.2,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "berat",
+      "start": 32.24,
+      "end": 32.439,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "badannya",
+      "start": 32.479,
+      "end": 32.84,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "melambat",
+      "start": 32.86,
+      "end": 33.36,
+      "speaker": "speaker_0"
+    }
+  ]
+}

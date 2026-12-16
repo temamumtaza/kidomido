@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Warm meal bowl and spoon — mealtime">
+  <circle cx="120" cy="124" r="96" fill="#FFF2C7"/>
+  <circle cx="48" cy="96" r="6" fill="#5B6B8F"/>
+  <rect x="188" y="84" width="11" height="22" rx="4" fill="#12977A" transform="rotate(-22 193 95)"/>
+  <circle cx="196" cy="186" r="6" fill="#FF5757"/>
+  <path d="M100 62 c-10 -12 10 -18 0 -32" fill="none" stroke="#B8C0CF" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+  <path d="M124 70 c-10 -12 10 -18 0 -32" fill="none" stroke="#B8C0CF" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+  <path d="M148 62 c-10 -12 10 -18 0 -32" fill="none" stroke="#B8C0CF" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+  <g transform="rotate(-32 176 100)">
+    <rect x="170" y="40" width="13" height="86" rx="6.5" fill="#5B6B8F"/>
+    <ellipse cx="176.5" cy="132" rx="16" ry="20" fill="#45557A"/>
+  </g>
+  <ellipse cx="120" cy="114" rx="72" ry="18" fill="#FCBF10"/>
+  <circle cx="98" cy="110" r="7" fill="#12977A"/><circle cx="132" cy="108" r="6" fill="#FF5757"/><circle cx="116" cy="118" r="5" fill="#12977A"/><circle cx="148" cy="116" r="5" fill="#FF5757"/>
+  <path d="M46 114 H194 C192 164 160 194 120 194 C80 194 48 164 46 114 Z" fill="#FF5757"/>
+  <path d="M46 114 H194 C193 128 190 140 184 150 C150 158 96 150 58 142 C51 134 47 124 46 114 Z" fill="#fff" opacity=".18"/>
+  <path d="M120 152 C114 144 102 146 102 156 C102 166 114 172 120 178 C126 172 138 166 138 156 C138 146 126 144 120 152 Z" fill="#fff" opacity=".9"/>
+  <rect x="88" y="192" width="64" height="12" rx="6" fill="#E5483F"/>
+</svg>

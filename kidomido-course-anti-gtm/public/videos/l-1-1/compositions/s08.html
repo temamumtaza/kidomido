@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>s08 — Coba di Rumah: Detektif Tenang 3 Hari + Red Flags Sp.A</title>
+  </head>
+  <body>
+    <template>
+      <style>
+        #s08-root {
+          position: relative;
+          width: 1920px;
+          height: 1080px;
+          overflow: hidden;
+          background: #eaece6;
+          font-family: "Fredoka", system-ui, sans-serif;
+          color: #0f1a30;
+        }
+
+        /* ZONE A: 3D Camera Flight Over Detective Desk */
+        .s08-stage {
+          position: absolute;
+          inset: 0;
+          perspective: 1150px;
+          overflow: hidden;
+          background: radial-gradient(circle at 50% 40%, #f6f7f4 0%, #e4ebe7 100%);
+        }
+        .s08-world {
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 1920px;
+          height: 1080px;
+          transform-style: preserve-3d;
+          transform-origin: 50% 50%;
+          will-change: transform;
+        }
+        .s08-desk {
+          position: absolute;
+          left: -940px;
+          top: -660px;
+          width: 3800px;
+          height: 2400px;
+          background-color: #f6f7f4;
+          background-image: linear-gradient(rgba(18, 151, 122, 0.08) 2px, transparent 2px),
+            linear-gradient(90deg, rgba(18, 151, 122, 0.08) 2px, transparent 2px);
+          background-size: 64px 64px;
+          transform-style: preserve-3d;
+        }
+        .s08-station {
+          position: absolute;
+          border-radius: 40px;
+          background: #ffffff;
+          border: 5px solid #d5f1e8;
+          box-shadow: 0 32px 68px rgba(15, 26, 48, 0.14);
+          padding: 42px 48px;
+        }
+        .s08-st0 {
+          left: 1360px;
+          top: 890px;
+          width: 1080px;
+          height: 620px;
+          display: flex;
+          align-items: center;
+          gap: 48px;
+          border-color: #12977a;
+        }
+        .s08-journal-svg {
+          width: 440px;
+          height: 360px;
+          flex-shrink: 0;
+          overflow: visible;
+        }
+        .s08-st1 {
+          left: 330px;
+          top: 1640px;
+          width: 980px;
+          height: 540px;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          gap: 24px;
+          border-color: #fcbf10;
+        }
+        .s08-tag-slash-box {
+          position: relative;
+          align-self: flex-start;
+          padding: 24px 48px;
+          border-radius: 28px;
+          background: #ffe4e0;
+          color: #b82b2b;
+          font-size: 56px;
+          font-weight: 700;
+        }
+        .s08-tag-svg {
+          position: absolute;
+          left: -14px;
+          top: -8px;
+          width: calc(100% + 28px);
+          height: calc(100% + 16px);
+          overflow: visible;
+        }
+        .s08-st2 {
+          left: 2580px;
+          top: 680px;
+          width: 960px;
+          height: 560px;
+          border-color: #12977a;
+        }
+        .s08-compare-tray {
+          position: relative;
+          margin-top: 28px;
+          height: 270px;
+          border-radius: 30px;
+          background: #effaf6;
+          display: flex;
+          align-items: center;
+          justify-content: space-around;
+          padding: 0 40px;
+        }
+        .s08-tray-item {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 12px;
+        }
+        .s08-tray-svg {
+          width: 132px;
+          height: 132px;
+          overflow: visible;
+        }
+        .s08-tray-lbl {
+          font-size: 32px;
+          font-weight: 700;
+          color: #0f1a30;
+        }
+        .s08-sweep-lens {
+          position: absolute;
+          left: 110px;
+          top: 32px;
+          width: 210px;
+          height: 210px;
+          pointer-events: none;
+        }
+        .s08-sweep-lens svg {
+          width: 100%;
+          height: 100%;
+          overflow: visible;
+        }
+        .s08-st3 {
+          left: 2300px;
+          top: 1660px;
+          width: 1120px;
+          height: 600px;
+          border-color: #0f1a30;
+        }
+        .s08-chart-wrap {
+          position: relative;
+          margin-top: 22px;
+          width: 1000px;
+          height: 360px;
+          border-radius: 28px;
+          background: #0f1a30;
+          padding: 18px;
+        }
+        .s08-tip {
+          position: absolute;
+          left: 0;
+          top: 0;
+          padding: 10px 22px;
+          border-radius: 18px;
+          background: #fcbf10;
+          color: #0f1a30;
+          font-size: 28px;
+          font-weight: 700;
+          font-variant-numeric: tabular-nums;
+          min-width: 240px;
+          text-align: center;
+          box-shadow: 0 12px 26px rgba(0, 0, 0, 0.35);
+          opacity: 0;
+        }
+        .s08-step-pill {
+          display: inline-block;
+          padding: 10px 26px;
+          border-radius: 999px;
+          background: #0f1a30;
+          color: #fcbf10;
+          font-size: 34px;
+          font-weight: 700;
+          margin-bottom: 14px;
+        }
+        .s08-st-h {
+          font-size: 56px;
+          font-weight: 700;
+          line-height: 1.1;
+          color: #0f1a30;
+          margin-bottom: 12px;
+        }
+        .s08-st-p {
+          font-size: 34px;
+          font-weight: 500;
+          line-height: 1.32;
+          color: #45557a;
+        }
+
+        /* ZONE B: Alert Crimson Red Flags + Live Drawing ECG Pulse + Generative Stethoscope */
+        .s08-zb {
+          position: absolute;
+          inset: 0;
+          background: #b82b2b;
+          color: #ffffff;
+          opacity: 0;
+          z-index: 15;
+        }
+        .s08-ecg-svg {
+          position: absolute;
+          left: 0;
+          top: 52px;
+          width: 1920px;
+          height: 170px;
+          overflow: visible;
+          pointer-events: none;
+        }
+        .s08-b-left {
+          position: absolute;
+          left: 110px;
+          top: 230px;
+          width: 540px;
+          height: 700px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+        .s08-med-ring {
+          position: absolute;
+          width: 470px;
+          height: 470px;
+          border-radius: 50%;
+          background: #ffffff;
+          box-shadow: 0 30px 64px rgba(0, 0, 0, 0.28);
+        }
+        .s08-stetho-svg {
+          position: relative;
+          z-index: 2;
+          width: 400px;
+          height: 540px;
+          overflow: visible;
+        }
+        .s08-b-right {
+          position: absolute;
+          left: 710px;
+          top: 224px;
+          width: 1090px;
+        }
+        .s08-rf-tag {
+          display: inline-block;
+          padding: 12px 30px;
+          border-radius: 999px;
+          background: rgba(15, 26, 48, 0.42);
+          color: #fcbf10;
+          font-size: 30px;
+          font-weight: 700;
+          margin-bottom: 20px;
+        }
+        .s08-rf-head {
+          font-size: 70px;
+          font-weight: 700;
+          line-height: 1.08;
+          color: #ffffff;
+          margin-bottom: 34px;
+        }
+        .s08-rf-row {
+          display: flex;
+          gap: 24px;
+          margin-bottom: 40px;
+        }
+        .s08-rf-card {
+          flex: 1;
+          padding: 28px 26px;
+          border-radius: 30px;
+          background: #ffffff;
+          color: #0f1a30;
+          font-size: 36px;
+          font-weight: 700;
+          line-height: 1.2;
+          text-align: center;
+          box-shadow: 0 22px 42px rgba(0, 0, 0, 0.24);
+          opacity: 0;
+        }
+        .s08-rf-cta {
+          display: inline-flex;
+          align-items: center;
+          gap: 18px;
+          padding: 24px 44px;
+          border-radius: 999px;
+          background: #fcbf10;
+          color: #0f1a30;
+          font-size: 40px;
+          font-weight: 700;
+          box-shadow: 0 22px 44px rgba(0, 0, 0, 0.28);
+          opacity: 0;
+        }
+        .s08-cite {
+          position: absolute;
+          right: 76px;
+          bottom: 32px;
+          font-size: 22px;
+          font-weight: 500;
+          color: #45557a;
+          z-index: 30;
+        }
+      </style>
+
+      <div data-hf-id="hf-tdq0" id="s08-root" data-composition-id="s08" data-width="1920" data-height="1080">
+        <!-- ZONE A: Continuous 3D Camera Flight Over Generative Vector Detective Desk (0–17.3s) -->
+        <div data-hf-id="hf-2upy" class="s08-stage">
+          <div data-hf-id="hf-icx9" class="s08-world" id="s08-world" data-layout-allow-overflow>
+            <div data-hf-id="hf-cf4m" class="s08-desk" data-layout-allow-overflow>
+              <svg data-hf-id="hf-krdh" style="position: absolute; inset: 0; width: 3800px; height: 2400px; pointer-events: none" viewBox="0 0 3800 2400" data-layout-ignore>
+                <path data-hf-id="hf-xjrj" d="M 1360 1220 C 1020 1320, 860 1440, 820 1640" fill="none" stroke="#12977A" stroke-width="10" stroke-dasharray="18 16" stroke-linecap="round" />
+                <path data-hf-id="hf-rkwg" d="M 1310 1900 C 1940 1660, 2260 1160, 2580 980" fill="none" stroke="#FCBF10" stroke-width="10" stroke-dasharray="18 16" stroke-linecap="round" />
+                <path data-hf-id="hf-ci6j" d="M 3060 1240 C 3060 1420, 2980 1540, 2860 1660" fill="none" stroke="#0F1A30" stroke-width="10" stroke-dasharray="18 16" stroke-linecap="round" />
+              </svg>
+
+              <!-- STATION 0: Generative Animated Open Detective Journal & Buku KIA -->
+              <div data-hf-id="hf-guyb" class="s08-station s08-st0">
+                <svg data-hf-id="hf-xwet" class="s08-journal-svg" viewBox="0 0 440 360" role="img" aria-label="Ilustrasi vektor animasi buku catatan detektif dan KIA" data-layout-ignore>
+                  <!-- Soft shadow -->
+                  <ellipse data-hf-id="hf-zv51" cx="220" cy="332" rx="188" ry="18" fill="#0F1A30" opacity="0.12" />
+                  <!-- Teal hardbound open cover -->
+                  <rect data-hf-id="hf-qaoy" x="26" y="42" width="388" height="274" rx="28" fill="#12977A" stroke="#0F1A30" stroke-width="8" />
+                  <!-- Left cream journal page -->
+                  <rect data-hf-id="hf-u7ow" x="44" y="58" width="170" height="240" rx="16" fill="#FFFFFF" stroke="#0F1A30" stroke-width="5" />
+                  <!-- Right KIA chart page -->
+                  <rect data-hf-id="hf-jfqu" x="226" y="58" width="170" height="240" rx="16" fill="#FFFDF6" stroke="#0F1A30" stroke-width="5" />
+                  <!-- Center spine rings -->
+                  <rect data-hf-id="hf-rsp6" x="212" y="54" width="16" height="248" rx="8" fill="#0F1A30" />
+                  <circle data-hf-id="hf-ya4l" cx="220" cy="108" r="10" fill="#FCBF10" />
+                  <circle data-hf-id="hf-less" cx="220" cy="178" r="10" fill="#FCBF10" />
+                  <circle data-hf-id="hf-5q56" cx="220" cy="248" r="10" fill="#FCBF10" />
+
+                  <!-- Left Page: 3 Animated Checklist Items -->
+                  <rect data-hf-id="hf-gpce" x="64" y="80" width="110" height="26" rx="13" fill="#FCBF10" />
+                  <text data-hf-id="hf-l8xm" x="119" y="99" text-anchor="middle" fill="#0F1A30" font-size="16" font-weight="700" font-family="Fredoka, sans-serif">3 HARI</text>
+                  <!-- Check row 1 -->
+                  <circle data-hf-id="hf-zjme" cx="76" cy="140" r="13" fill="#D5F1E8" />
+                  <path data-hf-id="hf-4777" id="s08-chk1" d="M 70 140 L 75 146 L 84 134" fill="none" stroke="#0E7C64" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect data-hf-id="hf-8u5n" x="98" y="134" width="94" height="12" rx="6" fill="#E8EBF2" />
+                  <!-- Check row 2 -->
+                  <circle data-hf-id="hf-pdiq" cx="76" cy="188" r="13" fill="#D5F1E8" />
+                  <path data-hf-id="hf-6n0y" id="s08-chk2" d="M 70 188 L 75 194 L 84 182" fill="none" stroke="#0E7C64" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect data-hf-id="hf-ihex" x="98" y="182" width="84" height="12" rx="6" fill="#E8EBF2" />
+                  <!-- Check row 3 -->
+                  <circle data-hf-id="hf-0iju" cx="76" cy="236" r="13" fill="#D5F1E8" />
+                  <path data-hf-id="hf-peyb" id="s08-chk3" d="M 70 236 L 75 242 L 84 230" fill="none" stroke="#0E7C64" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect data-hf-id="hf-cm98" x="98" y="230" width="90" height="12" rx="6" fill="#E8EBF2" />
+
+                  <!-- Right Page: Mini Buku KIA Growth Curve -->
+                  <rect data-hf-id="hf-g9d9" x="246" y="80" width="120" height="26" rx="13" fill="#FFE4E0" />
+                  <text data-hf-id="hf-opwa" x="306" y="99" text-anchor="middle" fill="#B82B2B" font-size="16" font-weight="700" font-family="Fredoka, sans-serif">BUKU KIA</text>
+                  <rect data-hf-id="hf-qpar" x="246" y="124" width="130" height="136" rx="14" fill="#F6F7F4" stroke="#E8EBF2" stroke-width="4" />
+                  <path data-hf-id="hf-3zhf" d="M 260 236 Q 308 206 364 156 L 364 184 Q 308 224 260 248 Z" fill="rgba(18,151,122,0.22)" />
+                  <path data-hf-id="hf-to1h" id="s08-mini-curve" d="M 260 238 Q 308 206 362 162" fill="none" stroke="#12977A" stroke-width="7" stroke-linecap="round" />
+                  <circle data-hf-id="hf-k5id" id="s08-mini-dot" cx="362" cy="162" r="9" fill="#FCBF10" stroke="#0F1A30" stroke-width="3" />
+
+                  <!-- Animated Drafting Pencil -->
+                  <g data-hf-id="hf-gs7g" id="s08-pencil">
+                    <rect data-hf-id="hf-f8av" x="336" y="34" width="22" height="110" rx="8" fill="#FCBF10" stroke="#0F1A30" stroke-width="5" />
+                    <polygon data-hf-id="hf-bt6l" points="336,144 358,144 347,168" fill="#FFF2C7" stroke="#0F1A30" stroke-width="4" />
+                    <rect data-hf-id="hf-lx8i" x="336" y="26" width="22" height="18" rx="6" fill="#FF5757" stroke="#0F1A30" stroke-width="4" />
+                  </g>
+                </svg>
+
+                <div data-hf-id="hf-yeow">
+                  <div data-hf-id="hf-6y7l" class="s08-step-pill">Coba di Rumah · 3 Hari</div>
+                  <div data-hf-id="hf-oknm" class="s08-st-h">Jadi Detektif yang Tenang</div>
+                  <div data-hf-id="hf-1uqh" class="s08-st-p">
+                    Bukan menghakimi — cukup amati 3 hal penting ini minggu ini.
+                  </div>
+                </div>
+              </div>
+
+              <!-- STATION 1: Stop Labeling -->
+              <div data-hf-id="hf-cwua" class="s08-station s08-st1">
+                <div data-hf-id="hf-3xf9" class="s08-step-pill">Langkah 01</div>
+                <div data-hf-id="hf-pqye" class="s08-st-h">Stop ucapkan label negatif di depan si kecil</div>
+                <div data-hf-id="hf-13bi" class="s08-tag-slash-box">
+                  “Anak susah makan”
+                  <svg data-hf-id="hf-q6f2" class="s08-tag-svg" viewBox="0 0 580 120" preserveAspectRatio="none" data-layout-ignore>
+                    <path data-hf-id="hf-vozs" id="s08-slash" d="M 18 96 Q 290 54 562 22" fill="none" stroke="#12977A" stroke-width="16" stroke-linecap="round" />
+                  </svg>
+                </div>
+              </div>
+
+              <!-- STATION 2: Generative Vector Tray + Animated Magnifier Observation -->
+              <div data-hf-id="hf-6r4h" class="s08-station s08-st2">
+                <div data-hf-id="hf-54cc" class="s08-step-pill">Langkah 02</div>
+                <div data-hf-id="hf-mqez" class="s08-st-h">Amati pola penolakannya</div>
+                <div data-hf-id="hf-udqa" class="s08-compare-tray">
+                  <div data-hf-id="hf-i5wc" class="s08-tray-item">
+                    <!-- Generative Animated Sprout -->
+                    <svg data-hf-id="hf-yf13" class="s08-tray-svg" viewBox="0 0 220 220" role="img" aria-label="Ilustrasi vektor menu baru" data-layout-ignore>
+                      <circle data-hf-id="hf-jnqh" cx="110" cy="112" r="88" fill="#FFFFFF" stroke="#D5F1E8" stroke-width="5" />
+                      <path data-hf-id="hf-wyf8" d="M 110 148 V 86" stroke="#0E7C64" stroke-width="9" stroke-linecap="round" />
+                      <path data-hf-id="hf-dn5d" id="s08-tr-lf1" d="M 110 112 C 84 114 62 100 58 72 C 86 68 108 82 110 112 Z" fill="#12977A" stroke="#0F1A30" stroke-width="5" />
+                      <path data-hf-id="hf-6csm" id="s08-tr-lf2" d="M 110 94 C 112 64 134 46 164 48 C 164 80 142 98 110 94 Z" fill="#0E7C64" stroke="#0F1A30" stroke-width="5" />
+                      <path data-hf-id="hf-d39s" d="M 68 144 H 152 L 142 188 C 141 194 136 198 130 198 H 90 C 84 198 79 194 78 188 Z" fill="#FF5757" stroke="#0F1A30" stroke-width="5" />
+                      <rect data-hf-id="hf-l37p" x="60" y="136" width="100" height="20" rx="10" fill="#E5483F" stroke="#0F1A30" stroke-width="5" />
+                    </svg>
+                    <div data-hf-id="hf-yt4r" class="s08-tray-lbl">Cuma menu baru?</div>
+                  </div>
+                  <div data-hf-id="hf-u91w" class="s08-tray-item">
+                    <!-- Generative Animated Familiar Bowl -->
+                    <svg data-hf-id="hf-xzvm" class="s08-tray-svg" viewBox="0 0 220 220" role="img" aria-label="Ilustrasi vektor menu kesukaan" data-layout-ignore>
+                      <circle data-hf-id="hf-g79p" cx="110" cy="112" r="88" fill="#FFF2C7" />
+                      <g data-hf-id="hf-itdq" id="s08-tr-steam">
+                        <path data-hf-id="hf-5nnp" d="M 86 72 Q 76 56 88 42" fill="none" stroke="#12977A" stroke-width="6" stroke-linecap="round" opacity="0.65" />
+                        <path data-hf-id="hf-8l92" d="M 110 66 Q 100 48 112 34" fill="none" stroke="#12977A" stroke-width="7" stroke-linecap="round" opacity="0.75" />
+                        <path data-hf-id="hf-l7zn" d="M 134 72 Q 124 56 136 42" fill="none" stroke="#12977A" stroke-width="6" stroke-linecap="round" opacity="0.65" />
+                      </g>
+                      <ellipse data-hf-id="hf-zyky" cx="110" cy="110" rx="66" ry="18" fill="#FCBF10" stroke="#0F1A30" stroke-width="5" />
+                      <path data-hf-id="hf-a3w0" d="M 44 110 H 176 C 174 156 146 186 110 186 C 74 186 46 156 44 110 Z" fill="#FF5757" stroke="#0F1A30" stroke-width="6" />
+                      <path data-hf-id="hf-8qdn" d="M 110 144 C 104 136 92 138 92 148 C 92 158 104 164 110 170 C 116 164 128 158 128 148 C 128 138 116 136 110 144 Z" fill="#FFFFFF" opacity="0.92" />
+                    </svg>
+                    <div data-hf-id="hf-etmu" class="s08-tray-lbl">Atau menu kesukaan juga?</div>
+                  </div>
+                  <!-- Generative Animated Detective Magnifying Glass -->
+                  <div data-hf-id="hf-ojom" class="s08-sweep-lens" id="s08-lens" data-layout-ignore>
+                    <svg data-hf-id="hf-bwhy" viewBox="0 0 240 240" role="img" aria-label="Ilustrasi vektor kaca pembesar detektif">
+                      <path data-hf-id="hf-m4mt" d="M 150 150 L 214 214" stroke="#0F1A30" stroke-width="34" stroke-linecap="round" />
+                      <path data-hf-id="hf-nlw8" d="M 150 150 L 214 214" stroke="#5B6B8F" stroke-width="20" stroke-linecap="round" />
+                      <path data-hf-id="hf-c1e1" d="M 154 154 L 172 172" stroke="#FCBF10" stroke-width="22" stroke-linecap="round" />
+                      <circle data-hf-id="hf-4od5" cx="96" cy="96" r="70" fill="rgba(213, 241, 232, 0.36)" />
+                      <circle data-hf-id="hf-d8un" id="s08-reticle" cx="96" cy="96" r="52" fill="none" stroke="#FCBF10" stroke-width="4" stroke-dasharray="10 12" opacity="0.9" />
+                      <path data-hf-id="hf-ulze" d="M 60 68 C 72 52 94 46 114 52" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" opacity="0.88" />
+                      <circle data-hf-id="hf-q2of" cx="96" cy="96" r="74" fill="none" stroke="#0F1A30" stroke-width="18" />
+                      <circle data-hf-id="hf-jotc" cx="96" cy="96" r="74" fill="none" stroke="#FCBF10" stroke-width="9" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <!-- STATION 3: Interactive KIA Growth Chart Scrub Readout -->
+              <div data-hf-id="hf-5zgo" class="s08-station s08-st3">
+                <div data-hf-id="hf-4q1b" class="s08-step-pill">Langkah 03</div>
+                <div data-hf-id="hf-hvac" class="s08-st-h">Cek grafik berat badan di Buku KIA</div>
+                <div data-hf-id="hf-3tgx" class="s08-chart-wrap">
+                  <svg data-hf-id="hf-gx81" viewBox="0 0 964 324" width="964" height="324" data-layout-ignore>
+                    <path data-hf-id="hf-mfsa" d="M 48 270 Q 480 185 916 74 L 916 146 Q 480 236 48 302 Z" fill="rgba(18,151,122,0.28)" />
+                    <polyline data-hf-id="hf-z6lt" id="s08-kia-poly" fill="none" stroke="#66E0C2" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+                    <line data-hf-id="hf-km1y" id="s08-tline" x1="48" y1="24" x2="48" y2="306" stroke="#FCBF10" stroke-width="4" stroke-dasharray="8 8" />
+                    <circle data-hf-id="hf-x258" id="s08-marker" cx="48" cy="272" r="14" fill="#FCBF10" stroke="#FFFFFF" stroke-width="5" />
+                  </svg>
+                  <div data-hf-id="hf-k663" class="s08-tip" id="s08-tip">18 bln · 10,6 kg</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ZONE B: Alert Crimson Red Flags + Live ECG Wave + Generative Animated Stethoscope (17.25–26.0s) -->
+        <div data-hf-id="hf-ifm2" class="s08-zb" id="s08-zb">
+          <svg data-hf-id="hf-l46b" class="s08-ecg-svg" viewBox="0 0 1920 170" data-layout-ignore>
+            <path data-hf-id="hf-nywv"
+              id="s08-ecg"
+              d="M 0 100 L 290 100 L 330 82 L 360 116 L 395 26 L 430 144 L 465 92 L 505 100 L 920 100 L 960 82 L 990 116 L 1025 26 L 1060 144 L 1095 92 L 1135 100 L 1540 100 L 1580 82 L 1610 116 L 1645 26 L 1680 144 L 1715 92 L 1755 100 L 1920 100"
+              fill="none"
+              stroke="rgba(255,255,255,0.45)"
+              stroke-width="8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+
+          <div data-hf-id="hf-ots0" class="s08-b-left">
+            <div data-hf-id="hf-x8y5" class="s08-med-ring" id="s08-mring" data-layout-ignore></div>
+            <!-- Generative Animated Clinical Stethoscope Vector -->
+            <svg data-hf-id="hf-01f4" class="s08-stetho-svg" id="s08-stetho" viewBox="0 0 420 560" role="img" aria-label="Ilustrasi vektor animasi stetoskop rujukan Dokter Spesialis Anak" data-layout-ignore>
+              <circle data-hf-id="hf-q0xf" id="s08-ac1" cx="304" cy="404" r="68" fill="none" stroke="#B82B2B" stroke-width="6" opacity="0.45" />
+              <circle data-hf-id="hf-mii5" id="s08-ac2" cx="304" cy="404" r="100" fill="none" stroke="#FCBF10" stroke-width="5" stroke-dasharray="12 12" opacity="0.65" />
+              <path data-hf-id="hf-d7jt" d="M 102 68 C 72 68 62 104 68 164 C 76 238 118 286 168 286 C 218 286 260 238 268 164 C 274 104 264 68 234 68" fill="none" stroke="#0F1A30" stroke-width="22" stroke-linecap="round" />
+              <path data-hf-id="hf-t2rj" d="M 102 68 C 72 68 62 104 68 164 C 76 238 118 286 168 286 C 218 286 260 238 268 164 C 274 104 264 68 234 68" fill="none" stroke="#E8EBF2" stroke-width="10" stroke-linecap="round" />
+              <circle data-hf-id="hf-ql4g" cx="108" cy="68" r="18" fill="#B82B2B" stroke="#0F1A30" stroke-width="6" />
+              <circle data-hf-id="hf-u0b9" cx="228" cy="68" r="18" fill="#B82B2B" stroke="#0F1A30" stroke-width="6" />
+              <path data-hf-id="hf-genu" d="M 168 286 V 408 C 168 486 304 494 304 426" fill="none" stroke="#0F1A30" stroke-width="28" stroke-linecap="round" />
+              <path data-hf-id="hf-6yjh" d="M 168 286 V 408 C 168 486 304 494 304 426" fill="none" stroke="#12977A" stroke-width="16" stroke-linecap="round" />
+              <rect data-hf-id="hf-wa2h" x="148" y="274" width="40" height="34" rx="12" fill="#FCBF10" stroke="#0F1A30" stroke-width="6" />
+              <circle data-hf-id="hf-oo12" cx="304" cy="404" r="56" fill="#0F1A30" />
+              <circle data-hf-id="hf-d66a" cx="304" cy="404" r="44" fill="#FCBF10" />
+              <circle data-hf-id="hf-yxfv" cx="304" cy="404" r="30" fill="#FFFFFF" stroke="#0F1A30" stroke-width="5" />
+              <circle data-hf-id="hf-njqw" id="s08-hdot" cx="304" cy="404" r="14" fill="#B82B2B" />
+            </svg>
+          </div>
+
+          <div data-hf-id="hf-mlnz" class="s08-b-right">
+            <div data-hf-id="hf-3t1e" class="s08-rf-tag">Red Flags · Tanda Bahaya Medis</div>
+            <div data-hf-id="hf-rjtc" class="s08-rf-head">Kapan harus segera evaluasi ke dokter?</div>
+            <div data-hf-id="hf-p3ez" class="s08-rf-row">
+              <div data-hf-id="hf-px7x" class="s08-rf-card" id="s08-rf1">Penolakan makan menetap</div>
+              <div data-hf-id="hf-cvgx" class="s08-rf-card" id="s08-rf2">Tampak nyeri saat menelan</div>
+              <div data-hf-id="hf-666w" class="s08-rf-card" id="s08-rf3">Grafik KIA mendatar / turun</div>
+            </div>
+            <div data-hf-id="hf-3v7n" class="s08-rf-cta" id="s08-cta">
+              Segera konsultasi ke Dokter Spesialis Anak (Sp.A)
+            </div>
+          </div>
+        </div>
+
+        <div data-hf-id="hf-c6a3" class="s08-cite" id="s08-cite" data-layout-ignore>
+          Sumber: Adaptasi Edukasi Klinis IDAI (2015) &amp; RSA UGM (2025)
+        </div>
+      </div>
+
+      <script>
+        (() => {
+          const root = document.getElementById("s08-root");
+          const tl = gsap.timeline({ paused: true });
+
+          const prep = (sel) => {
+            const p = root.querySelector(sel);
+            const len = p.getTotalLength();
+            p.style.strokeDasharray = `${len}`;
+            p.style.strokeDashoffset = `${len}`;
+            return p;
+          };
+          const slash = prep("#s08-slash");
+          const ecg = prep("#s08-ecg");
+          const chk1 = prep("#s08-chk1");
+          const chk2 = prep("#s08-chk2");
+          const chk3 = prep("#s08-chk3");
+          const miniCurve = prep("#s08-mini-curve");
+
+          gsap.set("#s08-pencil", { svgOrigin: "347 160", rotation: 22 });
+
+          const DATA = [
+            { m: "18 bln", kg: "10,6 kg", x: 54, y: 274 },
+            { m: "19 bln", kg: "10,9 kg", x: 224, y: 246 },
+            { m: "20 bln", kg: "11,2 kg", x: 394, y: 214 },
+            { m: "21 bln", kg: "11,5 kg", x: 564, y: 184 },
+            { m: "22 bln", kg: "11,8 kg", x: 734, y: 146 },
+            { m: "24 bln", kg: "12,2 kg ✓", x: 904, y: 108 },
+          ];
+          root.querySelector("#s08-kia-poly").setAttribute(
+            "points",
+            DATA.map((d) => `${d.x},${d.y}`).join(" "),
+          );
+
+          const world = root.querySelector("#s08-world");
+          const cam = { x: 0, y: 20, z: 120, rx: 14, ry: -6 };
+          const applyCam = () => {
+            world.style.transform = `translate3d(${cam.x.toFixed(1)}px, ${cam.y.toFixed(1)}px, ${cam.z.toFixed(1)}px) rotateX(${cam.rx.toFixed(2)}deg) rotateY(${cam.ry.toFixed(2)}deg)`;
+          };
+          applyCam();
+
+          // LEG 0 (0–4.2s): "Minggu ini, coba jadi detektif yang tenang selama tiga hari."
+          tl.to(cam, { x: 0, y: 10, z: 180, rx: 4, ry: 0, duration: 1.4, ease: "power3.out", onUpdate: applyCam }, 0.05);
+          tl.to(cam, { z: 215, ry: 2, duration: 2.3, ease: "sine.inOut", onUpdate: applyCam }, 1.5);
+          tl.to([chk1, chk2, chk3], { strokeDashoffset: 0, duration: 0.35, stagger: 0.45, ease: "power2.out" }, 0.7);
+          tl.to(miniCurve, { strokeDashoffset: 0, duration: 1.4, ease: "power2.out" }, 1.0);
+          tl.to("#s08-pencil", { rotation: 8, y: 14, svgOrigin: "347 160", duration: 0.7, yoyo: true, repeat: 3, ease: "sine.inOut" }, 0.6);
+
+          // LEG 1 (4.2–8.5s): "Satu, stop bilang 'anak susah makan' di depan si kecil."
+          tl.to(cam, { x: 1080, y: -710, z: 250, rx: 12, ry: 8, duration: 1.05, ease: "power3.inOut", onUpdate: applyCam }, 4.2);
+          tl.to(cam, { rx: 3, ry: 2, z: 270, duration: 1.4, ease: "power2.out", onUpdate: applyCam }, 5.3);
+          tl.to(slash, { strokeDashoffset: 0, duration: 0.65, ease: "power3.out" }, 5.45);
+
+          // LEG 2 (8.5–13.9s): "Dua, amati: yang ditolak cuma menu baru, atau menu kesukaannya juga?"
+          tl.to(cam, { x: -1160, y: 240, z: 240, rx: 14, ry: -10, duration: 1.1, ease: "power3.inOut", onUpdate: applyCam }, 8.55);
+          tl.to(cam, { rx: 3, ry: -2, z: 265, duration: 1.6, ease: "power2.out", onUpdate: applyCam }, 9.7);
+          tl.to("#s08-reticle", { rotation: 220, svgOrigin: "96 96", duration: 4.5, ease: "none" }, 9.2);
+          tl.to("#s08-tr-lf1", { rotation: -10, svgOrigin: "110 112", duration: 1.0, yoyo: true, repeat: 3, ease: "sine.inOut" }, 9.2);
+          tl.to("#s08-tr-steam", { y: -12, opacity: 0.25, duration: 1.0, yoyo: true, repeat: 3, ease: "sine.inOut" }, 9.2);
+          // Magnifier sweeps cleanly onto Menu Baru (11.1s) then Menu Kesukaan (12.2s)
+          tl.to("#s08-lens", { x: 40, y: -10, rotation: -6, duration: 0.85, ease: "power2.inOut" }, 10.6);
+          tl.to("#s08-lens", { x: 440, y: 8, rotation: 10, duration: 1.05, ease: "power2.inOut" }, 12.1);
+
+          // LEG 3 (13.9–17.3s): "Tiga, cek grafik berat badan di Buku KIA."
+          tl.to(cam, { x: -960, y: -760, z: 220, rx: 10, ry: -5, duration: 1.0, ease: "power3.inOut", onUpdate: applyCam }, 13.95);
+          tl.to(cam, { rx: 2, ry: 0, z: 245, duration: 1.3, ease: "power2.out", onUpdate: applyCam }, 15.0);
+
+          const tline = root.querySelector("#s08-tline");
+          const marker = root.querySelector("#s08-marker");
+          const tip = root.querySelector("#s08-tip");
+          const sc = { p: 0 };
+          let lastIdx = -1;
+          tl.fromTo("#s08-tip", { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.6)", immediateRender: false }, 14.55);
+          tl.to(
+            sc,
+            {
+              p: 1,
+              duration: 2.35,
+              ease: "power2.inOut",
+              onUpdate: () => {
+                const f = sc.p * (DATA.length - 1);
+                const i = Math.min(DATA.length - 2, Math.floor(f));
+                const frac = f - i;
+                const x = DATA[i].x + (DATA[i + 1].x - DATA[i].x) * frac;
+                const y = DATA[i].y + (DATA[i + 1].y - DATA[i].y) * frac;
+                tline.setAttribute("x1", x.toFixed(1));
+                tline.setAttribute("x2", x.toFixed(1));
+                marker.setAttribute("cx", x.toFixed(1));
+                marker.setAttribute("cy", y.toFixed(1));
+                const tx = x > 640 ? x - 255 : x + 28;
+                const ty = Math.max(16, y - 48);
+                tip.style.transform = `translate(${tx.toFixed(1)}px, ${ty.toFixed(1)}px)`;
+                const idx = Math.round(f);
+                if (idx !== lastIdx) {
+                  tip.textContent = `${DATA[idx].m} · ${DATA[idx].kg}`;
+                  lastIdx = idx;
+                }
+              },
+            },
+            14.65,
+          );
+
+          // ZONE B (17.25–26.0s): "Kalau penolakannya menetap, dia tampak nyeri saat menelan, atau grafiknya mendatar, segera konsultasi ke dokter spesialis anak."
+          tl.fromTo(
+            "#s08-zb",
+            { clipPath: "inset(0% 0% 0% 100%)", opacity: 1 },
+            { clipPath: "inset(0% 0% 0% 0%)", opacity: 1, duration: 0.58, ease: "power4.inOut", immediateRender: false },
+            17.2,
+          );
+          tl.to(".s08-stage", { opacity: 0, duration: 0.05 }, 17.8);
+          tl.to("#s08-cite", { color: "rgba(255,255,255,0.8)", duration: 0.3 }, 17.4);
+          tl.to(ecg, { strokeDashoffset: 0, duration: 3.4, ease: "none" }, 17.6);
+          tl.to("#s08-mring", { scale: 1.05, duration: 1.6, yoyo: true, repeat: 3, ease: "sine.inOut" }, 17.8);
+          tl.to("#s08-stetho", { rotation: 4, y: -12, duration: 1.8, yoyo: true, repeat: 3, ease: "sine.inOut" }, 17.8);
+          tl.to("#s08-ac1", { scale: 1.24, opacity: 0.1, svgOrigin: "304 404", duration: 1.1, yoyo: true, repeat: 5, ease: "sine.inOut" }, 17.8);
+          tl.to("#s08-ac2", { rotation: 64, svgOrigin: "304 404", duration: 7.8, ease: "none" }, 17.8);
+          tl.to("#s08-hdot", { scale: 1.38, svgOrigin: "304 404", duration: 0.42, yoyo: true, repeat: 11, ease: "power2.inOut" }, 17.8);
+
+          // Exact VO sync: 17.66 penolakannya menetap | 19.24 tampak nyeri saat menelan | 21.21 grafiknya mendatar | 22.49 segera konsultasi Sp.A
+          tl.fromTo("#s08-rf1", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.48, ease: "back.out(1.6)", immediateRender: false }, 17.75);
+          tl.fromTo("#s08-rf2", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.48, ease: "back.out(1.6)", immediateRender: false }, 19.2);
+          tl.fromTo("#s08-rf3", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.48, ease: "back.out(1.6)", immediateRender: false }, 21.05);
+          tl.fromTo("#s08-cta", { scale: 0.82, y: 28, opacity: 0 }, { scale: 1, y: 0, opacity: 1, duration: 0.6, ease: "back.out(1.7)", immediateRender: false }, 22.45);
+
+          window.__timelines = window.__timelines || {};
+          window.__timelines["s08"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

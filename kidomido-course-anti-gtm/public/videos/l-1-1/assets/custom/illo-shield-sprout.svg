@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Protective shield with sprout — food neophobia evolutionary safety">
+  <circle cx="120" cy="124" r="96" fill="#FFF2C7"/>
+  <circle cx="48" cy="76" r="7" fill="#12977A"/>
+  <rect x="184" y="64" width="11" height="22" rx="4" fill="#FF5757" transform="rotate(24 189 75)"/>
+  <circle cx="192" cy="186" r="6" fill="#5B6B8F"/>
+  <path d="M120 46 L184 72 V124 C184 166 156 192 120 206 C84 192 56 166 56 124 V72 Z" fill="#1A2744"/>
+  <path d="M120 46 L184 72 V124 C184 166 156 192 120 206 Z" fill="#0F1A30" opacity=".42"/>
+  <path d="M120 62 L170 82 V122 C170 156 148 178 120 190 C92 178 70 156 70 122 V82 Z" fill="#12977A"/>
+  <path d="M120 156 V112" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"/>
+  <path d="M120 124 C102 122 92 108 94 94 C108 92 120 104 120 124 Z" fill="#FCBF10"/>
+  <path d="M120 116 C138 114 148 100 146 86 C132 84 120 96 120 116 Z" fill="#FFFFFF"/>
+  <path d="M78 86 L98 78" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Detective magnifying glass — root cause discovery">
+  <circle cx="120" cy="124" r="96" fill="#D5F1E8"/>
+  <circle cx="48" cy="176" r="7" fill="#FCBF10"/>
+  <rect x="184" y="60" width="11" height="22" rx="4" fill="#FF5757" transform="rotate(26 189 71)"/>
+  <circle cx="62" cy="64" r="6" fill="#5B6B8F"/>
+  <path d="M146 150 L186 190" stroke="#1A2744" stroke-width="26" stroke-linecap="round"/>
+  <path d="M150 154 L186 190" stroke="#5B6B8F" stroke-width="10" stroke-linecap="round" opacity=".4"/>
+  <circle cx="108" cy="108" r="56" fill="#12977A"/>
+  <path d="M108 52 A56 56 0 0 1 164 108 A56 56 0 0 1 108 164 Z" fill="#0E7C64" opacity=".42"/>
+  <circle cx="108" cy="108" r="39" fill="#FFFFFF"/>
+  <circle cx="108" cy="108" r="31" fill="#D5F1E8"/>
+  <path d="M108 90 L113 102 L126 104 L116 113 L119 125 L108 119 L97 125 L100 113 L90 104 L103 102 Z" fill="#FCBF10"/>
+  <path d="M84 94 C87 86 94 81 103 79" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+</svg>

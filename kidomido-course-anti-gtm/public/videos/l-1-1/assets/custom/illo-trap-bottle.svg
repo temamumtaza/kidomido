@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Excess milk bottle — feeding trap">
+  <circle cx="120" cy="124" r="96" fill="#D5F1E8"/>
+  <circle cx="50" cy="78" r="7" fill="#FF5757"/>
+  <rect x="184" y="62" width="11" height="22" rx="4" fill="#FCBF10" transform="rotate(24 189 73)"/>
+  <circle cx="192" cy="186" r="6" fill="#5B6B8F"/>
+  <g transform="rotate(-10 120 126)">
+    <path d="M108 60 C108 46 132 46 132 60 V74 H108 Z" fill="#FCBF10"/>
+    <rect x="92" y="72" width="56" height="20" rx="10" fill="#12977A"/>
+    <rect x="82" y="90" width="76" height="104" rx="22" fill="#FFFFFF"/>
+    <path d="M82 128 H158 V172 C158 184 148 194 136 194 H104 C92 194 82 184 82 172 Z" fill="#E8EBF2"/>
+    <rect x="134" y="110" width="14" height="6" rx="3" fill="#5B6B8F"/>
+    <rect x="134" y="130" width="14" height="6" rx="3" fill="#5B6B8F"/>
+    <rect x="134" y="150" width="14" height="6" rx="3" fill="#5B6B8F"/>
+    <path d="M96 108 V138" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity=".8"/>
+  </g>
+</svg>

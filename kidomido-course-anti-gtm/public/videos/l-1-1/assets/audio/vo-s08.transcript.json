@@ -1,0 +1,342 @@
+{
+  "audio": "assets/audio/vo-s08.mp3",
+  "language": "id",
+  "words": [
+    {
+      "text": "Minggu",
+      "start": 0.36,
+      "end": 0.58,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "ini,",
+      "start": 0.66,
+      "end": 0.96,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "coba",
+      "start": 1.42,
+      "end": 1.68,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "jadi",
+      "start": 1.74,
+      "end": 1.92,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "detektif",
+      "start": 1.96,
+      "end": 2.42,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 2.48,
+      "end": 2.6,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "tenang",
+      "start": 2.66,
+      "end": 3,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "selama",
+      "start": 3.04,
+      "end": 3.3,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "tiga",
+      "start": 3.34,
+      "end": 3.54,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "hari.",
+      "start": 3.6,
+      "end": 3.9,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "Satu,",
+      "start": 4.4,
+      "end": 4.8,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "stop",
+      "start": 5.24,
+      "end": 5.56,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "bilang",
+      "start": 5.6,
+      "end": 6.08,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "anak",
+      "start": 6.18,
+      "end": 6.42,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "susah",
+      "start": 6.46,
+      "end": 6.74,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "makan",
+      "start": 6.78,
+      "end": 7.18,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 7.22,
+      "end": 7.3,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "depan",
+      "start": 7.32,
+      "end": 7.56,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "si",
+      "start": 7.6,
+      "end": 7.66,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "kecil.",
+      "start": 7.7,
+      "end": 8.119,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "Dua,",
+      "start": 8.74,
+      "end": 9.08,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "amati",
+      "start": 9.56,
+      "end": 10.04,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 10.56,
+      "end": 10.68,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "ditolak",
+      "start": 10.7,
+      "end": 11.1,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "cuma",
+      "start": 11.14,
+      "end": 11.32,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "menu",
+      "start": 11.36,
+      "end": 11.56,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "baru",
+      "start": 11.6,
+      "end": 11.98,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "atau",
+      "start": 12.44,
+      "end": 12.62,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "menu",
+      "start": 12.64,
+      "end": 12.82,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "kesukaannya",
+      "start": 12.84,
+      "end": 13.4,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "juga.",
+      "start": 13.46,
+      "end": 13.8,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "Tiga,",
+      "start": 14.34,
+      "end": 14.64,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "cek",
+      "start": 15.18,
+      "end": 15.34,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "grafik",
+      "start": 15.38,
+      "end": 15.7,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "berat",
+      "start": 15.72,
+      "end": 15.92,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "badan",
+      "start": 15.98,
+      "end": 16.26,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 16.3,
+      "end": 16.379,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "buku",
+      "start": 16.42,
+      "end": 16.62,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "KIA.",
+      "start": 16.66,
+      "end": 17.1,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "Kalau",
+      "start": 17.56,
+      "end": 17.82,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "penolakannya",
+      "start": 17.84,
+      "end": 18.38,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "menetap,",
+      "start": 18.42,
+      "end": 18.86,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "dia",
+      "start": 19.22,
+      "end": 19.36,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "tampak",
+      "start": 19.42,
+      "end": 19.7,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "nyeri",
+      "start": 19.74,
+      "end": 20,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "saat",
+      "start": 20.04,
+      "end": 20.26,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "menelan",
+      "start": 20.3,
+      "end": 20.72,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "atau",
+      "start": 21.16,
+      "end": 21.34,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "grafiknya",
+      "start": 21.36,
+      "end": 21.78,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "mendatar,",
+      "start": 21.8,
+      "end": 22.34,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "segera",
+      "start": 22.74,
+      "end": 23.02,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "konsultasi",
+      "start": 23.08,
+      "end": 23.68,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "ke",
+      "start": 23.72,
+      "end": 23.78,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "dokter",
+      "start": 23.8,
+      "end": 24.04,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "spesialis",
+      "start": 24.1,
+      "end": 24.56,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "anak.",
+      "start": 24.66,
+      "end": 24.98,
+      "speaker": "speaker_0"
+    }
+  ]
+}

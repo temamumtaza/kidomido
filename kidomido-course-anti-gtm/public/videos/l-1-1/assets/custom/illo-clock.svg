@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Mealtime clock — pocketing and slow chewing">
+  <circle cx="120" cy="124" r="96" fill="#E8EBF2"/>
+  <circle cx="48" cy="78" r="7" fill="#FF5757"/>
+  <rect x="184" y="64" width="11" height="22" rx="4" fill="#FCBF10" transform="rotate(22 189 75)"/>
+  <circle cx="192" cy="184" r="6" fill="#12977A"/>
+  <circle cx="80" cy="68" r="20" fill="#FCBF10"/>
+  <circle cx="160" cy="68" r="20" fill="#FCBF10"/>
+  <circle cx="120" cy="128" r="66" fill="#5B6B8F"/>
+  <path d="M120 62 A66 66 0 0 1 186 128 A66 66 0 0 1 120 194 Z" fill="#45557A" opacity=".45"/>
+  <circle cx="120" cy="128" r="50" fill="#FFFFFF"/>
+  <path d="M120 128 V94" stroke="#1A2744" stroke-width="10" stroke-linecap="round"/>
+  <path d="M120 128 L146 140" stroke="#FF5757" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="120" cy="128" r="10" fill="#FCBF10"/>
+  <path d="M86 106 C90 96 98 90 108 87" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+</svg>

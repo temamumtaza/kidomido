@@ -10,7 +10,7 @@
 | Atribut | Spesifikasi |
 | :--- | :--- |
 | **ID Video & Lesson** | `l-0-0` · Modul 0 — Lesson `0.0`: **Trailer & Cara Belajar** |
-| **Sumber MDX & Evidence** | [00-00-trailer-cara-belajar.mdx](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/content/modul-00/00-00-trailer-cara-belajar.mdx) · [STORYBOARD.md](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-0-0/STORYBOARD.md) · [modul-01-evidence.md](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/research/modul-01-evidence.md) (untuk skala data jujur di `s03`) |
+| **Sumber MDX & Evidence** | [00-00-trailer-cara-belajar.mdx](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/content/modul-00/00-00-trailer-cara-belajar.mdx) · [modul-01-evidence.md](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/research/modul-01-evidence.md) (untuk skala data jujur di `s03`) |
 | **Target Durasi** | **3:03** (`183 detik` · `5.490 frame` pada 30 fps) |
 | **Jumlah Kata VO** | **399 kata** (`videos/l-0-0/vo-script.txt`) · Ritme **~130,8 WPM** (hangat, mengalir natural seperti presenter) |
 | **Jumlah Scene** | **9 scene** (`s01`–`s09`) dalam 3 Act |

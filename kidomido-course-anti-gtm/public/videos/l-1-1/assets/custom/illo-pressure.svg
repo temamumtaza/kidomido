@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Mealtime pressure storm cloud — stress at the table">
+  <circle cx="120" cy="124" r="96" fill="#E8EBF2"/>
+  <circle cx="50" cy="76" r="7" fill="#FCBF10"/>
+  <rect x="184" y="66" width="11" height="22" rx="4" fill="#FF5757" transform="rotate(24 189 77)"/>
+  <circle cx="192" cy="184" r="6" fill="#12977A"/>
+  <circle cx="92" cy="108" r="36" fill="#5B6B8F"/>
+  <circle cx="136" cy="96" r="42" fill="#5B6B8F"/>
+  <circle cx="164" cy="118" r="28" fill="#5B6B8F"/>
+  <rect x="64" y="108" width="118" height="38" rx="19" fill="#5B6B8F"/>
+  <path d="M68 128 H180 C176 140 166 146 152 146 H84 C74 146 68 138 68 128 Z" fill="#45557A" opacity=".5"/>
+  <path d="M126 138 L106 172 H124 L114 202 L148 160 H128 Z" fill="#FCBF10"/>
+  <path d="M84 90 C88 83 96 79 104 79" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+</svg>

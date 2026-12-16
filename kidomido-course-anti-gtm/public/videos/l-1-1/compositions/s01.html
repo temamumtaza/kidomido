@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>s01 — Pembuka: Sendok Mendekat, Mulut Tertutup</title>
+  </head>
+  <body>
+    <template>
+      <style>
+        #s01-root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #f6f7f4; font-family: "Fredoka", system-ui, sans-serif; color: #0f1a30; }
+        .s01-bg-grid { position: absolute; inset: 0; background-image: radial-gradient(rgba(18, 151, 122, 0.14) 2.5px, transparent 2.5px); background-size: 46px 46px; pointer-events: none; }
+        .s01-blob { position: absolute; border-radius: 50%; pointer-events: none; }
+        .s01-blob-a { width: 720px; height: 720px; left: -180px; top: -160px; background: radial-gradient(circle, rgba(213, 241, 232, 0.85) 0%, rgba(213, 241, 232, 0) 70%); }
+        .s01-blob-b { width: 680px; height: 680px; right: -140px; bottom: -180px; background: radial-gradient(circle, rgba(255, 242, 199, 0.9) 0%, rgba(255, 242, 199, 0) 70%); }
+        .s01-zone { position: absolute; inset: 0; }
+        .s01-kicker { position: absolute; left: 110px; top: 96px; display: inline-flex; align-items: center; gap: 14px; padding: 12px 28px; border-radius: 999px; background: #d5f1e8; color: #0b6652; font-size: 28px; font-weight: 600; letter-spacing: 0.02em; }
+        .s01-headline { position: absolute; left: 110px; top: 196px; width: 820px; font-size: 88px; font-weight: 700; line-height: 1.08; letter-spacing: -0.02em; color: #0f1a30; }
+        .s01-subline { position: absolute; left: 110px; top: 500px; width: 760px; font-size: 42px; font-weight: 500; line-height: 1.35; color: #45557a; opacity: 0; }
+        .s01-subline-2 { position: absolute; left: 110px; top: 500px; width: 780px; font-size: 46px; font-weight: 600; line-height: 1.3; color: #0f1a30; opacity: 0; }
+        .s01-hl-wrap { position: relative; display: inline-block; isolation: isolate; }
+        .s01-hl-bar { position: absolute; left: -8px; right: -8px; bottom: 4px; height: 22px; border-radius: 10px; background: #fcbf10; z-index: 0; transform-origin: left center; opacity: 0; }
+        .s01-hl-txt { position: relative; z-index: 1; }
+        .s01-wd { display: inline-block; margin-right: 0.16em; }
+        .s01-qmark { display: inline-block; color: #b82b2b; opacity: 0; }
+        .s01-stage-art { position: absolute; right: 64px; top: 110px; width: 880px; height: 840px; }
+        .s01-placemat { position: absolute; left: 120px; top: 150px; width: 640px; height: 640px; border-radius: 50%; background: radial-gradient(circle, #ffffff 0%, #e7f6f1 72%, rgba(213, 241, 232, 0.25) 100%); border: 6px dashed rgba(18, 151, 122, 0.28); }
+        .s01-bowl-actor { position: absolute; left: 95px; top: 120px; width: 690px; height: 640px; z-index: 2; }
+        .s01-bowl-svg { width: 100%; height: 100%; overflow: visible; }
+        .s01-padlock-actor { position: absolute; left: 265px; top: 210px; width: 460px; height: 480px; z-index: 5; opacity: 0; }
+        .s01-padlock-svg { width: 100%; height: 100%; overflow: visible; }
+        .s01-particles { position: absolute; left: 500px; top: 430px; width: 0; height: 0; z-index: 6; pointer-events: none; }
+        .s01-chip { position: absolute; left: 0; top: 0; border-radius: 4px; opacity: 0; }
+
+        /* ZONE B: Pause Before Labeling */
+        .s01-zone-b { background: #fff7f0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 34px; opacity: 0; }
+        .s01-myth-top { display: inline-flex; align-items: center; gap: 18px; padding: 12px 34px; border-radius: 999px; background: #ffe4e0; color: #b82b2b; font-size: 32px; font-weight: 600; }
+        .s01-pause-icon { width: 38px; height: 38px; overflow: visible; }
+        .s01-myth-box { position: relative; padding: 36px 76px; border-radius: 36px; background: #ffffff; border: 5px solid #e8ebf2; box-shadow: 0 24px 60px rgba(15, 26, 48, 0.08); opacity: 0; }
+        .s01-myth-text { font-size: 92px; font-weight: 700; color: #0f1a30; letter-spacing: -0.02em; }
+        .s01-slash-svg { position: absolute; left: -24px; top: -12px; width: calc(100% + 48px); height: calc(100% + 24px); overflow: visible; pointer-events: none; }
+        .s01-myth-caption { font-size: 44px; font-weight: 600; color: #0b6652; text-align: center; max-width: 1180px; opacity: 0; }
+
+        /* ZONE C: Variable-Axis Hero Title Lockup */
+        .s01-zone-c { background: #0f1a30; display: flex; flex-direction: column; align-items: center; justify-content: center; opacity: 0; }
+        .s01-c-glow { position: absolute; width: 1120px; height: 1120px; border-radius: 50%; background: radial-gradient(circle, rgba(18, 151, 122, 0.32) 0%, rgba(15, 26, 48, 0) 68%); pointer-events: none; }
+        .s01-c-orbit { position: absolute; width: 980px; height: 980px; pointer-events: none; }
+        .s01-brand-pill { display: inline-flex; align-items: center; gap: 18px; padding: 14px 34px; border-radius: 999px; background: rgba(255, 255, 255, 0.1); border: 2px solid rgba(213, 241, 232, 0.25); margin-bottom: 34px; opacity: 0; }
+        .s01-brand-logo { width: 46px; height: 46px; overflow: visible; }
+        .s01-brand-pill span { font-size: 30px; font-weight: 600; color: #d5f1e8; letter-spacing: 0.03em; }
+        .s01-hero-title { font-size: 152px; font-weight: 700; line-height: 1.02; letter-spacing: -0.025em; color: #ffffff; text-align: center; font-variation-settings: "wght" 320; position: relative; z-index: 2; opacity: 0; }
+        .s01-hero-underline { width: 680px; height: 36px; margin-top: -8px; margin-bottom: 36px; overflow: visible; }
+        .s01-hero-sub { display: flex; align-items: center; gap: 24px; opacity: 0; }
+        .s01-pill-teal { padding: 16px 38px; border-radius: 999px; background: #12977a; color: #ffffff; font-size: 38px; font-weight: 700; }
+        .s01-pill-vs { font-size: 36px; font-weight: 700; color: #fcbf10; }
+        .s01-pill-coral { padding: 16px 38px; border-radius: 999px; background: #b82b2b; color: #ffffff; font-size: 38px; font-weight: 700; }
+        .s01-c-question { margin-top: 42px; font-size: 38px; font-weight: 500; color: #d5f1e8; text-align: center; max-width: 1120px; opacity: 0; }
+      </style>
+      <div data-hf-id="hf-qdxc" id="s01-root" data-composition-id="s01" data-width="1920" data-height="1080">
+        <!-- ZONE A: Generative Animated Meal Bowl + Halting Spoon + Clamping Padlock -->
+        <div data-hf-id="hf-odki" class="s01-zone" id="s01-za" data-layout-allow-overflow>
+          <div data-hf-id="hf-w2ve" class="s01-bg-grid" data-layout-ignore></div>
+          <div data-hf-id="hf-n7nh" class="s01-blob s01-blob-a" id="s01-ba" data-layout-ignore></div>
+          <div data-hf-id="hf-ctet" class="s01-blob s01-blob-b" id="s01-bb" data-layout-ignore></div>
+          <div data-hf-id="hf-t87h" class="s01-kicker" id="s01-kicker">Modul 1 · Lesson 1.1</div>
+          <div data-hf-id="hf-dkfe" class="s01-headline" id="s01-hl">
+            <span data-hf-id="hf-in1d" class="s01-wd" id="s01-w0">Bunda,</span>
+            <span data-hf-id="hf-8iak" class="s01-wd" id="s01-w1">Ayah,</span><br data-hf-id="hf-x5px" />
+            <span data-hf-id="hf-p9nd" class="s01-wd" id="s01-w2">pernah</span>
+            <span data-hf-id="hf-scrt" class="s01-wd" id="s01-w3">nggak</span><span data-hf-id="hf-h7zc" class="s01-qmark" id="s01-qm">?</span>
+          </div>
+          <div data-hf-id="hf-vzu8" class="s01-subline" id="s01-sub1">
+            Mangkuk sudah ditata rapi, lauk favoritnya juga ada...
+          </div>
+          <div data-hf-id="hf-cq5f" class="s01-subline-2" id="s01-sub2">
+            Eh, baru sendok mendekat,<br data-hf-id="hf-rsrt" />
+            <span data-hf-id="hf-daq7" class="s01-hl-wrap">
+              <span data-hf-id="hf-vtsh" class="s01-hl-bar" id="s01-hbar" data-layout-ignore></span>
+              <span data-hf-id="hf-kdn4" class="s01-hl-txt">mulut si kecil menutup rapat.</span>
+            </span>
+          </div>
+
+          <div data-hf-id="hf-45k2" class="s01-stage-art" id="s01-art" data-layout-allow-overflow>
+            <div data-hf-id="hf-lcjo" class="s01-placemat" id="s01-mat" data-layout-ignore></div>
+
+            <!-- Generative Animated Meal Bowl & Approaching Spoon Vector -->
+            <div data-hf-id="hf-m87e" class="s01-bowl-actor" id="s01-bowl" data-layout-ignore>
+              <svg data-hf-id="hf-q54t" class="s01-bowl-svg" viewBox="0 0 690 640" role="img" aria-label="Ilustrasi vektor animasi mangkuk makan bergizi dan sendok mendekat">
+                <!-- Ambient warm tabletop shadow -->
+                <ellipse data-hf-id="hf-s9ry" id="s01-bshad" cx="320" cy="528" rx="196" ry="30" fill="#0F1A30" opacity="0.11" />
+
+                <!-- Rising Steam Curls -->
+                <g data-hf-id="hf-rif6" id="s01-steam-group">
+                  <path data-hf-id="hf-w4sq" id="s01-st1" d="M 225 224 Q 198 184 228 144 Q 252 110 226 76" fill="none" stroke="#12977A" stroke-width="10" stroke-linecap="round" opacity="0.52" />
+                  <path data-hf-id="hf-i08o" id="s01-st2" d="M 320 212 Q 290 166 322 122 Q 348 84 320 46" fill="none" stroke="#12977A" stroke-width="12" stroke-linecap="round" opacity="0.65" />
+                  <path data-hf-id="hf-azbf" id="s01-st3" d="M 412 224 Q 388 186 414 146 Q 436 112 412 78" fill="none" stroke="#12977A" stroke-width="10" stroke-linecap="round" opacity="0.52" />
+                </g>
+
+                <!-- Floating Flavor Sparkles -->
+                <g data-hf-id="hf-gvgh" id="s01-sparks" opacity="0.85">
+                  <circle data-hf-id="hf-ov7z" id="s01-sp1" cx="136" cy="240" r="10" fill="#FCBF10" />
+                  <rect data-hf-id="hf-en1n" id="s01-sp2" x="506" y="180" width="16" height="32" rx="8" fill="#12977A" />
+                  <circle data-hf-id="hf-5y85" id="s01-sp3" cx="540" cy="410" r="9" fill="#FF5757" />
+                </g>
+
+                <!-- Warm Food Mound & Layered Nutritious Garnishes -->
+                <g data-hf-id="hf-xmjg" id="s01-food">
+                  <!-- Soft warm rice/broth dome -->
+                  <ellipse data-hf-id="hf-bw8i" cx="320" cy="306" rx="196" ry="56" fill="#FFF2C7" stroke="#0F1A30" stroke-width="7" />
+                  <ellipse data-hf-id="hf-nhcd" cx="320" cy="308" rx="176" ry="42" fill="#FCBF10" />
+                  <!-- Broccoli florets (animated bob) -->
+                  <g data-hf-id="hf-ml22" id="s01-garn-1">
+                    <circle data-hf-id="hf-swav" cx="232" cy="284" r="24" fill="#12977A" stroke="#0F1A30" stroke-width="5" />
+                    <circle data-hf-id="hf-3v3u" cx="256" cy="274" r="22" fill="#0E7C64" stroke="#0F1A30" stroke-width="5" />
+                    <circle data-hf-id="hf-s5xk" cx="244" cy="296" r="18" fill="#12977A" />
+                    <circle data-hf-id="hf-x5wt" cx="238" cy="276" r="6" fill="#D5F1E8" opacity="0.7" />
+                  </g>
+                  <!-- Egg / Tofu golden bite -->
+                  <g data-hf-id="hf-imy1" id="s01-garn-2">
+                    <ellipse data-hf-id="hf-o7sh" cx="324" cy="280" rx="34" ry="22" fill="#FFFFFF" stroke="#0F1A30" stroke-width="5" />
+                    <circle data-hf-id="hf-64km" cx="324" cy="279" r="13" fill="#FCBF10" />
+                  </g>
+                  <!-- Carrot medallions -->
+                  <g data-hf-id="hf-hva8" id="s01-garn-3">
+                    <circle data-hf-id="hf-v0ie" cx="404" cy="288" r="21" fill="#FF5757" stroke="#0F1A30" stroke-width="5" />
+                    <circle data-hf-id="hf-jylh" cx="404" cy="288" r="9" fill="#FFE4E0" opacity="0.65" />
+                    <circle data-hf-id="hf-49gj" cx="372" cy="304" r="16" fill="#E5483F" stroke="#0F1A30" stroke-width="4" />
+                  </g>
+                  <!-- Leaf herbs -->
+                  <circle data-hf-id="hf-u8eq" cx="282" cy="308" r="10" fill="#12977A" />
+                  <circle data-hf-id="hf-ghvw" cx="352" cy="264" r="8" fill="#12977A" />
+                </g>
+
+                <!-- Kidomido Signature Coral Ceramic Bowl -->
+                <g data-hf-id="hf-exg4" id="s01-ceramic">
+                  <!-- Base foot -->
+                  <rect data-hf-id="hf-uh46" x="232" y="486" width="176" height="32" rx="16" fill="#E5483F" stroke="#0F1A30" stroke-width="7" />
+                  <!-- Main curved bowl silhouette -->
+                  <path data-hf-id="hf-fiem" d="M 118 310 H 522 C 516 436 436 502 320 502 C 204 502 124 436 118 310 Z" fill="#FF5757" stroke="#0F1A30" stroke-width="8" stroke-linejoin="round" />
+                  <!-- Subtle ceramic sheen band -->
+                  <path data-hf-id="hf-mi3k" d="M 128 320 H 512 C 507 354 496 382 478 402 C 392 420 248 404 162 384 C 142 365 131 344 128 320 Z" fill="#FFFFFF" opacity="0.18" />
+                  <!-- Rounded lip collar -->
+                  <rect data-hf-id="hf-8ifp" x="108" y="294" width="424" height="30" rx="15" fill="#FF5757" stroke="#0F1A30" stroke-width="7" />
+                  <!-- Gloss highlight stroke -->
+                  <path data-hf-id="hf-t2m5" d="M 156 364 C 166 408 192 442 232 462" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" opacity="0.48" />
+                  <!-- Warm white heart badge on bowl center -->
+                  <path data-hf-id="hf-tyw5" d="M 320 392 C 306 372 276 378 276 402 C 276 426 306 442 320 456 C 334 442 364 426 364 402 C 364 378 334 372 320 392 Z" fill="#FFFFFF" opacity="0.92" />
+                </g>
+
+                <!-- Approaching Geometric Spoon (animates in right at "sendok mendekat" then halts!) -->
+                <g data-hf-id="hf-pdbn" id="s01-spoon-g" opacity="0">
+                  <rect data-hf-id="hf-8pna" x="470" y="138" width="182" height="30" rx="15" fill="#5B6B8F" stroke="#0F1A30" stroke-width="7" />
+                  <path data-hf-id="hf-r6zr" d="M 520 147 H 630" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.4" />
+                  <ellipse data-hf-id="hf-4opp" cx="448" cy="153" rx="52" ry="34" fill="#45557A" stroke="#0F1A30" stroke-width="7" />
+                  <ellipse data-hf-id="hf-jxc0" cx="444" cy="147" rx="34" ry="18" fill="#E8EBF2" opacity="0.45" />
+                  <!-- Tiny golden food scoop on spoon -->
+                  <ellipse data-hf-id="hf-e8q6" cx="446" cy="144" rx="22" ry="13" fill="#FCBF10" />
+                  <circle data-hf-id="hf-q9xp" cx="438" cy="138" r="6" fill="#12977A" />
+                </g>
+
+                <!-- 3 Star-Yellow Halt / Stop Lines when spoon brakes in mid-air -->
+                <g data-hf-id="hf-igy9" id="s01-halt-rays" opacity="0">
+                  <path data-hf-id="hf-mn8c" d="M 366 130 L 336 108" stroke="#FCBF10" stroke-width="10" stroke-linecap="round" />
+                  <path data-hf-id="hf-qvv5" d="M 358 156 L 320 156" stroke="#FF5757" stroke-width="10" stroke-linecap="round" />
+                  <path data-hf-id="hf-10w4" d="M 366 182 L 336 204" stroke="#FCBF10" stroke-width="10" stroke-linecap="round" />
+                </g>
+              </svg>
+            </div>
+
+            <!-- Generative Animated Clamping Padlock Vector (shackle physically snaps shut!) -->
+            <div data-hf-id="hf-3ddj" class="s01-padlock-actor" id="s01-lock" data-layout-ignore>
+              <svg data-hf-id="hf-3hu5" class="s01-padlock-svg" viewBox="0 0 460 480" role="img" aria-label="Ilustrasi vektor animasi gembok menutup rapat">
+                <!-- Soft shadow -->
+                <ellipse data-hf-id="hf-im3d" cx="230" cy="436" rx="132" ry="22" fill="#0F1A30" opacity="0.18" />
+
+                <!-- Blocked crossed spoon behind padlock -->
+                <g data-hf-id="hf-5kt0" id="s01-blocked-spoon">
+                  <rect data-hf-id="hf-qfy6" x="64" y="270" width="332" height="24" rx="12" fill="#5B6B8F" stroke="#0F1A30" stroke-width="6" />
+                  <ellipse data-hf-id="hf-9x3c" cx="80" cy="282" rx="44" ry="28" fill="#E8EBF2" stroke="#0F1A30" stroke-width="6" />
+                </g>
+
+                <!-- Movable Shackle (starts lifted/open, clamps down cleanly!) -->
+                <g data-hf-id="hf-x7g5" id="s01-shackle">
+                  <path data-hf-id="hf-1qtr" d="M 142 216 V 136 A 88 88 0 0 1 318 136 V 216" fill="none" stroke="#0F1A30" stroke-width="48" stroke-linecap="round" />
+                  <path data-hf-id="hf-poid" d="M 142 216 V 136 A 88 88 0 0 1 318 136 V 216" fill="none" stroke="#E8EBF2" stroke-width="32" stroke-linecap="round" />
+                  <path data-hf-id="hf-aped" d="M 148 168 V 136 A 82 82 0 0 1 218 58" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity="0.7" />
+                </g>
+
+                <!-- Padlock Body (squashes on clamp impact!) -->
+                <g data-hf-id="hf-r5gu" id="s01-lock-body">
+                  <rect data-hf-id="hf-81t3" x="90" y="198" width="280" height="222" rx="54" fill="#0F1A30" />
+                  <rect data-hf-id="hf-oqi7" x="104" y="212" width="252" height="194" rx="44" fill="#12977A" stroke="#0F1A30" stroke-width="6" />
+                  <!-- Inner highlight rim -->
+                  <path data-hf-id="hf-sk3a" d="M 134 234 H 326" stroke="#D5F1E8" stroke-width="10" stroke-linecap="round" opacity="0.45" />
+                  <!-- Corner rivets -->
+                  <circle data-hf-id="hf-47fe" cx="136" cy="244" r="8" fill="#0E7C64" />
+                  <circle data-hf-id="hf-g1y1" cx="324" cy="244" r="8" fill="#0E7C64" />
+                  <circle data-hf-id="hf-kiei" cx="136" cy="374" r="8" fill="#0E7C64" />
+                  <circle data-hf-id="hf-e8jt" cx="324" cy="374" r="8" fill="#0E7C64" />
+                  <!-- Keyhole ring + glowing Star Yellow emblem -->
+                  <circle data-hf-id="hf-fv30" id="s01-kh-ring" cx="230" cy="306" r="54" fill="#0F1A30" stroke="#FCBF10" stroke-width="8" />
+                  <circle data-hf-id="hf-ks2o" cx="230" cy="296" r="16" fill="#FCBF10" />
+                  <path data-hf-id="hf-vn12" d="M 220 306 H 240 L 246 336 H 214 Z" fill="#FCBF10" />
+                </g>
+
+                <!-- Snap Impact Halo -->
+                <circle data-hf-id="hf-8qkm" id="s01-lock-ring" cx="230" cy="306" r="110" fill="none" stroke="#FCBF10" stroke-width="12" opacity="0" />
+              </svg>
+            </div>
+
+            <div data-hf-id="hf-k3ii" class="s01-particles" id="s01-pf" data-layout-ignore></div>
+          </div>
+        </div>
+
+        <!-- ZONE B: Pause Before Labeling -->
+        <div data-hf-id="hf-ghw2" class="s01-zone s01-zone-b" id="s01-zb">
+          <div data-hf-id="hf-4i5i" class="s01-myth-top" id="s01-m-eye">
+            <svg data-hf-id="hf-2fji" class="s01-pause-icon" viewBox="0 0 44 44" data-layout-ignore>
+              <circle data-hf-id="hf-g807" cx="22" cy="22" r="20" fill="#B82B2B" />
+              <rect data-hf-id="hf-5svk" id="s01-pbar1" x="14" y="13" width="6" height="18" rx="3" fill="#FFFFFF" />
+              <rect data-hf-id="hf-trde" id="s01-pbar2" x="24" y="13" width="6" height="18" rx="3" fill="#FFFFFF" />
+            </svg>
+            <span data-hf-id="hf-i4x8">Tahan dulu, Bunda &amp; Ayah</span>
+          </div>
+          <div data-hf-id="hf-x6hd" class="s01-myth-box" id="s01-m-box">
+            <div data-hf-id="hf-iiko" class="s01-myth-text">“Si kecil susah makan”</div>
+            <svg data-hf-id="hf-wzxe" class="s01-slash-svg" viewBox="0 0 980 180" preserveAspectRatio="none" data-layout-ignore>
+              <path data-hf-id="hf-6ebz" id="s01-slash-path" d="M 30 142 C 290 88, 690 66, 950 38" fill="none" stroke="#E5483F" stroke-width="18" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div data-hf-id="hf-pobv" class="s01-myth-caption" id="s01-m-cap">
+            Sebelum buru-buru melabeli, yuk pahami dulu apa sebenarnya yang terjadi.
+          </div>
+        </div>
+
+        <!-- ZONE C: Variable-Axis Hero Title Lockup + Inline Animated Kidomido Mark -->
+        <div data-hf-id="hf-x71y" class="s01-zone s01-zone-c" id="s01-zc">
+          <div data-hf-id="hf-w0pw" class="s01-c-glow" id="s01-cglow" data-layout-ignore></div>
+          <svg data-hf-id="hf-efnq" class="s01-c-orbit" id="s01-corbit" viewBox="0 0 980 980" data-layout-ignore>
+            <circle data-hf-id="hf-whz1" cx="490" cy="490" r="420" fill="none" stroke="rgba(213,241,232,0.14)" stroke-width="3" stroke-dasharray="12 18" />
+            <circle data-hf-id="hf-z39w" cx="490" cy="70" r="10" fill="#FCBF10" />
+            <circle data-hf-id="hf-vzfl" cx="910" cy="490" r="8" fill="#12977A" />
+            <circle data-hf-id="hf-v0r9" cx="195" cy="790" r="9" fill="#FF5757" />
+          </svg>
+          <div data-hf-id="hf-rfx2" class="s01-brand-pill" id="s01-bpill">
+            <!-- Official Kidomido Brand Mark (inline animated vector, zero img) -->
+            <svg data-hf-id="hf-pz9h" class="s01-brand-logo" viewBox="62.5 73.8 813 813" role="img" aria-label="Kidomido" data-layout-ignore>
+              <path data-hf-id="hf-5ooh" fill="#ff5757" d="M 178.40625 362.058594 C 177.65625 289.347656 193.398438 236.125 233.125 201.644531 C 275.851562 164.914062 323.828125 154.417969 363.558594 174.65625 C 404.035156 194.894531 423.523438 233.125 416.027344 280.351562 L 399.539062 375.550781 L 499.234375 258.613281 C 535.214844 217.382812 574.195312 194.148438 611.675781 194.148438 C 667.894531 193.398438 711.371094 236.125 711.371094 286.347656 C 711.371094 322.328125 691.882812 349.3125 658.148438 379.296875 L 538.964844 483.492188 L 676.890625 597.433594 C 713.621094 628.914062 731.609375 654.402344 731.609375 689.632812 C 731.609375 747.351562 679.886719 793.078125 618.421875 793.078125 C 574.945312 793.078125 539.714844 775.835938 507.480469 742.105469 L 379.296875 581.691406 L 379.296875 694.878906 C 379.296875 752.601562 338.070312 796.078125 280.351562 796.078125 C 220.382812 796.078125 178.40625 754.097656 178.40625 694.132812 Z" />
+              <path data-hf-id="hf-15l8" id="s01-logo-orbit" fill="#fcbf10" d="M 144.671875 521.722656 C 159.664062 511.226562 174.65625 521.722656 163.414062 538.964844 C 142.425781 562.949219 131.179688 586.1875 140.925781 605.679688 C 157.417969 641.660156 222.632812 659.648438 304.339844 647.65625 C 459.503906 626.667969 608.675781 559.953125 709.121094 484.242188 C 728.613281 469.25 745.105469 484.242188 731.609375 503.730469 C 703.125 544.960938 641.660156 589.9375 572.695312 628.914062 C 459.503906 693.382812 313.332031 730.863281 206.140625 720.367188 C 124.433594 715.121094 70.460938 682.886719 70.460938 625.917969 C 70.460938 585.4375 102.695312 545.710938 144.671875 521.722656 Z" />
+              <path data-hf-id="hf-hakw" id="s01-logo-star" fill="#fcbf10" d="M 766.84375 347.816406 C 776.585938 328.324219 801.324219 329.824219 809.570312 349.3125 L 817.816406 374.800781 L 847.800781 377.050781 C 868.789062 378.546875 874.785156 401.785156 857.542969 413.78125 L 830.558594 431.019531 L 830.558594 456.507812 C 830.558594 478.246094 811.820312 484.992188 794.578125 473.75 L 772.839844 457.257812 L 748.101562 467.75 C 728.613281 475.996094 715.121094 461.753906 721.867188 443.015625 L 732.359375 419.777344 L 712.871094 404.035156 C 697.128906 391.292969 705.375 371.050781 725.613281 368.804688 L 755.597656 369.554688 Z" />
+            </svg>
+            <span data-hf-id="hf-sjna">Kidomido · Course Anti-GTM</span>
+          </div>
+          <div data-hf-id="hf-ssha" class="s01-hero-title" id="s01-htitle">Apa itu GTM?</div>
+          <svg data-hf-id="hf-prh2" class="s01-hero-underline" viewBox="0 0 680 36" data-layout-ignore>
+            <path data-hf-id="hf-u1tv" id="s01-uline" d="M 24 22 Q 340 4 656 20" fill="none" stroke="#FCBF10" stroke-width="14" stroke-linecap="round" />
+          </svg>
+          <div data-hf-id="hf-ng81" class="s01-hero-sub" id="s01-hsub">
+            <div data-hf-id="hf-5uhy" class="s01-pill-teal">Normal</div>
+            <div data-hf-id="hf-q1zd" class="s01-pill-vs">vs</div>
+            <div data-hf-id="hf-7bhi" class="s01-pill-coral">Bermasalah</div>
+          </div>
+          <div data-hf-id="hf-z2u3" class="s01-c-question" id="s01-cq">
+            Kapan menolak makan masih tergolong wajar?
+          </div>
+        </div>
+      </div>
+      <script>
+        (() => {
+          const root = document.getElementById("s01-root");
+          const tl = gsap.timeline({ paused: true });
+
+          // Deterministic celebration / snap sparks
+          const pf = root.querySelector("#s01-pf");
+          const palette = ["#FCBF10", "#FF5757", "#12977A", "#0F1A30"];
+          const prand = (n) => {
+            const x = Math.sin(n * 127.1 + 311.7) * 43758.5453;
+            return x - Math.floor(x);
+          };
+          const parts = [];
+          for (let i = 0; i < 18; i++) {
+            const el = document.createElement("div");
+            el.className = "s01-chip";
+            const sz = 10 + prand(i * 3 + 1) * 14;
+            el.style.width = `${sz}px`;
+            el.style.height = `${sz * 0.68}px`;
+            el.style.background = palette[i % palette.length];
+            pf.appendChild(el);
+            const angle = -Math.PI * 0.55 + (prand(i * 5 + 2) * 2 - 1) * 1.15;
+            const speed = 280 + prand(i * 7 + 3) * 460;
+            parts.push({
+              el,
+              vx: Math.cos(angle) * speed,
+              vy: Math.sin(angle) * speed,
+              spin: (prand(i * 11 + 4) * 2 - 1) * 520,
+            });
+          }
+
+          const prepDraw = (sel) => {
+            const p = root.querySelector(sel);
+            const len = p.getTotalLength();
+            p.style.strokeDasharray = `${len}`;
+            p.style.strokeDashoffset = `${len}`;
+            return p;
+          };
+          const slashPath = prepDraw("#s01-slash-path");
+          const ulinePath = prepDraw("#s01-uline");
+
+          // Initial resting state for animated vector parts (no CSS transform conflicts)
+          gsap.set("#s01-blocked-spoon", { svgOrigin: "230 282", rotation: -14 });
+          gsap.set("#s01-shackle", { y: -42, svgOrigin: "230 160", rotation: -8 });
+          gsap.set("#s01-sp2", { svgOrigin: "514 196", rotation: -24 });
+
+          // ZONE A (0.0–11.4s): Synced to exact VO word timestamps!
+          // "Bunda," (0.30) "Ayah," (1.15) "pernah" (1.96) "nggak?" (2.30)
+          tl.fromTo("#s01-w0", { y: 38, opacity: 0.2 }, { y: 0, opacity: 1, duration: 0.45, ease: "power4.out" }, 0.25);
+          tl.fromTo("#s01-w1", { y: 38, opacity: 0.2 }, { y: 0, opacity: 1, duration: 0.45, ease: "power4.out" }, 1.05);
+          tl.fromTo("#s01-w2", { y: 38, opacity: 0.2 }, { y: 0, opacity: 1, duration: 0.4, ease: "power4.out" }, 1.85);
+          tl.fromTo("#s01-w3", { y: 38, opacity: 0.2 }, { y: 0, opacity: 1, duration: 0.4, ease: "power4.out" }, 2.2);
+          tl.fromTo("#s01-qm", { scale: 0.2, rotation: -22, opacity: 0 }, { scale: 1, rotation: 0, opacity: 1, duration: 0.5, ease: "back.out(2.2)", immediateRender: false }, 2.35);
+
+          // Living ambient background + spinning placemat + steam curls + bouncing garnishes
+          tl.to("#s01-ba", { x: 40, y: 24, duration: 5.2, yoyo: true, repeat: 1, ease: "sine.inOut" }, 0);
+          tl.to("#s01-bb", { x: -36, y: -26, duration: 5.2, yoyo: true, repeat: 1, ease: "sine.inOut" }, 0);
+          tl.to("#s01-mat", { rotation: 30, duration: 11.2, ease: "none" }, 0);
+          tl.to("#s01-st1, #s01-st2, #s01-st3", { y: -24, opacity: 0.14, duration: 1.5, stagger: 0.22, yoyo: true, repeat: 4, ease: "sine.inOut" }, 0);
+          tl.to("#s01-sp1", { y: -16, scale: 1.2, svgOrigin: "136 240", duration: 1.8, yoyo: true, repeat: 4, ease: "sine.inOut" }, 0.2);
+          tl.to("#s01-sp2", { rotation: 18, y: 12, svgOrigin: "514 196", duration: 2.1, yoyo: true, repeat: 3, ease: "sine.inOut" }, 0.4);
+          tl.to("#s01-sp3", { y: -14, scale: 1.15, svgOrigin: "540 410", duration: 1.6, yoyo: true, repeat: 4, ease: "sine.inOut" }, 0.6);
+
+          // "Mangkuk sudah ditata rapi, lauk favoritnya juga ada." (3.03–6.53s)
+          tl.fromTo("#s01-sub1", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.55, ease: "power3.out", immediateRender: false }, 2.95);
+          tl.fromTo("#s01-garn-1", { y: -16, scale: 0.85, svgOrigin: "244 284" }, { y: 0, scale: 1, duration: 0.5, ease: "back.out(2)" }, 3.2);
+          tl.fromTo("#s01-garn-2", { y: -18, scale: 0.85, svgOrigin: "324 280" }, { y: 0, scale: 1, duration: 0.5, ease: "back.out(2)" }, 4.6);
+          tl.fromTo("#s01-garn-3", { y: -16, scale: 0.85, svgOrigin: "400 292" }, { y: 0, scale: 1, duration: 0.5, ease: "back.out(2)" }, 5.1);
+          tl.to("#s01-ceramic, #s01-food", { y: -10, duration: 1.8, yoyo: true, repeat: 1, ease: "sine.inOut" }, 2.6);
+
+          // "Eh, baru sendok mendekat," (6.83–8.85s) -> Spoon glides in & brakes in mid-air!
+          tl.to("#s01-sub1", { y: -24, opacity: 0, duration: 0.35, ease: "power2.in" }, 6.75);
+          tl.fromTo("#s01-sub2", { y: 34, opacity: 0 }, { y: 0, opacity: 1, duration: 0.55, ease: "power3.out", immediateRender: false }, 7.05);
+          tl.fromTo(
+            "#s01-spoon-g",
+            { x: 240, y: -40, rotation: 16, svgOrigin: "540 153", opacity: 0 },
+            { x: -34, y: 12, rotation: -6, svgOrigin: "540 153", opacity: 1, duration: 1.05, ease: "power3.out", immediateRender: false },
+            7.45,
+          );
+          tl.to("#s01-spoon-g", { x: -24, rotation: -2, duration: 0.14, yoyo: true, repeat: 2, ease: "power2.inOut" }, 8.55);
+          tl.fromTo("#s01-halt-rays", { scale: 0.5, svgOrigin: "366 156", opacity: 0 }, { scale: 1.08, svgOrigin: "366 156", opacity: 1, duration: 0.32, ease: "back.out(2)", immediateRender: false }, 8.52);
+
+          // "mulut si kecil malah menutup rapat." (9.09–11.21s) -> Padlock flies in & CLAMPS SHUT!
+          const bowlEl = root.querySelector("#s01-bowl");
+          const lockEl = root.querySelector("#s01-lock");
+          const steamEl = root.querySelector("#s01-steam-group");
+          const rd = { p: 0 };
+          tl.fromTo(
+            rd,
+            { p: 0 },
+            {
+              p: 1,
+              duration: 0.85,
+              ease: "back.out(1.4)",
+              onUpdate: () => {
+                const p = rd.p;
+                const lx = 680 * (1 - p);
+                const lrot = -12 * (1 - p);
+                lockEl.style.transform = `translate3d(${lx}px, 0, 0) rotate(${lrot}deg)`;
+                lockEl.style.opacity = String(p === 0 ? 0 : Math.min(1, p * 4.5));
+                const vp = Math.min(1, Math.max(0, (p - 0.12) / 0.5));
+                const bx = -140 * vp;
+                const brot = -9 * vp;
+                const bscale = 1 - 0.2 * vp;
+                bowlEl.style.transform = `translate3d(${bx}px, ${18 * vp}px, 0) rotate(${brot}deg) scale(${bscale})`;
+                bowlEl.style.opacity = String(1 - 0.56 * vp);
+                steamEl.style.opacity = String(Math.max(0, 1 - vp * 2));
+              },
+            },
+            9.05,
+          );
+          // Shackle physically snaps shut + lock body squashes + golden shockwave ring + sparks!
+          tl.to("#s01-shackle", { y: 0, rotation: 0, svgOrigin: "230 160", duration: 0.24, ease: "power4.in" }, 9.75);
+          tl.to("#s01-lock-body", { scaleX: 1.08, scaleY: 0.92, svgOrigin: "230 310", duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out" }, 9.97);
+          tl.fromTo("#s01-lock-ring", { scale: 0.55, svgOrigin: "230 306", opacity: 0.9 }, { scale: 1.65, svgOrigin: "230 306", opacity: 0, duration: 0.55, ease: "power3.out", immediateRender: false }, 9.97);
+          tl.fromTo("#s01-hbar", { scaleX: 0, opacity: 1 }, { scaleX: 1, opacity: 1, duration: 0.72, ease: "power3.out", immediateRender: false }, 9.95);
+
+          const burst = { T: 0 };
+          const FLIGHT = 1.1;
+          const G = 1250;
+          tl.fromTo(
+            burst,
+            { T: 0 },
+            {
+              T: 1,
+              duration: FLIGHT,
+              ease: "none",
+              onUpdate: () => {
+                const t = burst.T * FLIGHT;
+                const fade = burst.T === 0 || burst.T >= 0.99 ? 0 : Math.min(1, (1 - burst.T) / 0.3);
+                parts.forEach((p) => {
+                  const x = p.vx * t;
+                  const y = p.vy * t + 0.5 * G * t * t;
+                  p.el.style.transform = `translate(${x}px, ${y}px) rotate(${p.spin * t}deg)`;
+                  p.el.style.opacity = String(fade);
+                });
+              },
+            },
+            9.96,
+          );
+
+          // ZONE B (11.35–15.65s): "Sebelum buru-buru bilang si kecil susah makan, yuk kita pahami dulu:"
+          tl.to("#s01-za", { y: -120, opacity: 0, duration: 0.42, ease: "power3.in" }, 11.25);
+          tl.fromTo("#s01-zb", { y: 90, opacity: 0 }, { y: 0, opacity: 1, duration: 0.52, ease: "power4.out", immediateRender: false }, 11.35);
+          tl.fromTo("#s01-m-box", { scale: 0.9, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.48, ease: "back.out(1.4)", immediateRender: false }, 11.55);
+          tl.to("#s01-pbar1, #s01-pbar2", { scaleY: 1.15, transformOrigin: "50% 50%", duration: 0.4, stagger: 0.1, yoyo: true, repeat: 3, ease: "sine.inOut" }, 11.7);
+          tl.to(slashPath, { strokeDashoffset: 0, duration: 0.55, ease: "power3.out" }, 13.02);
+          tl.to("#s01-m-box", { rotation: -2, duration: 0.16, yoyo: true, repeat: 1, ease: "power2.out" }, 13.12);
+          tl.fromTo("#s01-m-cap", { y: 26, opacity: 0 }, { y: 0, opacity: 1, duration: 0.52, ease: "power3.out", immediateRender: false }, 14.0);
+
+          // ZONE C (15.65–21.6s): "GTM itu apa, sih, dan kapan nolak makan masih tergolong wajar?"
+          tl.fromTo("#s01-zc", { clipPath: "circle(0% at 50% 50%)", opacity: 1 }, { clipPath: "circle(85% at 50% 50%)", opacity: 1, duration: 0.72, ease: "power3.inOut", immediateRender: false }, 15.45);
+          tl.to("#s01-zb", { opacity: 0, duration: 0.05 }, 16.18);
+          tl.fromTo("#s01-bpill", { y: -24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.48, ease: "power3.out", immediateRender: false }, 15.65);
+          tl.to("#s01-logo-star", { scale: 1.18, rotation: 16, svgOrigin: "785 405", duration: 1.1, yoyo: true, repeat: 3, ease: "sine.inOut" }, 16.0);
+
+          const wObj = { w: 320 };
+          const hTitle = root.querySelector("#s01-htitle");
+          tl.fromTo("#s01-htitle", { scale: 0.86, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.65, ease: "power4.out", immediateRender: false }, 15.72);
+          tl.to(
+            wObj,
+            {
+              w: 700,
+              duration: 1.05,
+              ease: "power3.out",
+              onUpdate: () => {
+                hTitle.style.fontVariationSettings = `"wght" ${Math.round(wObj.w)}`;
+              },
+            },
+            15.75,
+          );
+          tl.to(ulinePath, { strokeDashoffset: 0, duration: 0.6, ease: "power2.out" }, 16.45);
+          tl.fromTo("#s01-hsub", { y: 34, opacity: 0 }, { y: 0, opacity: 1, duration: 0.55, ease: "back.out(1.4)", immediateRender: false }, 17.85);
+          tl.fromTo("#s01-cq", { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.55, ease: "power2.out", immediateRender: false }, 18.4);
+          tl.to("#s01-corbit", { rotation: 34, duration: 6.2, ease: "none" }, 15.5);
+          tl.to("#s01-cglow", { scale: 1.08, duration: 2.8, yoyo: true, repeat: 1, ease: "sine.inOut" }, 15.8);
+          tl.to("#s01-hsub", { scale: 1.04, y: -8, duration: 1.4, yoyo: true, repeat: 1, ease: "sine.inOut" }, 18.6);
+
+          window.__timelines = window.__timelines || {};
+          window.__timelines["s01"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

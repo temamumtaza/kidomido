@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>s05 — Food Neophobia: Sistem Keamanan Bawaan Otak Anak</title>
+  </head>
+  <body>
+    <template>
+      <style>
+        #s05-root {
+          position: relative;
+          width: 1920px;
+          height: 1080px;
+          overflow: hidden;
+          background: #0f1a30;
+          font-family: "Fredoka", system-ui, sans-serif;
+          color: #ffffff;
+        }
+        .s05-zone {
+          position: absolute;
+          inset: 0;
+        }
+
+        /* ZONE A: Generative Animated Brain-Shield Radar on Deep Navy */
+        .s05-za {
+          background: #0f1a30;
+        }
+        .s05-radar-svg {
+          position: absolute;
+          left: 110px;
+          top: 90px;
+          width: 820px;
+          height: 820px;
+          pointer-events: none;
+        }
+        .s05-shield-wrap {
+          position: absolute;
+          left: 235px;
+          top: 210px;
+          width: 570px;
+          height: 570px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+        .s05-shield-svg {
+          width: 100%;
+          height: 100%;
+          overflow: visible;
+        }
+        .s05-a-copy {
+          position: absolute;
+          left: 960px;
+          top: 210px;
+          width: 850px;
+        }
+        .s05-a-pill {
+          display: inline-block;
+          padding: 12px 30px;
+          border-radius: 999px;
+          background: rgba(18, 151, 122, 0.28);
+          border: 2px solid #12977a;
+          color: #d5f1e8;
+          font-size: 30px;
+          font-weight: 600;
+          margin-bottom: 24px;
+        }
+        .s05-a-lead {
+          font-size: 46px;
+          font-weight: 500;
+          color: #d5f1e8;
+          line-height: 1.3;
+          margin-bottom: 18px;
+        }
+        .s05-a-title {
+          font-size: 98px;
+          font-weight: 700;
+          line-height: 1.04;
+          color: #fcbf10;
+          margin-bottom: 26px;
+        }
+        .s05-a-desc {
+          font-size: 40px;
+          font-weight: 500;
+          line-height: 1.35;
+          color: #ffffff;
+          opacity: 0;
+        }
+
+        /* ZONE B: 142 Articles Radial Telemetry */
+        .s05-zb {
+          background: #fff8e3;
+          color: #0f1a30;
+          opacity: 0;
+        }
+        .s05-b-dots {
+          position: absolute;
+          inset: 0;
+          background-image: radial-gradient(rgba(201, 147, 0, 0.16) 2.5px, transparent 2.5px);
+          background-size: 44px 44px;
+          pointer-events: none;
+        }
+        .s05-telemetry-box {
+          position: absolute;
+          left: 120px;
+          top: 190px;
+          width: 660px;
+          height: 660px;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+        }
+        .s05-arc-svg {
+          position: absolute;
+          inset: 0;
+          width: 100%;
+          height: 100%;
+          overflow: visible;
+        }
+        .s05-num-142 {
+          font-size: 196px;
+          font-weight: 700;
+          line-height: 0.92;
+          color: #0f1a30;
+          font-variant-numeric: tabular-nums;
+          z-index: 2;
+        }
+        .s05-num-sub {
+          font-size: 36px;
+          font-weight: 700;
+          color: #0b6652;
+          margin-top: 10px;
+          z-index: 2;
+        }
+        .s05-num-ref {
+          font-size: 28px;
+          font-weight: 600;
+          color: #45557a;
+          margin-top: 6px;
+          z-index: 2;
+        }
+        .s05-b-copy {
+          position: absolute;
+          left: 860px;
+          top: 230px;
+          width: 940px;
+        }
+        .s05-b-kicker {
+          display: inline-block;
+          padding: 12px 30px;
+          border-radius: 999px;
+          background: #0f1a30;
+          color: #fcbf10;
+          font-size: 30px;
+          font-weight: 700;
+          margin-bottom: 28px;
+        }
+        .s05-b-head {
+          font-size: 80px;
+          font-weight: 700;
+          line-height: 1.1;
+          color: #0f1a30;
+          margin-bottom: 18px;
+        }
+        .s05-b-uline {
+          width: 580px;
+          height: 28px;
+          margin-bottom: 28px;
+          overflow: visible;
+        }
+        .s05-b-body {
+          font-size: 40px;
+          font-weight: 500;
+          line-height: 1.38;
+          color: #1a2744;
+          opacity: 0;
+        }
+
+        /* ZONE C: Winding Stepping-Stone Journey */
+        .s05-zc {
+          background: #0e7c64;
+          color: #ffffff;
+          opacity: 0;
+        }
+        .s05-c-head {
+          position: absolute;
+          left: 110px;
+          top: 76px;
+          width: 1700px;
+          display: flex;
+          align-items: flex-end;
+          justify-content: space-between;
+        }
+        .s05-c-title {
+          font-size: 70px;
+          font-weight: 700;
+          line-height: 1.1;
+          color: #ffffff;
+        }
+        .s05-c-title .sun {
+          color: #fcbf10;
+        }
+        .s05-c-sub {
+          font-size: 32px;
+          font-weight: 600;
+          color: #d5f1e8;
+          padding: 12px 28px;
+          border-radius: 999px;
+          background: rgba(15, 26, 48, 0.34);
+        }
+        .s05-road-stage {
+          position: absolute;
+          left: 0;
+          top: 240px;
+          width: 1920px;
+          height: 760px;
+        }
+        .s05-road-svg {
+          position: absolute;
+          inset: 0;
+          width: 100%;
+          height: 100%;
+          overflow: visible;
+        }
+        .s05-milestone {
+          position: absolute;
+          width: 470px;
+          padding: 30px 36px;
+          border-radius: 34px;
+          background: #ffffff;
+          color: #0f1a30;
+          box-shadow: 0 24px 48px rgba(15, 26, 48, 0.22);
+          opacity: 0;
+        }
+        .s05-ms-age {
+          display: inline-block;
+          padding: 8px 24px;
+          border-radius: 999px;
+          font-size: 32px;
+          font-weight: 700;
+          margin-bottom: 12px;
+        }
+        .s05-ms-h {
+          font-size: 40px;
+          font-weight: 700;
+          color: #0f1a30;
+          margin-bottom: 8px;
+        }
+        .s05-ms-p {
+          font-size: 30px;
+          font-weight: 500;
+          color: #45557a;
+          line-height: 1.3;
+        }
+        .s05-ms1 { left: 96px; top: 380px; border: 5px solid #fcbf10; }
+        .s05-ms2 { left: 725px; top: 44px; border: 5px solid #12977a; }
+        .s05-ms3 { left: 1345px; top: 380px; border: 5px solid #d5f1e8; }
+
+        .s05-cite {
+          position: absolute;
+          right: 76px;
+          bottom: 34px;
+          font-size: 22px;
+          font-weight: 500;
+          color: rgba(255, 255, 255, 0.8);
+          z-index: 20;
+        }
+      </style>
+
+      <div data-hf-id="hf-848w" id="s05-root" data-composition-id="s05" data-width="1920" data-height="1080">
+        <!-- ZONE A: Generative Animated Brain-Shield Radar (0–11.3s) -->
+        <div data-hf-id="hf-l3d5" class="s05-zone s05-za" id="s05-za">
+          <svg data-hf-id="hf-j2k8" class="s05-radar-svg" id="s05-radar" viewBox="0 0 820 820" data-layout-ignore>
+            <circle data-hf-id="hf-u0js" cx="410" cy="410" r="370" fill="none" stroke="rgba(213,241,232,0.16)" stroke-width="4" stroke-dasharray="14 16" />
+            <circle data-hf-id="hf-1ipw" cx="410" cy="410" r="285" fill="none" stroke="rgba(18,151,122,0.34)" stroke-width="5" />
+            <circle data-hf-id="hf-4m35" cx="410" cy="410" r="200" fill="rgba(18,151,122,0.14)" />
+            <circle data-hf-id="hf-v3n7" cx="410" cy="40" r="12" fill="#FCBF10" />
+            <circle data-hf-id="hf-al43" cx="780" cy="410" r="10" fill="#12977A" />
+            <circle data-hf-id="hf-aih1" cx="148" cy="672" r="11" fill="#FF5757" />
+          </svg>
+
+          <!-- Generative Animated Neural Brain-Shield Vector (synapse pulses + energy aura + sprout core) -->
+          <div data-hf-id="hf-je8v" class="s05-shield-wrap" id="s05-shield" data-layout-ignore>
+            <svg data-hf-id="hf-rso0" class="s05-shield-svg" viewBox="0 0 500 520" role="img" aria-label="Ilustrasi vektor perisai otak pelindung food neophobia">
+              <defs data-hf-id="hf-mh0t">
+                <linearGradient data-hf-id="hf-j08r" id="s05-sh-grad" x1="0" y1="0" x2="0" y2="1">
+                  <stop data-hf-id="hf-83x2" offset="0%" stop-color="#12977A" />
+                  <stop data-hf-id="hf-0stn" offset="100%" stop-color="#0E7C64" />
+                </linearGradient>
+              </defs>
+              <!-- Pulsing outer golden energy barrier -->
+              <path data-hf-id="hf-aoua" id="s05-aura" d="M 250 32 L 424 100 V 252 C 424 366 346 446 250 486 C 154 446 76 366 76 252 V 100 Z" fill="none" stroke="#FCBF10" stroke-width="10" opacity="0.55" />
+
+              <!-- Main Protective Shield Armor -->
+              <path data-hf-id="hf-ao76" d="M 250 54 L 404 114 V 250 C 404 352 334 424 250 462 C 166 424 96 352 96 250 V 114 Z" fill="url(#s05-sh-grad)" stroke="#FCBF10" stroke-width="12" stroke-linejoin="round" />
+              <!-- Inner Navy Brain Chamber -->
+              <path data-hf-id="hf-9wrw" d="M 250 84 L 378 134 V 248 C 378 334 318 394 250 428 C 182 394 122 334 122 248 V 134 Z" fill="#0F1A30" stroke="#D5F1E8" stroke-width="4" opacity="0.96" />
+
+              <!-- Stylized Geometric Brain Hemispheres -->
+              <g data-hf-id="hf-gszy" id="s05-brain-net">
+                <!-- Left hemisphere -->
+                <path data-hf-id="hf-qoqm" id="s05-hem-l" d="M 240 162 C 204 148 164 176 168 214 C 150 232 154 270 180 282 C 176 312 208 338 240 322 Z" fill="rgba(18,151,122,0.28)" stroke="#66E0C2" stroke-width="7" stroke-linejoin="round" />
+                <!-- Right hemisphere -->
+                <path data-hf-id="hf-p67m" id="s05-hem-r" d="M 260 162 C 296 148 336 176 332 214 C 350 232 346 270 320 282 C 324 312 292 338 260 322 Z" fill="rgba(18,151,122,0.28)" stroke="#66E0C2" stroke-width="7" stroke-linejoin="round" />
+                <!-- Neural circuit branches -->
+                <path data-hf-id="hf-p59v" d="M 192 202 Q 214 218 232 204" fill="none" stroke="#D5F1E8" stroke-width="5" stroke-linecap="round" />
+                <path data-hf-id="hf-2oha" d="M 184 254 Q 212 242 232 262" fill="none" stroke="#D5F1E8" stroke-width="5" stroke-linecap="round" />
+                <path data-hf-id="hf-h1mq" d="M 308 202 Q 286 218 268 204" fill="none" stroke="#D5F1E8" stroke-width="5" stroke-linecap="round" />
+                <path data-hf-id="hf-r4oj" d="M 316 254 Q 288 242 268 262" fill="none" stroke="#D5F1E8" stroke-width="5" stroke-linecap="round" />
+                <!-- Firing Synaptic Pulse Nodes -->
+                <circle data-hf-id="hf-yriy" class="s05-syn" id="s05-sy1" cx="192" cy="202" r="10" fill="#FCBF10" />
+                <circle data-hf-id="hf-msvw" class="s05-syn" id="s05-sy2" cx="308" cy="202" r="10" fill="#FCBF10" />
+                <circle data-hf-id="hf-5gkc" class="s05-syn" id="s05-sy3" cx="184" cy="254" r="9" fill="#FF5757" />
+                <circle data-hf-id="hf-3oli" class="s05-syn" id="s05-sy4" cx="316" cy="254" r="9" fill="#FF5757" />
+                <circle data-hf-id="hf-kva1" class="s05-syn" id="s05-sy5" cx="250" cy="238" r="13" fill="#FCBF10" stroke="#FFFFFF" stroke-width="4" />
+              </g>
+
+              <!-- Protected Sprout Emblem at Base of Shield -->
+              <g data-hf-id="hf-729q" id="s05-leaf-badge">
+                <circle data-hf-id="hf-z0hd" cx="250" cy="368" r="32" fill="#D5F1E8" stroke="#0F1A30" stroke-width="5" />
+                <path data-hf-id="hf-0wz1" d="M 250 384 V 354" stroke="#0E7C64" stroke-width="5" stroke-linecap="round" />
+                <path data-hf-id="hf-g783" d="M 250 368 C 236 368 228 358 232 348 C 244 348 250 356 250 368 Z" fill="#12977A" />
+                <path data-hf-id="hf-6ebv" d="M 250 362 C 254 348 266 344 274 352 C 270 364 258 368 250 362 Z" fill="#0E7C64" />
+              </g>
+            </svg>
+          </div>
+
+          <div data-hf-id="hf-au26" class="s05-a-copy">
+            <div data-hf-id="hf-es9z" class="s05-a-pill">Bukan tanda bahaya</div>
+            <div data-hf-id="hf-mdpn" class="s05-a-lead">Ada fase normal bernama:</div>
+            <div data-hf-id="hf-1swk" class="s05-a-title" id="s05-atitle">Food Neophobia</div>
+            <div data-hf-id="hf-pz9n" class="s05-a-desc" id="s05-adesc">
+              Sikap alami anak yang ekstra hati-hati saat bertemu rasa, warna, atau tekstur makanan baru.
+            </div>
+          </div>
+        </div>
+
+        <!-- ZONE B: 142 Articles Radial Telemetry (11.3–22.7s) -->
+        <div data-hf-id="hf-i73t" class="s05-zone s05-zb" id="s05-zb">
+          <div data-hf-id="hf-sr0l" class="s05-b-dots" data-layout-ignore></div>
+
+          <div data-hf-id="hf-z2x4" class="s05-telemetry-box">
+            <svg data-hf-id="hf-p3lr" class="s05-arc-svg" viewBox="0 0 660 660" data-layout-ignore>
+              <circle data-hf-id="hf-7fol" cx="330" cy="330" r="285" fill="#FFFFFF" stroke="#FFE7A6" stroke-width="22" />
+              <circle data-hf-id="hf-6xiw" id="s05-arc" cx="330" cy="330" r="285" fill="none" stroke="#12977A" stroke-width="24" stroke-linecap="round" transform="rotate(-90 330 330)" />
+            </svg>
+            <div data-hf-id="hf-73u3" class="s05-num-142" id="s05-n142">0</div>
+            <div data-hf-id="hf-pr9i" class="s05-num-sub">Artikel Ilmiah</div>
+            <div data-hf-id="hf-s6x8" class="s05-num-ref">Del Campo et al., 2024</div>
+          </div>
+
+          <div data-hf-id="hf-hp7r" class="s05-b-copy">
+            <div data-hf-id="hf-d2hl" class="s05-b-kicker">Warisan Evolusi Manusia</div>
+            <div data-hf-id="hf-5bia" class="s05-b-head">Sistem keamanan bawaan otak</div>
+            <svg data-hf-id="hf-usk1" class="s05-b-uline" viewBox="0 0 580 28" data-layout-ignore>
+              <path data-hf-id="hf-0741" id="s05-bul" d="M 8 18 Q 290 2 572 16" fill="none" stroke="#12977A" stroke-width="12" stroke-linecap="round" />
+            </svg>
+            <div data-hf-id="hf-nee2" class="s05-b-body" id="s05-bbody">
+              Melindungi balita agar tidak asal memasukkan sembarang benda atau makanan asing ke mulut saat mulai aktif menjelajah.
+            </div>
+          </div>
+        </div>
+
+        <!-- ZONE C: Winding Stepping-Stone Journey (22.7–32.2s) -->
+        <div data-hf-id="hf-k8rx" class="s05-zone s05-zc" id="s05-zc">
+          <div data-hf-id="hf-42nt" class="s05-c-head">
+            <div data-hf-id="hf-ol2d" class="s05-c-title">
+              Kapan fase ini <span data-hf-id="hf-05of" class="sun">mulai menguat?</span>
+            </div>
+            <div data-hf-id="hf-fwe3" class="s05-c-sub">Makin lancar jalan · makin berani menjelajah</div>
+          </div>
+
+          <div data-hf-id="hf-s88c" class="s05-road-stage">
+            <svg data-hf-id="hf-dof6" class="s05-road-svg" viewBox="0 0 1920 760" data-layout-ignore>
+              <path data-hf-id="hf-jl7p" d="M 140 310 C 460 110, 620 490, 960 390 C 1280 295, 1420 120, 1780 300" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="46" stroke-linecap="round" />
+              <path data-hf-id="hf-haw0" id="s05-road" d="M 140 310 C 460 110, 620 490, 960 390 C 1280 295, 1420 120, 1780 300" fill="none" stroke="#FCBF10" stroke-width="12" stroke-linecap="round" />
+              <circle data-hf-id="hf-lkw5" id="s05-pin1" cx="330" cy="245" r="24" fill="#FCBF10" stroke="#0F1A30" stroke-width="7" opacity="0" />
+              <circle data-hf-id="hf-arwq" id="s05-pin2" cx="960" cy="390" r="24" fill="#FFFFFF" stroke="#0F1A30" stroke-width="7" opacity="0" />
+              <circle data-hf-id="hf-iki3" id="s05-pin3" cx="1580" cy="235" r="24" fill="#D5F1E8" stroke="#0F1A30" stroke-width="7" opacity="0" />
+              <g data-hf-id="hf-tjiv" id="s05-fp1" opacity="0">
+                <ellipse data-hf-id="hf-m5xb" cx="470" cy="242" rx="14" ry="8" fill="#FFFFFF" transform="rotate(24 470 242)" />
+                <ellipse data-hf-id="hf-oq9y" cx="505" cy="276" rx="14" ry="8" fill="#FFFFFF" transform="rotate(32 505 276)" />
+              </g>
+              <g data-hf-id="hf-zzp4" id="s05-fp2" opacity="0">
+                <ellipse data-hf-id="hf-pq5u" cx="675" cy="382" rx="14" ry="8" fill="#FFFFFF" transform="rotate(14 675 382)" />
+                <ellipse data-hf-id="hf-2p3f" cx="722" cy="402" rx="14" ry="8" fill="#FFFFFF" transform="rotate(4 722 402)" />
+              </g>
+              <g data-hf-id="hf-9zrx" id="s05-fp3" opacity="0">
+                <ellipse data-hf-id="hf-f614" cx="1180" cy="312" rx="14" ry="8" fill="#FFFFFF" transform="rotate(-24 1180 312)" />
+                <ellipse data-hf-id="hf-h3q0" cx="1225" cy="285" rx="14" ry="8" fill="#FFFFFF" transform="rotate(-28 1225 285)" />
+              </g>
+              <circle data-hf-id="hf-2hs8" id="s05-rider" cx="140" cy="310" r="18" fill="#FF5757" stroke="#FFFFFF" stroke-width="6" opacity="0" />
+            </svg>
+
+            <div data-hf-id="hf-s4gz" class="s05-milestone s05-ms1" id="s05-ms1">
+              <div data-hf-id="hf-l9y2" class="s05-ms-age" style="background: #fcbf10; color: #0f1a30">18 – 24 bulan</div>
+              <div data-hf-id="hf-kv3x" class="s05-ms-h">Mulai menguat</div>
+              <div data-hf-id="hf-1dp4" class="s05-ms-p">Si kecil mulai mandiri berjalan &amp; memilih sendiri.</div>
+            </div>
+
+            <div data-hf-id="hf-vk35" class="s05-milestone s05-ms2" id="s05-ms2">
+              <div data-hf-id="hf-xtfp" class="s05-ms-age" style="background: #d5f1e8; color: #0b6652">2 – 5 tahun</div>
+              <div data-hf-id="hf-5vyv" class="s05-ms-h">Fase puncak</div>
+              <div data-hf-id="hf-pbkc" class="s05-ms-p">Sikap hati-hati terhadap menu baru paling terasa.</div>
+            </div>
+
+            <div data-hf-id="hf-09lj" class="s05-milestone s05-ms3" id="s05-ms3">
+              <div data-hf-id="hf-e5cb" class="s05-ms-age" style="background: #0f1a30; color: #ffffff">Menjelang 6 tahun</div>
+              <div data-hf-id="hf-ozb7" class="s05-ms-h">Pelan-pelan mereda</div>
+              <div data-hf-id="hf-bz3g" class="s05-ms-p">Dengan paparan berulang yang tenang &amp; konsisten.</div>
+            </div>
+          </div>
+        </div>
+
+        <div data-hf-id="hf-eb5e" class="s05-cite" id="s05-cite" data-layout-ignore>
+          Sumber: Del Campo et al. (2024, 142 artikel); Torres et al. (2020, 19 studi); RSA UGM (2025)
+        </div>
+      </div>
+
+      <script>
+        (() => {
+          const root = document.getElementById("s05-root");
+          const tl = gsap.timeline({ paused: true });
+
+          const prep = (sel) => {
+            const p = root.querySelector(sel);
+            const len = p.getTotalLength();
+            p.style.strokeDasharray = `${len}`;
+            p.style.strokeDashoffset = `${len}`;
+            return { el: p, len };
+          };
+          const arc = prep("#s05-arc");
+          const bul = prep("#s05-bul");
+          const road = prep("#s05-road");
+
+          // ZONE A (0–11.3s): Brain-Shield Radar + firing neural synapses
+          tl.fromTo("#s05-shield", { scale: 0.85, y: 24 }, { scale: 1, y: 0, duration: 0.8, ease: "back.out(1.6)" }, 0.05);
+          tl.to("#s05-shield", { y: -14, duration: 2.2, yoyo: true, repeat: 4, ease: "sine.inOut" }, 0.9);
+          tl.to("#s05-aura", { scale: 1.07, opacity: 0.14, svgOrigin: "250 260", duration: 1.5, yoyo: true, repeat: 6, ease: "sine.inOut" }, 0.3);
+          tl.to(".s05-syn", { scale: 1.45, opacity: 0.55, transformOrigin: "50% 50%", duration: 0.65, stagger: 0.18, yoyo: true, repeat: 7, ease: "sine.inOut" }, 0.4);
+          tl.to("#s05-leaf-badge", { rotation: 8, svgOrigin: "250 368", duration: 1.6, yoyo: true, repeat: 5, ease: "sine.inOut" }, 0.5);
+          tl.to("#s05-radar", { rotation: 64, duration: 11.2, ease: "none" }, 0);
+
+          // "Ada fase normal bernama food neophobia" (6.40) -> Title pulse, "sikap hati-hati..." (8.53) -> Desc
+          tl.fromTo("#s05-atitle", { x: 40, opacity: 0.35 }, { x: 0, opacity: 1, duration: 0.6, ease: "power4.out" }, 4.5);
+          tl.to("#s05-atitle", { scale: 1.05, duration: 0.4, yoyo: true, repeat: 1, ease: "power2.inOut" }, 6.35);
+          tl.fromTo("#s05-adesc", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.65, ease: "power3.out", immediateRender: false }, 8.35);
+
+          // ZONE B (11.3–22.7s): "Tinjauan 142 artikel ilmiah..." (11.37) -> Radial Telemetry
+          tl.fromTo(
+            "#s05-zb",
+            { clipPath: "inset(0% 100% 0% 0%)", opacity: 1 },
+            { clipPath: "inset(0% 0% 0% 0%)", opacity: 1, duration: 0.68, ease: "power4.inOut", immediateRender: false },
+            11.25,
+          );
+          tl.to("#s05-za", { opacity: 0, duration: 0.05 }, 11.95);
+          tl.to("#s05-cite", { color: "#45557a", duration: 0.3 }, 11.5);
+
+          const n142 = root.querySelector("#s05-n142");
+          const st = { v: 0 };
+          tl.to(arc.el, { strokeDashoffset: arc.len * 0.14, duration: 2.0, ease: "power3.out" }, 11.9);
+          tl.fromTo("#s05-n142", { scale: 0.58 }, { scale: 1, duration: 2.0, ease: "power3.out" }, 11.9);
+          tl.to(
+            st,
+            {
+              v: 142,
+              duration: 2.0,
+              ease: "power3.out",
+              onUpdate: () => {
+                n142.textContent = String(Math.round(st.v));
+              },
+            },
+            11.9,
+          );
+          // "sistem keamanan bawaan otak:" (15.12) -> underline draws; "warisan evolusi..." (17.64) -> body
+          tl.to(bul.el, { strokeDashoffset: 0, duration: 0.72, ease: "power2.out" }, 15.05);
+          tl.fromTo("#s05-bbody", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.65, ease: "power3.out", immediateRender: false }, 17.5);
+          tl.to(".s05-telemetry-box", { scale: 1.05, y: -12, duration: 2.2, yoyo: true, repeat: 1, ease: "sine.inOut" }, 15.6);
+          tl.to(".s05-b-kicker", { scale: 1.06, duration: 1.0, yoyo: true, repeat: 1, ease: "sine.inOut" }, 17.6);
+
+          // ZONE C (22.7–32.2s): "Fase ini mulai menguat di usia 18 sampai 24 bulan..."
+          tl.fromTo(
+            "#s05-zc",
+            { clipPath: "inset(100% 0% 0% 0%)", opacity: 1 },
+            { clipPath: "inset(0% 0% 0% 0%)", opacity: 1, duration: 0.68, ease: "power4.inOut", immediateRender: false },
+            22.65,
+          );
+          tl.to("#s05-zb", { opacity: 0, duration: 0.05 }, 23.35);
+          tl.to("#s05-cite", { color: "rgba(255,255,255,0.82)", duration: 0.3 }, 22.9);
+
+          const rider = root.querySelector("#s05-rider");
+          const ride = { p: 0 };
+          tl.to(road.el, { strokeDashoffset: 0, duration: 6.2, ease: "power1.inOut" }, 23.3);
+          tl.fromTo("#s05-rider", { opacity: 0 }, { opacity: 1, duration: 0.25, immediateRender: false }, 23.3);
+          tl.to(
+            ride,
+            {
+              p: 1,
+              duration: 6.2,
+              ease: "power1.inOut",
+              onUpdate: () => {
+                const pt = road.el.getPointAtLength(ride.p * road.len);
+                rider.setAttribute("cx", pt.x.toFixed(1));
+                rider.setAttribute("cy", pt.y.toFixed(1));
+              },
+            },
+            23.3,
+          );
+
+          // "18 sampai 24 bulan" (24.72) -> Pin 1 & MS1; "makin lancar jalan" (28.60) -> footsteps & MS2/MS3
+          tl.fromTo("#s05-pin1", { scale: 0, opacity: 0, transformOrigin: "330px 245px" }, { scale: 1, opacity: 1, duration: 0.45, ease: "back.out(2)", immediateRender: false }, 24.45);
+          tl.fromTo("#s05-ms1", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.55, ease: "back.out(1.5)", immediateRender: false }, 24.55);
+          tl.fromTo("#s05-fp1", { opacity: 0, scale: 0.6 }, { opacity: 0.85, scale: 1, duration: 0.4, immediateRender: false }, 26.2);
+          tl.fromTo("#s05-fp2", { opacity: 0, scale: 0.6 }, { opacity: 0.85, scale: 1, duration: 0.4, immediateRender: false }, 27.1);
+
+          tl.fromTo("#s05-pin2", { scale: 0, opacity: 0, transformOrigin: "960px 390px" }, { scale: 1, opacity: 1, duration: 0.45, ease: "back.out(2)", immediateRender: false }, 27.4);
+          tl.fromTo("#s05-ms2", { y: -36, opacity: 0 }, { y: 0, opacity: 1, duration: 0.55, ease: "back.out(1.5)", immediateRender: false }, 27.5);
+          tl.fromTo("#s05-fp3", { opacity: 0, scale: 0.6 }, { opacity: 0.85, scale: 1, duration: 0.4, immediateRender: false }, 28.8);
+
+          tl.fromTo("#s05-pin3", { scale: 0, opacity: 0, transformOrigin: "1580px 235px" }, { scale: 1, opacity: 1, duration: 0.45, ease: "back.out(2)", immediateRender: false }, 29.3);
+          tl.fromTo("#s05-ms3", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.55, ease: "back.out(1.5)", immediateRender: false }, 29.4);
+
+          tl.to("#s05-ms1", { scale: 1.04, duration: 1.1, yoyo: true, repeat: 1, ease: "sine.inOut" }, 29.8);
+
+          window.__timelines = window.__timelines || {};
+          window.__timelines["s05"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

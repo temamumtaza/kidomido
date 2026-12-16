@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>s03 — Lima Perilaku IDAI + Catatan Klinis Mengemut</title>
+  </head>
+  <body>
+    <template>
+      <style>
+        #s03-root {
+          position: relative;
+          width: 1920px;
+          height: 1080px;
+          overflow: hidden;
+          background: #f6f7f4;
+          font-family: "Fredoka", system-ui, sans-serif;
+          color: #0f1a30;
+          perspective: 1800px;
+        }
+        .s03-stage-3d {
+          position: absolute;
+          inset: 0;
+          transform-style: preserve-3d;
+        }
+
+        /* ZONE A: Orbital Wheel of 5 Animated IDAI Behaviors */
+        .s03-za {
+          position: absolute;
+          inset: 0;
+          background: #f6f7f4;
+        }
+        .s03-a-dots {
+          position: absolute;
+          inset: 0;
+          background-image: radial-gradient(rgba(15, 26, 48, 0.08) 2px, transparent 2px);
+          background-size: 44px 44px;
+          pointer-events: none;
+        }
+        .s03-left-copy {
+          position: absolute;
+          left: 96px;
+          top: 104px;
+          width: 680px;
+        }
+        .s03-eyebrow {
+          display: inline-block;
+          padding: 12px 28px;
+          border-radius: 999px;
+          background: #d5f1e8;
+          color: #0b6652;
+          font-size: 28px;
+          font-weight: 600;
+          margin-bottom: 24px;
+        }
+        .s03-title {
+          font-size: 74px;
+          font-weight: 700;
+          line-height: 1.08;
+          color: #0f1a30;
+          margin-bottom: 26px;
+        }
+        .s03-title .teal {
+          color: #0b6652;
+        }
+        .s03-active-panel {
+          position: relative;
+          min-height: 280px;
+          margin-top: 28px;
+        }
+        .s03-spot-card {
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 640px;
+          padding: 34px 40px;
+          border-radius: 34px;
+          background: #ffffff;
+          border: 4px solid #12977a;
+          box-shadow: 0 24px 50px rgba(15, 26, 48, 0.1);
+          opacity: 0;
+        }
+        .s03-spot-num {
+          display: inline-block;
+          padding: 6px 20px;
+          border-radius: 999px;
+          background: #fcbf10;
+          color: #0f1a30;
+          font-size: 28px;
+          font-weight: 700;
+          margin-bottom: 14px;
+        }
+        .s03-spot-title {
+          font-size: 52px;
+          font-weight: 700;
+          color: #0f1a30;
+          line-height: 1.12;
+          margin-bottom: 10px;
+        }
+        .s03-spot-desc {
+          font-size: 32px;
+          font-weight: 500;
+          color: #45557a;
+          line-height: 1.32;
+        }
+
+        /* Right half: 3D Orbital Ring with 5 Animated Illustrated SVG Actors */
+        .s03-orbit-wrap {
+          position: absolute;
+          right: 70px;
+          top: 60px;
+          width: 980px;
+          height: 920px;
+          transform-style: preserve-3d;
+        }
+        .s03-ring-svg {
+          position: absolute;
+          left: 90px;
+          top: 60px;
+          width: 800px;
+          height: 800px;
+          pointer-events: none;
+        }
+        .s03-hub {
+          position: absolute;
+          left: 365px;
+          top: 335px;
+          width: 250px;
+          height: 250px;
+          border-radius: 50%;
+          background: #0f1a30;
+          color: #ffffff;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          text-align: center;
+          box-shadow: 0 26px 56px rgba(15, 26, 48, 0.24);
+          border: 8px solid #fcbf10;
+          z-index: 4;
+        }
+        .s03-hub-big {
+          font-size: 86px;
+          font-weight: 700;
+          line-height: 0.95;
+          color: #fcbf10;
+        }
+        .s03-hub-sub {
+          font-size: 28px;
+          font-weight: 600;
+          color: #d5f1e8;
+        }
+
+        .s03-orb-node {
+          position: absolute;
+          left: 490px;
+          top: 460px;
+          width: 224px;
+          height: 224px;
+          border-radius: 40px;
+          background: #ffffff;
+          border: 5px solid #e8ebf2;
+          box-shadow: 0 18px 40px rgba(15, 26, 48, 0.13);
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          gap: 8px;
+          padding: 16px;
+          text-align: center;
+          z-index: 5;
+        }
+        .s03-orb-node svg {
+          width: 112px;
+          height: 112px;
+          overflow: visible;
+        }
+        .s03-orb-label {
+          font-size: 28px;
+          font-weight: 700;
+          color: #0f1a30;
+          line-height: 1.1;
+        }
+
+        /* ZONE B: Deep Slate Separate Clinical Observation (Mengemut / Pocketing) */
+        .s03-zb {
+          position: absolute;
+          inset: 0;
+          background: #45557a;
+          color: #ffffff;
+          opacity: 0;
+        }
+        .s03-b-glow {
+          position: absolute;
+          width: 900px;
+          height: 900px;
+          left: -120px;
+          top: 100px;
+          border-radius: 50%;
+          background: radial-gradient(circle, rgba(252, 191, 16, 0.2) 0%, rgba(69, 85, 122, 0) 70%);
+          pointer-events: none;
+        }
+        .s03-b-banner {
+          position: absolute;
+          left: 110px;
+          top: 84px;
+          display: inline-flex;
+          align-items: center;
+          gap: 14px;
+          padding: 14px 34px;
+          border-radius: 999px;
+          background: #fcbf10;
+          color: #0f1a30;
+          font-size: 30px;
+          font-weight: 700;
+        }
+        .s03-b-left {
+          position: absolute;
+          left: 110px;
+          top: 192px;
+          width: 820px;
+        }
+        .s03-b-title {
+          font-size: 86px;
+          font-weight: 700;
+          line-height: 1.06;
+          color: #ffffff;
+          margin-bottom: 18px;
+        }
+        .s03-b-title .gold {
+          color: #fcbf10;
+        }
+        .s03-b-desc {
+          font-size: 38px;
+          font-weight: 500;
+          line-height: 1.36;
+          color: #e8ebf2;
+          margin-bottom: 42px;
+        }
+        .s03-pocket-rig {
+          display: flex;
+          align-items: center;
+          gap: 36px;
+          padding: 30px 42px;
+          border-radius: 36px;
+          background: rgba(15, 26, 48, 0.45);
+          border: 3px solid rgba(213, 241, 232, 0.28);
+        }
+        .s03-clock-svg {
+          width: 170px;
+          height: 170px;
+          flex-shrink: 0;
+          overflow: visible;
+        }
+        .s03-pocket-txt {
+          font-size: 34px;
+          font-weight: 600;
+          line-height: 1.35;
+          color: #d5f1e8;
+        }
+        .s03-pocket-txt strong {
+          color: #fcbf10;
+        }
+
+        /* Buoyant floating bubbles (NOT a bullet list!) */
+        .s03-bubbles {
+          position: absolute;
+          right: 110px;
+          top: 210px;
+          width: 760px;
+          height: 700px;
+        }
+        .s03-bub-kicker {
+          font-size: 32px;
+          font-weight: 600;
+          color: #d5f1e8;
+          margin-bottom: 24px;
+          text-align: center;
+        }
+        .s03-bub {
+          position: absolute;
+          padding: 30px 40px;
+          border-radius: 999px;
+          background: #ffffff;
+          color: #0f1a30;
+          font-size: 38px;
+          font-weight: 700;
+          box-shadow: 0 24px 48px rgba(15, 26, 48, 0.28);
+          display: flex;
+          align-items: center;
+          gap: 18px;
+          opacity: 0;
+        }
+        .s03-bub-dot {
+          width: 24px;
+          height: 24px;
+          border-radius: 50%;
+          flex-shrink: 0;
+        }
+        .s03-bub-1 { left: 40px; top: 100px; }
+        .s03-bub-2 { left: 160px; top: 280px; }
+        .s03-bub-3 { left: 60px; top: 460px; }
+
+        .s03-cite {
+          position: absolute;
+          right: 76px;
+          bottom: 36px;
+          font-size: 22px;
+          font-weight: 500;
+          color: #45557a;
+          z-index: 20;
+        }
+      </style>
+
+      <div data-hf-id="hf-4ups" id="s03-root" data-composition-id="s03" data-width="1920" data-height="1080">
+        <div data-hf-id="hf-ijp9" class="s03-stage-3d" id="s03-s3d" data-layout-allow-overflow>
+          <!-- ZONE A: 5 IDAI Behaviors Orbital Stage (0–15.5s) -->
+          <div data-hf-id="hf-5rlm" class="s03-za" id="s03-za">
+            <div data-hf-id="hf-xe6q" class="s03-a-dots" data-layout-ignore></div>
+
+            <div data-hf-id="hf-or2w" class="s03-left-copy">
+              <div data-hf-id="hf-1x2h" class="s03-eyebrow">Edukasi Resmi IDAI</div>
+              <div data-hf-id="hf-epvw" class="s03-title">
+                <span data-hf-id="hf-c7xn" class="teal">Lima perilaku</span> GTM pada batita
+              </div>
+
+              <div data-hf-id="hf-c1ue" class="s03-active-panel">
+                <div data-hf-id="hf-c0aj" class="s03-spot-card" id="s03-sc0">
+                  <div data-hf-id="hf-051a" class="s03-spot-num">Perilaku 01</div>
+                  <div data-hf-id="hf-j9s6" class="s03-spot-title">Mulut mengatup rapat</div>
+                  <div data-hf-id="hf-bgcs" class="s03-spot-desc">Bibir langsung terkunci begitu sendok mendekat.</div>
+                </div>
+                <div data-hf-id="hf-5ukq" class="s03-spot-card" id="s03-sc1">
+                  <div data-hf-id="hf-0jcb" class="s03-spot-num">Perilaku 02</div>
+                  <div data-hf-id="hf-enl6" class="s03-spot-title">Kepala dipalingkan</div>
+                  <div data-hf-id="hf-3n5x" class="s03-spot-desc">Menghindar ke kiri atau kanan saat ditawari makan.</div>
+                </div>
+                <div data-hf-id="hf-1wgp" class="s03-spot-card" id="s03-sc2">
+                  <div data-hf-id="hf-0xnc" class="s03-spot-num">Perilaku 03</div>
+                  <div data-hf-id="hf-wu2g" class="s03-spot-title">Menangis</div>
+                  <div data-hf-id="hf-x6nd" class="s03-spot-desc">Sinyal tidak nyaman atau tertekan di meja makan.</div>
+                </div>
+                <div data-hf-id="hf-14sw" class="s03-spot-card" id="s03-sc3">
+                  <div data-hf-id="hf-y5i5" class="s03-spot-num">Perilaku 04</div>
+                  <div data-hf-id="hf-rsc3" class="s03-spot-title">Menyemburkan makanan</div>
+                  <div data-hf-id="hf-z049" class="s03-spot-desc">Makanan langsung didorong keluar dengan kuat.</div>
+                </div>
+                <div data-hf-id="hf-x6ov" class="s03-spot-card" id="s03-sc4">
+                  <div data-hf-id="hf-yjt6" class="s03-spot-num">Perilaku 05</div>
+                  <div data-hf-id="hf-oegp" class="s03-spot-title">Melepeh makanan</div>
+                  <div data-hf-id="hf-rpw4" class="s03-spot-desc">Makanan dikeluarkan kembali dari mulut ke piring.</div>
+                </div>
+              </div>
+            </div>
+
+            <div data-hf-id="hf-4y3e" class="s03-orbit-wrap" id="s03-orb">
+              <svg data-hf-id="hf-i54r" class="s03-ring-svg" viewBox="0 0 800 800" data-layout-ignore>
+                <circle data-hf-id="hf-06jo" cx="400" cy="400" r="325" fill="none" stroke="rgba(18,151,122,0.28)" stroke-width="6" stroke-dasharray="16 14" />
+                <circle data-hf-id="hf-3339" cx="400" cy="400" r="210" fill="none" stroke="rgba(252,191,16,0.3)" stroke-width="4" />
+              </svg>
+
+              <div data-hf-id="hf-ru8y" class="s03-hub" id="s03-hub">
+                <div data-hf-id="hf-juse" class="s03-hub-big">5</div>
+                <div data-hf-id="hf-j058" class="s03-hub-sub">Butir IDAI</div>
+              </div>
+
+              <!-- Node 0: Mulut Mengatup (Animated Clamping Padlock) -->
+              <div data-hf-id="hf-x4l0" class="s03-orb-node" id="s03-n0">
+                <svg data-hf-id="hf-y6ws" viewBox="0 0 120 120" data-layout-ignore>
+                  <path data-hf-id="hf-991x" id="s03-shackle" d="M 38 56 V 38 A 22 22 0 0 1 82 38 V 56" fill="none" stroke="#5B6B8F" stroke-width="11" stroke-linecap="round" />
+                  <rect data-hf-id="hf-mobj" x="24" y="54" width="72" height="54" rx="16" fill="#12977A" stroke="#0F1A30" stroke-width="5" />
+                  <circle data-hf-id="hf-j3y3" cx="60" cy="76" r="8" fill="#0F1A30" />
+                  <path data-hf-id="hf-2g3r" d="M 56 82 L 64 82 L 66 96 L 54 96 Z" fill="#0F1A30" />
+                </svg>
+                <div data-hf-id="hf-f65k" class="s03-orb-label">Mengatup</div>
+              </div>
+
+              <!-- Node 1: Kepala Dipalingkan (Animated Swivel Turn Arrows) -->
+              <div data-hf-id="hf-xw8t" class="s03-orb-node" id="s03-n1">
+                <svg data-hf-id="hf-set0" viewBox="0 0 120 120" data-layout-ignore>
+                  <circle data-hf-id="hf-ls19" cx="60" cy="60" r="42" fill="#FFF2C7" stroke="#0F1A30" stroke-width="5" />
+                  <g data-hf-id="hf-oeoa" id="s03-swivel">
+                    <path data-hf-id="hf-i4jm" d="M 28 60 H 84" stroke="#0F1A30" stroke-width="8" stroke-linecap="round" />
+                    <path data-hf-id="hf-l933" d="M 68 42 L 88 60 L 68 78" fill="none" stroke="#FF5757" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+                  </g>
+                </svg>
+                <div data-hf-id="hf-1yh9" class="s03-orb-label">Dipalingkan</div>
+              </div>
+
+              <!-- Node 2: Menangis (Animated Teardrops & Ripple) -->
+              <div data-hf-id="hf-1ucu" class="s03-orb-node" id="s03-n2">
+                <svg data-hf-id="hf-r7vx" viewBox="0 0 120 120" data-layout-ignore>
+                  <ellipse data-hf-id="hf-pf9r" id="s03-rip" cx="60" cy="96" rx="34" ry="10" fill="none" stroke="#12977A" stroke-width="5" opacity="0.55" />
+                  <path data-hf-id="hf-5lch" id="s03-drop1" d="M 46 24 C 46 24 30 48 30 60 A 16 16 0 0 0 62 60 C 62 48 46 24 46 24 Z" fill="#D5F1E8" stroke="#0F1A30" stroke-width="5" />
+                  <path data-hf-id="hf-4u82" id="s03-drop2" d="M 78 38 C 78 38 66 56 66 66 A 12 12 0 0 0 90 66 C 90 56 78 38 78 38 Z" fill="#12977A" stroke="#0F1A30" stroke-width="5" />
+                </svg>
+                <div data-hf-id="hf-hj0x" class="s03-orb-label">Menangis</div>
+              </div>
+
+              <!-- Node 3: Menyembur (Animated Radial Puff Streaks) -->
+              <div data-hf-id="hf-5sgv" class="s03-orb-node" id="s03-n3">
+                <svg data-hf-id="hf-rm6y" viewBox="0 0 120 120" data-layout-ignore>
+                  <circle data-hf-id="hf-71tm" cx="28" cy="60" r="14" fill="#FF5757" stroke="#0F1A30" stroke-width="5" />
+                  <g data-hf-id="hf-qtgn" id="s03-puff">
+                    <path data-hf-id="hf-ka3f" d="M 52 52 L 96 28" stroke="#FCBF10" stroke-width="9" stroke-linecap="round" />
+                    <path data-hf-id="hf-6vvo" d="M 54 60 L 106 60" stroke="#FF5757" stroke-width="9" stroke-linecap="round" />
+                    <path data-hf-id="hf-5fvk" d="M 52 68 L 96 92" stroke="#12977A" stroke-width="9" stroke-linecap="round" />
+                    <circle data-hf-id="hf-am43" cx="102" cy="40" r="6" fill="#0F1A30" />
+                    <circle data-hf-id="hf-dh4f" cx="102" cy="80" r="6" fill="#0F1A30" />
+                  </g>
+                </svg>
+                <div data-hf-id="hf-1a61" class="s03-orb-label">Menyembur</div>
+              </div>
+
+              <!-- Node 4: Melepeh (Animated Ejecting Arc into Bowl) -->
+              <div data-hf-id="hf-by6o" class="s03-orb-node" id="s03-n4">
+                <svg data-hf-id="hf-tlq3" viewBox="0 0 120 120" data-layout-ignore>
+                  <path data-hf-id="hf-1gi4" d="M 24 78 C 24 102 96 102 96 78 Z" fill="#12977A" stroke="#0F1A30" stroke-width="5" />
+                  <path data-hf-id="hf-yddx" d="M 28 36 Q 62 12 86 58" fill="none" stroke="#FF5757" stroke-width="7" stroke-dasharray="8 8" stroke-linecap="round" />
+                  <circle data-hf-id="hf-vvhh" id="s03-eject" cx="76" cy="46" r="11" fill="#FCBF10" stroke="#0F1A30" stroke-width="4" />
+                </svg>
+                <div data-hf-id="hf-9g5h" class="s03-orb-label">Melepeh</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ZONE B: Separate Clinical Observation — Mengemut / Pocketing (15.5–28s) -->
+          <div data-hf-id="hf-gpue" class="s03-zb" id="s03-zb">
+            <div data-hf-id="hf-ugtw" class="s03-b-glow" data-layout-ignore></div>
+            <div data-hf-id="hf-18dj" class="s03-b-banner" id="s03-bban">Observasi Klinis Tambahan · Di Luar 5 Butir Teks IDAI</div>
+
+            <div data-hf-id="hf-i8c1" class="s03-b-left">
+              <div data-hf-id="hf-t4s5" class="s03-b-title" id="s03-btitle">
+                Mengemut <span data-hf-id="hf-eu48" class="gold">(Pocketing)</span>
+              </div>
+              <div data-hf-id="hf-f9cc" class="s03-b-desc" id="s03-bdesc">
+                Sering sekali ditemui di rumah: makanan hanya ditahan di mulut — tidak dikunyah, tidak ditelan.
+              </div>
+              <div data-hf-id="hf-2y77" class="s03-pocket-rig" id="s03-prig">
+                <svg data-hf-id="hf-kgcn" class="s03-clock-svg" viewBox="0 0 170 170" data-layout-ignore>
+                  <circle data-hf-id="hf-awok" cx="85" cy="85" r="72" fill="#FFFFFF" stroke="#0F1A30" stroke-width="7" />
+                  <circle data-hf-id="hf-28uk" id="s03-cring" cx="85" cy="85" r="56" fill="none" stroke="#FCBF10" stroke-width="14" stroke-linecap="round" />
+                  <line data-hf-id="hf-8fne" x1="85" y1="85" x2="85" y2="44" stroke="#0F1A30" stroke-width="8" stroke-linecap="round" />
+                  <line data-hf-id="hf-dvrk" id="s03-hand" x1="85" y1="85" x2="122" y2="85" stroke="#E5483F" stroke-width="7" stroke-linecap="round" />
+                  <circle data-hf-id="hf-sdl9" cx="85" cy="85" r="9" fill="#0F1A30" />
+                </svg>
+                <div data-hf-id="hf-64cv" class="s03-pocket-txt">
+                  Bukan sekadar “malas mengunyah”.<br data-hf-id="hf-x5px" />
+                  Perhatikan <strong data-hf-id="hf-ym3v">3 sinyal utama</strong> di balik perilaku ini:
+                </div>
+              </div>
+            </div>
+
+            <div data-hf-id="hf-o8ry" class="s03-bubbles">
+              <div data-hf-id="hf-tx4r" class="s03-bub-kicker" id="s03-bkick">Biasanya berkaitan dengan:</div>
+              <div data-hf-id="hf-us1e" class="s03-bub s03-bub-1" id="s03-b1">
+                <span data-hf-id="hf-2snp" class="s03-bub-dot" style="background: #12977a"></span>
+                Kemampuan otot mulut
+              </div>
+              <div data-hf-id="hf-829q" class="s03-bub s03-bub-2" id="s03-b2">
+                <span data-hf-id="hf-ohhe" class="s03-bub-dot" style="background: #fcbf10"></span>
+                Tekstur belum cocok
+              </div>
+              <div data-hf-id="hf-he5p" class="s03-bub s03-bub-3" id="s03-b3">
+                <span data-hf-id="hf-b7l8" class="s03-bub-dot" style="background: #ff5757"></span>
+                Atau sekadar bosan
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div data-hf-id="hf-c6uu" class="s03-cite" id="s03-cite" data-layout-ignore>
+          Sumber: IDAI (2015) untuk 5 perilaku tertulis; mengemut (pocketing) observasi klinis tambahan
+        </div>
+      </div>
+
+      <script>
+        (() => {
+          const root = document.getElementById("s03-root");
+          const tl = gsap.timeline({ paused: true });
+
+          // Position 5 orbital nodes around ellipse (orbit-3d-entry rule)
+          const nodes = ["#s03-n0", "#s03-n1", "#s03-n2", "#s03-n3", "#s03-n4"].map((s) => root.querySelector(s));
+          const cards = ["#s03-sc0", "#s03-sc1", "#s03-sc2", "#s03-sc3", "#s03-sc4"].map((s) => root.querySelector(s));
+          const R = 328;
+          const baseAngles = [-90, -18, 54, 126, 198].map((d) => (d * Math.PI) / 180);
+
+          // Single deterministic orbital rotation driver so the wheel slowly turns while staying readable
+          const wheel = { ang: 0 };
+          const placeNodes = () => {
+            nodes.forEach((el, i) => {
+              const a = baseAngles[i] + wheel.ang;
+              const x = Math.cos(a) * R - 112;
+              const y = Math.sin(a) * R - 112;
+              el.style.left = `${490 + x}px`;
+              el.style.top = `${460 + y}px`;
+            });
+          };
+          placeNodes();
+
+          // Frame 0: Hub & Node 0 already visible; remaining nodes flip in briskly with 3D entry
+          tl.fromTo(
+            nodes.slice(1),
+            { rotateY: -65, scale: 0.72, opacity: 0 },
+            { rotateY: 0, scale: 1, opacity: 1, duration: 0.65, stagger: 0.14, ease: "back.out(1.6)" },
+            0.35,
+          );
+          tl.to(wheel, { ang: 0.44, duration: 13.4, ease: "none", onUpdate: placeNodes }, 0);
+
+          // Spotlight sequence across all 5 behaviors synced to exact VO word timestamps:
+          // 5.55 mulut mengatup | 7.34 kepala dipalingkan | 8.96 menangis | 10.20 menyemburkan | 11.65 melepeh
+          const beats = [5.45, 7.25, 8.85, 10.1, 11.55];
+          beats.forEach((at, idx) => {
+            if (idx > 0) {
+              tl.to(cards[idx - 1], { y: -26, opacity: 0, duration: 0.3, ease: "power2.in" }, at - 0.15);
+              tl.to(nodes[idx - 1], { scale: 1, borderColor: "#e8ebf2", duration: 0.3, ease: "power2.out" }, at - 0.1);
+            }
+            tl.fromTo(
+              cards[idx],
+              { y: 34, opacity: 0 },
+              { y: 0, opacity: 1, duration: 0.45, ease: "power3.out", immediateRender: false },
+              at,
+            );
+            tl.to(nodes[idx], { scale: 1.18, borderColor: "#12977a", duration: 0.4, ease: "back.out(1.8)" }, at);
+          });
+
+          // Individual bespoke SVG micro-acting per behavior right when spoken!
+          tl.to("#s03-shackle", { y: 8, duration: 0.25, yoyo: true, repeat: 3, ease: "power2.inOut" }, 5.55);
+          tl.to("#s03-swivel", { rotation: -38, transformOrigin: "60px 60px", duration: 0.45, yoyo: true, repeat: 2, ease: "power2.inOut" }, 7.35);
+          tl.to("#s03-drop1, #s03-drop2", { y: 14, duration: 0.4, stagger: 0.14, yoyo: true, repeat: 2, ease: "sine.inOut" }, 8.9);
+          tl.to("#s03-rip", { scale: 1.22, transformOrigin: "60px 96px", opacity: 0.18, duration: 0.4, yoyo: true, repeat: 2 }, 8.9);
+          tl.to("#s03-puff", { x: 10, scale: 1.12, transformOrigin: "54px 60px", duration: 0.28, yoyo: true, repeat: 3, ease: "power3.out" }, 10.2);
+          tl.to("#s03-eject", { x: 14, y: 20, duration: 0.4, yoyo: true, repeat: 2, ease: "power2.in" }, 11.7);
+
+          // 3D DEPTH FLIP TRANSITION INTO SLATE CLINICAL STAGE ("Nah, di luar lima itu..." at 13.21s)
+          tl.to("#s03-za", { rotateY: -78, x: -240, opacity: 0, duration: 0.65, ease: "power3.in" }, 13.4);
+          tl.fromTo(
+            "#s03-zb",
+            { rotateY: 78, x: 240, opacity: 0 },
+            { rotateY: 0, x: 0, opacity: 1, duration: 0.75, ease: "power4.out", immediateRender: false },
+            13.7,
+          );
+          tl.to("#s03-cite", { color: "rgba(255,255,255,0.75)", duration: 0.35 }, 13.8);
+
+          // Clock sweep ring + spinning minute hand visualizing holding food in mouth ("mengemut, atau pocketing" 18.33 -> "Makanan cuma ditahan" 20.98)
+          const cring = root.querySelector("#s03-cring");
+          const clen = cring.getTotalLength();
+          cring.style.strokeDasharray = `${clen}`;
+          cring.style.strokeDashoffset = `${clen}`;
+          tl.fromTo("#s03-btitle", { scale: 0.94 }, { scale: 1.04, duration: 0.5, yoyo: true, repeat: 1, ease: "power2.inOut" }, 18.25);
+          tl.to(cring, { strokeDashoffset: 0, duration: 5.2, ease: "none" }, 20.8);
+          tl.to("#s03-hand", { rotation: 360, transformOrigin: "85px 85px", duration: 5.2, ease: "none" }, 20.8);
+
+          // 3 buoyant bubbles float in right when spoken:
+          // 26.09 kemampuan otot mulut | 27.63 tekstur belum cocok | 29.20 sekadar bosan
+          tl.fromTo("#s03-b1", { y: 50, scale: 0.82, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.55, ease: "back.out(1.6)", immediateRender: false }, 25.95);
+          tl.fromTo("#s03-b2", { y: 50, scale: 0.82, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.55, ease: "back.out(1.6)", immediateRender: false }, 27.5);
+          tl.fromTo("#s03-b3", { y: 50, scale: 0.82, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.55, ease: "back.out(1.6)", immediateRender: false }, 29.15);
+
+          tl.to("#s03-b1", { y: -12, duration: 1.6, yoyo: true, repeat: 2, ease: "sine.inOut" }, 26.6);
+          tl.to("#s03-b2", { y: 12, duration: 1.6, yoyo: true, repeat: 1, ease: "sine.inOut" }, 28.2);
+          tl.to("#s03-b3", { y: -10, duration: 1.2, yoyo: true, repeat: 1, ease: "sine.inOut" }, 29.8);
+
+          window.__timelines = window.__timelines || {};
+          window.__timelines["s03"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>s02 — Analogi Demam: GTM Itu Gejala, Bukan Penyakit</title>
+  </head>
+  <body>
+    <template>
+      <style>
+        #s02-root {
+          position: relative;
+          width: 1920px;
+          height: 1080px;
+          overflow: hidden;
+          background: #0f1a30;
+          font-family: "Fredoka", system-ui, sans-serif;
+          color: #ffffff;
+        }
+        .s02-zone {
+          position: absolute;
+          inset: 0;
+        }
+
+        /* ZONE A: Deep Navy Myth Crossing */
+        .s02-za {
+          background: #0f1a30;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          gap: 36px;
+        }
+        .s02-a-bg {
+          position: absolute;
+          inset: 0;
+          background: radial-gradient(circle at 22% 24%, rgba(18, 151, 122, 0.25), transparent 52%),
+            radial-gradient(circle at 80% 78%, rgba(252, 191, 16, 0.16), transparent 48%);
+          pointer-events: none;
+        }
+        .s02-idai-tag {
+          padding: 12px 32px;
+          border-radius: 999px;
+          background: rgba(213, 241, 232, 0.14);
+          border: 2px solid rgba(213, 241, 232, 0.35);
+          color: #d5f1e8;
+          font-size: 30px;
+          font-weight: 600;
+        }
+        .s02-a-title {
+          font-size: 82px;
+          font-weight: 700;
+          text-align: center;
+          line-height: 1.12;
+          max-width: 1380px;
+        }
+        .s02-a-title .gold {
+          color: #fcbf10;
+        }
+        .s02-strike-row {
+          display: flex;
+          gap: 44px;
+          margin-top: 10px;
+        }
+        .s02-myth-pill {
+          position: relative;
+          padding: 28px 54px;
+          border-radius: 28px;
+          background: #1a2744;
+          border: 3px solid rgba(255, 255, 255, 0.16);
+          font-size: 46px;
+          font-weight: 600;
+          color: #ffffff;
+          opacity: 0;
+        }
+        .s02-x-svg {
+          position: absolute;
+          left: -14px;
+          top: -10px;
+          width: calc(100% + 28px);
+          height: calc(100% + 20px);
+          overflow: visible;
+          pointer-events: none;
+        }
+
+        /* ZONE B: Clinical Fever Cutaway + Generative Animated Thermometer */
+        .s02-zb {
+          background: #fff7f4;
+          color: #0f1a30;
+          opacity: 0;
+        }
+        .s02-b-dots {
+          position: absolute;
+          inset: 0;
+          background-image: radial-gradient(rgba(229, 72, 63, 0.12) 2.5px, transparent 2.5px);
+          background-size: 48px 48px;
+          pointer-events: none;
+        }
+        .s02-thermo-stage {
+          position: absolute;
+          left: 110px;
+          top: 110px;
+          width: 620px;
+          height: 840px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+        .s02-heat-ring {
+          position: absolute;
+          border-radius: 50%;
+          border: 5px solid rgba(255, 87, 87, 0.28);
+          pointer-events: none;
+        }
+        .s02-hr1 {
+          width: 440px;
+          height: 440px;
+        }
+        .s02-hr2 {
+          width: 600px;
+          height: 600px;
+          border-style: dashed;
+        }
+        .s02-thermo-svg {
+          width: 420px;
+          height: 680px;
+          position: relative;
+          z-index: 2;
+          overflow: visible;
+        }
+        .s02-temp-readout {
+          position: absolute;
+          right: 12px;
+          top: 90px;
+          padding: 18px 34px;
+          border-radius: 26px;
+          background: #b82b2b;
+          color: #ffffff;
+          font-size: 62px;
+          font-weight: 700;
+          font-variant-numeric: tabular-nums;
+          box-shadow: 0 18px 34px rgba(184, 43, 43, 0.26);
+          z-index: 4;
+          min-width: 245px;
+          text-align: center;
+          opacity: 0;
+        }
+        .s02-b-copy {
+          position: absolute;
+          left: 790px;
+          top: 150px;
+          width: 1010px;
+        }
+        .s02-b-eyebrow {
+          display: inline-block;
+          padding: 10px 28px;
+          border-radius: 999px;
+          background: #ffe4e0;
+          color: #b82b2b;
+          font-size: 30px;
+          font-weight: 600;
+          margin-bottom: 24px;
+        }
+        .s02-b-head {
+          font-size: 74px;
+          font-weight: 700;
+          line-height: 1.12;
+          color: #0f1a30;
+          margin-bottom: 34px;
+        }
+        .s02-eq-board {
+          position: relative;
+          display: flex;
+          align-items: center;
+          gap: 34px;
+          margin-bottom: 36px;
+        }
+        .s02-eq-chip {
+          padding: 24px 44px;
+          border-radius: 28px;
+          font-size: 56px;
+          font-weight: 700;
+          opacity: 0;
+        }
+        .s02-eq-demam {
+          background: #ffe4e0;
+          color: #b82b2b;
+          border: 4px solid #ff5757;
+        }
+        .s02-eq-gtm {
+          background: #d5f1e8;
+          color: #0b6652;
+          border: 4px solid #12977a;
+        }
+        .s02-eq-arrow {
+          width: 140px;
+          height: 70px;
+          overflow: visible;
+        }
+        .s02-vox-sentence {
+          font-size: 46px;
+          font-weight: 600;
+          line-height: 1.38;
+          color: #1a2744;
+          opacity: 0;
+        }
+        .s02-vox-kw {
+          position: relative;
+          display: inline-block;
+          color: #0b6652;
+          padding: 0 12px;
+        }
+        .s02-vox-ring {
+          position: absolute;
+          left: -14px;
+          top: -12px;
+          width: calc(100% + 28px);
+          height: calc(100% + 24px);
+          overflow: visible;
+          pointer-events: none;
+        }
+
+        /* ZONE C: Detective Spotlight + Generative Animated Magnifying Glass */
+        .s02-zc {
+          background: #0e7c64;
+          color: #ffffff;
+          opacity: 0;
+        }
+        .s02-c-pattern {
+          position: absolute;
+          inset: 0;
+          background-image: radial-gradient(rgba(255, 255, 255, 0.14) 2px, transparent 2px);
+          background-size: 42px 42px;
+          pointer-events: none;
+        }
+        .s02-c-head {
+          position: absolute;
+          left: 110px;
+          top: 96px;
+          width: 1700px;
+          text-align: center;
+        }
+        .s02-c-sub {
+          font-size: 38px;
+          font-weight: 500;
+          color: #d5f1e8;
+          margin-bottom: 12px;
+        }
+        .s02-c-title {
+          font-size: 86px;
+          font-weight: 700;
+          color: #ffffff;
+          line-height: 1.08;
+        }
+        .s02-c-title .sun {
+          color: #fcbf10;
+        }
+        .s02-clue-track {
+          position: absolute;
+          left: 140px;
+          top: 420px;
+          width: 1640px;
+          height: 360px;
+        }
+        .s02-clue-svg {
+          position: absolute;
+          inset: 0;
+          width: 100%;
+          height: 100%;
+          overflow: visible;
+        }
+        .s02-clue-node {
+          position: absolute;
+          width: 310px;
+          padding: 26px 28px;
+          border-radius: 30px;
+          background: #ffffff;
+          color: #0f1a30;
+          text-align: center;
+          box-shadow: 0 22px 44px rgba(15, 26, 48, 0.22);
+          opacity: 0;
+        }
+        .s02-clue-node h4 {
+          font-size: 36px;
+          font-weight: 700;
+          color: #0f1a30;
+          margin-bottom: 6px;
+        }
+        .s02-clue-node p {
+          font-size: 28px;
+          font-weight: 500;
+          color: #45557a;
+        }
+        .s02-n1 { left: 20px; top: 80px; }
+        .s02-n2 { left: 450px; top: 150px; }
+        .s02-n3 { left: 880px; top: 70px; }
+        .s02-n4 { left: 1310px; top: 145px; }
+
+        .s02-spotlight {
+          --hx: 18%;
+          --hy: 56%;
+          --hrx: 17%;
+          --hry: 24%;
+          position: absolute;
+          inset: 0;
+          background: rgba(10, 20, 34, 0.56);
+          -webkit-mask-image: radial-gradient(
+            ellipse var(--hrx) var(--hry) at var(--hx) var(--hy),
+            transparent 0%,
+            transparent 54%,
+            black 90%
+          );
+          mask-image: radial-gradient(
+            ellipse var(--hrx) var(--hry) at var(--hx) var(--hy),
+            transparent 0%,
+            transparent 54%,
+            black 90%
+          );
+          opacity: 0;
+          pointer-events: none;
+          z-index: 6;
+        }
+        .s02-lens {
+          position: absolute;
+          left: 300px;
+          top: 550px;
+          width: 230px;
+          height: 230px;
+          z-index: 8;
+          opacity: 0;
+          pointer-events: none;
+        }
+        .s02-lens-svg {
+          width: 100%;
+          height: 100%;
+          overflow: visible;
+        }
+        .s02-cite {
+          position: absolute;
+          right: 76px;
+          bottom: 42px;
+          font-size: 23px;
+          font-weight: 500;
+          color: rgba(255, 255, 255, 0.78);
+          z-index: 10;
+        }
+      </style>
+
+      <div data-hf-id="hf-8ks8" id="s02-root" data-composition-id="s02" data-width="1920" data-height="1080">
+        <!-- ZONE A: Deep Navy Myth Crossing (0–8.4s) -->
+        <div data-hf-id="hf-ztze" class="s02-zone s02-za" id="s02-za">
+          <div data-hf-id="hf-pzrs" class="s02-a-bg" data-layout-ignore></div>
+          <div data-hf-id="hf-1th6" class="s02-idai-tag" id="s02-tag">Ikatan Dokter Anak Indonesia (IDAI)</div>
+          <div data-hf-id="hf-7dn2" class="s02-a-title" id="s02-atitle">
+            <span data-hf-id="hf-5q2j" class="gold">GTM</span> (Gerakan Tutup Mulut)<br data-hf-id="hf-x5px" />
+            bukan label untuk menghakimi.
+          </div>
+          <div data-hf-id="hf-khv3" class="s02-strike-row">
+            <div data-hf-id="hf-jckm" class="s02-myth-pill" id="s02-mp1">
+              Nama penyakit
+              <svg data-hf-id="hf-vbd3" class="s02-x-svg" viewBox="0 0 420 120" preserveAspectRatio="none" data-layout-ignore>
+                <path data-hf-id="hf-mayq" id="s02-x1" d="M 18 96 Q 210 54 402 22" fill="none" stroke="#FF5757" stroke-width="14" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div data-hf-id="hf-o4nf" class="s02-myth-pill" id="s02-mp2">
+              Tanda anak nakal
+              <svg data-hf-id="hf-pwn9" class="s02-x-svg" viewBox="0 0 440 120" preserveAspectRatio="none" data-layout-ignore>
+                <path data-hf-id="hf-qvmu" id="s02-x2" d="M 18 96 Q 220 54 422 22" fill="none" stroke="#FF5757" stroke-width="14" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- ZONE B: Clinical Fever Cutaway + Generative Animated Thermometer (8.4–18.4s) -->
+        <div data-hf-id="hf-ntdi" class="s02-zone s02-zb" id="s02-zb">
+          <div data-hf-id="hf-4dac" class="s02-b-dots" data-layout-ignore></div>
+
+          <div data-hf-id="hf-bu20" class="s02-thermo-stage" id="s02-tstage">
+            <div data-hf-id="hf-onnq" class="s02-heat-ring s02-hr1" id="s02-hr1" data-layout-ignore></div>
+            <div data-hf-id="hf-nlg0" class="s02-heat-ring s02-hr2" id="s02-hr2" data-layout-ignore></div>
+
+            <!-- Generative Animated Clinical Fever Thermometer Vector (rising mercury + pulsing bulb + heat waves) -->
+            <svg data-hf-id="hf-l0i5" class="s02-thermo-svg" id="s02-timg" viewBox="0 0 380 620" role="img" aria-label="Ilustrasi vektor animasi termometer demam" data-layout-ignore>
+              <defs data-hf-id="hf-mh0t">
+                <linearGradient data-hf-id="hf-gxv0" id="s02-merc-grad" x1="0" y1="1" x2="0" y2="0">
+                  <stop data-hf-id="hf-lgzh" offset="0%" stop-color="#B82B2B" />
+                  <stop data-hf-id="hf-njx9" offset="55%" stop-color="#FF5757" />
+                  <stop data-hf-id="hf-merk" offset="100%" stop-color="#FCBF10" />
+                </linearGradient>
+              </defs>
+              <!-- Floor shadow -->
+              <ellipse data-hf-id="hf-9ili" cx="185" cy="580" rx="108" ry="18" fill="#0F1A30" opacity="0.12" />
+
+              <!-- Animated wavy heat shimmer lines -->
+              <g data-hf-id="hf-h91i" id="s02-heat-waves">
+                <path data-hf-id="hf-5rc4" id="s02-hw1" d="M 68 355 Q 48 310 72 268 Q 92 228 70 185" fill="none" stroke="#FF5757" stroke-width="8" stroke-linecap="round" opacity="0.45" />
+                <path data-hf-id="hf-kbbb" id="s02-hw2" d="M 312 330 Q 332 288 308 246 Q 288 206 310 165" fill="none" stroke="#FCBF10" stroke-width="8" stroke-linecap="round" opacity="0.55" />
+              </g>
+
+              <g data-hf-id="hf-zd89" id="s02-thermo-body">
+                <!-- Outer ceramic/glass casing -->
+                <rect data-hf-id="hf-kcx7" x="128" y="44" width="114" height="398" rx="57" fill="#FFFFFF" stroke="#0F1A30" stroke-width="10" />
+                <!-- Inner subtle shading strip -->
+                <path data-hf-id="hf-cgzu" d="M 192 50 H 185 C 216 50 236 72 236 102 V 430 H 192 Z" fill="#E8EBF2" opacity="0.7" />
+                <!-- Bulb outer ring -->
+                <circle data-hf-id="hf-9o5u" cx="185" cy="474" r="88" fill="#FFFFFF" stroke="#0F1A30" stroke-width="10" />
+
+                <!-- Empty glass capillary track -->
+                <rect data-hf-id="hf-0agx" x="167" y="88" width="36" height="340" rx="18" fill="#FFE4E0" />
+
+                <!-- Rising Animated Mercury Column (anchored at bottom y=432, grows upward!) -->
+                <rect data-hf-id="hf-aa7a" id="s02-merc-col" x="167" y="292" width="36" height="146" rx="18" fill="url(#s02-merc-grad)" />
+
+                <!-- Pulsing Mercury Bulb -->
+                <circle data-hf-id="hf-hic0" id="s02-bulb" cx="185" cy="474" r="68" fill="#FF5757" stroke="#0F1A30" stroke-width="6" />
+                <circle data-hf-id="hf-wfxt" id="s02-bulb-core" cx="185" cy="474" r="30" fill="#FCBF10" opacity="0.85" />
+                <!-- Specular gloss highlight on glass & bulb -->
+                <path data-hf-id="hf-1dr0" d="M 152 96 V 326" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity="0.82" />
+                <path data-hf-id="hf-3cc5" d="M 142 456 C 146 436 158 424 176 418" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity="0.65" />
+
+                <!-- Calibrated Temperature Ticks (light up as mercury rises) -->
+                <g data-hf-id="hf-gk8h" id="s02-ticks">
+                  <rect data-hf-id="hf-5k5i" id="s02-tk1" x="256" y="346" width="44" height="12" rx="6" fill="#5B6B8F" />
+                  <rect data-hf-id="hf-ny47" id="s02-tk2" x="256" y="292" width="32" height="10" rx="5" fill="#5B6B8F" />
+                  <rect data-hf-id="hf-0uuy" id="s02-tk3" x="256" y="238" width="48" height="12" rx="6" fill="#5B6B8F" />
+                  <rect data-hf-id="hf-r251" id="s02-tk4" x="256" y="184" width="34" height="10" rx="5" fill="#5B6B8F" />
+                  <rect data-hf-id="hf-xro5" id="s02-tk5" x="256" y="130" width="52" height="12" rx="6" fill="#B82B2B" />
+                </g>
+              </g>
+            </svg>
+
+            <div data-hf-id="hf-3edy" class="s02-temp-readout" id="s02-temp">36,5°C</div>
+          </div>
+
+          <div data-hf-id="hf-froy" class="s02-b-copy">
+            <div data-hf-id="hf-rqv3" class="s02-b-eyebrow">Analogi Klinis</div>
+            <div data-hf-id="hf-e1qs" class="s02-b-head" id="s02-bhead">Anggap saja seperti demam.</div>
+
+            <div data-hf-id="hf-txtv" class="s02-eq-board">
+              <div data-hf-id="hf-wscj" class="s02-eq-chip s02-eq-demam" id="s02-cdem">Demam</div>
+              <svg data-hf-id="hf-jplt" class="s02-eq-arrow" viewBox="0 0 140 70" data-layout-ignore>
+                <path data-hf-id="hf-pcpj" id="s02-eq-line" d="M 10 38 Q 70 10 122 36" fill="none" stroke="#12977A" stroke-width="10" stroke-linecap="round" />
+                <path data-hf-id="hf-z1lv" id="s02-eq-tip" d="M 104 20 L 126 37 L 100 49" fill="none" stroke="#12977A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <div data-hf-id="hf-tb1r" class="s02-eq-chip s02-eq-gtm" id="s02-cgtm">GTM</div>
+            </div>
+
+            <div data-hf-id="hf-ziob" class="s02-vox-sentence" id="s02-vox">
+              Keduanya cuma
+              <span data-hf-id="hf-b9sr" class="s02-vox-kw">
+                tanda gejala
+                <svg data-hf-id="hf-z55z" class="s02-vox-ring" viewBox="0 0 320 90" preserveAspectRatio="none" data-layout-ignore>
+                  <ellipse data-hf-id="hf-6q3x" id="s02-vell" cx="160" cy="45" rx="150" ry="36" fill="none" stroke="#FCBF10" stroke-width="9" stroke-linecap="round" />
+                </svg>
+              </span>
+              — sinyal ada sesuatu yang membuat si kecil menolak makan.
+            </div>
+          </div>
+        </div>
+
+        <!-- ZONE C: Detective Spotlight Sweep + Generative Animated Magnifying Glass (18.4–23.9s) -->
+        <div data-hf-id="hf-y6uq" class="s02-zone s02-zc" id="s02-zc">
+          <div data-hf-id="hf-8rrt" class="s02-c-pattern" data-layout-ignore></div>
+
+          <div data-hf-id="hf-b0j8" class="s02-c-head">
+            <div data-hf-id="hf-j54s" class="s02-c-sub" id="s02-csub">Jangan berhenti di sebutannya, ya.</div>
+            <div data-hf-id="hf-x2f3" class="s02-c-title" id="s02-ctitle">
+              Kita cari tahu <span data-hf-id="hf-2mzj" class="sun">apa pemicunya!</span>
+            </div>
+          </div>
+
+          <div data-hf-id="hf-avxb" class="s02-clue-track">
+            <svg data-hf-id="hf-txaj" class="s02-clue-svg" viewBox="0 0 1640 360" data-layout-ignore>
+              <path data-hf-id="hf-5gtt" id="s02-trail" d="M 175 150 C 360 220, 480 245, 605 225 C 760 200, 880 120, 1035 140 C 1200 160, 1340 230, 1465 215" fill="none" stroke="rgba(255,255,255,0.42)" stroke-width="8" stroke-dasharray="16 14" stroke-linecap="round" />
+            </svg>
+            <div data-hf-id="hf-je31" class="s02-clue-node s02-n1" id="s02-cn1"><h4 data-hf-id="hf-rp3d">Jadwal?</h4><p data-hf-id="hf-r1ay">Lapar belum pas</p></div>
+            <div data-hf-id="hf-egez" class="s02-clue-node s02-n2" id="s02-cn2"><h4 data-hf-id="hf-x29s">Tekstur?</h4><p data-hf-id="hf-vpb8">Belum sesuai usia</p></div>
+            <div data-hf-id="hf-ul8t" class="s02-clue-node s02-n3" id="s02-cn3"><h4 data-hf-id="hf-m4aq">Suasana?</h4><p data-hf-id="hf-lelx">Terlalu menekan</p></div>
+            <div data-hf-id="hf-r6uf" class="s02-clue-node s02-n4" id="s02-cn4"><h4 data-hf-id="hf-6lda">Fisik?</h4><p data-hf-id="hf-ln9g">Gigi / sariawan</p></div>
+          </div>
+
+          <div data-hf-id="hf-3m9f" class="s02-spotlight" id="s02-spot" data-layout-ignore></div>
+          <div data-hf-id="hf-l4z7" class="s02-lens" id="s02-lens" data-layout-ignore>
+            <!-- Generative Animated Detective Magnifying Glass Vector -->
+            <svg data-hf-id="hf-fqea" class="s02-lens-svg" viewBox="0 0 240 240" role="img" aria-label="Ilustrasi vektor animasi kaca pembesar detektif">
+              <!-- Handle -->
+              <path data-hf-id="hf-m4mt" d="M 150 150 L 214 214" stroke="#0F1A30" stroke-width="34" stroke-linecap="round" />
+              <path data-hf-id="hf-nlw8" d="M 150 150 L 214 214" stroke="#5B6B8F" stroke-width="20" stroke-linecap="round" />
+              <path data-hf-id="hf-c1e1" d="M 154 154 L 172 172" stroke="#FCBF10" stroke-width="22" stroke-linecap="round" />
+              <!-- Glass tint -->
+              <circle data-hf-id="hf-4od5" cx="96" cy="96" r="70" fill="rgba(213, 241, 232, 0.36)" />
+              <!-- Rotating inner detective reticle -->
+              <circle data-hf-id="hf-auhr" id="s02-reticle" cx="96" cy="96" r="52" fill="none" stroke="#FCBF10" stroke-width="4" stroke-dasharray="10 12" opacity="0.85" />
+              <!-- Sweeping lens gleam -->
+              <path data-hf-id="hf-eocu" id="s02-glint" d="M 60 68 C 72 52 94 46 114 52" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" opacity="0.88" />
+              <!-- Outer Gold & Navy bezel -->
+              <circle data-hf-id="hf-q2of" cx="96" cy="96" r="74" fill="none" stroke="#0F1A30" stroke-width="18" />
+              <circle data-hf-id="hf-jotc" cx="96" cy="96" r="74" fill="none" stroke="#FCBF10" stroke-width="9" />
+            </svg>
+          </div>
+
+          <div data-hf-id="hf-46qo" class="s02-cite" data-layout-ignore>Sumber: IDAI — Hanindita dkk. (2015)</div>
+        </div>
+      </div>
+
+      <script>
+        (() => {
+          const root = document.getElementById("s02-root");
+          const tl = gsap.timeline({ paused: true });
+
+          const prep = (sel) => {
+            const el = root.querySelector(sel);
+            const len = el.getTotalLength();
+            el.style.strokeDasharray = `${len}`;
+            el.style.strokeDashoffset = `${len}`;
+            return el;
+          };
+          const x1 = prep("#s02-x1");
+          const x2 = prep("#s02-x2");
+          const eqLine = prep("#s02-eq-line");
+          const eqTip = prep("#s02-eq-tip");
+          const vell = prep("#s02-vell");
+          const trail = prep("#s02-trail");
+
+          // ZONE A (0–8.4s): Synced to exact VO timestamps
+          // "Kata Ikatan Dokter Anak Indonesia, GTM atau Gerakan Tutup Mulut itu" (0.30–4.48)
+          tl.fromTo("#s02-atitle", { y: 24, opacity: 0.35 }, { y: 0, opacity: 1, duration: 0.55, ease: "power3.out" }, 0.05);
+          // "bukan nama penyakit," (4.95–5.50) -> Pill 1 pops & gets slashed
+          tl.fromTo("#s02-mp1", { y: 40, scale: 0.9, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.45, ease: "back.out(1.5)", immediateRender: false }, 4.5);
+          tl.to(x1, { strokeDashoffset: 0, duration: 0.45, ease: "power3.out" }, 5.25);
+          tl.to("#s02-mp1", { opacity: 0.55, duration: 0.35 }, 5.45);
+          // "apalagi tanda anak nakal." (6.19–7.72) -> Pill 2 pops & gets slashed
+          tl.fromTo("#s02-mp2", { y: 40, scale: 0.9, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.45, ease: "back.out(1.5)", immediateRender: false }, 6.1);
+          tl.to(x2, { strokeDashoffset: 0, duration: 0.45, ease: "power3.out" }, 7.25);
+          tl.to("#s02-mp2", { opacity: 0.55, duration: 0.35 }, 7.45);
+
+          // ZONE B (8.4–18.4s): "Anggap saja seperti demam." (8.58) -> Clip-wipe + Rising Mercury!
+          tl.fromTo(
+            "#s02-zb",
+            { clipPath: "inset(100% 0% 0% 0%)", opacity: 1 },
+            { clipPath: "inset(0% 0% 0% 0%)", opacity: 1, duration: 0.65, ease: "power4.inOut", immediateRender: false },
+            8.35,
+          );
+          tl.to("#s02-za", { opacity: 0, duration: 0.05 }, 9.02);
+          tl.fromTo("#s02-timg", { y: 110, rotation: -10, scale: 0.84 }, { y: 0, rotation: 0, scale: 1, duration: 0.78, ease: "back.out(1.4)" }, 8.65);
+          tl.to("#s02-hr1", { scale: 1.14, opacity: 0.15, duration: 1.3, yoyo: true, repeat: 6, ease: "sine.inOut" }, 8.9);
+          tl.to("#s02-hr2", { rotation: 46, scale: 1.08, duration: 9.2, ease: "none" }, 8.9);
+          tl.to("#s02-hw1, #s02-hw2", { y: -22, opacity: 0.15, duration: 1.2, stagger: 0.25, yoyo: true, repeat: 6, ease: "sine.inOut" }, 9.2);
+          tl.to("#s02-bulb-core", { scale: 1.3, svgOrigin: "185 474", duration: 0.9, yoyo: true, repeat: 7, ease: "sine.inOut" }, 9.3);
+
+          // Live rising mercury column + temperature counter (36,5 -> 38,6 °C) driven together!
+          const tempEl = root.querySelector("#s02-temp");
+          const mercEl = root.querySelector("#s02-merc-col");
+          const tempState = { v: 36.5 };
+          tl.fromTo("#s02-temp", { scale: 0.62, opacity: 0 }, { scale: 1, opacity: 1, duration: 1.2, ease: "power3.out", immediateRender: false }, 9.25);
+          tl.to(
+            tempState,
+            {
+              v: 38.6,
+              duration: 2.3,
+              ease: "power3.out",
+              onUpdate: () => {
+                tempEl.textContent = `${tempState.v.toFixed(1).replace(".", ",")}°C`;
+                const frac = (tempState.v - 36.5) / (38.6 - 36.5);
+                const h = 110 + frac * 224;
+                const y = 438 - h;
+                mercEl.setAttribute("y", y.toFixed(1));
+                mercEl.setAttribute("height", h.toFixed(1));
+              },
+            },
+            9.25,
+          );
+          tl.to("#s02-tk3, #s02-tk4, #s02-tk5", { fill: "#FF5757", duration: 0.3, stagger: 0.45 }, 9.9);
+
+          // "Demam kan cuma tanda, bukan penyakitnya sendiri." (10.45) + "GTM juga begitu: dia tanda..." (13.41)
+          tl.fromTo("#s02-cdem", { x: -40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.48, ease: "back.out(1.5)", immediateRender: false }, 10.35);
+          tl.to(eqLine, { strokeDashoffset: 0, duration: 0.55, ease: "power2.out" }, 13.0);
+          tl.to(eqTip, { strokeDashoffset: 0, duration: 0.25, ease: "power2.out" }, 13.45);
+          tl.fromTo("#s02-cgtm", { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.5, ease: "back.out(1.8)", immediateRender: false }, 13.4);
+          tl.fromTo("#s02-vox", { y: 28, opacity: 0 }, { y: 0, opacity: 1, duration: 0.55, ease: "power3.out", immediateRender: false }, 14.65);
+          tl.to(vell, { strokeDashoffset: 0, duration: 0.72, ease: "power2.inOut" }, 15.2);
+          tl.to("#s02-timg", { rotation: 4, duration: 2.2, yoyo: true, repeat: 1, ease: "sine.inOut" }, 12.2);
+
+          // ZONE C (18.4–23.9s): "Jadi jangan berhenti di sebutannya, ya. Kita cari tahu apa pemicunya."
+          tl.fromTo(
+            "#s02-zc",
+            { clipPath: "inset(0% 0% 0% 100%)", opacity: 1 },
+            { clipPath: "inset(0% 0% 0% 0%)", opacity: 1, duration: 0.65, ease: "power4.inOut", immediateRender: false },
+            18.4,
+          );
+          tl.to("#s02-zb", { opacity: 0, duration: 0.05 }, 19.07);
+          tl.to(trail, { strokeDashoffset: 0, duration: 1.1, ease: "power2.inOut" }, 18.95);
+          tl.fromTo(
+            "#s02-cn1, #s02-cn2, #s02-cn3, #s02-cn4",
+            { y: 40, scale: 0.85, opacity: 0 },
+            { y: 0, scale: 1, opacity: 1, duration: 0.45, stagger: 0.16, ease: "back.out(1.6)", immediateRender: false },
+            19.0,
+          );
+
+          // Animated Magnifying Glass + Rotating Reticle + Spotlight sweep across 4 clues
+          tl.to("#s02-reticle", { rotation: 180, svgOrigin: "96 96", duration: 4.5, ease: "none" }, 19.3);
+          tl.fromTo("#s02-spot", { opacity: 0 }, { opacity: 1, duration: 0.35, ease: "power2.out", immediateRender: false }, 20.0);
+          tl.fromTo("#s02-lens", { scale: 0.7, opacity: 0, x: 0, y: 0 }, { scale: 1, opacity: 1, x: 0, y: 0, duration: 0.4, ease: "back.out(1.5)", immediateRender: false }, 20.0);
+
+          tl.to("#s02-spot", { "--hx": "40%", "--hy": "62%", duration: 0.75, ease: "power2.inOut" }, 20.55);
+          tl.to("#s02-lens", { x: 420, y: 70, rotation: 8, duration: 0.75, ease: "power2.inOut" }, 20.55);
+
+          tl.to("#s02-spot", { "--hx": "62%", "--hy": "54%", duration: 0.75, ease: "power2.inOut" }, 21.35);
+          tl.to("#s02-lens", { x: 850, y: -10, rotation: -6, duration: 0.75, ease: "power2.inOut" }, 21.35);
+
+          tl.to("#s02-spot", { "--hx": "84%", "--hy": "61%", duration: 0.75, ease: "power2.inOut" }, 22.15);
+          tl.to("#s02-lens", { x: 1270, y: 65, rotation: 10, duration: 0.75, ease: "power2.inOut" }, 22.15);
+
+          tl.to("#s02-cn1", { scale: 1.09, y: -14, duration: 0.35, yoyo: true, repeat: 1, ease: "power2.inOut" }, 20.05);
+          tl.to("#s02-cn2", { scale: 1.09, y: -14, duration: 0.35, yoyo: true, repeat: 1, ease: "power2.inOut" }, 20.85);
+          tl.to("#s02-cn3", { scale: 1.09, y: -14, duration: 0.35, yoyo: true, repeat: 1, ease: "power2.inOut" }, 21.65);
+          tl.to("#s02-cn4", { scale: 1.09, y: -14, duration: 0.35, yoyo: true, repeat: 1, ease: "power2.inOut" }, 22.45);
+          tl.to("#s02-spot", { opacity: 0, duration: 0.45, ease: "power2.out" }, 23.0);
+          tl.to("#s02-lens", { scale: 1.08, y: 30, duration: 0.8, ease: "sine.inOut" }, 23.0);
+
+          window.__timelines = window.__timelines || {};
+          window.__timelines["s02"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

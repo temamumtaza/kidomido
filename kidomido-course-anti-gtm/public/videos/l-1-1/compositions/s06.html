@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>s06 — Peta Spektrum 3 Zona: Fluktuasi, Neophobia, atau Bermasalah?</title>
+  </head>
+  <body>
+    <template>
+      <style>
+        #s06-root {
+          position: relative;
+          width: 1920px;
+          height: 1080px;
+          overflow: hidden;
+          background: #f6f7f4;
+          font-family: "Fredoka", system-ui, sans-serif;
+          color: #0f1a30;
+        }
+        .s06-bg-tint {
+          position: absolute;
+          inset: 0;
+          background: #fff1f1;
+          opacity: 0;
+          pointer-events: none;
+        }
+        .s06-dots {
+          position: absolute;
+          inset: 0;
+          background-image: radial-gradient(rgba(15, 26, 48, 0.08) 2px, transparent 2px);
+          background-size: 46px 46px;
+          pointer-events: none;
+        }
+
+        /* Unified Top Semicircular 3-Zone Spectrum Instrument */
+        .s06-gauge-wrap {
+          position: absolute;
+          left: 0;
+          top: 26px;
+          width: 1920px;
+          height: 410px;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+        }
+        .s06-top-eyebrow {
+          padding: 10px 30px;
+          border-radius: 999px;
+          background: #0f1a30;
+          color: #fcbf10;
+          font-size: 28px;
+          font-weight: 700;
+          margin-bottom: 4px;
+        }
+        .s06-gauge-svg {
+          width: 820px;
+          height: 360px;
+          overflow: visible;
+        }
+        .s06-zone-chip {
+          position: absolute;
+          padding: 10px 26px;
+          border-radius: 999px;
+          font-size: 28px;
+          font-weight: 700;
+          box-shadow: 0 12px 26px rgba(15, 26, 48, 0.12);
+        }
+        .s06-zc-1 {
+          left: 330px;
+          top: 255px;
+          background: #12977a;
+          color: #ffffff;
+        }
+        .s06-zc-2 {
+          left: 808px;
+          top: 66px;
+          background: #fcbf10;
+          color: #0f1a30;
+        }
+        .s06-zc-3 {
+          right: 300px;
+          top: 255px;
+          background: #b82b2b;
+          color: #ffffff;
+        }
+
+        /* Live Lower Diagnostic Stage */
+        .s06-stage {
+          position: absolute;
+          left: 110px;
+          top: 430px;
+          width: 1700px;
+          height: 575px;
+        }
+        .s06-panel {
+          position: absolute;
+          inset: 0;
+          border-radius: 42px;
+          background: #ffffff;
+          border: 5px solid #e8ebf2;
+          box-shadow: 0 28px 60px rgba(15, 26, 48, 0.1);
+          padding: 46px 64px;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 54px;
+          opacity: 0;
+        }
+        .s06-p0 {
+          opacity: 1;
+          border-color: #fcbf10;
+          background: linear-gradient(135deg, #ffffff 0%, #fff9e5 100%);
+        }
+        .s06-p1 {
+          border-color: #12977a;
+          background: linear-gradient(135deg, #ffffff 0%, #effaf6 100%);
+        }
+        .s06-p2 {
+          border-color: #fcbf10;
+          background: linear-gradient(135deg, #ffffff 0%, #fff9e5 100%);
+        }
+        .s06-p3 {
+          border-color: #b82b2b;
+          background: linear-gradient(135deg, #ffffff 0%, #fff1f1 100%);
+        }
+
+        .s06-copy {
+          flex: 1;
+        }
+        .s06-badge {
+          display: inline-block;
+          padding: 10px 26px;
+          border-radius: 999px;
+          font-size: 28px;
+          font-weight: 700;
+          margin-bottom: 18px;
+        }
+        .s06-h {
+          font-size: 62px;
+          font-weight: 700;
+          line-height: 1.1;
+          color: #0f1a30;
+          margin-bottom: 18px;
+        }
+        .s06-p {
+          font-size: 36px;
+          font-weight: 500;
+          line-height: 1.36;
+          color: #45557a;
+        }
+        .s06-visual {
+          width: 720px;
+          height: 440px;
+          flex-shrink: 0;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          position: relative;
+        }
+
+        /* Beat 0: Age Timeline Pill Visual */
+        .s06-age-viz {
+          width: 680px;
+          padding: 36px;
+          border-radius: 34px;
+          background: #0f1a30;
+          color: #ffffff;
+        }
+        .s06-age-big {
+          font-size: 86px;
+          font-weight: 700;
+          color: #fcbf10;
+          line-height: 1;
+          margin-bottom: 14px;
+        }
+        .s06-age-bar-bg {
+          width: 100%;
+          height: 28px;
+          border-radius: 999px;
+          background: rgba(255, 255, 255, 0.15);
+          overflow: hidden;
+          margin: 22px 0;
+        }
+        .s06-age-bar-fill {
+          width: 78%;
+          height: 100%;
+          border-radius: 999px;
+          background: linear-gradient(90deg, #12977a 0%, #fcbf10 60%, #ff5757 100%);
+          transform-origin: left center;
+        }
+        .s06-age-meta {
+          font-size: 30px;
+          font-weight: 600;
+          color: #d5f1e8;
+        }
+
+        /* Beat 2: Tilting Physics Balance Scale */
+        .s06-scale-svg {
+          width: 720px;
+          height: 430px;
+          overflow: visible;
+        }
+        .s06-pan-left {
+          position: absolute;
+          left: 42px;
+          top: 84px;
+          width: 245px;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 10px;
+        }
+        .s06-pan-right {
+          position: absolute;
+          right: 32px;
+          top: 102px;
+          width: 265px;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 10px;
+        }
+        .s06-pan-svg {
+          width: 146px;
+          height: 146px;
+          overflow: visible;
+        }
+        .s06-pan-tag {
+          padding: 8px 22px;
+          border-radius: 999px;
+          font-size: 28px;
+          font-weight: 700;
+        }
+
+        /* Beat 3: Double Rejection + Flattening Weight Trend */
+        .s06-red-viz {
+          width: 700px;
+          display: flex;
+          flex-direction: column;
+          gap: 24px;
+        }
+        .s06-red-pair {
+          display: flex;
+          gap: 24px;
+        }
+        .s06-red-chip {
+          flex: 1;
+          padding: 24px 26px;
+          border-radius: 26px;
+          background: #b82b2b;
+          color: #ffffff;
+          font-size: 34px;
+          font-weight: 700;
+          text-align: center;
+        }
+        .s06-weight-box {
+          padding: 22px 30px;
+          border-radius: 28px;
+          background: #ffffff;
+          border: 4px solid rgba(184, 43, 43, 0.25);
+        }
+        .s06-weight-lbl {
+          font-size: 28px;
+          font-weight: 700;
+          color: #b82b2b;
+          margin-bottom: 8px;
+        }
+
+        .s06-cite {
+          position: absolute;
+          right: 76px;
+          bottom: 24px;
+          font-size: 21px;
+          font-weight: 500;
+          color: #45557a;
+          z-index: 20;
+        }
+      </style>
+
+      <div data-hf-id="hf-vgjc" id="s06-root" data-composition-id="s06" data-width="1920" data-height="1080">
+        <div data-hf-id="hf-8qff" class="s06-bg-tint" id="s06-rtint" data-layout-ignore></div>
+        <div data-hf-id="hf-14bv" class="s06-dots" data-layout-ignore></div>
+
+        <!-- SEMICIRCULAR 3-ZONE SPECTRUM INSTRUMENT -->
+        <div data-hf-id="hf-22y4" class="s06-gauge-wrap">
+          <div data-hf-id="hf-wfpo" class="s06-top-eyebrow">Peta Spektrum 3 Zona Makan Anak</div>
+          <svg data-hf-id="hf-e0te" class="s06-gauge-svg" viewBox="0 0 820 360" data-layout-ignore>
+            <path data-hf-id="hf-0hed" d="M 110 315 A 300 300 0 0 1 710 315" fill="none" stroke="#E8EBF2" stroke-width="58" stroke-linecap="butt" />
+            <path data-hf-id="hf-5468" id="s06-arc1" d="M 110 315 A 300 300 0 0 1 260 55" fill="none" stroke="#12977A" stroke-width="54" stroke-linecap="butt" />
+            <path data-hf-id="hf-lvrl" id="s06-arc2" d="M 264 53 A 300 300 0 0 1 556 53" fill="none" stroke="#FCBF10" stroke-width="54" stroke-linecap="butt" />
+            <path data-hf-id="hf-o33u" id="s06-arc3" d="M 560 55 A 300 300 0 0 1 710 315" fill="none" stroke="#B82B2B" stroke-width="54" stroke-linecap="butt" />
+            <circle data-hf-id="hf-54r9" cx="410" cy="315" r="222" fill="none" stroke="rgba(15,26,48,0.12)" stroke-width="3" stroke-dasharray="10 12" />
+            <g data-hf-id="hf-v9i0" id="s06-needle">
+              <polygon data-hf-id="hf-s49z" points="396,315 424,315 415,72 405,72" fill="#0F1A30" />
+              <circle data-hf-id="hf-1kji" cx="410" cy="315" r="34" fill="#0F1A30" stroke="#FFFFFF" stroke-width="9" />
+              <circle data-hf-id="hf-xfhq" cx="410" cy="315" r="12" fill="#FCBF10" />
+            </g>
+          </svg>
+          <div data-hf-id="hf-dfbh" class="s06-zone-chip s06-zc-1" id="s06-zc1">1 · Fluktuasi Wajar</div>
+          <div data-hf-id="hf-4i1o" class="s06-zone-chip s06-zc-2" id="s06-zc2">2 · Food Neophobia</div>
+          <div data-hf-id="hf-5mp8" class="s06-zone-chip s06-zc-3" id="s06-zc3">3 · GTM Bermasalah</div>
+        </div>
+
+        <!-- LIVE DIAGNOSTIC LOWER STAGE -->
+        <div data-hf-id="hf-6h0o" class="s06-stage">
+          <!-- BEAT 0: Age Window (0–13.6s) -->
+          <div data-hf-id="hf-cfg6" class="s06-panel s06-p0" id="s06-p0">
+            <div data-hf-id="hf-8pjl" class="s06-copy">
+              <div data-hf-id="hf-ylnf" class="s06-badge" style="background: #fcbf10; color: #0f1a30">RSA UGM &amp; 19 Studi Internasional</div>
+              <div data-hf-id="hf-bz8l" class="s06-h">Kapan food neophobia tergolong wajar?</div>
+              <div data-hf-id="hf-p9lb" class="s06-p">
+                Paling umum muncul di usia 2–6 tahun, mencapai puncaknya di 2–5 tahun, lalu pelan-pelan mereda.
+              </div>
+            </div>
+            <div data-hf-id="hf-ji9q" class="s06-visual">
+              <div data-hf-id="hf-v6fz" class="s06-age-viz">
+                <div data-hf-id="hf-s4gp" class="s06-age-big">2 – 6 thn</div>
+                <div data-hf-id="hf-70bu" class="s06-age-meta">Puncak wajar: 2 – 5 tahun</div>
+                <div data-hf-id="hf-x54d" class="s06-age-bar-bg">
+                  <div data-hf-id="hf-thh3" class="s06-age-bar-fill" id="s06-agefill"></div>
+                </div>
+                <div data-hf-id="hf-xl5b" class="s06-age-meta" style="color: #fcbf10">Setelah 5 tahun → pelan-pelan mereda</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- BEAT 1: Zona 1 Fluktuasi Wajar (13.6–17.2s) -->
+          <div data-hf-id="hf-cyo6" class="s06-panel s06-p1" id="s06-p1">
+            <div data-hf-id="hf-wcsl" class="s06-copy">
+              <div data-hf-id="hf-2mcx" class="s06-badge" style="background: #12977a; color: #ffffff">Zona 1 · Hijau (Wajar)</div>
+              <div data-hf-id="hf-8508" class="s06-h">Fluktuasi selera makan</div>
+              <div data-hf-id="hf-puka" class="s06-p">
+                Hari ini lahap, besok makannya sedikit — selera makan yang naik-turun sesekali masih sangat normal.
+              </div>
+            </div>
+            <div data-hf-id="hf-u0bm" class="s06-visual">
+              <svg data-hf-id="hf-eqgh" viewBox="0 0 680 360" width="680" height="360" data-layout-ignore>
+                <rect data-hf-id="hf-h13p" x="16" y="16" width="648" height="328" rx="34" fill="#0F1A30" />
+                <line data-hf-id="hf-iyg5" x1="60" y1="180" x2="620" y2="180" stroke="rgba(213,241,232,0.28)" stroke-width="4" stroke-dasharray="10 10" />
+                <path data-hf-id="hf-xkza" id="s06-wave" d="M 64 210 C 120 90, 190 90, 245 190 C 300 285, 365 275, 420 140 C 475 55, 545 120, 616 175" fill="none" stroke="#12977A" stroke-width="14" stroke-linecap="round" />
+                <circle data-hf-id="hf-vttg" id="s06-wdot" cx="64" cy="210" r="16" fill="#FCBF10" stroke="#FFFFFF" stroke-width="5" />
+                <text data-hf-id="hf-chy8" x="48" y="66" fill="#D5F1E8" font-size="25" font-weight="600" font-family="Fredoka, sans-serif">Porsi naik-turun harian, pertumbuhan tetap stabil</text>
+              </svg>
+            </div>
+          </div>
+
+          <!-- BEAT 2: Zona 2 Food Neophobia — Physics Tilting Balance Scale with Generative Animated Vectors (17.2–24.1s) -->
+          <div data-hf-id="hf-l05i" class="s06-panel s06-p2" id="s06-p2">
+            <div data-hf-id="hf-xjpo" class="s06-copy">
+              <div data-hf-id="hf-ys6v" class="s06-badge" style="background: #fcbf10; color: #0f1a30">Zona 2 · Kuning (Normal)</div>
+              <div data-hf-id="hf-hufn" class="s06-h">Food Neophobia</div>
+              <div data-hf-id="hf-tkqx" class="s06-p">
+                Bedanya gampang: yang ditolak cuma <strong data-hf-id="hf-ghq3">makanan baru</strong>. Menu yang sudah dia kenal <strong data-hf-id="hf-5r6v">tetap mau</strong>!
+              </div>
+            </div>
+            <div data-hf-id="hf-uemn" class="s06-visual">
+              <svg data-hf-id="hf-kkyy" class="s06-scale-svg" viewBox="0 0 720 430" data-layout-ignore>
+                <polygon data-hf-id="hf-60mz" points="360,260 304,395 416,395" fill="#0F1A30" />
+                <rect data-hf-id="hf-h9su" x="240" y="388" width="240" height="22" rx="11" fill="#45557A" />
+                <g data-hf-id="hf-tt2w" id="s06-beam">
+                  <rect data-hf-id="hf-bxyp" x="90" y="252" width="540" height="20" rx="10" fill="#12977A" stroke="#0F1A30" stroke-width="5" />
+                  <circle data-hf-id="hf-c3mf" cx="360" cy="262" r="18" fill="#FCBF10" stroke="#0F1A30" stroke-width="5" />
+                  <line data-hf-id="hf-r1nb" x1="155" y1="262" x2="155" y2="210" stroke="#0F1A30" stroke-width="7" stroke-linecap="round" />
+                  <line data-hf-id="hf-wovl" x1="565" y1="262" x2="565" y2="210" stroke="#0F1A30" stroke-width="7" stroke-linecap="round" />
+                </g>
+              </svg>
+
+              <!-- Left Pan: Generative Animated New Veggie Sprout -->
+              <div data-hf-id="hf-4das" class="s06-pan-left" id="s06-panl" data-layout-ignore>
+                <svg data-hf-id="hf-fbvp" class="s06-pan-svg" viewBox="0 0 220 220" role="img" aria-label="Ilustrasi vektor sayur menu baru">
+                  <circle data-hf-id="hf-ial3" cx="110" cy="114" r="88" fill="#E8EBF2" />
+                  <g data-hf-id="hf-razr" id="s06-sprout-leaves">
+                    <path data-hf-id="hf-wyf8" d="M 110 148 V 86" stroke="#0E7C64" stroke-width="9" stroke-linecap="round" />
+                    <path data-hf-id="hf-oq30" id="s06-lf-l" d="M 110 112 C 84 114 62 100 58 72 C 86 68 108 82 110 112 Z" fill="#12977A" stroke="#0F1A30" stroke-width="5" />
+                    <path data-hf-id="hf-qp2q" id="s06-lf-r" d="M 110 94 C 112 64 134 46 164 48 C 164 80 142 98 110 94 Z" fill="#0E7C64" stroke="#0F1A30" stroke-width="5" />
+                  </g>
+                  <path data-hf-id="hf-w4u0" d="M 68 144 H 152 L 142 190 C 141 196 136 200 130 200 H 90 C 84 200 79 196 78 190 Z" fill="#FF5757" stroke="#0F1A30" stroke-width="5" />
+                  <rect data-hf-id="hf-l37p" x="60" y="136" width="100" height="20" rx="10" fill="#E5483F" stroke="#0F1A30" stroke-width="5" />
+                </svg>
+                <div data-hf-id="hf-4jt6" class="s06-pan-tag" style="background: #ffe4e0; color: #b82b2b">Menu Baru ✕</div>
+              </div>
+
+              <!-- Right Pan: Generative Animated Warm Familiar Favorite Meal Bowl -->
+              <div data-hf-id="hf-zyzn" class="s06-pan-right" id="s06-panr" data-layout-ignore>
+                <svg data-hf-id="hf-lkff" class="s06-pan-svg" viewBox="0 0 220 220" role="img" aria-label="Ilustrasi vektor mangkuk menu lama favorit">
+                  <circle data-hf-id="hf-3nrn" cx="110" cy="114" r="88" fill="#FFF2C7" />
+                  <g data-hf-id="hf-r0l3" id="s06-bsteam">
+                    <path data-hf-id="hf-2k7b" d="M 84 72 Q 74 56 86 42" fill="none" stroke="#12977A" stroke-width="6" stroke-linecap="round" opacity="0.65" />
+                    <path data-hf-id="hf-7h5p" d="M 110 68 Q 100 50 112 34" fill="none" stroke="#12977A" stroke-width="7" stroke-linecap="round" opacity="0.75" />
+                    <path data-hf-id="hf-pkgl" d="M 136 72 Q 126 56 138 42" fill="none" stroke="#12977A" stroke-width="6" stroke-linecap="round" opacity="0.65" />
+                  </g>
+                  <ellipse data-hf-id="hf-hf78" cx="110" cy="110" rx="68" ry="18" fill="#FCBF10" stroke="#0F1A30" stroke-width="5" />
+                  <circle data-hf-id="hf-d6m3" cx="88" cy="106" r="8" fill="#12977A" />
+                  <circle data-hf-id="hf-shln" cx="118" cy="102" r="7" fill="#FF5757" />
+                  <circle data-hf-id="hf-rdy8" cx="136" cy="110" r="6" fill="#0E7C64" />
+                  <path data-hf-id="hf-1ux8" d="M 42 110 H 178 C 176 158 148 188 110 188 C 72 188 44 158 42 110 Z" fill="#FF5757" stroke="#0F1A30" stroke-width="6" />
+                  <path data-hf-id="hf-8qdn" d="M 110 144 C 104 136 92 138 92 148 C 92 158 104 164 110 170 C 116 164 128 158 128 148 C 128 138 116 136 110 144 Z" fill="#FFFFFF" opacity="0.92" />
+                  <rect data-hf-id="hf-z0m2" x="80" y="186" width="60" height="12" rx="6" fill="#E5483F" stroke="#0F1A30" stroke-width="4" />
+                </svg>
+                <div data-hf-id="hf-32yk" class="s06-pan-tag" style="background: #12977a; color: #ffffff">Menu Lama ✓</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- BEAT 3: Zona 3 Picky Eating / GTM Bermasalah (24.1–34.3s) -->
+          <div data-hf-id="hf-wjuu" class="s06-panel s06-p3" id="s06-p3">
+            <div data-hf-id="hf-x5en" class="s06-copy">
+              <div data-hf-id="hf-nazf" class="s06-badge" style="background: #b82b2b; color: #ffffff">Zona 3 · Waspada (Bermasalah)</div>
+              <div data-hf-id="hf-0k3x" class="s06-h">Picky eating / GTM bermasalah</div>
+              <div data-hf-id="hf-ate1" class="s06-p">
+                Menu baru <strong data-hf-id="hf-eo6l">dan</strong> menu lama sama-sama ditolak, hingga variasi makan menyempit dan berat badan melambat.
+              </div>
+            </div>
+            <div data-hf-id="hf-usxo" class="s06-visual">
+              <div data-hf-id="hf-qv7n" class="s06-red-viz">
+                <div data-hf-id="hf-k1pw" class="s06-red-pair">
+                  <div data-hf-id="hf-007g" class="s06-red-chip" id="s06-rc1">Menu Baru ✕</div>
+                  <div data-hf-id="hf-e8l9" class="s06-red-chip" id="s06-rc2">Menu Lama ✕</div>
+                </div>
+                <div data-hf-id="hf-rio2" class="s06-weight-box">
+                  <div data-hf-id="hf-u6sk" class="s06-weight-lbl">Sinyal klinis: variasi menyempit &amp; kurva melambat</div>
+                  <svg data-hf-id="hf-dqxx" viewBox="0 0 620 170" width="620" height="170" data-layout-ignore>
+                    <path data-hf-id="hf-vexd" d="M 24 140 Q 260 110 590 28" fill="none" stroke="rgba(18,151,122,0.35)" stroke-width="6" stroke-dasharray="10 10" />
+                    <path data-hf-id="hf-obcy" id="s06-drop" d="M 24 140 Q 210 118 330 112 L 584 126" fill="none" stroke="#B82B2B" stroke-width="12" stroke-linecap="round" />
+                    <circle data-hf-id="hf-hbpm" id="s06-dropdot" cx="584" cy="126" r="14" fill="#B82B2B" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div data-hf-id="hf-ry2a" class="s06-cite" data-layout-ignore>
+          Sumber: Dovey et al. (2008); Lafraire et al. (2016); Torres et al. (2020); RSA UGM (2025)
+        </div>
+      </div>
+
+      <script>
+        (() => {
+          const root = document.getElementById("s06-root");
+          const tl = gsap.timeline({ paused: true });
+
+          const prep = (sel) => {
+            const el = root.querySelector(sel);
+            const len = el.getTotalLength();
+            el.style.strokeDasharray = `${len}`;
+            el.style.strokeDashoffset = `${len}`;
+            return { el, len };
+          };
+          const wave = prep("#s06-wave");
+          const drop = prep("#s06-drop");
+
+          gsap.set("#s06-needle", { svgOrigin: "410 315", rotation: -12 });
+
+          // BEAT 0 (0–13.6s): "Menurut edukasi RSA UGM... 2 sampai 6 tahun, puncaknya 2 sampai 5 tahun, lalu pelan-pelan mereda."
+          tl.to("#s06-needle", { svgOrigin: "410 315", rotation: 0, duration: 1.4, ease: "elastic.out(1, 0.55)" }, 0.3);
+          tl.fromTo("#s06-agefill", { scaleX: 0.15 }, { scaleX: 1, duration: 2.6, ease: "power3.out" }, 5.5);
+          tl.to("#s06-zc2", { scale: 1.1, duration: 0.6, ease: "back.out(1.6)" }, 5.2);
+          tl.to("#s06-needle", { svgOrigin: "410 315", rotation: 8, duration: 3.0, yoyo: true, repeat: 1, ease: "sine.inOut" }, 6.0);
+          tl.to(".s06-age-viz", { scale: 1.05, y: -10, duration: 1.4, yoyo: true, repeat: 1, ease: "sine.inOut" }, 9.6);
+
+          // BEAT 1 (13.6–17.2s): "Selera makan yang naik-turun sesekali juga masih wajar."
+          tl.to("#s06-p0", { y: -24, opacity: 0, duration: 0.35, ease: "power2.in" }, 13.45);
+          tl.to("#s06-zc2", { scale: 1, duration: 0.3 }, 13.5);
+          tl.to("#s06-needle", { svgOrigin: "410 315", rotation: -60, duration: 0.78, ease: "back.out(1.5)" }, 13.6);
+          tl.to("#s06-zc1", { scale: 1.12, duration: 0.4, ease: "back.out(1.8)" }, 13.75);
+          tl.fromTo("#s06-p1", { y: 34, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "power3.out", immediateRender: false }, 13.7);
+
+          const wdot = root.querySelector("#s06-wdot");
+          const wObj = { p: 0 };
+          tl.to(wave.el, { strokeDashoffset: 0, duration: 2.6, ease: "power1.inOut" }, 14.1);
+          tl.to(
+            wObj,
+            {
+              p: 1,
+              duration: 2.6,
+              ease: "power1.inOut",
+              onUpdate: () => {
+                const pt = wave.el.getPointAtLength(wObj.p * wave.len);
+                wdot.setAttribute("cx", pt.x.toFixed(1));
+                wdot.setAttribute("cy", pt.y.toFixed(1));
+              },
+            },
+            14.1,
+          );
+
+          // BEAT 2 (17.2–24.1s): "Bedanya gampang: pada neophobia, yang ditolak cuma makanan baru, menu yang sudah dia kenal tetap mau."
+          tl.to("#s06-p1", { y: -24, opacity: 0, duration: 0.35, ease: "power2.in" }, 17.15);
+          tl.to("#s06-zc1", { scale: 1, duration: 0.3 }, 17.2);
+          tl.to("#s06-needle", { svgOrigin: "410 315", rotation: 0, duration: 0.8, ease: "back.out(1.5)" }, 17.3);
+          tl.to("#s06-zc2", { scale: 1.12, duration: 0.45, ease: "back.out(1.8)" }, 17.5);
+          tl.fromTo("#s06-p2", { y: 34, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "power3.out", immediateRender: false }, 17.4);
+
+          // Physics balance scale tilts smoothly + leaves sway & bowl steams!
+          tl.to("#s06-beam", { rotation: 11, svgOrigin: "360 262", duration: 1.35, ease: "elastic.out(1, 0.5)" }, 19.8);
+          tl.to("#s06-panl", { y: -44, rotation: -4, duration: 1.35, ease: "elastic.out(1, 0.5)" }, 19.8);
+          tl.to("#s06-panr", { y: 38, scale: 1.07, duration: 1.35, ease: "elastic.out(1, 0.5)" }, 19.8);
+          tl.to("#s06-lf-l", { rotation: -10, svgOrigin: "110 112", duration: 1.2, yoyo: true, repeat: 3, ease: "sine.inOut" }, 17.8);
+          tl.to("#s06-lf-r", { rotation: 10, svgOrigin: "110 94", duration: 1.3, yoyo: true, repeat: 3, ease: "sine.inOut" }, 17.9);
+          tl.to("#s06-bsteam", { y: -12, opacity: 0.25, duration: 1.2, yoyo: true, repeat: 3, ease: "sine.inOut" }, 17.8);
+          tl.to("#s06-beam", { rotation: 8, duration: 1.5, yoyo: true, repeat: 1, ease: "sine.inOut" }, 21.3);
+          tl.to("#s06-panl", { y: -32, duration: 1.5, yoyo: true, repeat: 1, ease: "sine.inOut" }, 21.3);
+          tl.to("#s06-panr", { y: 28, duration: 1.5, yoyo: true, repeat: 1, ease: "sine.inOut" }, 21.3);
+
+          // BEAT 3 (24.1–34.3s): "Kalau picky eating atau GTM bermasalah, menu baru dan menu lama sama-sama ditolak..."
+          tl.to("#s06-p2", { y: -24, opacity: 0, duration: 0.38, ease: "power2.in" }, 24.05);
+          tl.to("#s06-zc2", { scale: 1, duration: 0.35 }, 24.1);
+          tl.to("#s06-rtint", { opacity: 1, duration: 0.55 }, 24.2);
+          tl.to("#s06-needle", { svgOrigin: "410 315", rotation: 60, duration: 0.85, ease: "back.out(1.7)" }, 24.2);
+          tl.to("#s06-zc3", { scale: 1.14, duration: 0.45, ease: "back.out(1.8)" }, 24.4);
+          tl.fromTo("#s06-p3", { y: 34, opacity: 0 }, { y: 0, opacity: 1, duration: 0.55, ease: "power3.out", immediateRender: false }, 24.35);
+
+          // Synced to "menu baru" (27.03), "dan menu lama" (27.97), "pilihan makanannya menyempit dan berat badannya melambat" (30.19–32.75)
+          tl.fromTo("#s06-rc1", { scale: 0.82, y: 18 }, { scale: 1.05, y: 0, duration: 0.45, ease: "back.out(1.8)" }, 26.95);
+          tl.to("#s06-rc1", { scale: 1, duration: 0.3 }, 27.5);
+          tl.fromTo("#s06-rc2", { scale: 0.82, y: 18 }, { scale: 1.05, y: 0, duration: 0.45, ease: "back.out(1.8)" }, 27.9);
+          tl.to("#s06-rc2", { scale: 1, duration: 0.3 }, 28.45);
+          tl.to(drop.el, { strokeDashoffset: 0, duration: 3.1, ease: "power2.out" }, 29.8);
+          tl.to("#s06-dropdot", { scale: 1.35, svgOrigin: "584 126", duration: 0.55, yoyo: true, repeat: 2, ease: "sine.inOut" }, 32.1);
+
+          window.__timelines = window.__timelines || {};
+          window.__timelines["s06"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

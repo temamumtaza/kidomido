@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>s04 — Akar Tersering IDAI: Cara Menyuapi vs Kondisi Fisik</title>
+  </head>
+  <body>
+    <template>
+      <style>
+        #s04-root {
+          position: relative;
+          width: 1920px;
+          height: 1080px;
+          overflow: hidden;
+          background: #0e7c64;
+          font-family: "Fredoka", system-ui, sans-serif;
+          color: #0f1a30;
+        }
+        .s04-zone {
+          position: absolute;
+          inset: 0;
+        }
+
+        /* ZONE A: Warm Teal Relief Bloom */
+        .s04-za {
+          background: #0e7c64;
+          color: #ffffff;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          gap: 26px;
+        }
+        .s04-a-ring {
+          position: absolute;
+          border-radius: 50%;
+          border: 4px solid rgba(213, 241, 232, 0.22);
+          pointer-events: none;
+        }
+        .s04-r1 { width: 680px; height: 680px; }
+        .s04-r2 { width: 1040px; height: 1040px; border-style: dashed; }
+        .s04-a-tag {
+          padding: 12px 34px;
+          border-radius: 999px;
+          background: rgba(255, 255, 255, 0.16);
+          color: #d5f1e8;
+          font-size: 32px;
+          font-weight: 600;
+        }
+        .s04-a-head {
+          font-size: 112px;
+          font-weight: 700;
+          line-height: 1.04;
+          text-align: center;
+          color: #ffffff;
+        }
+        .s04-a-head .sun {
+          color: #fcbf10;
+        }
+        .s04-a-sub {
+          font-size: 40px;
+          font-weight: 500;
+          color: #d5f1e8;
+          text-align: center;
+          max-width: 1180px;
+          opacity: 0;
+        }
+
+        /* ZONE B: Dual-Channel Root-Cause Cutaway + Rack-Focus DoF */
+        .s04-zb {
+          background: #f6f7f4;
+          opacity: 0;
+        }
+        .s04-b-header {
+          position: absolute;
+          left: 110px;
+          top: 56px;
+          width: 1700px;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+        }
+        .s04-b-title {
+          font-size: 62px;
+          font-weight: 700;
+          color: #0f1a30;
+          line-height: 1.1;
+        }
+        .s04-b-title .teal {
+          color: #0b6652;
+        }
+        .s04-b-badge {
+          padding: 14px 30px;
+          border-radius: 999px;
+          background: #0f1a30;
+          color: #fcbf10;
+          font-size: 28px;
+          font-weight: 700;
+        }
+        .s04-pipes-svg {
+          position: absolute;
+          left: 0;
+          top: 150px;
+          width: 1920px;
+          height: 220px;
+          overflow: visible;
+          pointer-events: none;
+        }
+        .s04-dof-row {
+          position: absolute;
+          left: 90px;
+          top: 345px;
+          width: 1740px;
+          height: 610px;
+          display: flex;
+          align-items: stretch;
+          justify-content: space-between;
+          gap: 36px;
+        }
+        .s04-prop-panel {
+          --dof: 0px;
+          filter: blur(var(--dof));
+          will-change: filter;
+          flex: 1;
+          border-radius: 38px;
+          background: #ffffff;
+          border: 4px solid #e8ebf2;
+          box-shadow: 0 24px 48px rgba(15, 26, 48, 0.08);
+          padding: 36px 32px;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: space-between;
+          text-align: center;
+          opacity: 0;
+        }
+        .s04-prop-hero {
+          flex: 1.32;
+          border-color: #12977a;
+          background: linear-gradient(180deg, #ffffff 0%, #effaf6 100%);
+        }
+        .s04-prop-visual {
+          height: 310px;
+          width: 100%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+        .s04-prop-visual svg {
+          width: 100%;
+          height: 100%;
+          max-width: 440px;
+          max-height: 300px;
+          overflow: visible;
+        }
+        .s04-prop-tag {
+          padding: 8px 22px;
+          border-radius: 999px;
+          background: #d5f1e8;
+          color: #0b6652;
+          font-size: 28px;
+          font-weight: 700;
+        }
+        .s04-prop-name {
+          font-size: 42px;
+          font-weight: 700;
+          color: #0f1a30;
+          line-height: 1.15;
+        }
+        .s04-prop-hint {
+          font-size: 30px;
+          font-weight: 500;
+          color: #45557a;
+          line-height: 1.28;
+        }
+
+        /* ZONE C: Mint Medical Screening Stage */
+        .s04-zc {
+          background: #d5f1e8;
+          opacity: 0;
+        }
+        .s04-c-left {
+          position: absolute;
+          left: 120px;
+          top: 130px;
+          width: 600px;
+          height: 800px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+        .s04-stetho-aura {
+          position: absolute;
+          width: 520px;
+          height: 520px;
+          border-radius: 50%;
+          background: #ffffff;
+          box-shadow: 0 28px 60px rgba(11, 102, 82, 0.14);
+        }
+        .s04-stetho-svg {
+          position: relative;
+          z-index: 2;
+          width: 460px;
+          height: 620px;
+          overflow: visible;
+        }
+        .s04-c-right {
+          position: absolute;
+          left: 790px;
+          top: 150px;
+          width: 1000px;
+        }
+        .s04-c-pill {
+          display: inline-block;
+          padding: 12px 30px;
+          border-radius: 999px;
+          background: #0b6652;
+          color: #ffffff;
+          font-size: 30px;
+          font-weight: 600;
+          margin-bottom: 24px;
+        }
+        .s04-c-title {
+          font-size: 74px;
+          font-weight: 700;
+          color: #0f1a30;
+          line-height: 1.1;
+          margin-bottom: 42px;
+        }
+        .s04-med-grid {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 28px;
+        }
+        .s04-med-chip {
+          display: flex;
+          align-items: center;
+          gap: 22px;
+          padding: 28px 34px;
+          border-radius: 30px;
+          background: #ffffff;
+          border: 4px solid rgba(11, 102, 82, 0.22);
+          box-shadow: 0 18px 36px rgba(15, 26, 48, 0.08);
+          opacity: 0;
+        }
+        .s04-med-dot {
+          width: 54px;
+          height: 54px;
+          border-radius: 18px;
+          background: #ffe4e0;
+          color: #b82b2b;
+          font-size: 34px;
+          font-weight: 700;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          flex-shrink: 0;
+        }
+        .s04-med-label {
+          font-size: 40px;
+          font-weight: 700;
+          color: #0f1a30;
+        }
+        .s04-cite {
+          position: absolute;
+          right: 76px;
+          bottom: 36px;
+          font-size: 23px;
+          font-weight: 500;
+          color: rgba(255, 255, 255, 0.82);
+          z-index: 20;
+        }
+      </style>
+
+      <div data-hf-id="hf-5jeg" id="s04-root" data-composition-id="s04" data-width="1920" data-height="1080">
+        <!-- SVG Directional Blur for Whip Sweep -->
+        <svg data-hf-id="hf-hc2n" width="0" height="0" style="position: absolute" aria-hidden="true" data-layout-ignore>
+          <defs data-hf-id="hf-mh0t">
+            <filter data-hf-id="hf-bx86" id="s04-whip-blur" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur data-hf-id="hf-j8un" id="s04-wb-node" in="SourceGraphic" stdDeviation="0 0" />
+            </filter>
+          </defs>
+        </svg>
+
+        <!-- ZONE A: Warm Teal Relief Bloom (0–8.8s) -->
+        <div data-hf-id="hf-0j80" class="s04-zone s04-za" id="s04-za">
+          <div data-hf-id="hf-zgeb" class="s04-a-ring s04-r1" id="s04-r1" data-layout-ignore></div>
+          <div data-hf-id="hf-r85f" class="s04-a-ring s04-r2" id="s04-r2" data-layout-ignore></div>
+          <div data-hf-id="hf-6ha5" class="s04-a-tag">Ada kabar yang melegakan</div>
+          <div data-hf-id="hf-v7iy" class="s04-a-head" id="s04-ahead">
+            Bukan <span data-hf-id="hf-olbs" class="sun">penyakit langka.</span>
+          </div>
+          <div data-hf-id="hf-m5jq" class="s04-a-sub" id="s04-asub">
+            Penelitian IDAI di beberapa kota menemukan: pemicu terseringnya justru ada di rutinitas makan harian.
+          </div>
+        </div>
+
+        <!-- ZONE B: Animated Dual-Pipe Flow + Rack-Focus DoF (8.8–19.95s) -->
+        <div data-hf-id="hf-owbc" class="s04-zone s04-zb" id="s04-zb">
+          <div data-hf-id="hf-hzh0" class="s04-b-header">
+            <div data-hf-id="hf-6kyd" class="s04-b-title">
+              Akar tersering: <span data-hf-id="hf-96bk" class="teal">cara memberi makan belum pas usia</span>
+            </div>
+            <div data-hf-id="hf-93i8" class="s04-b-badge">Studi Multisenter IDAI</div>
+          </div>
+
+          <svg data-hf-id="hf-qjgf" class="s04-pipes-svg" viewBox="0 0 1920 220" data-layout-ignore>
+            <path data-hf-id="hf-k1m2" id="s04-p-main" d="M 960 12 V 92" fill="none" stroke="#12977A" stroke-width="12" stroke-linecap="round" />
+            <path data-hf-id="hf-9inj" id="s04-p-left" d="M 960 92 C 960 142, 340 112, 340 195" fill="none" stroke="#5B6B8F" stroke-width="9" stroke-linecap="round" />
+            <path data-hf-id="hf-p45x" id="s04-p-mid" d="M 960 92 V 195" fill="none" stroke="#12977A" stroke-width="12" stroke-linecap="round" />
+            <path data-hf-id="hf-c64d" id="s04-p-right" d="M 960 92 C 960 142, 1580 112, 1580 195" fill="none" stroke="#FF5757" stroke-width="9" stroke-linecap="round" />
+            <circle data-hf-id="hf-cybd" cx="960" cy="24" r="18" fill="#FCBF10" stroke="#0F1A30" stroke-width="5" />
+          </svg>
+
+          <div data-hf-id="hf-ayjg" class="s04-dof-row">
+            <!-- FACTOR 01: Generative Animated Erratic Schedule Clock -->
+            <div data-hf-id="hf-tekv" class="s04-prop-panel" id="s04-f1">
+              <div data-hf-id="hf-gtqq" class="s04-prop-tag">Faktor 01</div>
+              <div data-hf-id="hf-nq94" class="s04-prop-visual" data-layout-ignore>
+                <svg data-hf-id="hf-iv51" viewBox="0 0 260 260" role="img" aria-label="Ilustrasi vektor jam jadwal makan berantakan">
+                  <circle data-hf-id="hf-5z20" cx="130" cy="136" r="102" fill="#E8EBF2" />
+                  <!-- Shaking alarm bells -->
+                  <g data-hf-id="hf-d99z" id="s04-bells">
+                    <circle data-hf-id="hf-mru7" cx="72" cy="68" r="24" fill="#FCBF10" stroke="#0F1A30" stroke-width="6" />
+                    <circle data-hf-id="hf-d6it" cx="188" cy="68" r="24" fill="#FCBF10" stroke="#0F1A30" stroke-width="6" />
+                    <path data-hf-id="hf-g0c7" d="M 42 46 Q 52 34 66 36" fill="none" stroke="#FF5757" stroke-width="6" stroke-linecap="round" />
+                    <path data-hf-id="hf-kec5" d="M 218 46 Q 208 34 194 36" fill="none" stroke="#FF5757" stroke-width="6" stroke-linecap="round" />
+                  </g>
+                  <!-- Clock body -->
+                  <circle data-hf-id="hf-4hjs" cx="130" cy="142" r="76" fill="#5B6B8F" stroke="#0F1A30" stroke-width="7" />
+                  <circle data-hf-id="hf-s9gx" cx="130" cy="142" r="58" fill="#FFFFFF" />
+                  <!-- Chaotic snack markers -->
+                  <circle data-hf-id="hf-416g" id="s04-snk1" cx="130" cy="96" r="6" fill="#12977A" />
+                  <circle data-hf-id="hf-1epk" id="s04-snk2" cx="176" cy="142" r="6" fill="#FF5757" />
+                  <circle data-hf-id="hf-mkqz" id="s04-snk3" cx="130" cy="188" r="6" fill="#FCBF10" />
+                  <circle data-hf-id="hf-vlob" id="s04-snk4" cx="84" cy="142" r="6" fill="#5B6B8F" />
+                  <!-- Spinning clock hands -->
+                  <line data-hf-id="hf-8tdp" id="s04-hhand" x1="130" y1="142" x2="130" y2="104" stroke="#0F1A30" stroke-width="10" stroke-linecap="round" />
+                  <line data-hf-id="hf-yu12" id="s04-mhand" x1="130" y1="142" x2="164" y2="156" stroke="#FF5757" stroke-width="8" stroke-linecap="round" />
+                  <circle data-hf-id="hf-y7mo" cx="130" cy="142" r="10" fill="#FCBF10" stroke="#0F1A30" stroke-width="4" />
+                </svg>
+              </div>
+              <div data-hf-id="hf-yeow">
+                <div data-hf-id="hf-srh5" class="s04-prop-name">Jadwal berantakan</div>
+                <div data-hf-id="hf-8ybw" class="s04-prop-hint">Ngemil mepet jam makan</div>
+              </div>
+            </div>
+
+            <!-- FACTOR 02: Generative Animated 3-Step Texture Staircase -->
+            <div data-hf-id="hf-slt0" class="s04-prop-panel s04-prop-hero" id="s04-f2">
+              <div data-hf-id="hf-h81r" class="s04-prop-tag">Faktor 02</div>
+              <div data-hf-id="hf-l4tc" class="s04-prop-visual" data-layout-ignore>
+                <svg data-hf-id="hf-xr48" viewBox="0 0 420 280" role="img" aria-label="Ilustrasi vektor tangga tekstur makanan bayi ke batita">
+                  <!-- Soft backdrop arc -->
+                  <rect data-hf-id="hf-u24k" x="18" y="20" width="384" height="240" rx="32" fill="#D5F1E8" opacity="0.55" />
+                  <!-- Animated rising diagonal arrow -->
+                  <path data-hf-id="hf-j9u2" id="s04-up-arrow" d="M 52 162 L 194 94 L 332 34" fill="none" stroke="#12977A" stroke-width="8" stroke-linecap="round" stroke-dasharray="10 10" />
+                  <path data-hf-id="hf-hczl" d="M 314 28 L 340 31 L 328 54" fill="none" stroke="#12977A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+
+                  <!-- Step 1: Puree (6 bln) -->
+                  <g data-hf-id="hf-zhe7" id="s04-st1">
+                    <rect data-hf-id="hf-djuf" x="34" y="198" width="110" height="48" rx="14" fill="#5B6B8F" stroke="#0F1A30" stroke-width="5" />
+                    <!-- Smooth bowl -->
+                    <ellipse data-hf-id="hf-h35w" cx="89" cy="166" rx="34" ry="10" fill="#FCBF10" stroke="#0F1A30" stroke-width="4" />
+                    <path data-hf-id="hf-zqh1" d="M 55 166 H 123 C 121 190 108 198 89 198 C 70 198 57 190 55 166 Z" fill="#FFFFFF" stroke="#0F1A30" stroke-width="5" />
+                    <text data-hf-id="hf-igkr" x="89" y="230" text-anchor="middle" fill="#FFFFFF" font-size="20" font-weight="700" font-family="Fredoka, sans-serif">Puree</text>
+                  </g>
+
+                  <!-- Step 2: Lumat / Cincang (9 bln) -->
+                  <g data-hf-id="hf-olwk" id="s04-st2">
+                    <rect data-hf-id="hf-529v" x="155" y="148" width="110" height="98" rx="14" fill="#12977A" stroke="#0F1A30" stroke-width="5" />
+                    <!-- Lumpy bowl -->
+                    <circle data-hf-id="hf-9hyz" cx="196" cy="110" r="8" fill="#FCBF10" stroke="#0F1A30" stroke-width="3" />
+                    <circle data-hf-id="hf-8rog" cx="212" cy="106" r="9" fill="#FF5757" stroke="#0F1A30" stroke-width="3" />
+                    <circle data-hf-id="hf-3fqb" cx="226" cy="112" r="7" fill="#0E7C64" stroke="#0F1A30" stroke-width="3" />
+                    <path data-hf-id="hf-7iex" d="M 174 116 H 246 C 244 140 230 148 210 148 C 190 148 176 140 174 116 Z" fill="#FCBF10" stroke="#0F1A30" stroke-width="5" />
+                    <text data-hf-id="hf-7b75" x="210" y="205" text-anchor="middle" fill="#FFFFFF" font-size="20" font-weight="700" font-family="Fredoka, sans-serif">Lumat</text>
+                  </g>
+
+                  <!-- Step 3: Nasi Tim & Potong (12 bln+) -->
+                  <g data-hf-id="hf-rl65" id="s04-st3">
+                    <rect data-hf-id="hf-u43t" x="276" y="98" width="110" height="148" rx="14" fill="#0F1A30" stroke="#0F1A30" stroke-width="5" />
+                    <!-- Finger food cubes bowl -->
+                    <rect data-hf-id="hf-aw69" x="306" y="54" width="16" height="16" rx="4" fill="#12977A" stroke="#0F1A30" stroke-width="3" />
+                    <rect data-hf-id="hf-vbhp" x="326" y="48" width="18" height="18" rx="4" fill="#FCBF10" stroke="#0F1A30" stroke-width="3" />
+                    <rect data-hf-id="hf-gdry" x="344" y="56" width="15" height="15" rx="4" fill="#FFFFFF" stroke="#0F1A30" stroke-width="3" />
+                    <path data-hf-id="hf-g4gb" d="M 294 66 H 368 C 366 90 352 98 331 98 C 310 98 296 90 294 66 Z" fill="#FF5757" stroke="#0F1A30" stroke-width="5" />
+                    <text data-hf-id="hf-t3j5" x="331" y="182" text-anchor="middle" fill="#FCBF10" font-size="20" font-weight="700" font-family="Fredoka, sans-serif">Potong</text>
+                  </g>
+                </svg>
+              </div>
+              <div data-hf-id="hf-y7yw">
+                <div data-hf-id="hf-wft0" class="s04-prop-name">Tekstur telat naik</div>
+                <div data-hf-id="hf-btuj" class="s04-prop-hint">Puree → lumat → nasi tim &amp; potong</div>
+              </div>
+            </div>
+
+            <!-- FACTOR 03: Generative Animated Pressure / Tension Gauge -->
+            <div data-hf-id="hf-lict" class="s04-prop-panel" id="s04-f3">
+              <div data-hf-id="hf-hmcs" class="s04-prop-tag">Faktor 03</div>
+              <div data-hf-id="hf-jxw9" class="s04-prop-visual" data-layout-ignore>
+                <svg data-hf-id="hf-r7hv" viewBox="0 0 260 260" role="img" aria-label="Ilustrasi vektor meteran tekanan suasana makan">
+                  <circle data-hf-id="hf-jcqm" cx="130" cy="136" r="102" fill="#FFE4E0" />
+                  <!-- Stress radiating zig-zag sparks -->
+                  <g data-hf-id="hf-iue2" id="s04-stress-sparks">
+                    <path data-hf-id="hf-gdhn" d="M 62 56 L 78 72" stroke="#B82B2B" stroke-width="7" stroke-linecap="round" />
+                    <path data-hf-id="hf-0it8" d="M 130 34 L 130 56" stroke="#FF5757" stroke-width="7" stroke-linecap="round" />
+                    <path data-hf-id="hf-3ukx" d="M 198 56 L 182 72" stroke="#B82B2B" stroke-width="7" stroke-linecap="round" />
+                  </g>
+                  <!-- Gauge dial face -->
+                  <circle data-hf-id="hf-w0lz" cx="130" cy="148" r="76" fill="#FFFFFF" stroke="#0F1A30" stroke-width="7" />
+                  <!-- Color tension arcs -->
+                  <path data-hf-id="hf-shic" d="M 74 166 A 58 58 0 0 1 112 94" fill="none" stroke="#12977A" stroke-width="16" stroke-linecap="round" />
+                  <path data-hf-id="hf-xyym" d="M 118 92 A 58 58 0 0 1 158 98" fill="none" stroke="#FCBF10" stroke-width="16" stroke-linecap="round" />
+                  <path data-hf-id="hf-w2ky" d="M 164 104 A 58 58 0 0 1 186 166" fill="none" stroke="#B82B2B" stroke-width="16" stroke-linecap="round" />
+                  <!-- Live oscillating needle pushing into Crimson red zone! -->
+                  <g data-hf-id="hf-u1os" id="s04-pneedle">
+                    <line data-hf-id="hf-t5hv" x1="130" y1="154" x2="130" y2="100" stroke="#0F1A30" stroke-width="10" stroke-linecap="round" />
+                    <circle data-hf-id="hf-d8ek" cx="130" cy="154" r="14" fill="#B82B2B" stroke="#0F1A30" stroke-width="5" />
+                  </g>
+                </svg>
+              </div>
+              <div data-hf-id="hf-x11t">
+                <div data-hf-id="hf-9saq" class="s04-prop-name">Suasana menekan</div>
+                <div data-hf-id="hf-1yju" class="s04-prop-hint">Suap paksa bikin meja makan tegang</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ZONE C: Mint Medical Screening Stage + Generative Animated Stethoscope (19.95–28.5s) -->
+        <div data-hf-id="hf-s87d" class="s04-zone s04-zc" id="s04-zc" style="filter: url(#s04-whip-blur)">
+          <div data-hf-id="hf-0hh3" class="s04-c-left">
+            <div data-hf-id="hf-ad3m" class="s04-stetho-aura" id="s04-saura" data-layout-ignore></div>
+            <!-- Generative Animated Clinical Stethoscope Vector -->
+            <svg data-hf-id="hf-8kkh" class="s04-stetho-svg" id="s04-stetho" viewBox="0 0 420 560" role="img" aria-label="Ilustrasi vektor animasi stetoskop pemeriksaan fisik" data-layout-ignore>
+              <!-- Pulsing acoustic heartbeat rings around chestpiece -->
+              <circle data-hf-id="hf-uyv5" id="s04-ac1" cx="304" cy="404" r="70" fill="none" stroke="#12977A" stroke-width="6" opacity="0.45" />
+              <circle data-hf-id="hf-mv20" id="s04-ac2" cx="304" cy="404" r="102" fill="none" stroke="#FCBF10" stroke-width="5" stroke-dasharray="12 12" opacity="0.55" />
+
+              <!-- Binaural ear tubes -->
+              <path data-hf-id="hf-d7jt" d="M 102 68 C 72 68 62 104 68 164 C 76 238 118 286 168 286 C 218 286 260 238 268 164 C 274 104 264 68 234 68" fill="none" stroke="#0F1A30" stroke-width="22" stroke-linecap="round" />
+              <path data-hf-id="hf-t2rj" d="M 102 68 C 72 68 62 104 68 164 C 76 238 118 286 168 286 C 218 286 260 238 268 164 C 274 104 264 68 234 68" fill="none" stroke="#E8EBF2" stroke-width="10" stroke-linecap="round" />
+              <!-- Earpieces -->
+              <circle data-hf-id="hf-5mex" cx="108" cy="68" r="18" fill="#12977A" stroke="#0F1A30" stroke-width="6" />
+              <circle data-hf-id="hf-232k" cx="228" cy="68" r="18" fill="#12977A" stroke="#0F1A30" stroke-width="6" />
+
+              <!-- Flexible Teal Tubing -->
+              <path data-hf-id="hf-8vou" id="s04-tube" d="M 168 286 V 408 C 168 486 304 494 304 426" fill="none" stroke="#0F1A30" stroke-width="28" stroke-linecap="round" />
+              <path data-hf-id="hf-6yjh" d="M 168 286 V 408 C 168 486 304 494 304 426" fill="none" stroke="#12977A" stroke-width="16" stroke-linecap="round" />
+              <!-- Connector sleeve -->
+              <rect data-hf-id="hf-wa2h" x="148" y="274" width="40" height="34" rx="12" fill="#FCBF10" stroke="#0F1A30" stroke-width="6" />
+
+              <!-- Chestpiece Diaphragm (beats subtly!) -->
+              <g data-hf-id="hf-vv24" id="s04-chestpiece">
+                <circle data-hf-id="hf-oo12" cx="304" cy="404" r="56" fill="#0F1A30" />
+                <circle data-hf-id="hf-d66a" cx="304" cy="404" r="44" fill="#FCBF10" />
+                <circle data-hf-id="hf-yxfv" cx="304" cy="404" r="30" fill="#FFFFFF" stroke="#0F1A30" stroke-width="5" />
+                <circle data-hf-id="hf-evju" id="s04-heart-dot" cx="304" cy="404" r="13" fill="#FF5757" />
+              </g>
+            </svg>
+          </div>
+
+          <div data-hf-id="hf-kxey" class="s04-c-right">
+            <div data-hf-id="hf-2yb9" class="s04-c-pill">Meski begitu, tetap cek fisik</div>
+            <div data-hf-id="hf-jpbv" class="s04-c-title">Pastikan tidak ada pemicu medis:</div>
+            <div data-hf-id="hf-aq5r" class="s04-med-grid">
+              <div data-hf-id="hf-gbsh" class="s04-med-chip" id="s04-m1">
+                <div data-hf-id="hf-ph67" class="s04-med-dot">01</div>
+                <div data-hf-id="hf-7jn2" class="s04-med-label">Tumbuh gigi</div>
+              </div>
+              <div data-hf-id="hf-k9wi" class="s04-med-chip" id="s04-m2">
+                <div data-hf-id="hf-p2v6" class="s04-med-dot">02</div>
+                <div data-hf-id="hf-1mlt" class="s04-med-label">Sariawan</div>
+              </div>
+              <div data-hf-id="hf-o80j" class="s04-med-chip" id="s04-m3">
+                <div data-hf-id="hf-ook5" class="s04-med-dot">03</div>
+                <div data-hf-id="hf-vmy0" class="s04-med-label">Sembelit</div>
+              </div>
+              <div data-hf-id="hf-0qj0" class="s04-med-chip" id="s04-m4">
+                <div data-hf-id="hf-rgpc" class="s04-med-dot">04</div>
+                <div data-hf-id="hf-um44" class="s04-med-label">Anemia</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div data-hf-id="hf-hfdp" class="s04-cite" id="s04-cite" data-layout-ignore>
+          Sumber: Penelitian Multisenter IDAI (2015) &amp; RSA UGM (2025)
+        </div>
+      </div>
+
+      <script>
+        (() => {
+          const root = document.getElementById("s04-root");
+          const tl = gsap.timeline({ paused: true });
+
+          const prep = (sel) => {
+            const p = root.querySelector(sel);
+            const len = p.getTotalLength();
+            p.style.strokeDasharray = `${len}`;
+            p.style.strokeDashoffset = `${len}`;
+            return p;
+          };
+          const pMain = prep("#s04-p-main");
+          const pLeft = prep("#s04-p-left");
+          const pMid = prep("#s04-p-mid");
+          const pRight = prep("#s04-p-right");
+
+          // ZONE A (0–8.8s): "Ada kabar yang melegakan... bukan penyakit langka"
+          tl.fromTo("#s04-ahead", { scale: 0.9, opacity: 0.35 }, { scale: 1, opacity: 1, duration: 0.65, ease: "power4.out" }, 0.1);
+          tl.to("#s04-r1", { scale: 1.12, duration: 3.2, yoyo: true, repeat: 1, ease: "sine.inOut" }, 0);
+          tl.to("#s04-r2", { rotation: 30, duration: 8.6, ease: "none" }, 0);
+          tl.fromTo("#s04-asub", { y: 28, opacity: 0 }, { y: 0, opacity: 1, duration: 0.65, ease: "power3.out", immediateRender: false }, 2.25);
+
+          // ZONE B (8.8–19.95s): "melainkan cara memberi makan yang belum pas dengan usianya."
+          tl.fromTo(
+            "#s04-zb",
+            { clipPath: "circle(0% at 50% 50%)", opacity: 1 },
+            { clipPath: "circle(90% at 50% 50%)", opacity: 1, duration: 0.72, ease: "power3.inOut", immediateRender: false },
+            8.75,
+          );
+          tl.to("#s04-za", { opacity: 0, duration: 0.05 }, 9.48);
+          tl.to("#s04-cite", { color: "#45557a", duration: 0.3 }, 9.0);
+
+          tl.to(pMain, { strokeDashoffset: 0, duration: 0.35, ease: "power2.out" }, 9.35);
+          tl.to([pLeft, pMid, pRight], { strokeDashoffset: 0, duration: 0.65, stagger: 0.12, ease: "power2.out" }, 9.65);
+          tl.fromTo(
+            "#s04-f1, #s04-f2, #s04-f3",
+            { y: 55, opacity: 0 },
+            { y: 0, opacity: 1, duration: 0.55, stagger: 0.15, ease: "back.out(1.4)", immediateRender: false },
+            10.1,
+          );
+
+          // Factor 01 Focus (13.2s: "jadwal makan yang berantakan") + erratic clock animation!
+          tl.to("#s04-f1", { scale: 1.04, "--dof": "0px", opacity: 1, duration: 0.5, ease: "power2.inOut" }, 13.1);
+          tl.to(["#s04-f2", "#s04-f3"], { scale: 0.96, "--dof": "7px", opacity: 0.45, duration: 0.5, ease: "power2.inOut" }, 13.1);
+          tl.to("#s04-mhand", { rotation: 420, svgOrigin: "130 142", duration: 2.2, ease: "power1.inOut" }, 13.2);
+          tl.to("#s04-hhand", { rotation: -95, svgOrigin: "130 142", duration: 2.2, ease: "sine.inOut" }, 13.2);
+          tl.to("#s04-bells", { rotation: 6, svgOrigin: "130 120", duration: 0.14, yoyo: true, repeat: 9, ease: "sine.inOut" }, 13.3);
+
+          // Factor 02 Focus (15.35s: "tekstur yang telat naik") + bouncing 3-step staircase!
+          tl.to("#s04-f2", { scale: 1.05, "--dof": "0px", opacity: 1, duration: 0.5, ease: "power2.inOut" }, 15.3);
+          tl.to(["#s04-f1", "#s04-f3"], { scale: 0.96, "--dof": "7px", opacity: 0.45, duration: 0.5, ease: "power2.inOut" }, 15.3);
+          tl.to("#s04-st1", { y: -10, duration: 0.28, yoyo: true, repeat: 1, ease: "back.out(2)" }, 15.55);
+          tl.to("#s04-st2", { y: -12, duration: 0.28, yoyo: true, repeat: 1, ease: "back.out(2)" }, 15.95);
+          tl.to("#s04-st3", { y: -14, duration: 0.32, yoyo: true, repeat: 1, ease: "back.out(2)" }, 16.35);
+
+          // Factor 03 Focus (17.2s: "suasana makan yang penuh tekanan") + needle climbing into Crimson red!
+          tl.to("#s04-f3", { scale: 1.04, "--dof": "0px", opacity: 1, duration: 0.5, ease: "power2.inOut" }, 17.2);
+          tl.to(["#s04-f1", "#s04-f2"], { scale: 0.96, "--dof": "7px", opacity: 0.45, duration: 0.5, ease: "power2.inOut" }, 17.2);
+          tl.fromTo("#s04-pneedle", { rotation: -45, svgOrigin: "130 154" }, { rotation: 58, svgOrigin: "130 154", duration: 0.9, ease: "back.out(1.6)" }, 17.35);
+          tl.to("#s04-pneedle", { rotation: 48, svgOrigin: "130 154", duration: 0.16, yoyo: true, repeat: 5, ease: "sine.inOut" }, 18.25);
+          tl.to("#s04-stress-sparks", { scale: 1.16, svgOrigin: "130 80", duration: 0.25, yoyo: true, repeat: 5, ease: "sine.inOut" }, 17.6);
+
+          // Refocus cleanly right before whip sweep
+          tl.to(["#s04-f1", "#s04-f2", "#s04-f3"], { scale: 1, "--dof": "0px", opacity: 1, duration: 0.35, ease: "power2.out" }, 19.45);
+
+          // ZONE C (19.95–28.5s): "Meski begitu, kondisi fisiknya tetap perlu dicek: tumbuh gigi, sariawan, sembelit, atau anemia."
+          const wbNode = root.querySelector("#s04-wb-node");
+          const wb = { v: 26 };
+          const setWb = () => wbNode.setAttribute("stdDeviation", `${wb.v.toFixed(1)} 0`);
+
+          tl.to("#s04-zb", { x: -1920, opacity: 0, duration: 0.58, ease: "power4.inOut" }, 19.85);
+          tl.fromTo("#s04-zc", { x: 1920, opacity: 1 }, { x: 0, opacity: 1, duration: 0.62, ease: "expo.out", immediateRender: false }, 19.88);
+          tl.fromTo(wb, { v: 26 }, { v: 0, duration: 0.62, ease: "expo.out", immediateRender: false, onUpdate: setWb }, 19.88);
+          tl.to("#s04-cite", { color: "#0b6652", duration: 0.3 }, 20.0);
+
+          // Animated stethoscope breathing + acoustic pulse rings + heart dot beat
+          tl.to("#s04-stetho", { rotation: 4, y: -12, duration: 2.0, yoyo: true, repeat: 3, ease: "sine.inOut" }, 20.4);
+          tl.to("#s04-saura", { scale: 1.06, duration: 2.2, yoyo: true, repeat: 2, ease: "sine.inOut" }, 20.4);
+          tl.to("#s04-ac1", { scale: 1.25, opacity: 0.08, svgOrigin: "304 404", duration: 1.2, yoyo: true, repeat: 5, ease: "sine.inOut" }, 20.5);
+          tl.to("#s04-ac2", { rotation: 60, scale: 1.12, svgOrigin: "304 404", duration: 7.5, ease: "none" }, 20.5);
+          tl.to("#s04-heart-dot", { scale: 1.35, svgOrigin: "304 404", duration: 0.45, yoyo: true, repeat: 11, ease: "power2.inOut" }, 20.6);
+
+          // 4 physical check chips synced to exact VO words: 23.43 tumbuh gigi | 24.58 sariawan | 25.69 sembelit | 26.55 anemia
+          tl.fromTo("#s04-m1", { y: 36, scale: 0.85, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.48, ease: "back.out(1.7)", immediateRender: false }, 23.3);
+          tl.fromTo("#s04-m2", { y: 36, scale: 0.85, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.48, ease: "back.out(1.7)", immediateRender: false }, 24.48);
+          tl.fromTo("#s04-m3", { y: 36, scale: 0.85, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.48, ease: "back.out(1.7)", immediateRender: false }, 25.58);
+          tl.fromTo("#s04-m4", { y: 36, scale: 0.85, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.48, ease: "back.out(1.7)", immediateRender: false }, 26.55);
+
+          window.__timelines = window.__timelines || {};
+          window.__timelines["s04"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>
