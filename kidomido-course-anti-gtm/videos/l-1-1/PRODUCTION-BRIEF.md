@@ -10,7 +10,7 @@
 | Atribut | Spesifikasi |
 | :--- | :--- |
 | **ID Video & Lesson** | `l-1-1` · Modul 1 — Lesson `1.1`: **Apa itu GTM? Normal vs Bermasalah** |
-| **Sumber MDX & Evidence** | [01-01-apa-itu-gtm.mdx](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/content/modul-01/01-01-apa-itu-gtm.mdx) · [STORYBOARD.md](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-1-1/STORYBOARD.md) · [modul-01-evidence.md](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/research/modul-01-evidence.md) (`M1-C01`, `M1-C02`) |
+| **Sumber MDX & Evidence** | [01-01-apa-itu-gtm.mdx](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/content/modul-01/01-01-apa-itu-gtm.mdx) · [modul-01-evidence.md](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/research/modul-01-evidence.md) (`M1-C01`, `M1-C02`) |
 | **Target Durasi** | **3:35** (`215 detik` · `6.450 frame` pada 30 fps) |
 | **Jumlah Kata VO** | **471 kata** (`videos/l-1-1/vo-script.txt`) · Ritme **~131,4 WPM** (hangat, mengalir natural seperti presenter) |
 | **Jumlah Scene** | **9 scene** (`s01`–`s09`) dalam 3 Act |

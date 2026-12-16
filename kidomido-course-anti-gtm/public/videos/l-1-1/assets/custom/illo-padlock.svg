@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Closed mealtime padlock — mouth closed tight">
+  <circle cx="120" cy="124" r="96" fill="#FFE4E0"/>
+  <circle cx="48" cy="76" r="7" fill="#FCBF10"/>
+  <rect x="184" y="64" width="11" height="22" rx="4" fill="#12977A" transform="rotate(24 189 75)"/>
+  <circle cx="192" cy="184" r="6" fill="#5B6B8F"/>
+  <path d="M84 114 V86 C84 64 100 50 120 50 C140 50 156 64 156 86 V114" fill="none" stroke="#FCBF10" stroke-width="18" stroke-linecap="round"/>
+  <path d="M120 50 C140 50 156 64 156 86 V114" fill="none" stroke="#C99300" stroke-width="18" stroke-linecap="round" opacity=".35"/>
+  <rect x="64" y="106" width="112" height="92" rx="24" fill="#1A2744"/>
+  <path d="M64 154 H176 V174 C176 187 165 198 152 198 H88 C75 198 64 187 64 174 Z" fill="#0F1A30" opacity=".48"/>
+  <circle cx="120" cy="144" r="13" fill="#FF5757"/>
+  <rect x="113" y="150" width="14" height="26" rx="7" fill="#FF5757"/>
+  <path d="M80 124 C82 118 87 115 95 115" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+</svg>

@@ -8,7 +8,6 @@ Dokumen ini adalah pusat kendali untuk memproduksi **11 video inti** Kursus Anti
 - **Kelengkapan per Folder (`videos/l-X-Y/`):**
   1. `PRODUCTION-BRIEF.md` (`41–68 KB` per video) — Kartu produksi, Visual DNA, prinsip **Presentasi Natural × Visual Detail Seimbang (*Voice Guides, Visual Details*)**, panduan pelafalan, arahan suara & CLI TTS, desain musik/SFX, *Director's Read* VO beranotasi, *Shot Sheet* scene-by-scene lengkap (`1920×1080`, hex Palette v1.1, spesifikasi SVG & grafik data yang lebih detail secara *balanced*, kinetic word-sync, sitasi mikro di layar, transisi morfik nol *fade-slide*), guardrail akurasi medis + tabel verifikasi angka, brief thumbnail `1920×1080`, dan peta saran `<Timestamp />` MDX.
   2. `vo-script.txt` — **100% plain text bersih siap rekam / TTS** (tanpa `#`, `[`, `]`, markdown, atau emoji; paragraf dipisah baris kosong tepat per scene; angka & satuan ditulis ramah telinga; `i-de-a-i` konsisten di seluruh 11 naskah).
-  3. *(Khusus `l-0-0`, `l-1-1`, dan `l-1-2` juga menyimpan `STORYBOARD.md` ringkas awal.)*
 
 ---
 

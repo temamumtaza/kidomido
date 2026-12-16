@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Buku KIA growth chart book — weight monitoring">
+  <circle cx="120" cy="124" r="96" fill="#D5F1E8"/>
+  <circle cx="48" cy="76" r="7" fill="#FF5757"/>
+  <rect x="184" y="64" width="11" height="22" rx="4" fill="#FCBF10" transform="rotate(22 189 75)"/>
+  <circle cx="192" cy="186" r="6" fill="#5B6B8F"/>
+  <rect x="58" y="56" width="124" height="140" rx="20" fill="#FF5757"/>
+  <path d="M58 148 H182 V176 C182 187 173 196 162 196 H78 C67 196 58 187 58 176 Z" fill="#E5483F" opacity=".45"/>
+  <rect x="74" y="76" width="92" height="72" rx="14" fill="#FFFFFF"/>
+  <path d="M88 134 Q 114 128 152 94" fill="none" stroke="#12977A" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="152" cy="94" r="9" fill="#FCBF10"/>
+  <rect x="86" y="164" width="68" height="12" rx="6" fill="#FFFFFF" opacity=".9"/>
+  <path d="M70 74 V96" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+</svg>

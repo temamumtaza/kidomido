@@ -10,7 +10,7 @@
 | Atribut | Spesifikasi |
 | :--- | :--- |
 | **ID Video & Lesson** | `l-1-2` · Modul 1 — Lesson `1.2`: **Tiga Jebakan Pengasuhan** |
-| **Sumber MDX & Evidence** | [01-02-tiga-jebakan-pengasuhan.mdx](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/content/modul-01/01-02-tiga-jebakan-pengasuhan.mdx) · [STORYBOARD.md](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-1-2/STORYBOARD.md) · [modul-01-evidence.md](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/research/modul-01-evidence.md) (`M1-C03`, `M1-C04`, `M1-C05`) |
+| **Sumber MDX & Evidence** | [01-02-tiga-jebakan-pengasuhan.mdx](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/content/modul-01/01-02-tiga-jebakan-pengasuhan.mdx) · [modul-01-evidence.md](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/research/modul-01-evidence.md) (`M1-C03`, `M1-C04`, `M1-C05`) |
 | **Target Durasi** | **3:19** (`199 detik` · `5.970 frame` pada 30 fps) |
 | **Jumlah Kata VO** | **438 kata** (`videos/l-1-2/vo-script.txt`) · Ritme **~132,1 WPM** (hangat, luwes, tidak padat hafalan angka) |
 | **Jumlah Scene** | **8 scene** (`s01`–`s08`) dalam 4 Act |
