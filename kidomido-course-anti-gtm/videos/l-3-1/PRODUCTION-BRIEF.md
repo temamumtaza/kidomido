@@ -52,7 +52,7 @@
 | *Complementary Feeding* | **kom-ple-MEN-te-ri FI-ding** | Rapi saat menyebut laman WHO |
 | *GRADE* | **GREID** | Metodologi pedoman WHO 2023 |
 | *Dewey & Brown* | **DU-i dan BRAUN** | Penulis studi gizi 2003 |
-| *IDAI / UKK NPM* | **i-da-i** / **u-ka-ka** | Di VO diucapkan penuh "UKK Nutrisi dan Penyakit Metabolik IDAI" |
+| *IDAI / UKK NPM* | **i-de-a-i** / **u-ka-ka** | Di VO diucapkan penuh "UKK Nutrisi dan Penyakit Metabolik IDAI" |
 | *MPASI* | **em-pe-a-si** | Konsisten di seluruh seri |
 | *botulisme* | **bo-tu-LIS-me** | Jelas saat larangan madu `< 1 tahun` |
 | *oromotor* | **o-ro-MO-tor** | Jernih dan mengalir |
@@ -66,7 +66,7 @@
 - **Perintah CLI OpenRouter TTS (Siap Copy-Paste):**
 
 ```bash
-PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs --file videos/l-3-1/vo-script.txt --out videos/l-3-1/assets/vo.wav --instructions "Speak in warm, clear, gently encouraging Indonesian like a trusted pediatrician welcoming parents (Bunda dan Ayah) to Module 3 on infant complementary feeding (MPASI). Maintain a steady, unhurried pace around 130 words per minute with crisp natural pauses between scenes. Pronounce medical and English terms smoothly and accurately: MPASI (em-pe-a-si), Timely (TAIM-li), Adequate (E-di-kwet), Safe (SEIF), Properly Fed (PRO-per-li FED), WHO Complementary Feeding, GRADE (GREID), responsive feeding (res-PON-sif FI-ding), Dewey (DU-i), IDAI (i-da-i), botulisme (bo-tu-LIS-me). Sound reassuring and structured throughout, become clearly protective when stating the no-honey under 1 year rule, the under-6-months clinical safeguard, and when to consult a pediatrician."
+PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs --file videos/l-3-1/vo-script.txt --out videos/l-3-1/assets/vo.wav --instructions "Speak in warm, clear, gently encouraging Indonesian like a trusted pediatrician welcoming parents (Bunda dan Ayah) to Module 3 on infant complementary feeding (MPASI). Maintain a steady, unhurried pace around 130 words per minute with crisp natural pauses between scenes. Pronounce medical and English terms smoothly and accurately: MPASI (em-pe-a-si), Timely (TAIM-li), Adequate (E-di-kwet), Safe (SEIF), Properly Fed (PRO-per-li FED), WHO Complementary Feeding, GRADE (GREID), responsive feeding (res-PON-sif FI-ding), Dewey (DU-i), IDAI (i-de-a-i), botulisme (bo-tu-LIS-me). Sound reassuring and structured throughout, become clearly protective when stating the no-honey under 1 year rule, the under-6-months clinical safeguard, and when to consult a pediatrician."
 ```
 
 - **Arahan Musik Bed:**

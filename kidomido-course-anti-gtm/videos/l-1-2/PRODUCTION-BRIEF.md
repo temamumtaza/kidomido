@@ -60,7 +60,7 @@
 | **picky eating** | *"pi-ki i-ting"* | Natural Inggris-Indonesia |
 | **responsive feeding** | *"res-pon-sif fi-ding"* | Lembut dan jelas |
 | **WHO** | *"we-ha-o"* | Ejaan baku Indonesia |
-| **IDAI** | *"i-da-i"* | Ikatan Dokter Anak Indonesia |
+| **IDAI** | *"i-de-a-i"* | Ikatan Dokter Anak Indonesia |
 | **RSA UGM** | *"er-es-a u-ge-em"* | Rumah Sakit Akademik UGM |
 | **NASEM** | *"na-sem"* | National Academies (AS) |
 | **AAP** | *"a-a-pe"* | American Academy of Pediatrics |
@@ -92,7 +92,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
   --file videos/l-1-2/vo-script.txt \
   --out videos/l-1-2/assets/vo.wav \
   --voice Zephyr \
-  --instructions "Bacakan dalam Bahasa Indonesia yang hangat, empatik, tidak menghakimi, namun jernih dan terstruktur saat membacakan data penelitian untuk orang tua Indonesia. Tempo sekitar 130 kata per menit, sedikit lebih tenang dan jelas ketika membacakan batas mililiter susu dan pelurusan WHO 2023. Eja akronim Indonesia secara natural: GTM (ge-te-em), IDAI (i-da-i), WHO (we-ha-o), RSA UGM (er-es-a u-ge-em), NASEM (na-sem), AAP (a-a-pe), ESPGHAN (es-pe-gan), ASI (a-si). Lafalkan pressuring feeding, picky eating, responsive feeding, early satiety, dan smartphone dengan natural."
+  --instructions "Bacakan dalam Bahasa Indonesia yang hangat, empatik, tidak menghakimi, namun jernih dan terstruktur saat membacakan data penelitian untuk orang tua Indonesia. Tempo sekitar 130 kata per menit, sedikit lebih tenang dan jelas ketika membacakan batas mililiter susu dan pelurusan WHO 2023. Eja akronim Indonesia secara natural: GTM (ge-te-em), IDAI (i-de-a-i), WHO (we-ha-o), RSA UGM (er-es-a u-ge-em), NASEM (na-sem), AAP (a-a-pe), ESPGHAN (es-pe-gan), ASI (a-si). Lafalkan pressuring feeding, picky eating, responsive feeding, early satiety, dan smartphone dengan natural."
 ```
 
 ### Arahan Musik Bed (BGM) & Ducking

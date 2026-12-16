@@ -65,8 +65,8 @@
 
 - still: boards/stills/frame-06.png
 - act: Act 3: Cara Belajar & Langkah Pertama
-- words: Supaya nggak terasa berat di sela mengurus si kecil, cukup luangkan sekitar 15 menit per hari untuk satu lesson. Tonton ringkasan videonya, baca pendalaman sambil klik sitasi dan alat interaktifnya, centang satu langkah kecil di rumah, lalu kunci pemahaman lewat kuis singkat.
-- description: Panggung gelap Navy `#0F1A30` dengan grid Teal tipis dan timer kapsul `tabular-nums` "15 Menit / Hari" di puncak. Empat kartu kapsul sejajar di atas rel progres yang menyala berurutan saat disebut: "1. Tonton Video (2–6 mnt)" (ikon play), "2. Baca & Klik Sitasi" (ikon buku), "3. Praktik & Catat" (ikon checklist), dan "4. Jurnal & Kuis" (ikon grafik). Sorotan Star Yellow `#FCBF10` meluncur di sepanjang rel. Transisi keluar: kartu ke-4 berputar 3D flip membuka panggung persiapan terang Frame 8.
+- words: Supaya nggak terasa berat di sela mengurus si kecil, cukup luangkan sekitar 15 menit per hari untuk satu lesson. Tonton ringkasan video untuk topik inti, baca panduan sambil klik sitasi dan alat interaktifnya, centang satu langkah kecil di rumah, lalu kunci pemahaman lewat kuis singkat.
+- description: Panggung gelap Navy `#0F1A30` dengan grid Teal tipis dan timer kapsul `tabular-nums` "15 Menit / Hari" di puncak. Empat kartu kapsul sejajar di atas rel progres yang menyala berurutan saat disebut: "1. Video Topik Inti (3–5 mnt)" (ikon play), "2. Panduan & Klik Sitasi" (ikon buku), "3. Praktik & Catat" (ikon checklist), dan "4. Jurnal & Kuis" (ikon grafik). Sorotan Star Yellow `#FCBF10` meluncur di sepanjang rel. Transisi keluar: kartu ke-4 berputar 3D flip membuka panggung persiapan terang Frame 8.
 - source_on_screen: — (panduan cara memakai platform belajar)
 
 ## Frame 8: Persiapan 2 Menit — Buku KIA & Pre-Test Tanpa Tekanan (137–152s)
