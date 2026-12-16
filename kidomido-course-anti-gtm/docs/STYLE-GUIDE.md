@@ -74,13 +74,13 @@ Dokumen ini menjadi acuan tunggal untuk seluruh **Content Writer**, **Research V
    - **RCT (Uji Acak Terkontrol):** *"Uji acak terkontrol membuktikan intervensi ini meningkatkan…"*
    - **Kohort / Observasional / Potong-Lintang (*cross-sectional*):** WAJIB jelaskan bahwa studi potong-lintang menunjukkan **hubungan/korelasi**, **bukan sebab-akibat langsung**.
 4. **Format Penulisan Angka (Bahasa Indonesia):**
-   - Desimal menggunakan **koma**: `60,3%`, `r = 0,751`, `p < 0,001`, `d = 0,95`.
-   - Ribuan menggunakan **titik**: `1.000 hari`, `200–500 ml`.
-   - Satuan ditulis dengan spasi: `500 ml`, `30 menit`, `200 kkal/hari`, `6–8 bulan`.
+   - Desimal menggunakan **koma**: `21,5%`, `r = 0,751`, `p < 0,001`, `d = 0,95`.
+   - Ribuan menggunakan **titik**: `1.000 hari`, `500–600 mL`.
+   - Satuan ditulis dengan spasi: `500 mL`, `30 menit`, `200 kkal/hari`, `6–8 bulan`.
    - Rentang menggunakan tanda en-dash (`–`) tanpa spasi: `6–23 bulan`, `2–3 jam`.
    - **Sinkronisasi lintas lapis:** Setiap angka di **video** HARUS identik 100% dengan **bacaan MDX** dan **file riset (`research/modul-0X-evidence.md`)**.
 5. **Sitasi Inline:**
-   - Gunakan `<Cite id="source-id" />` tepat setelah klaim ilmiah (sebelum atau sesudah tanda baca titik secara konsisten — standar Kidomido: **tepat sebelum titik** atau langsung setelah klaim kunci, misal: `…mencapai 60,3% <Cite id="dewi-2025" />.`).
+   - Gunakan `<Cite id="source-id" />` tepat setelah klaim ilmiah (sebelum atau sesudah tanda baca titik secara konsisten — standar Kidomido: **tepat sebelum titik** atau langsung setelah klaim kunci, misal: `…mencapai 21,5% <Cite id="kemenkes-2024-ski-2023" />.`).
    - Setiap `id` pada `<Cite id="..." />` **wajib terdaftar** di array `sources` pada frontmatter lesson tersebut.
 6. **Kutipan Langsung:** Maksimal **≤ 25 kata**, wajib memakai `<Quote by="..." source="..." />`. Jangan menyalin paragraf dari sumber.
 7. **Larangan Merek Komersial:** Jangan menyebut merek susu formula, suplemen zat besi, vitamin, atau makanan bayi komersial. Sebutkan kandungan/kategorinya saja (misal: *"formula terhidrolisis ekstensif sesuai resep dokter"*).
@@ -119,7 +119,6 @@ key_takeaways:
   - "GTM adalah gejala perilaku penolakan makan, bukan diagnosis penyakit tunggal."
   - "Food neophobia adalah fase wajar yang dapat memanjang bila salah ditangani."
 evidence_level: "pedoman IDAI + edukasi klinis RS pendidikan"
-reviewed_by: "PENDING — butuh review Sp.A"
 sources:
   - id: "idai-gtm"
     title: "Gerakan Tutup Mulut (GTM) pada Batita"
@@ -179,7 +178,7 @@ sources:
 ## 5. Standar Video HyperFrames (`videos/l-X-Y/`)
 
 1. **Resolusi & Mesin:** `1920×1080`, HTML + CSS + GSAP 3 (`window.__timelines`), mengikuti kontrak `Kidomido Intro` (`CLAUDE.md` / `AGENTS.md`).
-2. **Referensi Gaya (Bukan Dipakai Mentah):** Proyek `/Users/temamumtaza/.hyperframes-studio/Kidomido Intro/` adalah **contoh referensi gaya visual, ritme gerak, dan standar teknis HyperFrames semata**. **Jangan pernah menyalin atau menayangkan video contoh tersebut mentah-mentah** ke produksi maupun draft (termasuk untuk Lesson 0). Seluruh lesson (`l-0-0` hingga `l-6-0`) harus diproduksi orisinal dengan naskah, storyboard, data terverifikasi, VO baru, dan komposisi baru yang mengacu pada Master Design System Kidomido (Palette v1.1 "Teal Kalem", `Fredoka`, `Poppins`, `public/brand/`). Jangan pernah mengubah folder asli `Kidomido Intro/`.
+2. **Referensi Gaya (Bukan Dipakai Mentah):** Proyek `/Users/temamumtaza/.hyperframes-studio/Kidomido Intro/` adalah **contoh referensi gaya visual, ritme gerak, dan standar teknis HyperFrames semata**. **Jangan pernah menyalin atau menayangkan video contoh tersebut mentah-mentah** ke produksi maupun draft (termasuk untuk Lesson 0). Seluruh 11 video inti (`l-0-0`, `l-1-1`, `l-1-2`, `l-2-1`–`l-2-3`, `l-3-1`–`l-3-2`, `l-4-1`–`l-4-2`, `l-5-1`) diproduksi orisinal dengan naskah, brief produksi, data terverifikasi, VO baru, dan komposisi baru yang mengacu pada Master Design System Kidomido (Palette v1.1 "Teal Kalem", `Fredoka`, `Poppins`, `public/brand/`). Jangan pernah mengubah folder asli `Kidomido Intro/`.
 3. **Bahasa Visual Wajib & Prinsip Presentasi Seimbang (*Voice Guides, Visual Details*):**
    - **VO = Patokan Presentasi Natural, Visual = Detail Kaya & Seimbang:** Narasi VO dibawakan luwes dan mengalir selayaknya presenter hangat yang berbicara langsung dengan Bunda dan Ayah — tidak perlu mendiktekan nomor peraturan, tahun studi berderet, atau tabel angka teknis secara kaku. Sebaliknya, **lapisan visual di video boleh dan justru dianjurkan jauh lebih detail secara seimbang**: menampilkan sumber & tahun lengkap, angka tabel/kurva presisi, anotasi proses, dan diagram perbandingan lebih rinci lewat *progressive reveal* / *spotlight* / *scrubber* yang tetap lega (anti-slide PPT, anti-website).
    - Selang-seling panggung gelap (`#0F1A30` / `#1A2744`) ↔ terang (`#F6F7F4` / `#F8F7F3`) ↔ color-block semantik (Teal `#12977A`, Coral `#FF5757`, Yellow `#FCBF10`, Slate/Blue `#45557A`/`#4E9FE5`, Crimson `#B82B2B`).
@@ -188,7 +187,7 @@ sources:
    - **Sitasi Mikro di Layar:** Setiap kali angka/klaim ilmiah muncul di layar, tampilkan sumber singkat di pojok bawah (misal: `Sumber: WHO Guideline 2023`, ukuran `22px–24px` dengan `data-layout-ignore`, kontras jelas).
 4. **Alur Produksi Wajib per Video:**
    1. Naskah VO presentasi natural (2–5 menit, mengalir sebagai patokan alur — bukan pembacaan jurnal atau teks bacaan verbatim).
-   2. `STORYBOARD.md` (format sama seperti `Kidomido Intro`: Frame, act, words, description, transisi).
+   2. `PRODUCTION-BRIEF.md` lengkap (Kartu produksi, *Director's Read*, *Shot Sheet* 3-lapis scene-by-scene, guardrail medis, brief thumbnail, & peta `<Timestamp />`).
    3. Generate VO via **Gemini TTS (OpenRouter)** + timestamp kata (`voiceover.transcript.json`).
    4. Bangun komposisi `index.html` + `compositions/s01.html`…`sNN.html` dengan sinkronisasi kata tepat ke VO dan ducking BGM (`data-volume` ~0.18–0.28).
    5. Jalankan `npm run check` (wajib 0 error) → `npx hyperframes snapshot --at ...` (inspeksi visual tiap adegan) → `npm run render` ke MP4.
