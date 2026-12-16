@@ -12,6 +12,8 @@
 | **ID Video & Lesson** | `l-4-2` · Modul 4 — Lesson `4.2`: **Division of Responsibility + Protokol 7 Langkah** |
 | **Sumber MDX & Evidence** | [04-02-sdor-protokol-7-langkah.mdx](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/content/modul-04/04-02-sdor-protokol-7-langkah.mdx) · [modul-04-evidence.md](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/research/modul-04-evidence.md) (`M4-C02`) · Acuan Visual: `public/videos/l-1-1/` |
 | **Prinsip Narasi vs Visual** | **Presentasi Natural × Visual Detail Seimbang (*Voice Guides, Visual Details*)** — VO berperan sebagai pemandu cerita hangat selayaknya edukator parenting berbicara di depan layar interaktif (tanpa kaku membacakan nama peneliti, deretan angka studi, atau pasal pedoman), sementara layar menampilkan sitasi lengkap & tahun, metrik presisi, diagram perbandingan usia, dan contoh skrip mikro secara bertahap (*progressive reveal* / *spotlight* / *scrubber*) sehingga tetap **bold kinetik, lega, anti-slide PowerPoint, dan anti-website** |
+| **Ritme Editing & Densitas Visual** | **Hyper-Editing / Kinetic Editing · Fast-Paced Rapid Cuts (Hampir Tiap Kata Ada Visualnya):** Tipografi bold Fredoka super kinetik dengan potongan cepat (`0.15s–0.28s` *snap-slam* / *whip-cut* / *match-cut* / *punch-in*), dan hampir setiap `1–3 kata` (`0.3–1.2 detik` mengikuti `vo-sXX.transcript.json`) wajib memicu kejadian visual nyata. Dilarang layar diam > `1.2 detik` saat VO berbicara. |
+| **Engine TTS & Urutan Terkunci** | **WAJIB BERURUTAN:** (1) Generate VO per scene **DULU** via **HeyGen TTS bawaan HyperFrames (`hf-media`, engine `Orca`, Bahasa Indonesia, suara `Putri – Soft & Friendly`)** + word timestamps `vo-sXX.transcript.json` → (2) Susun **Storyboard & Word-Level Beat Sheet** terkunci ke timestamp aktual VO → (3) Bangun komposisi HyperFrames sinkron tiap kata dengan BGM auto-ducking & SFX rapat. |
 | **Target Durasi** | **4:05** (`245 detik` · `7.350 frame` pada 30 fps) |
 | **Jumlah Kata VO** | **532 kata** ([vo-script.txt](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-4-2/vo-script.txt)) · Ritme efektif **130,3 WPM** (bicara aktif ~`135 WPM` + jeda napas antar-scene) |
 | **Jumlah Scene** | **11 scene** (`s01`–`s11`) dalam 5 Act |
@@ -55,7 +57,7 @@
 
 ### Panduan Pelafalan Istilah Medis & Bahasa Inggris
 
-| Tertulis | Cara Pelafalan Natural (Bahasa Indonesia / Gemini TTS) | Catatan |
+| Tertulis | Cara Pelafalan Natural (Bahasa Indonesia / HeyGen Orca — Putri) | Catatan |
 | :--- | :--- | :--- |
 | **sDOR** | *"es-dor"* | Akronim ringkas *Satter Division of Responsibility* (judul lengkap tampil di layar) |
 | **Ellyn Satter** | *"e-lin se-ter"* | Nama pencetus konsep sDOR (nama lembaga lengkap tampil di layar) |
@@ -85,16 +87,14 @@
   - `s05–s08`: Praktis, tertata, ramah telinga, dan tenang saat memberi izin berhenti lebih awal bila anak stres.
   - `s09–s11`: Menguatkan (*extinction burst*), membumi, dan optimis mengajak praktik 3 hari.
 
-### Perintah CLI Generate VO (Siap Copy-Paste)
+### Spesifikasi Generate VO Wajib (HeyGen TTS · `hf-media` · Engine `Orca`)
 
-```bash
-PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" \
-node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs \
-  --file videos/l-4-2/vo-script.txt \
-  --out videos/l-4-2/assets/vo.wav \
-  --voice Zephyr \
-  --instructions "Bacakan dalam Bahasa Indonesia yang sangat natural, hangat, tenang, dan mengalir seperti presenter edukasi parenting yang sedang berbicara santai namun terpercaya di depan layar visual interaktif — bukan gaya membaca buku teks atau makalah. Tempo sekitar 130 sampai 135 kata per menit dengan jeda napas alami; perlambat halus saat menyebut tahapan usia nol sampai enam bulan, enam sampai dua belas bulan, satu hingga tiga tahun ke atas, patokan sepuluh sampai lima belas menit, izin menit kelima sampai ketujuh, serta istilah extinction burst. Lafalkan dengan mulus dan ramah telinga: sDOR (es-dor), Ellyn Satter (e-lin se-ter), responsive feeding (res-pon-sif fi-ding), WHO (we-ha-o), i-de-a-i secara lancar natural, MPASI (em-pe-a-si), on demand (on di-mand), dessert (di-zert), Feeding Rules (fi-ding ruls), extinction burst (eks-ting-syen berst), Food Journaling (fud jur-na-ling), dan BAB (be-a-be)."
-```
+- **Engine TTS Wajib:** **HeyGen TTS bawaan HyperFrames (`hf-media`, engine `Orca`)**
+- **Bahasa & Suara Wajib:** **Bahasa Indonesia (`id`) — `Putri – Soft & Friendly`** (seragam di seluruh 11 video inti Kidomido)
+- **Input Naskah:** `videos/l-4-2/vo-script.txt` (pecah tepat **11 paragraf = `s01`–`s11`**, 100% plain text bebas markdown/emoji)
+- **Output Wajib per Scene:** `public/videos/l-4-2/assets/audio/vo-s01.mp3`..`vo-s11.mp3` beserta word-level timestamps `vo-s01.transcript.json`..`vo-s11.transcript.json`
+- **Urutan Produksi Terkunci (JANGAN LOMPAT!):** **(1) Generate VO dulu** untuk seluruh 11 scene + ukur durasi aktual tiap clip via `ffprobe` → **(2) Susun Storyboard & Word-Level Beat Sheet (`STORYBOARD-BEATS.md`)** yang memetakan **hampir setiap `1–3 kata` (`0.3–1.2 detik`)** ke visual *Hyper-Editing / Rapid Cuts* → **(3) Bangun komposisi HTML/GSAP** dengan Track 2 `voiceover` sudah terpasang sejak preview pertama.
+- **Catatan Intonasi & Pelafalan (QC Audio / Talent Opsional):** *"Bacakan dalam Bahasa Indonesia yang sangat natural, hangat, tenang, dan mengalir seperti presenter edukasi parenting yang sedang berbicara santai namun terpercaya di depan layar visual interaktif — bukan gaya membaca buku teks atau makalah. Tempo sekitar 130 sampai 135 kata per menit dengan jeda napas alami; perlambat halus saat menyebut tahapan usia nol sampai enam bulan, enam sampai dua belas bulan, satu hingga tiga tahun ke atas, patokan sepuluh sampai lima belas menit, izin menit kelima sampai ketujuh, serta istilah extinction burst. Lafalkan dengan mulus dan ramah telinga: sDOR (es-dor), Ellyn Satter (e-lin se-ter), responsive feeding (res-pon-sif fi-ding), WHO (we-ha-o), i-de-a-i secara lancar natural, MPASI (em-pe-a-si), on demand (on di-mand), dessert (di-zert), Feeding Rules (fi-ding ruls), extinction burst (eks-ting-syen berst), Food Journaling (fud jur-na-ling), dan BAB (be-a-be)."*
 
 ### Arahan Musik Bed (BGM) & Ducking
 - **Karakter Musik:** *Peaceful Dinner-Table Acoustic* — **92–98 BPM**, *warm felt piano* + petikan gitar nilon akustik lembut + *soft brush snare* halus yang memunculkan rasa lega dan *chill*.

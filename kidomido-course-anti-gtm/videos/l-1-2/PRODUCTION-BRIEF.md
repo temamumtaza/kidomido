@@ -15,6 +15,8 @@
 | **Jumlah Kata VO** | **438 kata** (`videos/l-1-2/vo-script.txt`) · Ritme **~132,1 WPM** (hangat, luwes, tidak padat hafalan angka) |
 | **Jumlah Scene** | **8 scene** (`s01`–`s08`) dalam 4 Act |
 | **Prinsip Narasi vs Visual** | **Presentasi Natural × Visual Detail Seimbang (*Voice Guides, Visual Details*):** VO memandu narasi dengan nada presenter parenting yang empatik dan santai (bebas pembacaan angka sampel jurnal yang kaku); sementara layar visual menampilkan detail studi lengkap (`Lumeng 2018 n = 222`, `Galloway 2006 n = 27`, `Wang 2022 · 14 kohort n = 15.348`, `WHO 2023 & Elorriaga 2021 · 26 RCT n = 10.009`), kutipan pedoman (`IDAI 2015`, `RSA UGM 2025`, `NASEM 2020`), dan contoh respons konkret secara bertahap (*progressive reveal* / *spotlight*) — tetap **bold kinetik, lega, anti-slide PPT, anti-website**, serta tetap menahan matriks angka mL susu untuk **Lesson 2.3**. |
+| **Ritme Editing & Densitas Visual** | **Hyper-Editing / Kinetic Editing · Fast-Paced Rapid Cuts (Hampir Tiap Kata Ada Visualnya):** Tipografi bold Fredoka super kinetik dengan potongan cepat (`0.15s–0.28s` *snap-slam* / *whip-cut* / *match-cut* / *punch-in*), dan hampir setiap `1–3 kata` (`0.3–1.2 detik` mengikuti `vo-sXX.transcript.json`) wajib memicu kejadian visual nyata. Dilarang layar diam > `1.2 detik` saat VO berbicara. |
+| **Engine TTS & Urutan Terkunci** | **WAJIB BERURUTAN:** (1) Generate VO per scene **DULU** via **HeyGen TTS bawaan HyperFrames (`hf-media`, engine `Orca`, Bahasa Indonesia, suara `Putri – Soft & Friendly`)** + word timestamps `vo-sXX.transcript.json` → (2) Susun **Storyboard & Word-Level Beat Sheet** terkunci ke timestamp aktual VO → (3) Bangun komposisi HyperFrames sinkron tiap kata dengan BGM auto-ducking & SFX rapat. |
 | **Arc Emosi** | **Pelukan Empatik Tanpa Menyalahkan** (`s01`) → **Analogi Tajam Jebakan #1 Suap Paksa & Memutus Siklus** (`s02–s03`) → **Jernih Jebakan #2 Distraksi** (`s04`) → **Visual Kuat Jebakan #3 Susu Berlebih & Janji Lesson 2.3** (`s05–s06`) → **Berdaya Lewat 4 Langkah Pengamatan Ringan** (`s07–s08`) |
 | **Mesin & Tipografi** | HyperFrames (`1920×1080`, 30 fps, GSAP 3) · **Fredoka** (`600–700`, `public/fonts/Fredoka.woff2`, sentence-case, `font-variant-numeric: tabular-nums`) + **Poppins** (`400–600`, label instrumen & sitasi mikro `24–28px`) |
 
@@ -50,7 +52,7 @@
 
 ### Panduan Pelafalan Istilah Medis & Bahasa Inggris (TTS-Safe)
 
-| Tertulis di VO | Cara Pelafalan Natural (Bahasa Indonesia / Gemini TTS) | Catatan |
+| Tertulis di VO | Cara Pelafalan Natural (Bahasa Indonesia / HeyGen Orca — Putri) | Catatan |
 | :--- | :--- | :--- |
 | **i-de-a-i** | *"i-de-a-i"* | Ditulis terurai agar TTS tidak membaca *"idai"* |
 | **we-ha-o** | *"we-ha-o"* | Ditulis terurai agar ejaan konsisten Indonesia |
@@ -76,16 +78,14 @@
   - `s05–s06`: Jernih saat menggambarkan lambung mungil penuh cairan susu, lalu tenang dan antusias saat menjanjikan kalkulator takaran susu di Lesson 2.3.
   - `s07–s08`: Praktis, optimis, memberdayakan tanpa rasa bersalah.
 
-### Perintah CLI Generate VO (Siap Copy-Paste)
+### Spesifikasi Generate VO Wajib (HeyGen TTS · `hf-media` · Engine `Orca`)
 
-```bash
-PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" \
-node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs \
-  --file videos/l-1-2/vo-script.txt \
-  --out videos/l-1-2/assets/vo.wav \
-  --voice Zephyr \
-  --instructions "Bacakan dalam Bahasa Indonesia seperti presenter edukasi parenting yang hangat, natural, empatik, dan tidak menghakimi saat berbicara di depan layar visual interaktif — bukan pembaca naskah kaku. Tempo santai sekitar 132 kata per menit, artikulasi rapi dan hidup, beri jeda napas halus di setiap pergantian paragraf. Bacakan ejaan i-de-a-i, we-ha-o, dan ge-te-em secara lembut dan mengalir. Lafalkan responsive feeding dan early satiety dengan natural."
-```
+- **Engine TTS Wajib:** **HeyGen TTS bawaan HyperFrames (`hf-media`, engine `Orca`)**
+- **Bahasa & Suara Wajib:** **Bahasa Indonesia (`id`) — `Putri – Soft & Friendly`** (seragam di seluruh 11 video inti Kidomido)
+- **Input Naskah:** `videos/l-1-2/vo-script.txt` (pecah tepat **8 paragraf = `s01`–`s08`**, 100% plain text bebas markdown/emoji)
+- **Output Wajib per Scene:** `public/videos/l-1-2/assets/audio/vo-s01.mp3`..`vo-s08.mp3` beserta word-level timestamps `vo-s01.transcript.json`..`vo-s08.transcript.json`
+- **Urutan Produksi Terkunci (JANGAN LOMPAT!):** **(1) Generate VO dulu** untuk seluruh 8 scene + ukur durasi aktual tiap clip via `ffprobe` → **(2) Susun Storyboard & Word-Level Beat Sheet (`STORYBOARD-BEATS.md`)** yang memetakan **hampir setiap `1–3 kata` (`0.3–1.2 detik`)** ke visual *Hyper-Editing / Rapid Cuts* → **(3) Bangun komposisi HTML/GSAP** dengan Track 2 `voiceover` sudah terpasang sejak preview pertama.
+- **Catatan Intonasi & Pelafalan (QC Audio / Talent Opsional):** *"Bacakan dalam Bahasa Indonesia seperti presenter edukasi parenting yang hangat, natural, empatik, dan tidak menghakimi saat berbicara di depan layar visual interaktif — bukan pembaca naskah kaku. Tempo santai sekitar 132 kata per menit, artikulasi rapi dan hidup, beri jeda napas halus di setiap pergantian paragraf. Bacakan ejaan i-de-a-i, we-ha-o, dan ge-te-em secara lembut dan mengalir. Lafalkan responsive feeding dan early satiety dengan natural."*
 
 ### Arahan Musik Bed (BGM) & Ducking
 - **Karakter Musik:** *Empathetic Warm Acoustic Groove* — **94–98 BPM**, felt piano hangat + *muted acoustic guitar* + bass akustik lembut + perkusi *rim-click* tipis yang menjaga energi tetap mengalir.

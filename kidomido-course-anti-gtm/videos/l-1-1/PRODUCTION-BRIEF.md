@@ -15,6 +15,8 @@
 | **Jumlah Kata VO** | **471 kata** (`videos/l-1-1/vo-script.txt`) · Ritme **~131,4 WPM** (hangat, mengalir natural seperti presenter) |
 | **Jumlah Scene** | **9 scene** (`s01`–`s09`) dalam 3 Act |
 | **Prinsip Narasi vs Visual** | **Presentasi Natural × Visual Detail Seimbang (*Voice Guides, Visual Details*):** VO memandu alur cerita dan analogi dengan bahasa lisan yang ringan serta empatik (tanpa membacakan kaku deretan nama penulis, tahun, atau jumlah artikel jurnal); sementara visual menyajikan sumber & tahun lengkap (`IDAI 2015`, `RSA UGM 2025`, `Dovey 2008`, `Lafraire 2016`, `Torres 2020 · 19 studi`, `Del Campo 2024 · 142 artikel`), rentang angka spesifik, contoh kalimat mikro, dan spektrum 3 zona secara bertahap (*progressive reveal* / *spotlight* / *scrubber*) sehingga tetap **bold kinetik, lega, anti-slide PPT, dan anti-website**. |
+| **Ritme Editing & Densitas Visual** | **Hyper-Editing / Kinetic Editing · Fast-Paced Rapid Cuts (Hampir Tiap Kata Ada Visualnya):** Tipografi bold Fredoka super kinetik dengan potongan cepat (`0.15s–0.28s` *snap-slam* / *whip-cut* / *match-cut* / *punch-in*), dan hampir setiap `1–3 kata` (`0.3–1.2 detik` mengikuti `vo-sXX.transcript.json`) wajib memicu kejadian visual nyata. Dilarang layar diam > `1.2 detik` saat VO berbicara. |
+| **Engine TTS & Urutan Terkunci** | **WAJIB BERURUTAN:** (1) Generate VO per scene **DULU** via **HeyGen TTS bawaan HyperFrames (`hf-media`, engine `Orca`, Bahasa Indonesia, suara `Putri – Soft & Friendly`)** + word timestamps `vo-sXX.transcript.json` → (2) Susun **Storyboard & Word-Level Beat Sheet** terkunci ke timestamp aktual VO → (3) Bangun komposisi HyperFrames sinkron tiap kata dengan BGM auto-ducking & SFX rapat. |
 | **Arc Emosi** | **Relatable & Hentikan Panik** (`s01`) → **Kejelasan Definisi Ilmiah (Analogi Demam)** (`s02–s04`) → **Lega Memahami Fase Evolusioner *Food Neophobia*** (`s05–s06`) → **Berdaya di 60 Detik Pertama & Pengamatan 3 Hari** (`s07–s09`) |
 | **Mesin & Tipografi** | HyperFrames (`1920×1080`, 30 fps, GSAP 3) · **Fredoka** (`600–700`, `public/fonts/Fredoka.woff2`, sentence-case, `font-variant-numeric: tabular-nums`) + **Poppins** (`400–600`, label instrumen & sitasi mikro `24–28px`) |
 
@@ -50,7 +52,7 @@
 
 ### Panduan Pelafalan Istilah Medis & Bahasa Inggris
 
-| Tertulis | Cara Pelafalan Natural (Bahasa Indonesia / Gemini TTS) | Catatan |
+| Tertulis | Cara Pelafalan Natural (Bahasa Indonesia / HeyGen Orca — Putri) | Catatan |
 | :--- | :--- | :--- |
 | **GTM** | *"ge-te-em"* | Dieja lembut, bukan *"getem"* |
 | **i-de-a-i** | *"i-de-a-i"* | Ditulis terurai di VO agar tidak dibaca *"idai"* |
@@ -75,16 +77,14 @@
   - `s07–s08`: Sigap namun lembut pada *"enam puluh detik pertama"* dan latihan 3 hari; mantap pada pengingat konsultasi Dokter Spesialis Anak.
   - `s09`: Hangat, membangun rasa ingin tahu ke Lesson 1.2.
 
-### Perintah CLI Generate VO (Siap Copy-Paste)
+### Spesifikasi Generate VO Wajib (HeyGen TTS · `hf-media` · Engine `Orca`)
 
-```bash
-PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" \
-node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs \
-  --file videos/l-1-1/vo-script.txt \
-  --out videos/l-1-1/assets/vo.wav \
-  --voice Zephyr \
-  --instructions "Bacakan dalam Bahasa Indonesia seperti presenter edukasi parenting yang hangat, santai, jernih, dan empatik saat memandu orang tua di depan layar visual interaktif — bukan gaya membaca laporan atau jurnal kaku. Tempo nyaman sekitar 131 kata per menit, beri jeda mikro alami saat menyebut lima perilaku dan saat membedakan neophobia dengan GTM bermasalah. Eja akronim secara natural Indonesia: GTM dibaca ge-te-em, i-de-a-i mengalir lembut. Lafalkan food neophobia (fud ne-o-fo-bi-a), pocketing (po-ke-ting), dan familier secara jernih dan tidak kaku."
-```
+- **Engine TTS Wajib:** **HeyGen TTS bawaan HyperFrames (`hf-media`, engine `Orca`)**
+- **Bahasa & Suara Wajib:** **Bahasa Indonesia (`id`) — `Putri – Soft & Friendly`** (seragam di seluruh 11 video inti Kidomido)
+- **Input Naskah:** `videos/l-1-1/vo-script.txt` (pecah tepat **9 paragraf = `s01`–`s09`**, 100% plain text bebas markdown/emoji)
+- **Output Wajib per Scene:** `public/videos/l-1-1/assets/audio/vo-s01.mp3`..`vo-s09.mp3` beserta word-level timestamps `vo-s01.transcript.json`..`vo-s09.transcript.json`
+- **Urutan Produksi Terkunci (JANGAN LOMPAT!):** **(1) Generate VO dulu** untuk seluruh 9 scene + ukur durasi aktual tiap clip via `ffprobe` → **(2) Susun Storyboard & Word-Level Beat Sheet (`STORYBOARD-BEATS.md`)** yang memetakan **hampir setiap `1–3 kata` (`0.3–1.2 detik`)** ke visual *Hyper-Editing / Rapid Cuts* → **(3) Bangun komposisi HTML/GSAP** dengan Track 2 `voiceover` sudah terpasang sejak preview pertama.
+- **Catatan Intonasi & Pelafalan (QC Audio / Talent Opsional):** *"Bacakan dalam Bahasa Indonesia seperti presenter edukasi parenting yang hangat, santai, jernih, dan empatik saat memandu orang tua di depan layar visual interaktif — bukan gaya membaca laporan atau jurnal kaku. Tempo nyaman sekitar 131 kata per menit, beri jeda mikro alami saat menyebut lima perilaku dan saat membedakan neophobia dengan GTM bermasalah. Eja akronim secara natural Indonesia: GTM dibaca ge-te-em, i-de-a-i mengalir lembut. Lafalkan food neophobia (fud ne-o-fo-bi-a), pocketing (po-ke-ting), dan familier secara jernih dan tidak kaku."*
 
 ### Arahan Musik Bed (BGM) & Ducking
 - **Karakter Musik:** *Curious Calm Acoustic Explainer* — **96–100 BPM**, tangga nada mayor cerah lembut (mis. C mayor atau D mayor), memberi kesan rasa ingin tahu yang tenang dan terarah.

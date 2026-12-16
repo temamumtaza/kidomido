@@ -15,6 +15,8 @@
 | **Jumlah Kata VO** | **399 kata** (`videos/l-0-0/vo-script.txt`) · Ritme **~130,8 WPM** (hangat, mengalir natural seperti presenter) |
 | **Jumlah Scene** | **9 scene** (`s01`–`s09`) dalam 3 Act |
 | **Prinsip Narasi vs Visual** | **Presentasi Natural × Visual Detail Seimbang (*Voice Guides, Visual Details*):** VO berperan sebagai pemandu cerita lisan yang hangat, luwes, dan tidak kaku membacakan laporan/jurnal; sementara layar visual menyajikan detail sumber & tahun lengkap, angka spesifik, catatan metodologis jujur, dan sub-diagram terstruktur secara bertahap (*progressive reveal* / *spotlight* / *scrubber*) sehingga tetap **bold kinetik, lega, anti-slide PowerPoint, dan anti-website**. |
+| **Ritme Editing & Densitas Visual** | **Hyper-Editing / Kinetic Editing · Fast-Paced Rapid Cuts (Hampir Tiap Kata Ada Visualnya):** Tipografi bold Fredoka super kinetik dengan potongan cepat (`0.15s–0.28s` *snap-slam* / *whip-cut* / *match-cut* / *punch-in*), dan hampir setiap `1–3 kata` (`0.3–1.2 detik` mengikuti `vo-sXX.transcript.json`) wajib memicu kejadian visual nyata. Dilarang layar diam > `1.2 detik` saat VO berbicara. |
+| **Engine TTS & Urutan Terkunci** | **WAJIB BERURUTAN:** (1) Generate VO per scene **DULU** via **HeyGen TTS bawaan HyperFrames (`hf-media`, engine `Orca`, Bahasa Indonesia, suara `Putri – Soft & Friendly`)** + word timestamps `vo-sXX.transcript.json` → (2) Susun **Storyboard & Word-Level Beat Sheet** terkunci ke timestamp aktual VO → (3) Bangun komposisi HyperFrames sinkron tiap kata dengan BGM auto-ducking & SFX rapat. |
 | **Arc Emosi** | **Sambutan Hangat Langsung & Validasi Empatik** (`s01–s02`) → **Normalisasi Jujur pada Data** (`s03`) → **Kejelasan Peta 5 Modul & Batas Medis Aman** (`s04–s06`) → **Ringan & Mudah Dimulai** (`s07–s08`) → **Harapan Tenang & Ajakan Aksi** (`s09`) |
 | **Mesin & Tipografi** | HyperFrames (`1920×1080`, 30 fps, GSAP 3) · **Fredoka** (`600–700`, `public/fonts/Fredoka.woff2`, sentence-case, `font-variant-numeric: tabular-nums`) + **Poppins** (`400–600`, label instrumen & sitasi mikro `24–28px`) |
 
@@ -52,7 +54,7 @@
 
 ### Panduan Pelafalan Istilah Medis & Bahasa Inggris
 
-| Tertulis | Cara Pelafalan Natural (Bahasa Indonesia / Gemini TTS) | Catatan |
+| Tertulis | Cara Pelafalan Natural (Bahasa Indonesia / HeyGen Orca — Putri) | Catatan |
 | :--- | :--- | :--- |
 | **GTM** | *"ge-te-em"* (dieja huruf per huruf, lembut) | Jangan dibaca *"getem"* |
 | **Kidomido** | *"ki-do-mi-do"* (tekanan ringan di *"ki"* dan *"mi"*) | Hangat, ramah |
@@ -84,16 +86,14 @@
   - `s07–s08`: Ringan, praktis, mendorong rasa *"oh, ternyata mudah diikuti"*.
   - `s09`: Hangat, optimistis, menutup dengan energi positif yang tulus.
 
-### Perintah CLI Generate VO (Siap Copy-Paste)
+### Spesifikasi Generate VO Wajib (HeyGen TTS · `hf-media` · Engine `Orca`)
 
-```bash
-PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" \
-node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs \
-  --file videos/l-0-0/vo-script.txt \
-  --out videos/l-0-0/assets/vo.wav \
-  --voice Zephyr \
-  --instructions "Bacakan dalam Bahasa Indonesia seperti presenter edukasi parenting yang hangat, natural, luwes, dan terpercaya saat memandu orang tua di depan layar visual interaktif — hindari gaya membaca naskah laporan atau jurnal yang kaku. Tempo santai sekitar 131 kata per menit, intonasi hidup dan bersahabat, beri jeda napas halus di akhir setiap paragraf. Eja akronim secara natural Indonesia: GTM dibaca ge-te-em, MPASI dibaca em-pe-a-si, WHO dibaca we-ha-o, i-de-a-i mengalir lembut, KIA dibaca ka-i-a. Lafalkan istilah Inggris seperti picky eating, Feeding Rules, Food Journal, Red Flags, lesson, dan Pre-test dengan santai dan natural."
-```
+- **Engine TTS Wajib:** **HeyGen TTS bawaan HyperFrames (`hf-media`, engine `Orca`)**
+- **Bahasa & Suara Wajib:** **Bahasa Indonesia (`id`) — `Putri – Soft & Friendly`** (seragam di seluruh 11 video inti Kidomido)
+- **Input Naskah:** `videos/l-0-0/vo-script.txt` (pecah tepat **9 paragraf = `s01`–`s09`**, 100% plain text bebas markdown/emoji)
+- **Output Wajib per Scene:** `public/videos/l-0-0/assets/audio/vo-s01.mp3`..`vo-s09.mp3` beserta word-level timestamps `vo-s01.transcript.json`..`vo-s09.transcript.json`
+- **Urutan Produksi Terkunci (JANGAN LOMPAT!):** **(1) Generate VO dulu** untuk seluruh 9 scene + ukur durasi aktual tiap clip via `ffprobe` → **(2) Susun Storyboard & Word-Level Beat Sheet (`STORYBOARD-BEATS.md`)** yang memetakan **hampir setiap `1–3 kata` (`0.3–1.2 detik`)** ke visual *Hyper-Editing / Rapid Cuts* → **(3) Bangun komposisi HTML/GSAP** dengan Track 2 `voiceover` sudah terpasang sejak preview pertama.
+- **Catatan Intonasi & Pelafalan (QC Audio / Talent Opsional):** *"Bacakan dalam Bahasa Indonesia seperti presenter edukasi parenting yang hangat, natural, luwes, dan terpercaya saat memandu orang tua di depan layar visual interaktif — hindari gaya membaca naskah laporan atau jurnal yang kaku. Tempo santai sekitar 131 kata per menit, intonasi hidup dan bersahabat, beri jeda napas halus di akhir setiap paragraf. Eja akronim secara natural Indonesia: GTM dibaca ge-te-em, MPASI dibaca em-pe-a-si, WHO dibaca we-ha-o, i-de-a-i mengalir lembut, KIA dibaca ka-i-a. Lafalkan istilah Inggris seperti picky eating, Feeding Rules, Food Journal, Red Flags, lesson, dan Pre-test dengan santai dan natural."*
 
 ### Arahan Musik Bed (BGM) & Ducking
 - **Karakter Musik:** *Warm Acoustic Minimalist / Gentle Parenting Explainer* — **92–96 BPM**, tangga nada mayor hangat (mis. F mayor atau G mayor).

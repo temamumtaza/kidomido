@@ -14,6 +14,8 @@
 | **Target Durasi** | **3:49** (`229 detik` · `6.870 frame` pada 30 fps) |
 | **Jumlah Kata VO** | **502 kata** (`videos/l-4-1/vo-script.txt`) · Ritme presenter natural **~131,5 WPM** efektif (~135 WPM bicara + jeda antar-scene & *hold* penutup) |
 | **Prinsip Narasi vs Visual** | **Presentasi Natural × Visual Detail Seimbang (*Voice Guides, Visual Details*):** VO mengalir santai, hangat, dan praktis seperti pendamping orang tua berbicara di depan papan interaktif (menghilangkan kekakuan sitasi lisan seperti deretan tahun IDAI, nama *Bernard-Bonnin*, *Goday et al.*, atau *Redstone & West*); sementara panggung visual menampilkan sitasi primer lengkap (`IDAI 2015 & 2016; Bernard-Bonnin 2006`, `Goday et al. 2019`, `Redstone & West 2004; Wilson et al. 2021`), parameter durasi & batas susu khusus `≥ 12 bln`, serta blueprint detail 4 titik tumpu kursi makan `90–90–90` + *footrest* secara bertahap (*progressive reveal* / *spotlight* / *scrubber*) agar tetap **bold kinetik, lega, anti-slide PPT, dan anti-website** |
+| **Ritme Editing & Densitas Visual** | **Hyper-Editing / Kinetic Editing · Fast-Paced Rapid Cuts (Hampir Tiap Kata Ada Visualnya):** Tipografi bold Fredoka super kinetik dengan potongan cepat (`0.15s–0.28s` *snap-slam* / *whip-cut* / *match-cut* / *punch-in*), dan hampir setiap `1–3 kata` (`0.3–1.2 detik` mengikuti `vo-sXX.transcript.json`) wajib memicu kejadian visual nyata. Dilarang layar diam > `1.2 detik` saat VO berbicara. |
+| **Engine TTS & Urutan Terkunci** | **WAJIB BERURUTAN:** (1) Generate VO per scene **DULU** via **HeyGen TTS bawaan HyperFrames (`hf-media`, engine `Orca`, Bahasa Indonesia, suara `Putri – Soft & Friendly`)** + word timestamps `vo-sXX.transcript.json` → (2) Susun **Storyboard & Word-Level Beat Sheet** terkunci ke timestamp aktual VO → (3) Bangun komposisi HyperFrames sinkron tiap kata dengan BGM auto-ducking & SFX rapat. |
 | **Jumlah Scene** | **10 scene** (`s01`–`s10`) dalam 5 Act |
 | **Arc Emosi** | **Empati Praktis Maraton 50 Menit** (`s01`) → **Penyatuan 3 Pilar IDAI & Detail Baru Prosedur** (`s02–s06`) → **Ergonomi Kursi Makan 90–90–90 & 4 Titik Tumpu** (`s07–s08`) → **Berdaya Lewat Audit 3 Hari & Tanda Sp.A** (`s09–s10`) |
 | **Mesin & Tipografi** | HyperFrames (`1920×1080`, 30 fps, GSAP 3) · **Fredoka** (`600–700`, `public/fonts/Fredoka.woff2`, sentence-case, `font-variant-numeric: tabular-nums`) + **Poppins** (`400–600`, label instrumen & sitasi mikro `24–28px`) |
@@ -53,7 +55,7 @@
 
 ### Panduan Pelafalan Istilah Medis & Bahasa Inggris
 
-| Tertulis | Cara Pelafalan Natural (Bahasa Indonesia / Gemini TTS) | Catatan |
+| Tertulis | Cara Pelafalan Natural (Bahasa Indonesia / HeyGen Orca — Putri) | Catatan |
 | :--- | :--- | :--- |
 | **feeding rules** | *"fi-ding ruls"* | Lancar natural, bukan dieja kaku |
 | **i-de-a-i** *(on-screen: IDAI)* | *"i-de-a-i"* | Ditulis fonetik di `vo-script.txt` untuk TTS |
@@ -78,16 +80,14 @@
   - `s07–s08`: Logis, akrab, membebaskan (*"Tak perlu beli kursi bermerek mahal"*).
   - `s09–s10`: Praktis, menenangkan, mendorong aksi ringan 3 hari dan tegas hati-hati pada tanda rujukan Sp.A.
 
-### Perintah CLI Generate VO (Siap Copy-Paste)
+### Spesifikasi Generate VO Wajib (HeyGen TTS · `hf-media` · Engine `Orca`)
 
-```bash
-PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" \
-node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs \
-  --file videos/l-4-1/vo-script.txt \
-  --out videos/l-4-1/assets/vo.wav \
-  --voice Zephyr \
-  --instructions "Bacakan dalam Bahasa Indonesia yang hangat, natural, luwes, dan menenangkan stres di meja makan seperti presenter parenting tepercaya yang berbicara di depan layar interaktif untuk Bunda dan Ayah. Jaga tempo bicara nyaman sekitar 133 sampai 135 kata per menit dengan jeda bernapas alami antar-paragraf—hindari nada kaku seperti membaca makalah ilmiah. Pelankan sedikit dan perjelas saat menyebut batas susu lima ratus sampai enam ratus mililiter khusus satu tahun ke atas, durasi maksimal tiga puluh menit, dan aturan berhenti tenang sepuluh sampai lima belas menit. Eja i-de-a-i secara natural dan lancar. Lafalkan feeding rules, solid first fluid last, footrest, Schedule Builder, dan Division of Responsibility dengan jernih dan mengalir."
-```
+- **Engine TTS Wajib:** **HeyGen TTS bawaan HyperFrames (`hf-media`, engine `Orca`)**
+- **Bahasa & Suara Wajib:** **Bahasa Indonesia (`id`) — `Putri – Soft & Friendly`** (seragam di seluruh 11 video inti Kidomido)
+- **Input Naskah:** `videos/l-4-1/vo-script.txt` (pecah tepat **10 paragraf = `s01`–`s10`**, 100% plain text bebas markdown/emoji)
+- **Output Wajib per Scene:** `public/videos/l-4-1/assets/audio/vo-s01.mp3`..`vo-s10.mp3` beserta word-level timestamps `vo-s01.transcript.json`..`vo-s10.transcript.json`
+- **Urutan Produksi Terkunci (JANGAN LOMPAT!):** **(1) Generate VO dulu** untuk seluruh 10 scene + ukur durasi aktual tiap clip via `ffprobe` → **(2) Susun Storyboard & Word-Level Beat Sheet (`STORYBOARD-BEATS.md`)** yang memetakan **hampir setiap `1–3 kata` (`0.3–1.2 detik`)** ke visual *Hyper-Editing / Rapid Cuts* → **(3) Bangun komposisi HTML/GSAP** dengan Track 2 `voiceover` sudah terpasang sejak preview pertama.
+- **Catatan Intonasi & Pelafalan (QC Audio / Talent Opsional):** *"Bacakan dalam Bahasa Indonesia yang hangat, natural, luwes, dan menenangkan stres di meja makan seperti presenter parenting tepercaya yang berbicara di depan layar interaktif untuk Bunda dan Ayah. Jaga tempo bicara nyaman sekitar 133 sampai 135 kata per menit dengan jeda bernapas alami antar-paragraf—hindari nada kaku seperti membaca makalah ilmiah. Pelankan sedikit dan perjelas saat menyebut batas susu lima ratus sampai enam ratus mililiter khusus satu tahun ke atas, durasi maksimal tiga puluh menit, dan aturan berhenti tenang sepuluh sampai lima belas menit. Eja i-de-a-i secara natural dan lancar. Lafalkan feeding rules, solid first fluid last, footrest, Schedule Builder, dan Division of Responsibility dengan jernih dan mengalir."*
 
 ### Arahan Musik Bed (BGM) & Ducking
 - **Karakter Musik:** *Calm Practical Rhythm* — **98–104 BPM**, *warm acoustic marimba* + *felt piano* lembut + *plucked acoustic guitar* ringan + *shaker* sangat halus (suasana pagi yang rapi di ruang makan keluarga).
