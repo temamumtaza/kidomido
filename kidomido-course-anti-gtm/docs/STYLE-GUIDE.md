@@ -180,13 +180,14 @@ sources:
 
 1. **Resolusi & Mesin:** `1920×1080`, HTML + CSS + GSAP 3 (`window.__timelines`), mengikuti kontrak `Kidomido Intro` (`CLAUDE.md` / `AGENTS.md`).
 2. **Referensi Gaya (Bukan Dipakai Mentah):** Proyek `/Users/temamumtaza/.hyperframes-studio/Kidomido Intro/` adalah **contoh referensi gaya visual, ritme gerak, dan standar teknis HyperFrames semata**. **Jangan pernah menyalin atau menayangkan video contoh tersebut mentah-mentah** ke produksi maupun draft (termasuk untuk Lesson 0). Seluruh lesson (`l-0-0` hingga `l-6-0`) harus diproduksi orisinal dengan naskah, storyboard, data terverifikasi, VO baru, dan komposisi baru yang mengacu pada Master Design System Kidomido (Palette v1.1 "Teal Kalem", `Fredoka`, `Poppins`, `public/brand/`). Jangan pernah mengubah folder asli `Kidomido Intro/`.
-3. **Bahasa Visual Wajib:**
+3. **Bahasa Visual Wajib & Prinsip Presentasi Seimbang (*Voice Guides, Visual Details*):**
+   - **VO = Patokan Presentasi Natural, Visual = Detail Kaya & Seimbang:** Narasi VO dibawakan luwes dan mengalir selayaknya presenter hangat yang berbicara langsung dengan Bunda dan Ayah — tidak perlu mendiktekan nomor peraturan, tahun studi berderet, atau tabel angka teknis secara kaku. Sebaliknya, **lapisan visual di video boleh dan justru dianjurkan jauh lebih detail secara seimbang**: menampilkan sumber & tahun lengkap, angka tabel/kurva presisi, anotasi proses, dan diagram perbandingan lebih rinci lewat *progressive reveal* / *spotlight* / *scrubber* yang tetap lega (anti-slide PPT, anti-website).
    - Selang-seling panggung gelap (`#0F1A30` / `#1A2744`) ↔ terang (`#F6F7F4` / `#F8F7F3`) ↔ color-block semantik (Teal `#12977A`, Coral `#FF5757`, Yellow `#FCBF10`, Slate/Blue `#45557A`/`#4E9FE5`, Crimson `#B82B2B`).
    - Minimal 2 lapis permukaan per adegan (dot-grid / radial bloom + foreground).
    - Tanda tangan gerak: **slab pill miring** (`rotation: -2deg` s.d. `-3deg`), **angka/kata hantu raksasa**, **instrumen data SVG** (gauge, bar chart, dial, kurva), **transisi morfik bermotivasi** (zoom dome, whip-pan, 3D flip, diagonal wipe — **zero generic fade-slide**).
-   - **Sitasi Mikro di Layar:** Setiap kali angka/klaim ilmiah muncul di layar, tampilkan sumber singkat di pojok bawah (misal: `Sumber: WHO Guideline 2023`, ukuran `24px–28px`, kontras jelas).
+   - **Sitasi Mikro di Layar:** Setiap kali angka/klaim ilmiah muncul di layar, tampilkan sumber singkat di pojok bawah (misal: `Sumber: WHO Guideline 2023`, ukuran `22px–24px` dengan `data-layout-ignore`, kontras jelas).
 4. **Alur Produksi Wajib per Video:**
-   1. Naskah VO bercerita (2–6 menit, ringkasan visual kunci — bukan membaca ulang teks bacaan secara verbatim).
+   1. Naskah VO presentasi natural (2–5 menit, mengalir sebagai patokan alur — bukan pembacaan jurnal atau teks bacaan verbatim).
    2. `STORYBOARD.md` (format sama seperti `Kidomido Intro`: Frame, act, words, description, transisi).
    3. Generate VO via **Gemini TTS (OpenRouter)** + timestamp kata (`voiceover.transcript.json`).
    4. Bangun komposisi `index.html` + `compositions/s01.html`…`sNN.html` dengan sinkronisasi kata tepat ke VO dan ducking BGM (`data-volume` ~0.18–0.28).
