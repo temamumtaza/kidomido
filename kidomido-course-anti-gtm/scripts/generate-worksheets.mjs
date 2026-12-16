@@ -509,7 +509,7 @@ function renderCompactHeader(badge, title, pageInfo) {
 function renderFooter(leftNote, pageNum, totalPages) {
   return `
   <footer class="doc-footer">
-    <span><strong>KidoMido Anti-GTM Course</strong> · ${leftNote}</span>
+    <span><strong>Kidomido Anti-GTM Course</strong> · ${leftNote}</span>
     <span class="tabular">Halaman ${pageNum} dari ${totalPages}</span>
   </footer>`;
 }

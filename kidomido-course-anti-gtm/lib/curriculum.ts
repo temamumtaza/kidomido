@@ -76,7 +76,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
     title: "Trailer & Cara Belajar",
     shortTitle: "Orientasi",
     description:
-      "Kenali alur 5 modul KidoMido Anti-GTM, batas edukasi vs konsultasi medis, dan pemetaan awal kondisi makan si kecil.",
+      "Kenali alur 5 modul Kidomido Anti-GTM, batas edukasi vs konsultasi medis, dan pemetaan awal kondisi makan si kecil.",
     color: "navy",
     lessons: [
       {
@@ -434,7 +434,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
     title: "Penutup: Rencana Aksi 14 Hari, Post-Test & Sertifikat",
     shortTitle: "Aksi 14 Hari & Sertifikat",
     description:
-      "Menyusun rencana praktik bertahap 14 hari di rumah, mengerjakan Post-test kelulusan, dan mengunduh worksheet serta sertifikat KidoMido.",
+      "Menyusun rencana praktik bertahap 14 hari di rumah, mengerjakan Post-test kelulusan, dan mengunduh worksheet serta sertifikat Kidomido.",
     color: "teal",
     lessons: [
       {
