@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import { ShieldAlert, CheckCircle2, Stethoscope } from "lucide-react";
 
 const RED_FLAG_ITEMS = [
-  { id: "growth", group: "Organik · Pertumbuhan", label: "Kurva berat badan di KMS/WHO mendatar, weight increment di bawah batas bawah (P5 WHO / PMK No. 2/2020), atau turun memotong garis Z-score / ≥2 ruang persentil" },
+  { id: "growth", group: "Organik · Pertumbuhan", label: "Kurva berat badan di KMS/WHO mendatar, weight increment di bawah batas bawah (P5 WHO / PMK No. 2/2020), atau memotong garis Z-score ke bawah / turun ≥ 1–3 ruang persentil sesuai berat lahir (NICE NG75: bayi lahir kecil < P9 cukup turun ≥ 1 ruang)" },
   { id: "dysphagia", group: "Organik · Menelan", label: "Anak tampak kesulitan menelan (disfagia) atau makanan sering tersangkut" },
   { id: "aspiration", group: "Organik · Napas", label: "Batuk/tersedak berulang saat atau setelah makan, atau riwayat infeksi paru berulang (tanda aspirasi)" },
   { id: "cardioresp", group: "Organik · Napas", label: "Gejala kardiorespirasi kronis (bunyi napas stridor menetap, sesak, atau tampak kelelahan bernapas saat makan)" },

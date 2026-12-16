@@ -118,7 +118,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Apa itu GTM? Normal vs Bermasalah",
         subtitle: "Definisi operasional GTM dan bedanya dengan fase food neophobia",
         durationRead: "7 menit",
-        durationVideo: "3:29",
+        durationVideo: "3:33",
         freePreview: true,
         video: {
           html: "/videos/l-1-1/index.html",
@@ -175,7 +175,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Rasa, Tekstur, Oromotor & Tumbuh Gigi",
         subtitle: "Kenapa si kecil bosan, mengemut, kesulitan mengunyah, atau menolak makan saat tumbuh gigi",
         durationRead: "7 menit",
-        durationVideo: "4:15",
+        durationVideo: "4:17",
         isMedical: false,
         video: {
           html: "/videos/l-2-1/index.html",
