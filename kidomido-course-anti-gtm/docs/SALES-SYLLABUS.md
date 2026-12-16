@@ -98,12 +98,12 @@ Memahami apa itu GTM secara objektif, mengenali tiga jebakan pengasuhan terserin
 
 ---
 
-### Modul 2 — Membedah Akar Masalah: Non-Medis (70%) → Medis (30%) (7 Unit)
+### Modul 2 — Membedah Akar Masalah (7 Unit)
 Menjadi "detektif tenang" dimulai dari penyebab tersering sehari-hari (**5 unit non-medis = 71%**: 11 pemicu harian, kerusakan sinyal lapar–kenyang & *overfeeding* susu, oromotor/tekstur, peta perilaku PFD), lalu dilanjutkan **2 unit skrining akar medis ringkas (29%)** yang sering menyamar sebagai GTM. *(Seluruh unit Modul 2 dilengkapi disclaimer medis dan kotak "Kapan Harus ke Dokter?").*
 
-- **Lesson 2.1 — Pemicu Non-Medis 1: Rasa, Tekstur, Sensori & Tumbuh Gigi** *(Video 4:15 · Baca 10 menit)*
+- **Lesson 2.1 — Rasa, Tekstur, Sensori & Tumbuh Gigi** *(Video 4:15 · Baca 10 menit)*
   Membedah penyebab GTM tersering di rumah: bosan rasa/suhu/menu, kebiasaan mengemut (*pocketing*) vs dilepeh (dengan kejujuran *scoping review* Wilson 2021), kepekaan sensori & *messy play* buah (Coulthard 2018), serta panduan aman tumbuh gigi (*teething*) termasuk larangan keras gel benzokain/lidokain (AAP 2025 & FDA 2024).
-- **Lesson 2.2 — Pemicu Non-Medis 2: Suasana Meja Makan, Emosi & Konsistensi Pengasuh** *(Video 4:30 · Baca 10 menit)*
+- **Lesson 2.2 — Suasana Meja Makan, Emosi & Konsistensi Pengasuh** *(Video 4:30 · Baca 10 menit)*
   Mengurai jadwal acak/mengantuk, karakter *small eater*, tekanan emosional meja makan, skrip hangat menyamakan 3 aturan sederhana bersama pasangan/nenek/pengasuh, plus **Matriks Interaktif 11 Pemicu Non-Medis** lengkap.
 - **Lesson 2.3 — Sinyal Lapar–Kenyang yang Rusak: Grazing, Kontrol Berlebih & Overfeeding Susu** *(Video 4:30 · Baca 10 menit)*
   Menggabungkan bahaya *grazing* (ngemil sela terus-menerus), *overfeeding* susu (larangan susu sapi utuh `<12 bulan` CDC 2026; batas `≥12 bulan` IDAI `500–600 mL`, ESPGHAN `<500 mL`, RWJF-HER/AAP `~473–710 mL`; klarifikasi WHO 2023 vs WHO 2005), dampak kontrol berlebih, serta bukti RCT *Recipe 4 Success* (`d = 0,95`) bahwa regulasi diri dapat dilatih ulang.
@@ -111,9 +111,9 @@ Menjadi "detektif tenang" dimulai dari penyebab tersering sehari-hari (**5 unit 
   Jendela kritis pengenalan tekstur bergumpal (*lumpy solids*) pada usia `≤9 bulan` dan dampaknya hingga usia 7 tahun (kohort ALSPAC, `n = 7.821`), pengaruh diet lunak berkepanjangan pada otot rahang (*masseter*) dan kesehatan gigi (plak/karies), serta deteksi nyeri gigi tersembunyi.
 - **Lesson 2.5 — Peta Perilaku Makan: Picky Eater vs Problem Feeder & Klasifikasi PFD** *(Video 4:45 · Baca 11 menit)*
   Kerangka Chatoor, matriks perilaku dan 4 gaya pengasuh Kerzner (2015), definisi 4 domain *Pediatric Feeding Disorder* (Goday, 2019 — durasi `≥2 minggu`), serta kuesioner reflektif non-diagnostik *Picky Eater* vs *Problem Feeder* (SOS Approach) sebagai jembatan kapan perlu menengok akar medis.
-- **Lesson 2.6 — Akar Medis Tersering: Anemia Defisiensi Besi (ADB) & Saluran Cerna (APSS, Konstipasi, GERD)** *(Video 4:45 · Baca 11 menit)*
+- **Lesson 2.6 — Anemia Defisiensi Besi (ADB) & Saluran Cerna (APSS, Konstipasi, GERD)** *(Video 4:45 · Baca 11 menit)*
   Skrining ringkas dan anti-panik untuk 4 kondisi medis tersering yang menyamar sebagai GTM: tren ADB Indonesia (SKI 2023 `23,8%`; Riskesdas 2018 `38,5%`; SKRT 2001 historis) & hormon lapar (*ghrelin* anak), reaksi lambat APSS (`48–72 jam`) + cegah *overdiagnosis* (ESPGHAN 2024), konstipasi fungsional (Rome IV `≥1 bulan`, *stool withholding*, mBSFS-C), serta membedakan gumoh normal (*happy spitter*) vs GERD (NASPGHAN/ESPGHAN 2018).
-- **Lesson 2.7 — Akar Medis Samar di Luar Pencernaan: ISK/Fimosis & Laringomalasia** *(Video 4:15 · Baca 9 menit)*
+- **Lesson 2.7 — ISK/Fimosis & Laringomalasia** *(Video 4:15 · Baca 9 menit)*
   Gejala samar Infeksi Saluran Kemih bayi usia 1 bulan–1 tahun (IDAI 2015 & IAUI 2022), fimosis primer fisiologis dan larangan menarik paksa kulup (IAUI 2022), serta pengenalan *stridor* dan pembacaan proporsional kasus laringomalasia bergejala (Irace 2019).
 - **Hasil konkret Modul 2:** Bunda/Ayah mampu membereskan 70% pemicu non-medis harian terlebih dahulu dengan tenang, sekaligus memiliki radar klinis yang tajam untuk mengenali 30% akar medis yang perlu dievaluasi dokter anak.
 
