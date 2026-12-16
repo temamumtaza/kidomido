@@ -48,8 +48,8 @@
 | *Dewey & Brown* | **DU-i dan BRAUN** | Alami, tidak kaku |
 | *finger food* | **FING-ger fud** | Akrab dan natural |
 | *lumpy solids* | **LAM-pi SO-lids** | Diikuti terjemahan "makanan bergumpal lunak" |
-| *ALSPAC* | **AL-spak** | Konsisten dengan Lesson 2.4 |
-| *Coulthard* | **KUL-tard** | Konsisten dengan Lesson 2.4 |
+| *ALSPAC* | **AL-spak** | Konsisten dengan Lesson 2.1 |
+| *Coulthard* | **KUL-tard** | Konsisten dengan Lesson 2.1 |
 | *ESPGHAN* | **ES-pe-gan** | Konsisten lintas modul |
 | *overfeeding* | **o-fer-FI-ding** | Ringan saat membahas susu batita |
 | *gagging* | **GE-ging** | Kontras jelas dengan *choking* |

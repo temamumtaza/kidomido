@@ -1,7 +1,7 @@
-# Production Brief — Lesson 2.1: Rasa, Tekstur, Sensori & Tumbuh Gigi
+# Production Brief — Lesson 2.1: Rasa, Tekstur, Oromotor & Tumbuh Gigi
 
 > **Paket Produksi Siap Eksekusi (HyperFrames / Motion Graphics · Palette v1.1 "Teal Kalem")**
-> Dokumen ini adalah spesifikasi penyutradaraan, audio, koreografi visual, dan verifikasi medis lengkap untuk video **Lesson 2.1** Kursus Anti-GTM KidoMido (struktur baru Modul 2: **5 Non-Medis `2.1`–`2.5` → 2 Medis `2.6`–`2.7`**). Seluruh klaim, data, dan nuansa ilmiah telah disinkronkan 100% dengan `content/modul-02/02-01-pemicu-non-medis-sensori-gigi.mdx` dan `research/modul-02-evidence.md`.
+> Dokumen ini adalah spesifikasi penyutradaraan, audio, koreografi visual, dan verifikasi medis lengkap untuk video **Lesson 2.1** Kursus Anti-GTM KidoMido (struktur Modul 2: **3 Fondasi Non-Medis Harian `2.1`–`2.3` → 1 Pelajaran Kondisi Kesehatan `2.4`**). Seluruh isi, nada hangat-praktis, dan kalibrasi ilmiahnya telah disinkronkan 100% dengan `content/modul-02/02-01-rasa-tekstur-oromotor-gigi.mdx`.
 
 ---
 
@@ -10,63 +10,77 @@
 | Atribut | Spesifikasi |
 | :--- | :--- |
 | **ID Lesson / Folder** | `2.1` · `videos/l-2-1/` (HTML: `/videos/l-2-1/index.html`, MP4: `/videos/l-2-1.mp4`, Poster: `/videos/l-2-1.jpg`, Captions: `/videos/l-2-1.vtt`) |
-| **Judul & Subjudul** | **Rasa, Tekstur, Sensori & Tumbuh Gigi** — *Membedah kebosanan menu, mengemut (pocketing), kepekaan sensori, dan tumbuh gigi secara aman* |
-| **Sumber MDX & Evidence** | `content/modul-02/02-01-pemicu-non-medis-sensori-gigi.mdx` · `research/modul-02-evidence.md` · 8 sumber terverifikasi (`idai-2015-gtm`, `rsa-ugm-2025-gtm`, `idai-2020-nutrisi-bayi-batita`, `wilson-2021-oral-sensorimotor`, `coulthard-2018-sensory-play`, `aap-healthychildren-2025-teething`, `fda-2024-teething-benzocaine`, `aapd-2025-ecc-policy`) |
-| **Target Durasi & Frame** | **4:23** (`263 detik`, `7.890 frame` @ `30 fps`, resolusi `1920×1080`, HTML + CSS + GSAP 3 `window.__timelines`) |
-| **Jumlah Kata VO & Ritme** | **570 kata** (plain text eksak di `videos/l-2-1/vo-script.txt`), ritme hangat **~130,0 WPM** (rentang target `128–132 WPM`) |
+| **Judul & Subjudul** | **Rasa, Tekstur, Oromotor & Tumbuh Gigi** — *Kenapa si kecil bosan, mengemut, kesulitan mengunyah, atau menolak makan saat tumbuh gigi* |
+| **Sumber MDX & Evidence** | `content/modul-02/02-01-rasa-tekstur-oromotor-gigi.mdx` · 12 sumber terverifikasi (`idai-2015-gtm`, `rsa-ugm-2025-gtm`, `idai-2020-nutrisi-bayi-batita`, `wilson-2021-oral-sensorimotor`, `coulthard-2018-sensory-play`, `coulthard-2009-lumpy-solids-alspac`, `almotairy-2021-food-hardness-chewing`, `ugolini-2025-diet-consistency-crossbite`, `boo-gordillo-2024-nutrition-jaws-pilot`, `aap-healthychildren-2025-teething`, `fda-2024-teething-benzocaine`, `aapd-2025-ecc-policy`) |
+| **Target Durasi & Frame** | **4:15** (`255 detik`, `7.650 frame` @ `30 fps`, resolusi `1920×1080`, HTML + CSS + GSAP 3 `window.__timelines`) |
+| **Jumlah Kata VO & Ritme** | **555 kata** (plain text eksak di `videos/l-2-1/vo-script.txt`), ritme hangat **~130,6 WPM** (rentang nyaman `128–132 WPM`) |
 | **Jumlah Scene** | **10 Scene** (`s01`–`s10`), 4 Act terstruktur |
-| **Arc Emosi** | Empati menenangkan (pembuka Modul 2 anti-panik: mulai dari 5 fondasi non-medis tersering sesuai IDAI 2015) → Keteraturan pengamatan (peta 4 area dekat piring & mulut) → Praktis & jujur sains (lemak 30–45% IDAI vs rempah kuliner, audit Wilson 2021 `52%` CP, pilot RCT Coulthard 2018 khusus buah) → Kewaspadaan tegas protektif (Alert Crimson AAP 2025 & FDA 2024 larangan benzokain/lidokain & tumbuh gigi ≠ demam tinggi/diare) → Berdaya (Audit 3 Hari & tanda jelas ke dokter) → Antusias menuju Lesson 2.2 |
-| **Palet Dominan (v1.1 "Teal Kalem")** | Navy `#1A2744` / `#0F1A30` · Teal `#12977A` / `#0E7C64` / `#D5F1E8` · Kidomido Red `#FF5757` / `#E5483F` / `#FFE4E0` · Star Yellow `#FCBF10` / `#C99300` / `#FFF2C7` · Slate `#5B6B8F` / `#45557A` / `#E8EBF2` · Alert Crimson `#D93B3B` / `#B82B2B` / `#FDECEC` · Off-white `#F6F7F4` / `#FFFFFF` |
-| **Tipografi** | **Fredoka** (`600`–`700`, `font-variant-numeric: tabular-nums`) untuk headline kinetik, angka, & slab pill · **Poppins** (`400`–`600`) untuk label kartu, instrumen data, & sitasi mikro (`24–26px`, rasio kontras ≥ 4.5:1) |
+| **Arc Emosi** | Empati menenangkan (pembuka Modul 2 anti-panik: mulai dari hal terdekat dengan piring & mulut) → Keteraturan praktis (peta 4 hal, lemak sehat `30–45%` IDAI + rempah rumahan, bagan cepat diemut vs dilepeh) → Melegakan & memberdayakan (jendela naik tekstur sebelum `9–10 bulan`, 3 manfaat mengunyah, penenang bila terlanjur lewat) → Hangat lalu tegas-protektif (tumbuh gigi aman + sikat gigi `2×/hari` `1.000 ppm` → layar Alert Crimson larangan benzokain/lidokain AAP/FDA) → Siaga terukur (4 tanda kapan ke dokter) → Antusias menuju Lesson 2.2 |
+| **Tipografi** | **Fredoka** (`600`–`700`, `public/fonts/Fredoka.woff2`, `font-variant-numeric: tabular-nums`) untuk headline kinetik, angka, & slab pill · **Poppins** (`400`–`600`) untuk label kartu, instrumen data, & sitasi mikro (`24–26px`, rasio kontras ≥ 4.5:1) |
+
+### Palet Dominan — Palette v1.1 "Teal Kalem"
+
+| Peran Visual | Token | Hex Utama | Hex Gelap (700) | Hex Permukaan Lembut (100) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Panggung Gelap & Teks Utama** | Navy | `#1A2744` | `#0F1A30` | `#E8EBF2` |
+| **Ketenangan, Solusi & Kebiasaan Sehat** | Teal | `#12977A` | `#0E7C64` | `#D5F1E8` |
+| **Sorotan Tantangan & Perilaku Makan** | Kidomido Red | `#FF5757` | `#E5483F` | `#FFE4E0` |
+| **Sorotan Lemak Sehat, Jendela Emas & Highlight** | Star Yellow | `#FCBF10` | `#C99300` | `#FFF2C7` |
+| **Info Sekunder, Jalur Alternatif & Sitasi** | Slate | `#5B6B8F` | `#45557A` | `#E8EBF2` |
+| **Larangan Keras & Tanda Bahaya Klinis** | Alert Crimson | `#D93B3B` | `#B82B2B` | `#FDECEC` |
+| **Kanvas Terang & Kartu Permukaan** | Off-white / Surface | `#F6F7F4` | `#F1F0EA` | `#FFFFFF` |
 
 ### Daftar Aset SVG & Brand Wajib
 
 > **ATURAN VISUAL KERAS (ZERO TOLERANCE):**
-> **TANPA maskot, TANPA wajah atau karakter manusia, TANPA emoji, dan TANPA garis tepi kiri (*left-border stripe* / bilah aksen vertikal di sisi kiri kartu).** Seluruh kartu menggunakan sudut membulat penuh (`rx: 20–24px`), border keliling tipis seragam (`1.5–2px`) atau permukaan tint penuh, dan header pill/chip melayang. Nol merek komersial di seluruh visual.
+> **TANPA maskot, TANPA wajah atau karakter manusia, TANPA emoji, dan TANPA garis tepi kiri (*left-border stripe* / bilah aksen vertikal di sisi kiri kartu).** Seluruh kartu memakai sudut membulat penuh (`rx: 20–24px`), border keliling seragam (`1.5–2px`) atau permukaan tint penuh, serta header pill/chip melayang. Nol merek komersial di seluruh visual.
 
 - **Aset Brand Eksisting (`/public/brand/`):**
-  - `logo-mark.svg` — watermark sudut kanan-atas di pembuka (`s01`), penutup (`s10`), & thumbnail poster (`56×56px`, opacity `0.9`).
+  - `logo-mark.svg` — watermark sudut kanan-atas pada pembuka (`s01`), penutup (`s10`), & thumbnail poster (`56×56px`, opacity `0.9`).
   - `illo-bowl.svg` — referensi geometri mangkuk MPASI hangat (`s01`, `s03`).
-  - `illo-journal.svg` — referensi ikon buku catatan untuk Audit 3 Hari (`s09`).
+  - `illo-heart.svg` — aksen kehangatan empatik saat penenang bila terlanjur lewat 10 bulan (`s06`).
+  - `illo-video.svg` — motif layar kecil untuk kartu jembatan Lesson 2.2 (`s10`).
 - **Aset Flat-Vector SVG Kustom Wajib Dibangun (`stroke-linecap: round`, `stroke-linejoin: round`):**
-  1. `modul2-roadmap-bar.svg` — pita arsitektur Modul 2 menampilkan proporsi visual **5 Non-Medis (`2.1–2.5` · 71%)** berwarna Teal → **2 Medis (`2.6–2.7` · 29%)** berwarna Slate, dengan simpul `2.1` menyala Star Yellow (`s01`).
-  2. `four-plate-zones.svg` — peta 4 kartu kuadran simetris mengelilingi piring & lengkung mulut geometris abstrak (`s02`).
-  3. `pie-makronutrien-idai.svg` — donat makronutrien terukur IDAI 2020 (`35–60%` Karbo Slate, `10–15%` Protein Coral, **`30–45%` Lemak Sehat** Star Yellow menonjol) + ikon sendok takar & mangkuk santan + 3 rempah dapur geometris minimalis (bawang, daun salam, batang serai) dalam blok terpisah `Kiat Kuliner Nusantara` (`s03`).
-  4. `gauge-wilson-52.svg` — cincin data `52% (11/21)` Cerebral Palsy (Star Yellow) vs `1 studi kasus` anak tipikal (`n = 1`, Teal) + stempel silang `"0 uji pocketing · Belum ada konsensus"` (`s04`).
-  5. `triage-diemut-dilepeh.svg` — diagram alur cepat 2 jalur paralel (Jalur A Navy `Diemut / Pocketing` vs Jalur B Teal `Dilepeh`) dengan 3 simpul cek per jalur (`s05`).
-  6. `sensory-fruit-tray.svg` — nampan eksplorasi sensori bundar dengan 4 siluet buah geometris (pisang, stroberi, jeruk, alpukat) + riak gelombang taktil konsentris + lencana `n = 83 · 5 Minggu · Khusus Buah` (`s06`).
-  7. `teething-aapd-kit.svg` — garis waktu lengkung gusi abstrak (`6–10 bln` → `3 thn · 20 gigi sulung`), ikon kain lipat lembap dingin (biru-teal sejuk, BUKAN es batu beku), *teether* cincin karet padat, serta perbandingan skala takaran pasta fluoride `1.000 ppm` (sebutir beras `< 3 thn` vs kacang polong `3–6 thn`) + ikon perisai kalender `≤ 12 bln` (`s07`).
-  8. `crimson-ban-benzocaine.svg` — siluet tube gel polos & kalung manik bertanda silang Alert Crimson tegas (`Benzokain → Methemoglobinemia`, `Lidokain`, `Belladonna / Alkohol`, `Kalung Amber`) + banner kontras **`Tumbuh Gigi ≠ Demam Tinggi / Diare`** (`s08`).
-- **Ikon UI Standar:** **Lucide Icons** (`stroke-width: 2px`, ditempatkan dalam chip lingkaran/squircle tint-100 `#D5F1E8`, `#FFF2C7`, `#FFE4E0`, `#E8EBF2`, `#FDECEC`): `Search`, `Utensils`, `Thermometer`, `Sparkles`, `ShieldAlert`, `Ban`, `Check`, `Clock`, `Calendar`, `Stethoscope`, `AlertTriangle`, `ArrowRight`.
+  1. `modul2-roadmap-4.svg` — pita arsitektur Modul 2 menampilkan **3 Fondasi Harian (`2.1`–`2.3` · Teal)** → **1 Kondisi Kesehatan (`2.4` · Slate)** dengan simpul `2.1` bersinar Star Yellow (`s01`).
+  2. `four-plate-zones.svg` — peta 4 kartu kuadran simetris mengelilingi hub `2.1` ("Cek Piring & Mulut") dengan garis konektor radial (`s02`).
+  3. `makro-lemak-dapur.svg` — cincin kalori menyorot **`30–45%` Lemak Sehat** (Star Yellow membesar keluar) + ikon geometris santan, mentega, minyak + blok terpisah **`Kiat Kuliner Rumahan`** dengan siluet rempah dapur (bawang, daun salam, batang serai, kaldu) + nampan mini potongan buah matang *messy play* (`s03`).
+  4. `triage-diemut-dilepeh.svg` — diagram alur cepat 2 jalur paralel identik dengan MDX: **Jalur A Navy (`DIEMUT / POCKETING`)** vs **Jalur B Teal (`DILEPEH`)** masing-masing 3 simpul langkah (`s04`).
+  5. `texture-window-pinch.svg` — garis waktu usia (`6 bln Mulai MPASI` → **`< 9–10 bln Jendela Emas Bergumpal Lunak`**) + ilustrasi skematik geometris **"Uji Penyet Dua Jari"** (dua panah penjepit bulat menekan kubus lunak tim lembek, tahu kukus, pisang matang — tanpa gambar tangan/wajah realistis) + busur kekuatan gusi (`s05`).
+  6. `chewing-3-benefits.svg` — 3 pilar manfaat mengunyah tepat waktu (piring sayur-buah beragam, gelombang otot rahang bertahap, ikon gigi bersih bebas plak) + lencana pelindung refleks hoek ringan + kapsul penenang `"Lewat 10 Bln? Bukan Vonis Permanen"` (`s06`).
+  7. `teething-aapd-kit.svg` — paket ganda: sisi kiri menampilkan milestone `6–10 bln`, cincin *teether* karet padat & kain lipat lembap dingin kulkas (dengan lencana silang es batu `"Bukan Beku Keras"`), plus gelombang pijat gusi bersih; sisi kanan menampilkan sikat gigi **`2×/Hari · Fluoride 1.000 ppm`** dengan skala akurat **Sebutir Beras (`< 3 thn`)** vs **Kacang Polong (`3–6 thn`)** + perisai kalender **`≤ 12 Bln`** (`s07`).
+  8. `crimson-ban-teething.svg` — siluet tube gel polos tanpa merek & kalung manik dicoret palang Alert Crimson tegas (`Benzokain → Methemoglobinemia Fatal`, `Lidokain Topikal → Kejang & Jantung`, `Kalung Amber / Manik → Tercekik`) + banner bawah Navy **`Tumbuh Gigi ≠ Demam Tinggi / Diare`** (`s08`).
+- **Ikon UI Standar:** **Lucide Icons** (`stroke-width: 2px`, ditempatkan dalam chip lingkaran/squircle tint-100 `#D5F1E8`, `#FFF2C7`, `#FFE4E0`, `#E8EBF2`, `#FDECEC`): `Utensils`, `Thermometer`, `Sparkles`, `Search`, `Clock`, `Check`, `ShieldCheck`, `ShieldAlert`, `Ban`, `Calendar`, `Stethoscope`, `AlertTriangle`, `ArrowRight`.
 
-### Panduan Pelafalan Istilah Medis & Inggris
+### Panduan Pelafalan Istilah Medis & Bahasa Inggris
 
 | Istilah | Pelafalan Panduan (Bahasa Indonesia Ramah Telinga) | Catatan |
 | :--- | :--- | :--- |
 | *GTM* | **ge-te-em** | Jeda mikro natural sebelum/sesudah |
 | *MPASI* | **em-pe-a-si** | Jelas per huruf, tidak tergesa |
-| *IDAI / RSA UGM* | **i-de-a-i** / **er-es-a u-ge-em** | Pelafalan baku nasional |
-| *finger food* | **FING-ger fud** | Ringan dan akrab |
-| *pocketing* | **PO-ke-ting** | Tekankan suku kata pertama |
-| *scoping review* | **SKO-ping ri-VYU** | Tenang dan jelas |
-| *cerebral palsy* | **se-RE-bral POL-si** | Jelas dan berwibawa |
-| *messy play* | **ME-si plei** | Ceria dan hangat |
+| *IDAI* | **i-de-a-i** | Pelafalan baku nasional (bukan *"idai"* satu kata) |
+| *messy play* | **ME-si plei** | Hangat dan ceria |
+| *pocketing* | **PO-ke-ting** | Tekankan suku kata pertama, santai |
+| *hoek* | **ho-ek** | Natural bahasa sehari-hari orang tua Indonesia |
 | *teether* | **TI-ther** | Lembut pada bunyi *th* |
-| *ppm* | **pe-pe-em** | Diikuti konteks "berfluoride seribu pe-pe-em" |
-| *benzokain* | **ben-zo-KA-in** | Tegas saat peringatan keras |
-| *lidokain* | **li-do-KA-in** | Jelas dan protektif |
+| *fluoride* | **flu-o-raid** | Jelas dan mengalir |
+| *ppm* | **pe-pe-em** | Diucapkan jernih setelah *"seribu"* |
+| *AAPD* | **a-a-pe-de** | Eja huruf konsisten |
+| *AAP* | **a-a-pe** | Eja huruf konsisten |
+| *FDA* | **ef-de-a** | Eja huruf konsisten |
+| *benzokain* | **ben-zo-KA-in** | Tegas dan jelas saat layar peringatan |
+| *lidokain* | **li-do-KA-in** | Tegas dan protektif |
 | *methemoglobinemia* | **met-he-mo-glo-bi-NE-mi-a** | Pecah ritme perlahan agar jernih di telinga Bunda/Ayah |
-| *belladonna* | **be-la-DO-na** | Datar, jelas |
 | *amber* | **AM-ber** | Natural |
-| *AAP / FDA / AAPD* | **a-a-pe** / **ef-de-a** / **a-a-pe-de** | Eja huruf konsisten |
+| *KIA* | **ka-i-a** | Diikuti konteks *"buku ka-i-a"* |
+| *screen time* | **skrin taim** | Natural Inggris-Indonesia di penutup |
 
 ---
 
 ## 2. Arahan Suara (TTS / Voice Talent) & Desain Audio
 
-- **Karakter Suara:** Mentor parenting medis yang **hangat, tenang, empatik, dan meyakinkan** — seperti Dokter Spesialis Anak yang menyapa akrab **Bunda dan Ayah** dari hati ke hati, menghilangkan kepanikan awal, jujur membaca sains, dan tegas-protektif saat menyampaikan larangan gel benzokain/lidokain.
+- **Karakter Suara:** Mentor parenting yang **hangat, empatik, praktis, dan menenangkan** — seperti Dokter Spesialis Anak yang mengobrol dekat dengan **Bunda dan Ayah** di ruang keluarga. Nada mudah langsung dicerna tanpa terasa seperti kuliah ilmiah kaku; melegakan saat membahas keterlambatan tekstur (`s06`), dan tegas-protektif tanpa menakut-nakuti saat membacakan larangan benzokain/lidokain (`s08`).
 - **Sapaan Wajib:** Konsisten **"Bunda dan Ayah"** di VO dan **"Bunda/Ayah"** atau **"Bunda & Ayah"** di teks layar (nol singkatan informal).
-- **Target Mixing & Loudness:** VO pada **`-14 LUFS`** integrated (`true peak ≤ -1,0 dBTP`), *high-pass* lembut `80 Hz`, *presence boost* `+1,5 dB` di `3,2 kHz` agar artikulasi *methemoglobinemia*, *cerebral palsy*, dan *pocketing* terdengar jernih.
+- **Target Mixing & Loudness:** VO pada **`-14 LUFS`** integrated (`true peak ≤ -1,0 dBTP`), *high-pass* lembut `80 Hz`, *presence boost* `+1,5 dB` di `3,2 kHz` agar artikulasi *pocketing*, *fluoride*, dan *methemoglobinemia* terdengar sejernih kaca.
 - **Perintah CLI OpenRouter TTS (Siap Copy-Paste):**
 
 ```bash
@@ -74,301 +88,315 @@ PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" \
 node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs \
   --file videos/l-2-1/vo-script.txt \
   --out videos/l-2-1/assets/vo.wav \
-  --instructions "Speak in warm, calm, empathetic Indonesian like a trusted pediatrician mentoring parents (Bunda dan Ayah). Keep a steady conversational rhythm around 130 words per minute with clear natural pauses between paragraphs. Pronounce acronyms and medical/English terms clearly and unhurriedly: GTM (ge-te-em), IDAI (i-de-a-i), RSA UGM (er-es-a u-ge-em), finger food (FING-ger fud), pocketing (PO-ke-ting), scoping review (SKO-ping ri-VYU), cerebral palsy (se-RE-bral POL-si), messy play (ME-si plei), teether (TI-ther), ppm (pe-pe-em), AAP (a-a-pe), FDA (ef-de-a), AAPD (a-a-pe-de), benzokain (ben-zo-KA-in), lidokain (li-do-KA-in), methemoglobinemia (met-he-mo-glo-bi-NE-mi-a), belladonna (be-la-DO-na). Use a firmer, calm protective tone during the benzocaine warning and doctor red flags without sounding scary."
+  --voice Zephyr \
+  --instructions "Speak in warm, calm, empathetic, practical Indonesian like a trusted pediatrician chatting gently with parents (Bunda dan Ayah). Keep a steady conversational rhythm around 130 words per minute with clear natural pauses between paragraphs, never sounding overly academic or robotic. Pronounce acronyms and medical/English terms clearly and naturally: GTM (ge-te-em), MPASI (em-pe-a-si), IDAI (i-de-a-i), messy play (ME-si plei), pocketing (PO-ke-ting), teether (TI-ther), AAPD (a-a-pe-de), fluoride (flu-o-raid), ppm (pe-pe-em), AAP (a-a-pe), FDA (ef-de-a), benzokain (ben-zo-KA-in), lidokain (li-do-KA-in), methemoglobinemia (met-he-mo-glo-bi-NE-mi-a), amber (AM-ber), KIA (ka-i-a), screen time (skrin taim). Soften warmly when reassuring parents whose child passed 10 months, and use a calmer, firmer protective tone during the AAP/FDA benzocaine warning and doctor red flags without sounding scary."
 ```
 
-- **Arahan Musik Bed:**
-  - **Tempo & Nuansa:** `88 BPM`, kunci **G Mayor** (*warm acoustic-editorial*), instrumen *felt piano*, *muted marimba*, petikan *nylon guitar* ringan, dan *soft upright bass*.
-  - **Dinamika & Ducking:** Ducking otomatis **`-17 dB`** di bawah VO (`-31 LUFS` saat bicara), *swell* halus `+3,5 dB` pada jeda transisi morfik `0.6–0.8s`.
+- **Arahan Musik Bed (BGM) & Adaptive Ducking:**
+  - **Tempo & Nuansa:** `88–92 BPM`, kunci **G Mayor** (*warm acoustic-editorial*), instrumen *felt piano*, *muted marimba*, petikan *nylon guitar* hangat, dan *soft upright bass*.
+  - **Dinamika & Ducking:** Ducking otomatis **`-17 dB`** di bawah VO (`-31 LUFS` saat bicara), *swell* halus `+3,5 dB` pada jeda transisi morfik `0.5–0.8s`.
   - **Modulasi Babak:**
-    - `s01`–`s02`: felt piano + marimba hangat (menurunkan cemas, membuka peta penelusuran Modul 2).
-    - `s03`–`s07`: gitar nylon masuk teratur (eksplorasi 4 area secara ceria-ilmiah).
-    - `s08` (Alert Crimson — Peringatan Keras AAP/FDA): perkusi dan marimba berhenti total; tersisa *calm low pad/cello* protektif (`-19 dB`, bukan horor).
-    - `s09`: felt piano hangat kembali mengiringi Audit 3 Hari dengan aksen terukur saat masuk kriteria ke dokter.
-    - `s10`: akor G Mayor penuh resolusi menuju jembatan Lesson 2.2.
+    - `s01`–`s02`: felt piano + marimba hangat (menurunkan cemas, membuka peta 4 hal dekat piring & mulut).
+    - `s03`–`s05`: gitar nylon ringan masuk teratur (mengurai rasa/lemak, bagan cepat diemut vs dilepeh, dan jendela naik tekstur).
+    - `s06`: pad hangat lembut masuk saat penenang *"jangan panik atau menyalahkan diri sendiri, Bunda dan Ayah"*.
+    - `s07`: felt piano + marimba jernih mengiringi panduan tumbuh gigi aman & sikat gigi AAPD.
+    - `s08` (Alert Crimson — Larangan Keras AAP/FDA): perkusi dan marimba berhenti total; tersisa *calm low pad/cello* protektif (`-19 dB`, bukan nuansa horor).
+    - `s09`: felt piano terukur kembali dengan aksen lembut untuk 4 tanda kapan ke dokter.
+    - `s10`: resolusi akor G Mayor cerah dan mengundang menuju Lesson 2.2.
 - **Katalog SFX Mikro Halus (`≤ -18 dB` relatif VO, nol buzzer/kartun):**
-  - `sfx_radar_ping.wav` — ping kaca lembut saat 4 area menyala (`s01`→`s02`).
-  - `sfx_wood_tick.wav` — ketukan kayu marimba halus untuk chip angka, langkah, dan bagan cepat.
-  - `sfx_soft_whoosh.wav` — sapuan udara halus untuk transisi morfik.
-  - `sfx_caution_pulse.wav` — dua denyut bass lembut (bukan sirine) saat masuk layar Alert Crimson `s08`.
-  - `sfx_chime_clear.wav` — denting hangat saat *messy play* (`s06`) & jembatan penutup (`s10`).
+  - `sfx_soft_whoosh.wav` — sapuan udara halus untuk transisi morfik antar-scene.
+  - `sfx_wood_tick.wav` — ketukan kayu marimba lembut untuk chip angka, langkah bagan cepat, dan poin manfaat.
+  - `sfx_radar_ping.wav` — ping kaca lembut saat 4 kuadran `s02` terbuka dari hub `2.1`.
+  - `sfx_chime_warm.wav` — harmoni lembut saat penenang `s06` dan jembatan penutup `s10`.
+  - `sfx_caution_pulse.wav` — dua denyut bass lembut teredam (bukan sirine) saat membuka layar Alert Crimson `s08`.
 
 ---
 
 ## 3. Naskah VO Lengkap — Director's Read (Beranotasi)
 
-> **Catatan Sinkronisasi:** Seluruh kata yang diucapkan di bawah ini **100% identik kata-per-kata (570 kata)** dengan plain text di `videos/l-2-1/vo-script.txt`. Tanda `[...]` adalah arahan delivery dan **bold** adalah pemicu *kinetic pop* di layar.
+> **Catatan Sinkronisasi:** Seluruh kata lisan di bawah ini (tanpa tag `[...]` dan tanda `**`) **100% identik kata-per-kata (555 kata)** dengan plain text di `videos/l-2-1/vo-script.txt`. Tanda `[...]` adalah arahan delivery dan **bold** adalah pemicu *kinetic pop* di layar.
 
-### [s01 · 0:00–0:29] Pembuka Modul 2 (5 Non-Medis → 2 Medis) & Catatan Medis *(63 kata)*
-[hangat, empatik, menenangkan] Bunda dan Ayah, saat si kecil **mengemut** atau **menutup mulut**, pikiran kita kerap langsung takut pada penyakit berat. [jeda 0.4s] [lembut melegakan] Tarik napas pelan dulu. Menurut catatan **IDAI**, penyebab tersering GTM batita justru **faktor non-medis sehari-hari**. [cerah, terstruktur] Maka **Modul Dua** dimulai dari **lima fondasi non-medis** dulu sebelum **dua pelajaran akar medis**. [jeda 0.35s] [jernih, bertanggung jawab] Ingat ya, materi ini **edukasi orang tua**, bukan pengganti pemeriksaan dokter anak maupun dokter gigi anak.
+### [s01 · 0:00–0:26] Pembuka Modul 2 & Catatan Medis *(57 kata)*
+[hangat, empatik, menenangkan] Bunda dan Ayah, saat si kecil **mengemut**, **melepeh**, atau **menutup mulut rapat**, wajar hati cemas soal penyakit berat. [jeda 0.4s] [lembut melegakan] Tarik napas pelan dulu. Menurut **IDAI**, penyebab tersering GTM batita justru **praktik makan harian**, bukan penyakit langka. [cerah, rapi] **Modul Dua** dimulai dari **tiga fondasi harian** sebelum **kondisi kesehatan**. [jeda 0.35s] [jernih] Materi ini **edukasi**, bukan pengganti pemeriksaan dokter anak maupun dokter gigi anak.
 
-### [s02 · 0:29–0:44] Peta 4 Area Dekat Piring & Rongga Mulut *(33 kata)*
-[antusias hangat, rapi] Di **Lesson dua titik satu** ini, kita audit **empat area** paling dekat dengan piring dan mulut si kecil: **rasa dan kebosanan menu**, **diemut atau dilepeh**, **kepekaan sensori**, serta **tumbuh gigi dan kesehatan mulut**.
+### [s02 · 0:26–0:41] Peta 4 Hal Terdekat dari Piring & Mulut *(32 kata)*
+[antusias hangat, terstruktur] Di **Lesson dua titik satu**, kita cek **empat hal terdekat** dari piring dan mulut si kecil: **rasa dan suhu menu**, **bedanya mengemut dan melepeh**, **naik tekstur**, serta **tumbuh gigi dan kesehatan mulut**.
 
-### [s03 · 0:44–1:24] Area 1 — Bosan Menu, Suhu & Lemak Sehat 30–45% vs Rempah Kuliner *(87 kata)*
-[informatif, akrab di dapur] Pertama, **bosan menu**, **suhu**, dan **rasa hambar**. Edukasi **RSA UGM** mencatat menu monoton memicu bosan. Variasikan karbohidrat, lauk hewani, warna sayur, sajikan **hangat kuku**, dan beri **finger food aman** mulai **sembilan sampai sebelas bulan** sesuai anjuran IDAI. [jeda 0.35s] Panduan **IDAI** juga menekankan variasi rasa serta **lemak sehat tiga puluh sampai empat puluh lima persen kalori**, seperti **lima puluh gram santan** atau **satu sendok teh minyak maupun mentega**. [penekanan transparan, ramah] Sebagai **kiat kuliner dapur Nusantara** tanpa gula garam berlebih, Bunda dan Ayah bisa menambahkan bawang, daun salam, serai, atau kaldu rumahan.
+### [s03 · 0:41–1:17] Bosan Rasa, Suhu, Lemak Sehat 30–45% & Kiat Dapur *(79 kata)*
+[akrab di dapur, relatable] Pertama, **bosan rasa**, **suhu**, atau **menu hambar**. Bubur polos sama tiga kali sehari tentu membosankan, apalagi terlalu panas atau dingin menggumpal. [informatif, hangat] Meski menjaga gula dan garam, **IDAI** menganjurkan **lemak sehat tiga puluh sampai empat puluh lima persen kalori** seperti santan, mentega, atau minyak, plus variasi menu agar gurih dan padat energi. [jeda 0.35s] [ramah, praktis] Sebagai **kiat kuliner rumahan**, padukan **rempah alami** bawang, daun salam, serai, atau kaldu. Bila geli tekstur basah, ajak **messy play** meremas potongan **buah matang** di luar jam makan.
 
-### [s04 · 1:24–1:52] Area 2a — Mengemut (*Pocketing*) & Kejujuran Bukti Wilson 2021 *(60 kata)*
-[rasa ingin tahu, lalu tegas meluruskan] Kedua, makanan **diemut atau pocketing**. Hati-hati klaim bahwa tekstur renyah terbukti klinis menyembuhkan pocketing. [jeda 0.3s] Scoping review **Wilson** atas **dua puluh satu studi** mencatat **lima puluh dua persen** risetnya khusus pada anak **cerebral palsy**, hanya **satu studi kasus** anak tipikal, dan **belum ada pedoman konsensus baku**. [praktis, menenangkan] Jadi mengecek lapar, menyesuaikan tekstur, dan memperkecil suapan adalah **strategi praktis harian**, bukan terapi ajaib.
+### [s04 · 1:17–1:45] Bagan Cepat: Diemut (*Pocketing*) vs Dilepeh *(62 kata)*
+[ritme teratur, membantu langsung] Kedua, bedakan makanan **diemut atau pocketing** dengan **dilepeh**. Bila muncul di akhir setelah makan cukup banyak, sering kali itu **sinyal kenyang alami**, akhiri dengan tenang. [jeda 0.35s] Bila mengemut sejak awal, cek **jeda lapar dua sampai tiga jam**, **kecilkan suapan**, dan tambah kuah atau lemak bila lauk kering. Bila langsung **dilepeh di suapan pertama**, cek suhu, rasa, atau bahan baru; bila **meringis**, intip mulutnya.
 
-### [s05 · 1:52–2:15] Area 2b — Bagan Cepat: Diemut vs Dilepeh *(49 kata)*
-[ritme teratur, membantu langsung] Pakai **bagan cepat** di meja makan. Jika **diemut**, cek **jeda lapar dua sampai tiga jam**, tekstur, dan ukuran suapan. [jeda 0.3s] Jika langsung **dilepeh di suapan pertama**, cek suhu, rasa, atau bahan baru. Bila dilepeh sambil **meringis**, intip mulutnya. Bila dilepeh setelah makan banyak, hormati sebagai **sinyal kenyang alami** dengan tenang.
+### [s05 · 1:45–2:11] Jendela Emas Naik Tekstur Sebelum 9–10 Bulan *(57 kata)*
+[empatik, meluruskan dengan lembut] Ketiga, **naik tekstur tepat waktu**. Banyak orang tua bertahan di bubur saring karena takut tersedak atau menunggu gigi lengkap. [jeda 0.35s] [cerah, meyakinkan] Padahal setelah MPASI usia enam bulan, **sebelum sembilan sampai sepuluh bulan** adalah **jendela emas** mengenalkan **makanan bergumpal lunak** seperti tim lembek, tahu kukus, atau pisang matang yang **mudah penyet ditekan dua jari**. **Gusi bayi** sudah cukup kuat melumatnya.
 
-### [s06 · 2:15–2:44] Area 3 — Kepekaan Sensori & Pilot RCT *Messy Play* Coulthard 2018 *(63 kata)*
-[hangat, ceria] Ketiga, **kepekaan sensori**. Sebagian anak menutup mulut karena geli terhadap tekstur basah, licin, atau lengket. Latih dengan **messy play di luar jam makan** tanpa target harus dimakan. [jeda 0.35s] Pada pilot uji acak **Coulthard** selama **lima minggu** terhadap **delapan puluh tiga anak** usia **delapan belas bulan sampai empat tahun**, permainan sensori meningkatkan penerimaan dan kesenangan terhadap **buah**. [jujur, presisi] Catatan jujurnya, studi ini memang **khusus menguji buah**.
+### [s06 · 2:11–2:37] Tiga Manfaat Mengunyah & Penenang Bila Terlanjur Lewat *(58 kata)*
+[terstruktur, optimis] Mengunyah tepat waktu memberi **tiga manfaat**: anak lebih mudah menerima beragam **buah, sayur, dan menu keluarga**; **otot rahang** terlatih bertahap; serta mengurangi sisa makanan lengket pemicu **plak dan gigi berlubang**. **Refleks hoek ringan** saat belajar wajar sebagai pelindung alami. [jeda 0.4s] [sangat hangat, merangkul] Kalau sudah lewat **sepuluh bulan**, **jangan panik atau menyalahkan diri sendiri**, Bunda dan Ayah; mengunyah tetap bisa dilatih bertahap.
 
-### [s07 · 2:44–3:22] Area 4a — Tumbuh Gigi Aman & Kebersihan Mulut (AAPD 2025) *(83 kata)*
-[lembut, teliti] Keempat, **tumbuh gigi** dan **kebersihan mulut**. Gigi pertama muncul sekitar **enam sampai sepuluh bulan** dan lengkap **dua puluh gigi** di usia **tiga tahun**. Cara aman **AAP dan FDA** adalah **kain lembap dingin bukan beku keras**, **teether karet padat**, dan **pijat gusi bersih**. [jeda 0.4s] Cegah pula **karies dini** sesuai pedoman **AAPD**: sikat gigi **dua kali sehari** memakai pasta berfluoride **seribu ppm**, takaran **sebutir beras** di bawah tiga tahun dan **kacang polong** usia tiga sampai enam tahun, serta kunjungan dokter gigi maksimal usia **dua belas bulan**.
+### [s07 · 2:37–3:12] Tumbuh Gigi Aman & Rawat Gigi Sejak Awal *(76 kata)*
+[lembut, praktis] Keempat, **tumbuh gigi** dan **rawat gigi sejak awal**. Gigi pertama muncul usia **enam sampai sepuluh bulan**. Saat gusi ngilu, tenangkan secara aman dengan **teether karet padat** atau **kain lembap bersih dingin**, **bukan beku keras**, plus **pijat lembut gusi jari bersih**. [jeda 0.4s] [teliti, jelas] Sesuai pedoman **AAPD**, sikat gigi **dua kali sehari sejak gigi pertama** dengan pasta **fluoride seribu ppm**, **sebutir beras** di bawah tiga tahun, **kacang polong** tiga sampai enam tahun, dan ke dokter gigi maksimal **dua belas bulan**.
 
-### [s08 · 3:22–3:43] Area 4b — Peringatan Keras AAP 2025 & FDA 2024 (Alert Crimson) *(46 kata)*
-[tegas, protektif, tempo melambat sedikit tanpa menakuti] **Peringatan keras AAP dan FDA**: jangan pernah oleskan gel tumbuh gigi berbahan **benzokain** karena berisiko memicu **methemoglobinemia fatal**, serta hindari **lidokain topikal**, produk **belladonna**, alkohol, dan **kalung amber**. [jeda 0.35s] Ingat juga, tumbuh gigi **tidak menyebabkan demam tinggi maupun diare**; bila muncul, segera periksa dokter untuk menyaring infeksi.
+### [s08 · 3:12–3:35] Larangan Tegas AAP & FDA (Layar Alert Crimson) *(48 kata)*
+[tempo sedikit melambat, tegas, protektif tanpa menakuti] **Peringatan tegas AAP dan FDA**: jangan pernah oleskan gel tumbuh gigi berbahan **benzokain** karena berisiko memicu **methemoglobinemia fatal**, maupun **lidokain topikal** yang berisiko memicu **kejang dan gangguan jantung**. Hindari juga **kalung amber atau manik**. [jeda 0.35s] Ingat, tumbuh gigi **bukan penyebab demam tinggi atau diare**; bila muncul, segera periksa dokter.
 
-### [s09 · 3:43–4:11] Audit 3 Hari di Rumah & Kapan Harus ke Dokter *(60 kata)*
-[praktis, berdaya] Minggu ini, lakukan **audit tiga hari**: cek lemak sehat dan suhu menu, catat pola diemut atau dilepeh, jadwalkan **messy play** singkat, dan intip mulut si kecil. [jeda 0.35s] [jernih, siaga] **Segera ke dokter anak atau dokter gigi anak** bila muncul **demam tinggi, diare**, **bercak putih kapur atau lubang gigi**, mengemut persisten dengan **tersedak** atau makan **lebih dari tiga puluh menit**, maupun **berat badan mendatar**.
+### [s09 · 3:35–4:00] Kapan Harus ke Dokter? *(54 kata)*
+[jernih, siaga terukur] **Segera ke dokter anak atau dokter gigi anak** bila tumbuh gigi disertai **demam tinggi, diare, atau lemas**; terlihat **bercak putih kapur, lubang gigi, gusi bernanah**, atau anak **meringis**; mengemut hampir tiap makan **lebih dari tiga puluh menit** atau sering **tersedak dan muntah**; maupun penolakan **lebih dari dua minggu** atau berat badan **buku KIA mendatar**.
 
-### [s10 · 4:11–4:23] Penutup & Jembatan ke Lesson 2.2 *(26 kata)*
-[hangat, menyemangati] Jika menu sudah gurih dan gusi nyaman tapi kursi makan tetap ditolak, lanjut ke **Lesson dua titik dua** tentang **suasana meja makan, emosi, dan kesepakatan pengasuh**.
+### [s10 · 4:00–4:15] Penutup & Jembatan ke Lesson 2.2 *(32 kata)*
+[hangat, menyemangati] Bila masakan sudah gurih dan gusinya nyaman, tapi si kecil tetap butuh **layar ponsel** atau **aturan pengasuh bertabrakan**, lanjut ke **Lesson dua titik dua**: **Suasana Meja Makan, Screen Time, dan Pola Pengasuh**.
 
 ---
 
 ## 4. Shot Sheet & Koreografi Visual Scene-by-Scene (`s01`–`s10`)
 
 > **Kontrak Permukaan (Alternating Surface Rhythm):**
-> `s01` Deep Navy `#0F1A30` → `s02` Off-white `#F6F7F4` → `s03` Color-block Warm Yellow `#FFF2C7` → `s04` Navy `#1A2744` → `s05` Off-white `#F6F7F4` → `s06` Color-block Deep Teal `#0E7C64` → `s07` Navy `#1A2744` → `s08` Alert Crimson Deep `#B82B2B` → `s09` Off-white `#F6F7F4` → `s10` Deep Navy `#0F1A30`. *(0 pengulangan permukaan berturut-turut, ≥2 lapis per scene, 0 left-border stripe, 0 fade-slide generik).*
+> `s01` Deep Navy `#0F1A30` → `s02` Off-white `#F6F7F4` → `s03` Color-block Warm Yellow `#FFF2C7` → `s04` Navy `#1A2744` → `s05` Off-white `#F6F7F4` → `s06` Color-block Deep Teal `#0E7C64` → `s07` Navy `#1A2744` → `s08` Alert Crimson Deep `#B82B2B` → `s09` Off-white `#F6F7F4` → `s10` Deep Navy `#0F1A30`. *(0 pengulangan permukaan berturut-turut, ≥2 lapis permukaan per scene, 0 left-border stripe, 0 fade-slide generik, `source_on_screen` wajib di setiap angka/klaim).*
 
 ---
 
-### Scene `s01` — Pembuka Modul 2 (5 Non-Medis → 2 Medis) & Catatan Medis
-- **Timing & Act:** `0:00–0:29` (`29s`) · Act 1: Membuka Investigasi Modul 2 Tanpa Panik
+### Scene `s01` — Pembuka Modul 2 & Catatan Medis
+- **Timing & Act:** `0:00–0:26` (`26s`) · Act 1: Menurunkan Panik & Membuka Modul 2
 - **Stage & Layer Permukaan:**
   - Lapis 1: Base **Deep Navy** `#0F1A30`.
   - Lapis 2: Dual radial mesh bloom (**Teal** `#12977A` opacity `0.18` kanan-atas; **Star Yellow** `#FCBF10` opacity `0.12` kiri-bawah) + dot-grid Slate halus `rgba(232,235,242,0.06)` (`36px`).
 - **Komposisi Layar (`1920×1080`, safe area `120px/80px`):**
-  - Teks hantu latar: `MODUL 02` (`Fredoka 700`, `250px`, `#FFFFFF`, `opacity 0.06`).
-  - Pojok kanan-atas: `logo-mark.svg` (`52×52px`).
-  - Atas (`y: 130`): pill modul `MODUL 2 · LESSON 2.1` + slab judul miring `-2deg` Star Yellow `#FCBF10`: **`Pemicu Non-Medis 1`**.
-  - Tengah (`y: 350–690`): Visual Hero mangkuk hangat + `modul2-roadmap-bar.svg` (pita arsitektur `5 Non-Medis [2.1–2.5 · 71%]` Teal → `2 Medis [2.6–2.7 · 29%]` Slate, simpul `2.1` bersinar kuning).
-  - Bawah (`y: 850`): kartu disclaimer horizontal (`1380px`, `rx: 20px`, fill `#1A2744`, border keliling `1.5px` `#5B6B8F`, nol *left-border stripe*) + chip bundar Lucide `Stethoscope`: `"Edukasi orang tua — bukan pengganti pemeriksaan Sp.A / Sp.KGA"`.
-- **Visual Hero:** `modul2-roadmap-bar.svg` mendampingi mangkuk geometris bersih (`illo-bowl.svg`) dan 2 chip perilaku Coral miring (`Mengemut`, `Tutup Mulut`). Nol wajah/maskot/emoji.
+  - Teks hantu latar: `MODUL 02` (`Fredoka 700 tabular-nums`, `250px`, `#FFFFFF`, `opacity 0.06`).
+  - Pojok kanan-atas: `logo-mark.svg` (`56×56px`, opacity `0.9`).
+  - Atas (`y: 125`): pill `MODUL 2 · LESSON 2.1` + slab judul miring `-2deg` Star Yellow `#FCBF10` teks Navy `#1A2744`: **`Rasa, Tekstur, Oromotor & Tumbuh Gigi`**.
+  - Tengah (`y: 340–700`): `illo-bowl.svg` hangat dengan 3 chip perilaku Coral miring (`Mengemut`, `Melepeh`, `Tutup Mulut`) yang berubah tenang menjadi pita `modul2-roadmap-4.svg` (**3 Fondasi Harian `2.1–2.3`** Teal → **1 Kondisi Kesehatan `2.4`** Slate, simpul `2.1` berpendar kuning).
+  - Bawah (`y: 840`): kartu disclaimer datar (`1440px`, `rx: 20px`, fill `#1A2744`, border keliling `1.5px` `#5B6B8F`, nol *left-border stripe*) + chip bundar Lucide `Stethoscope`: `"Panduan edukasi harian — bukan pengganti pemeriksaan Sp.A / Sp.KGA"`.
+- **Visual Hero:** `modul2-roadmap-4.svg` berpadu `illo-bowl.svg` bersih (nol maskot, nol wajah manusia, nol emoji).
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `0:00` Saat VO: *"saat si kecil mengemut atau menutup mulut"* → Mangkuk muncul dengan *spring scale* (`0.85→1.0`), 2 chip Coral pop-in.
-  - `0:08` Saat VO: *"penyebab tersering GTM batita justru faktor non-medis sehari-hari"* → Badge Teal **`IDAI (2015) · Non-Medis Tersering`** terkunci mantap.
-  - `0:14` Saat VO: *"lima fondasi non-medis dulu sebelum dua pelajaran akar medis"* → Pita `modul2-roadmap-bar.svg` tergambar kiri ke kanan (`2.1–2.5` Teal lalu `2.6–2.7` Slate), node `2.1` berpendar.
-  - `0:22` Saat VO: *"materi ini edukasi orang tua, bukan pengganti..."* → Bar disclaimer bawah menyala tenang.
-- **Sitasi Mikro (`source_on_screen`):** `Sumber: IDAI (Hanindita et al., 2015) · Edukasi klinis non-pengganti pemeriksaan Sp.A / Sp.KGA` (`Poppins 24px`, `#D5F1E8`, `x: 120, y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** `#world` drift lembut `scale 1.00→1.03`. **Transisi keluar (`0:28.2–0:29.0`):** simpul `2.1` pada roadmap memancarkan *radial dome bloom* Off-white `#F6F7F4` (`clip-path: circle`) yang langsung terbelah menjadi 4 kuadran `s02`.
-- **Cue Musik & SFX:** Felt piano + marimba `88 BPM` masuk hangat di `0:00`, duck `-17 dB` di `0:01`; `sfx_wood_tick` pada node `2.1–2.7`; `sfx_radar_ping` mengiringi transisi radial ke `s02`.
+  - `0:00` Saat VO: *"mengemut, melepeh, atau menutup mulut rapat"* → `illo-bowl.svg` memantul masuk (`scale 0.86→1.0`), 3 chip Coral pop-in berurutan (`stagger 0.2s`).
+  - `0:08` Saat VO: *"Menurut IDAI, penyebab tersering GTM batita justru praktik makan harian"* → Badge Teal **`IDAI (2015) · Praktik Makan Harian Tersering`** mengunci mantap.
+  - `0:14` Saat VO: *"Modul Dua dimulai dari tiga fondasi harian sebelum kondisi kesehatan"* → Pita `modul2-roadmap-4.svg` tergambar kiri ke kanan (`2.1`, `2.2`, `2.3` Teal lalu `2.4` Slate), simpul `2.1` menyala Star Yellow.
+  - `0:20` Saat VO: *"Materi ini edukasi, bukan pengganti pemeriksaan..."* → Kartu disclaimer bawah menyala tenang.
+- **Sitasi Mikro (`source_on_screen`):** `Sumber: IDAI (Hanindita et al., 2015) · Edukasi harian orang tua, bukan pengganti pemeriksaan Sp.A / Sp.KGA` (`Poppins 24px`, `#D5F1E8`, `x: 120, y: 1018`).
+- **Gerak Kamera & Transisi Morfik:** `#world` drift mikro `scale 1.00→1.03`. **Transisi keluar (`0:25.2–0:26.0`):** simpul `2.1` pada roadmap memancarkan **Radial Dome Bloom** Off-white `#F6F7F4` (`clip-path: circle`) yang langsung terbelah menjadi 4 kuadran `s02`.
+- **Cue Musik & SFX:** Felt piano + marimba masuk hangat di `0:00`, duck `-17 dB` di `0:01`; `sfx_wood_tick` pada node `2.1–2.4`; `sfx_radar_ping` mengiringi transisi radial ke `s02`.
 
 ---
 
-### Scene `s02` — Peta 4 Area Dekat Piring & Rongga Mulut (`Lesson 2.1`)
-- **Timing & Act:** `0:29–0:44` (`15s`) · Act 1: Peta Investigasi Dekat Piring
+### Scene `s02` — Peta 4 Hal Terdekat dari Piring & Mulut
+- **Timing & Act:** `0:26–0:41` (`15s`) · Act 1: Peta Fokus Lesson 2.1
 - **Stage & Layer Permukaan:**
   - Lapis 1: **Off-white** `#F6F7F4`.
-  - Lapis 2: Dot-grid Slate Tint `#E8EBF2` (`36px`) + 4 garis radial tipis dari poros tengah.
+  - Lapis 2: Dot-grid Slate Tint `#E8EBF2` (`36px`) + 4 garis konektor radial tipis dari poros tengah.
 - **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `4 AREA` (`Fredoka 700 tabular-nums`, `260px`, `#1A2744`, `opacity 0.05`).
-  - Poros tengah (`x: 960, y: 515`): hub lingkaran Navy `#1A2744` (`r: 105px`) bertuliskan **`2.1`** Star Yellow + `"Cek Piring & Mulut"`.
-  - 4 kartu kuadran simetris (`580×240px`, `rx: 22px`, border keliling `2px`, nol *left-border stripe*):
-    - Kiri-atas (`#FFF2C7` / stroke `#FCBF10`): **`01 · Rasa, Suhu & Bosan Menu`**
+  - Teks hantu latar: `4 HAL` (`Fredoka 700 tabular-nums`, `260px`, `#1A2744`, `opacity 0.05`).
+  - Poros tengah (`x: 960, y: 510`): hub lingkaran Navy `#1A2744` (`r: 106px`) bertuliskan **`2.1`** Star Yellow + `"Cek Piring & Mulut"`.
+  - 4 kartu kuadran simetris (`590×235px`, `rx: 22px`, border keliling `2px`, nol *left-border stripe*):
+    - Kiri-atas (`#FFF2C7` / stroke `#FCBF10`): **`01 · Rasa, Suhu & Menu Hambar`**
     - Kanan-atas (`#E8EBF2` / stroke `#5B6B8F`): **`02 · Diemut (Pocketing) vs Dilepeh`**
-    - Kiri-bawah (`#D5F1E8` / stroke `#12977A`): **`03 · Kepekaan Sensori & Messy Play`**
+    - Kiri-bawah (`#D5F1E8` / stroke `#12977A`): **`03 · Naik Tekstur & Mengunyah`**
     - Kanan-bawah (`#FFE4E0` / stroke `#FF5757`): **`04 · Tumbuh Gigi & Kesehatan Mulut`**
-- **Visual Hero:** `four-plate-zones.svg` dengan 4 garis konektor SVG tergambar dinamis (`stroke-dashoffset`) ke tiap kuadran.
+- **Visual Hero:** `four-plate-zones.svg` dengan 4 garis konektor SVG tergambar dinamis (`stroke-dashoffset`) menyalakan tiap kuadran.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `0:30` Saat VO: *"empat area paling dekat dengan piring dan mulut"* → Hub tengah `2.1` memantul masuk.
-  - `0:35`–`0:43` Saat VO menyebut keempat area secara berurutan → Kartu `01`, `02`, `03`, `04` pop-in (`scale 0.92→1.0`) sinkron tiap frasa.
-- **Sitasi Mikro (`source_on_screen`):** `Cakupan Lesson 2.1: RSA UGM (2025), IDAI (2020), Wilson (2021), Coulthard (2018), AAP (2025), FDA (2024), AAPD (2025)` (`Poppins 24px`, `#45557A`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Drift halus ke kuadran kiri-atas. **Transisi keluar (`0:43.2–0:44.0`):** Kartu `01` (`#FFF2C7`) melakukan *card zoom-expand* mengisi seluruh layar menjadi panggung Warm Yellow `s03`.
-- **Cue Musik & SFX:** Gitar nylon ringan mulai masuk; 4× `sfx_wood_tick` sinkron 4 kartu; `sfx_soft_whoosh` ke `s03`.
+  - `0:27` Saat VO: *"empat hal terdekat dari piring dan mulut si kecil"* → Hub tengah `2.1` memantul masuk.
+  - `0:31`–`0:40` Saat VO menyebut keempat topik secara berurutan → Kartu `01`, `02`, `03`, `04` pop-in (`scale 0.92→1.0`) sinkron tiap frasa.
+- **Sitasi Mikro (`source_on_screen`):** `Cakupan Lesson 2.1: IDAI (2015, 2020), RSA UGM (2025), Coulthard (2009, 2018), AAP (2025), FDA (2024), AAPD (2025)` (`Poppins 24px`, `#45557A`, `y: 1018`).
+- **Gerak Kamera & Transisi Morfik:** Drift halus ke kuadran kiri-atas. **Transisi keluar (`0:40.2–0:41.0`):** Kartu `01` (`#FFF2C7`) melakukan **Card Zoom-Expand** memenuhi seluruh kanvas menjadi panggung Warm Yellow `s03`.
+- **Cue Musik & SFX:** Gitar nylon hangat mulai masuk; 4× `sfx_wood_tick` sinkron 4 kartu; `sfx_soft_whoosh` ke `s03`.
 
 ---
 
-### Scene `s03` — Area 1: Bosan Menu, Suhu & Lemak Sehat 30–45% vs Rempah Kuliner
-- **Timing & Act:** `0:44–1:24` (`40s`) · Act 2: Membedah Piring & Rasa
+### Scene `s03` — Bosan Rasa, Suhu, Lemak Sehat 30–45% & Kiat Dapur
+- **Timing & Act:** `0:41–1:17` (`36s`) · Act 2: Piring Gurih & Akrab Tekstur
 - **Stage & Layer Permukaan:**
   - Lapis 1: Color-block **Warm Yellow Cream** `#FFF2C7`.
-  - Lapis 2: Grid arsitektur halus **Star Yellow** `#FCBF10` (`opacity 0.22`) + lengkung pita aksen Navy `#1A2744` di kanan-atas.
+  - Lapis 2: Grid arsitektur halus **Star Yellow** `#FCBF10` (`opacity 0.22`) + lengkung aksen Navy `#1A2744` di pojok kanan-atas.
 - **Komposisi Layar (`1920×1080`):**
   - Teks hantu latar: `30–45%` (`Fredoka 700 tabular-nums`, `230px`, `#1A2744`, `opacity 0.06`).
-  - Header pill miring `-2deg` Navy `#1A2744` teks `#FCBF10`: **`AREA 01 · BOSAN MENU, SUHU & RASA HAMBAR`**.
+  - Header pill miring `-2deg` Navy `#1A2744` teks `#FCBF10`: **`01 · RASA, SUHU & LEMAK SEHAT`**.
   - Split 2 panel putih bersih (`#FFFFFF`, `rx: 24px`, border keliling `2px` `#FCBF10`, nol *left-border stripe*):
-    - **Panel Kiri (`760×640px`) — Variasi & Suhu (`RSA UGM 2025 · IDAI 2020`):** 4 chip (`Karbohidrat`, `Protein Hewani`, `Warna Sayur`, `Suhu Hangat Kuku`) + lencana Teal **`Finger Food Aman · 9–11 bln (IDAI)`**.
-    - **Panel Kanan (`860×640px`) — Lemak Sehat IDAI vs Kiat Rempah:** `pie-makronutrien-idai.svg` (`35–60%` Karbo, `10–15%` Protein, **`30–45%` Lemak Sehat** membesar `14px` keluar) + chip `"50 g santan / 1 sdt minyak atau mentega"` + kotak tint Teal `#D5F1E8` terpisah berlabel eksplisit **`KIAT KULINER DAPUR NUSANTARA (Bukan Kutipan Verbatim IDAI)`**: bawang, daun salam, serai, kaldu hewani rumahan — tanpa gula-garam berlebih.
-- **Visual Hero:** `pie-makronutrien-idai.svg` dengan animasi segmen lemak `30–45%` mengembang saat VO menyebutnya, didampingi 3 ikon rempah geometris minimalis.
+    - **Panel Kiri (`790×640px`) — Lemak Sehat & Variasi (`IDAI 2020 · RSA UGM 2025`):** `makro-lemak-dapur.svg` menyorot cincin **`30–45% Kalori dari Lemak Sehat`** (santan, mentega, minyak) + 3 chip (`Variasi Karbo & Lauk Hewani`, `Suhu Hangat Kuku`, `Gurih & Padat Energi`).
+    - **Panel Kanan (`830×640px`) — Kiat Dapur & *Messy Play*:**
+      - Blok atas tint Teal `#D5F1E8` (border keliling `1.5px` `#12977A`, label jelas **`KIAT KULINER RUMAHAN · TANPA GULA-GARAM BERLEBIH`**): siluet geometris bawang, daun salam, serai, jahe, & kaldu buatan sendiri (dipisahkan tegas dari kotak anjuran IDAI).
+      - Blok bawah tint Slate `#E8EBF2`: ikon mangkuk potongan buah matang + **`Messy Play Ringan`** — *"Remas potongan buah matang di luar jam makan, tanpa target dimakan"*.
+- **Visual Hero:** `makro-lemak-dapur.svg` dengan busur `30–45%` mengembang keluar disertai ikon santan/mentega/minyak dan rempah geometris bersih.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `0:47` Saat VO: *"menu monoton memicu bosan. Variasikan karbohidrat..."* → 4 chip panel kiri berotasi masuk (`stagger 0.2s`), termometer kecil mengunci di `"Hangat Kuku"`.
-  - `0:56` Saat VO: *"finger food aman mulai sembilan sampai sebelas bulan"* → Badge Teal `9–11 bln` memantul.
-  - `1:03` Saat VO: *"lemak sehat tiga puluh sampai empat puluh lima persen kalori, seperti lima puluh gram santan..."* → Segmen donat `30–45%` membesar + counter `tabular-nums` berkilau + chip takaran muncul.
-  - `1:14` Saat VO: *"Sebagai kiat kuliner dapur Nusantara tanpa gula garam berlebih..."* → Blok `#D5F1E8` bertag **`Kiat Kuliner Praktis`** menyala terpisah dengan 3 ikon rempah.
-- **Sitasi Mikro (`source_on_screen`):** `Sumber: RSA UGM (2025); IDAI (2020) — lemak 30–45% kalori & variasi tampilan/rasa; rempah = kiat kuliner Nusantara` (`Poppins 24px`, `#1A2744`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Drift horizontal tenang kiri ke kanan (`translateX +14px→-16px`). **Transisi keluar (`1:23.2–1:24.0`):** cincin donat `30–45%` berputar 180° menjadi cincin lensa Navy `#1A2744` yang membesar penuh menutupi kanvas untuk `s04`.
-- **Cue Musik & SFX:** Musik bed mengalir ceria-rapi; `sfx_wood_tick` pada chip variasi & rempah; `sfx_soft_whoosh` ke `s04`.
+  - `0:44` Saat VO: *"Bubur polos sama tiga kali sehari tentu membosankan, apalagi terlalu panas atau dingin menggumpal"* → Ikon termometer `Hangat Kuku` terkunci di Panel Kiri.
+  - `0:52` Saat VO: *"IDAI menganjurkan lemak sehat tiga puluh sampai empat puluh lima persen kalori seperti santan, mentega, atau minyak"* → Segmen donat **`30–45%`** membesar keluar + 3 chip sumber lemak pop-in.
+  - `1:03` Saat VO: *"Sebagai kiat kuliner rumahan, padukan rempah alami bawang, daun salam, serai, atau kaldu"* → Blok Teal **`Kiat Kuliner Rumahan`** menyala terpisah dengan ikon rempah.
+  - `1:10` Saat VO: *"Bila geli tekstur basah, ajak messy play meremas potongan buah matang di luar jam makan"* → Blok buah *messy play* memantul lembut di kanan-bawah.
+- **Sitasi Mikro (`source_on_screen`):** `Sumber: RSA UGM (2025); IDAI (2020) — lemak 30–45% kalori & variasi menu; rempah = kiat kuliner rumahan; messy play buah: Coulthard et al. (2018)` (`Poppins 24px`, `#1A2744`, `y: 1018`).
+- **Gerak Kamera & Transisi Morfik:** Drift tenang kiri → kanan (`translateX +12px→-14px`). **Transisi keluar (`1:16.2–1:17.0`):** cincin donat `30–45%` berputar 180° menjadi **Donut-Ring Iris Rotate** Navy `#1A2744` yang membesar memenuhi kanvas untuk `s04`.
+- **Cue Musik & SFX:** Gitar nylon mengalir hangat; `sfx_wood_tick` pada chip lemak & rempah; `sfx_soft_whoosh` ke `s04`.
 
 ---
 
-### Scene `s04` — Area 2a: Mengemut (*Pocketing*) & Kejujuran Bukti Wilson 2021
-- **Timing & Act:** `1:24–1:52` (`28s`) · Act 2: Kejujuran Sains di Balik Mengemut
+### Scene `s04` — Bagan Cepat: Diemut (*Pocketing*) vs Dilepeh
+- **Timing & Act:** `1:17–1:45` (`28s`) · Act 2: Membaca Pola di Meja Makan dengan Tenang
 - **Stage & Layer Permukaan:**
   - Lapis 1: **Navy** `#1A2744`.
-  - Lapis 2: Blueprint grid halus **Teal** `#12977A` (`opacity 0.12`) + radial vignette `#0F1A30`.
+  - Lapis 2: Blueprint grid halus **Teal** `#12977A` (`opacity 0.12`) + vignette radial `#0F1A30`.
 - **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `52% CP` (`Fredoka 700 tabular-nums`, `240px`, `#FFFFFF`, `opacity 0.06`).
-  - Header pill miring `-2deg` Teal `#12977A` teks putih: **`AREA 02 · MAKANAN DIEMUT (POCKETING)`**.
-  - **Sisi Kiri (`840px`) — Audit Bukti `Wilson et al. (2021)`:**
-    - Stempel Coral `#FFE4E0` dicoret garis tegas: `"Mitos: Tekstur renyah terbukti klinis sembuhkan pocketing"`.
-    - `gauge-wilson-52.svg`: cincin arc **`52%`** (`11/21 studi`) khusus **Cerebral Palsy** + chip `1 studi kasus anak tipikal (n = 1)` + chip Slate `"0 uji pocketing · Belum ada konsensus baku"`.
-  - **Sisi Kanan (`760px`) — Strategi Praktis Harian (Bukan Terapi Ajaib):**
-    - 3 kartu langkah `#233356` (border keliling `1.5px` `#12977A`, `rx: 20px`, nol *left-border stripe*): `01 Cek Rasa Lapar`, `02 Sesuaikan Tekstur`, `03 Perkecil Ukuran Suapan`.
-- **Visual Hero:** `gauge-wilson-52.svg` dengan animasi `stroke-dasharray` mengisi `0% → 52%` warna Star Yellow `#FCBF10` + segmen tipis `4,7%` Teal untuk `1/21` studi tipikal.
+  - Teks hantu latar: `2 JALUR` (`Fredoka 700 tabular-nums`, `240px`, `#FFFFFF`, `opacity 0.06`).
+  - Header pill miring `-2deg` Star Yellow `#FCBF10` teks `#1A2744`: **`02 · BAGAN CEPAT: DIEMUT (POCKETING) VS DILEPEH`**.
+  - `triage-diemut-dilepeh.svg` — 2 kolom kartu putih bersih berdampingan (`780×650px`, `rx: 24px`, border keliling `2px`, nol *left-border stripe*):
+    - **Kolom Kiri — `JALUR A · DIEMUT (POCKETING)` (Header pill Navy `#0F1A30` teks `#FCBF10`):**
+      1. `Cek Rasa Lapar & Jeda Makan` → **`Jeda 2–3 jam & batas 30 menit`**.
+      2. `Cek Tekstur & Besar Suapan` → **`Kecilkan suap, tambah kuah / lemak`** (cegah rahang cepat lelah).
+      3. `Terus Terjadi + Tersedak/Muntah?` *(tint `#FDECEC`)* → **`Evaluasi oromotor ke Sp.A`**.
+    - **Kolom Kanan — `JALUR B · DILEPEH` (Header pill Teal `#12977A` teks `#FFFFFF`):**
+      1. `Langsung di Suapan ke-1` → **`Cek suhu, rasa, atau bahan baru`**.
+      2. `Sambil Meringis / Rewel` *(tint `#FFF2C7`)* → **`Intip mulut: gusi bengkak / sariawan`**.
+      3. `Setelah Makan Cukup Banyak` *(tint `#D5F1E8`)* → **`Sinyal Kenyang Alami · Akhiri Tenang`**.
+- **Visual Hero:** `triage-diemut-dilepeh.svg` dengan panah vertikal mengalir menyalakan setiap cabang secara sinkron dengan VO.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `1:26` Saat VO: *"Hati-hati klaim bahwa tekstur renyah terbukti klinis menyembuhkan pocketing."* → Stempel Coral muncul lalu garis coret rapi menyapu di atasnya.
-  - `1:32` Saat VO: *"Wilson atas dua puluh satu studi mencatat lima puluh dua persen... cerebral palsy"* → Arc gauge berputar mengisi `52%`, label `11/21 studi` terkunci.
-  - `1:39` Saat VO: *"hanya satu studi kasus anak tipikal, dan belum ada pedoman konsensus baku"* → 2 chip fakta terkunci di dasar gauge.
-  - `1:44` Saat VO: *"mengecek lapar, menyesuaikan tekstur, dan memperkecil suapan adalah strategi praktis harian"* → 3 kartu kanan menyala berurutan + pill Teal **`Strategi Praktis ≠ Terapi Ajaib`**.
-- **Sitasi Mikro (`source_on_screen`):** `Sumber: Wilson, Simione & Polley, Int J Lang Commun Disord 2021 (PMC8585681; scoping review 21 studi)` (`Poppins 24px`, `#D5F1E8`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Subtle zoom-in ke gauge `52%` lalu pan ke 3 strategi kanan. **Transisi keluar (`1:51.2–1:52.0`):** kedua sisi layar membelah secara vertikal (*center vertical split wipe*) membuka 2 jalur triase di kanvas terang Off-white `s05`.
-- **Cue Musik & SFX:** Ritme sedikit menahan pada audit `52%`, kembali ringan di 3 langkah praktis; `sfx_wood_tick` 3×; `sfx_soft_whoosh` ke `s05`.
+  - `1:20` Saat VO: *"muncul di akhir setelah makan cukup banyak, sering kali itu sinyal kenyang alami, akhiri dengan tenang"* → Blok 3 kanan `#D5F1E8` menyala hangat dengan ikon `Check`.
+  - `1:27` Saat VO: *"mengemut sejak awal, cek jeda lapar dua sampai tiga jam, kecilkan suapan, dan tambah kuah atau lemak"* → Blok 1 & 2 Kolom Kiri menyala berurutan, angka **`2–3 jam`** bold `tabular-nums`.
+  - `1:37` Saat VO: *"langsung dilepeh di suapan pertama, cek suhu, rasa, atau bahan baru; bila meringis, intip mulutnya"* → Blok 1 lalu Blok 2 Kolom Kanan menyala dengan ikon `Search`.
+- **Sitasi Mikro (`source_on_screen`):** `Kiat praktis harian Lesson 2.1 · Evaluasi oromotor oleh profesional bila mengemut persisten / disertai tersedak (Wilson et al., 2021)` (`Poppins 24px`, `#D5F1E8`, `y: 1018`).
+- **Gerak Kamera & Transisi Morfik:** Pan lembut antar-kolom. **Transisi keluar (`1:44.2–1:45.0`):** kedua kolom membelah dari tengah (**Center Vertical Split Wipe**) membuka panggung terang **Off-white `#F6F7F4`** untuk `s05`.
+- **Cue Musik & SFX:** `sfx_wood_tick` pada setiap kotak cabang; `sfx_soft_whoosh` ke `s05`.
 
 ---
 
-### Scene `s05` — Area 2b: Bagan Cepat — Diemut vs Dilepeh
-- **Timing & Act:** `1:52–2:15` (`23s`) · Act 2: Triase Tenang di Meja Makan
+### Scene `s05` — Jendela Emas Naik Tekstur Sebelum 9–10 Bulan
+- **Timing & Act:** `1:45–2:11` (`26s`) · Act 3: Naik Tekstur & Keterampilan Mengunyah
 - **Stage & Layer Permukaan:**
   - Lapis 1: **Off-white** `#F6F7F4`.
-  - Lapis 2: Split halo lembut kiri **Slate Tint** `#E8EBF2` (`opacity 0.55`) vs kanan **Teal Tint** `#D5F1E8` (`opacity 0.55`) + garis vertikal putus-putus di tengah (`x: 960`).
+  - Lapis 2: Dot-grid Slate Tint `#E8EBF2` (`36px`) + halo lembut Star Yellow `#FFF2C7` (`opacity 0.65`) di balik zona `9–10 bln`.
 - **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `TRIASE` (`Fredoka 700`, `250px`, `#1A2744`, `opacity 0.05`).
-  - `triage-diemut-dilepeh.svg` — 2 kolom kartu simetris (`770×700px`, fill `#FFFFFF`, `rx: 24px`, border keliling `2px`, nol *left-border stripe*):
-    - **Kolom Kiri — `JALUR A · DIEMUT (POCKETING)` (Header pill Navy `#1A2744` teks `#FCBF10`):** 3 blok alur: `1. Cek Jeda Lapar (2–3 jam)`, `2. Cek Tekstur & Kelelahan Rahang`, `3. Perkecil Suapan (+ cek oromotor bila persisten)`.
-    - **Kolom Kanan — `JALUR B · DILEPEH` (Header pill Teal `#12977A` teks `#FFFFFF`):** 3 blok alur: `1. Suapan ke-1 → Cek Suhu / Rasa / Bahan Baru`, `2. Sambil Meringis → Intip Rongga Mulut`, `3. Setelah Makan Banyak → Sinyal Kenyang Alami (Hormati & Netral)`.
-- **Visual Hero:** `triage-diemut-dilepeh.svg` dengan panah vertikal mengalir satu per satu menyalakan setiap cabang keputusan.
+  - Teks hantu latar: `9–10 BLN` (`Fredoka 700 tabular-nums`, `220px`, `#1A2744`, `opacity 0.05`).
+  - Header pill miring `-2deg` Teal `#12977A` teks putih: **`03 · NAIK TEKSTUR TEPAT WAKTU`**.
+  - Atas (`y: 235–420`): `texture-window-pinch.svg` — garis waktu usia melengkung halus: `6 bln Mulai MPASI` → pita bercahaya Star Yellow **`SEBELUM 9–10 BULAN · Jendela Emas Bergumpal Lunak (Lumpy Solids)`**.
+  - Bawah (`y: 465–885`): 2 kartu berdampingan (`rx: 24px`, fill `#FFFFFF`, border keliling `2px`, nol *left-border stripe*):
+    - **Kartu Kiri (`810px`, border `#FCBF10`) — `Uji Penyet Dua Jari`:** ilustrasi skematik geometris dua penanda penjepit menekan lembut 3 kubus makanan empuk (`Tim Lembek`, `Tahu Kukus`, `Pisang Matang`).
+    - **Kartu Kanan (`750px`, border `#12977A`) — `Gusi Sudah Kuat!`:** stempel Coral dicoret halus `"Mitos: Tunggu gigi lengkap dulu"` → badge Teal **`Gusi bayi mampu melumat makanan empuk meski gigi baru sedikit`**.
+- **Visual Hero:** `texture-window-pinch.svg` dengan animasi penjepit lembut memipihkan kubus tahu/pisang secara visual saat VO menyebut *"mudah penyet ditekan dua jari"*.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `1:54` Saat VO: *"Jika diemut, cek jeda lapar dua sampai tiga jam, tekstur, dan ukuran suapan."* → 3 blok Kolom Kiri menyala berurutan (`stagger 0.3s`), angka **`2–3 jam`** bold.
-  - `2:01` Saat VO: *"Jika langsung dilepeh di suapan pertama, cek suhu, rasa, atau bahan baru."* → Blok 1 Kolom Kanan menyala.
-  - `2:06` Saat VO: *"Bila dilepeh sambil meringis, intip mulutnya."* → Blok 2 kuning lembut menyala dengan ikon `Search`.
-  - `2:10` Saat VO: *"Bila dilepeh setelah makan banyak, hormati sebagai sinyal kenyang alami dengan tenang."* → Blok 3 Teal menyala + lencana `Check` `"Akhiri Sesi Secara Netral"`.
-- **Sitasi Mikro (`source_on_screen`):** `Bagan triase praktis Lesson 2.1 · Evaluasi klinis bila persisten/disertai nyeri atau tersedak` (`Poppins 24px`, `#45557A`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Pan lembut kiri → kanan. **Transisi keluar (`2:14.2–2:15.0`):** kolom kanan warna Teal `#12977A` melebar ke kiri (*color-column expansion*) mengisi seluruh layar menjadi Color-block Deep Teal `#0E7C64` untuk `s06`.
-- **Cue Musik & SFX:** `sfx_wood_tick` pada setiap simpul triase; `sfx_soft_whoosh` saat ekspansi kolom Teal ke `s06`.
+  - `1:47` Saat VO: *"bertahan di bubur saring karena takut tersedak atau menunggu gigi lengkap"* → Stempel mitos di kanan muncul lalu dicoret rapi.
+  - `1:53` Saat VO: *"setelah MPASI usia enam bulan, sebelum sembilan sampai sepuluh bulan adalah jendela emas"* → Garis timeline tergambar mulus dari `6 bln` mengunci berkilau pada **`< 9–10 bln`**.
+  - `2:01` Saat VO: *"tim lembek, tahu kukus, atau pisang matang yang mudah penyet ditekan dua jari"* → 3 contoh menu muncul berurutan, animasi "Uji Penyet" menekan kubus lunak.
+  - `2:07` Saat VO: *"Gusi bayi sudah cukup kuat melumatnya"* → Badge Teal **`Gusi Sudah Kuat!`** memantul mantap.
+- **Sitasi Mikro (`source_on_screen`):** `Sumber: IDAI (2020) — mulai MPASI 6 bulan; Coulthard et al., Matern Child Nutr 2009 (jendela lumpy solids < 9–10 bulan)` (`Poppins 24px`, `#45557A`, `y: 1018`).
+- **Gerak Kamera & Transisi Morfik:** Drift tenang kiri → kanan. **Transisi keluar (`2:10.2–2:11.0`):** badge Teal di kartu kanan melakukan **Color-Column Expansion** meluas penuh mengisi kanvas menjadi Color-block **Deep Teal `#0E7C64`** untuk `s06`.
+- **Cue Musik & SFX:** `sfx_wood_tick` pada milestone & 3 contoh tekstur; `sfx_soft_whoosh` ke `s06`.
 
 ---
 
-### Scene `s06` — Area 3: Kepekaan Sensori & Pilot RCT *Messy Play* (Coulthard 2018)
-- **Timing & Act:** `2:15–2:44` (`29s`) · Act 2: Membangun Akrab Sensori di Luar Jam Makan
+### Scene `s06` — Tiga Manfaat Mengunyah & Penenang Bila Terlanjur Lewat
+- **Timing & Act:** `2:11–2:37` (`26s`) · Act 3: Manfaat Jangka Panjang & Dukungan Tanpa Panik
 - **Stage & Layer Permukaan:**
   - Lapis 1: Color-block **Deep Teal** `#0E7C64`.
-  - Lapis 2: Pola gelombang konsentris taktil tipis `#12977A` (`opacity 0.35`) + glow lembut `#D5F1E8` (`opacity 0.10`) di belakang nampan buah.
+  - Lapis 2: Lengkungan gelombang konsentris halus `#12977A` (`opacity 0.32`) + glow hangat Star Yellow `#FCBF10` (`opacity 0.10`) di bawah.
 - **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `SENSORI` (`Fredoka 700`, `230px`, `#FFFFFF`, `opacity 0.06`).
-  - Header pill miring `-2deg` Star Yellow `#FCBF10` teks `#1A2744`: **`AREA 03 · KEPEKAAN SENSORI & MESSY PLAY`**.
-  - **Sisi Kiri (`760px`):** `sensory-fruit-tray.svg` — nampan bundar putih bersih berisi 4 siluet buah geometris (pisang, stroberi, jeruk, alpukat) + 3 chip sensasi taktil (`Basah`, `Licin`, `Lengket`) + pill Navy **`Di Luar Jam Makan · Tanpa Target Dimakan`**.
-  - **Sisi Kanan (`820px`):** Kartu data putih (`#FFFFFF`, `rx: 24px`, nol *left-border stripe*) **`Pilot RCT · Coulthard et al. (2018)`**:
-    - 3 chip `tabular-nums`: **`n = 83 selesai`** *(100 direkrut)* · **`18 bln–4 thn`** · **`5 Minggu`**.
-    - Highlight hasil Teal-100 `#D5F1E8`: **`Penerimaan & Kesenangan BUAH Meningkat ↑`** *(combined & non-food sensory play vs kontrol)*.
-    - Tag transparansi Slate `#E8EBF2` (wajib tampil jelas): **`Catatan Jujur: Studi ini khusus menguji BUAH (bukan sayur / skor neofobia langsung)`**.
-- **Visual Hero:** `sensory-fruit-tray.svg` dengan 4 buah geometris memantul ceria disertai riak lingkaran taktil saat kata *messy play* diucapkan.
+  - Teks hantu latar: `3 MANFAAT` (`Fredoka 700 tabular-nums`, `220px`, `#FFFFFF`, `opacity 0.06`).
+  - Baris atas (`y: 155–535`): `chewing-3-benefits.svg` — 3 kartu pilar putih bersih sejajar (`500×360px`, `rx: 24px`, border keliling `2px` `#D5F1E8`, nol *left-border stripe*):
+    - **Pilar 1 (`Sparkles`):** **`Variasi Makan Lebih Luas`** — lebih mudah menerima buah, sayur, & menu keluarga jangka panjang.
+    - **Pilar 2 (`Check`):** **`Otot Rahang Terlatih Bertahap`** — koordinasi pipi & rahang matang pelan-pelan.
+    - **Pilar 3 (`ShieldCheck`):** **`Dukung Kesehatan Gigi Susu`** — kurangi sisa lengket pemicu plak & gigi berlubang.
+  - Baris tengah (`y: 575`): pill datar Navy `#1A2744` teks putih: **`Refleks Hoek (Gagging) Ringan = Pelindung Alami saat Belajar`** *(beda dengan tersedak senyap yang darurat)*.
+  - Baris bawah (`y: 685–885`): kapsul penenang lebar Warm Yellow `#FFF2C7` (`1560×185px`, `rx: 26px`, border keliling `2px` `#FCBF10`, nol *left-border stripe*) + `illo-heart.svg`: **`Sudah Lewat 10 Bulan? Jangan Panik atau Menyalahkan Diri Sendiri`** — subteks Navy *"Bukan vonis permanen — keterampilan mengunyah tetap bisa dilatih bertahap (Modul 3 & 4)"*.
+- **Visual Hero:** `chewing-3-benefits.svg` yang mengalir mulus ke kapsul penenang `illo-heart.svg` agar orang tua merasa dipeluk, bukan dihakimi.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `2:17` Saat VO: *"geli terhadap tekstur basah, licin, atau lengket"* → 3 chip sensasi muncul bergantian.
-  - `2:22` Saat VO: *"messy play di luar jam makan tanpa target harus dimakan"* → Pill Navy terkunci + 4 buah di nampan memantul lembut.
-  - `2:28` Saat VO: *"Coulthard selama lima minggu terhadap delapan puluh tiga anak usia delapan belas bulan sampai empat tahun"* → 3 chip angka `5 Minggu`, `n = 83`, `18 bln–4 thn` menyala berurutan.
-  - `2:36` Saat VO: *"penerimaan dan kesenangan terhadap buah. Catatan jujurnya, studi ini memang khusus menguji buah."* → Banner **`BUAH ↑`** + tag transparansi Slate terkunci bersamaan.
-- **Sitasi Mikro (`source_on_screen`):** `Sumber: Coulthard et al., Appetite 2018; 120:609–615 (PMID 29017905; pilot RCT 4 lengan, n = 83)` (`Poppins 24px`, `#D5F1E8`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Drift tenang dari nampan kiri ke kartu RCT kanan. **Transisi keluar (`2:43.2–2:44.0`):** lengkung tepi nampan bundar meluas menjadi busur lengkung gusi putih-teal sambil layar menyapu gelap ke **Navy `#1A2744`** untuk `s07`.
-- **Cue Musik & SFX:** `sfx_chime_clear` saat hasil buah & `n = 83` menyala; `sfx_soft_whoosh` ke `s07`.
+  - `2:13`–`2:23` Saat VO menyebut 3 manfaat secara berurutan → Pilar 1, Pilar 2, dan Pilar 3 pop-in dengan *spring bounce* (`stagger 0.35s`).
+  - `2:24` Saat VO: *"Refleks hoek ringan saat belajar wajar sebagai pelindung alami"* → Pill Navy tengah menyala jernih.
+  - `2:29` Saat VO: *"Kalau sudah lewat sepuluh bulan, jangan panik atau menyalahkan diri sendiri, Bunda dan Ayah; mengunyah tetap bisa dilatih bertahap"* → Kapsul Warm Yellow bawah + `illo-heart.svg` membesar hangat dengan denyut tenang.
+- **Sitasi Mikro (`source_on_screen`):** `Sumber: Coulthard et al. (2009); Almotairy et al. (2021); Ugolini et al. (2025); Boo Gordillo et al. (2024)` (`Poppins 24px`, `#D5F1E8`, `y: 1018`).
+- **Gerak Kamera & Transisi Morfik:** Subtle pull-down dari 3 pilar ke kapsul penenang bawah. **Transisi keluar (`2:36.2–2:37.0`):** lengkung kapsul penenang menyapu naik menjadi **Soft Arc Wipe** gelap **Navy `#1A2744`** membuka `s07`.
+- **Cue Musik & SFX:** Pad hangat masuk saat kapsul penenang muncul + `sfx_chime_warm`; 3× `sfx_wood_tick` pada 3 pilar; `sfx_soft_whoosh` ke `s07`.
 
 ---
 
-### Scene `s07` — Area 4a: Tumbuh Gigi Aman (AAP/FDA) & Kebersihan Mulut (AAPD 2025)
-- **Timing & Act:** `2:44–3:22` (`38s`) · Act 2: Kenyamanan Gusi & Pencegahan Karies Dini
+### Scene `s07` — Tumbuh Gigi Aman & Rawat Gigi Sejak Awal
+- **Timing & Act:** `2:37–3:12` (`35s`) · Act 3: Meredakan Gusi & Cegah Karies Dini
 - **Stage & Layer Permukaan:**
   - Lapis 1: **Navy** `#1A2744`.
   - Lapis 2: Glow halus **Teal** `#12977A` (`opacity 0.16`, kiri) + **Star Yellow** `#FCBF10` (`opacity 0.12`, kanan) + garis skala mikro halus.
 - **Komposisi Layar (`1920×1080`):**
   - Teks hantu latar: `1000 PPM` (`Fredoka 700 tabular-nums`, `220px`, `#FFFFFF`, `opacity 0.06`).
-  - Header bar timeline atas (`y: 120`): pill **`AREA 04 · TUMBUH GIGI AMAN & KARIES DINI (ECC)`** + milestone `6–10 bln (AAP; 4–7 bln FDA)` → `3 thn (20 Gigi Sulung)`.
-  - Split 2 kartu putih bersih (`780×630px`, `rx: 24px`, nol *left-border stripe*):
-    - **Kartu Kiri — Redakan *Teething* Secara Aman (`AAP 2025 · FDA 2024`):**
-      - Ilustrasi kain lipat lembap dingin (biru-teal sejuk + tag tegas `"Bukan Beku Keras!"`) + cincin *teether* karet padat + chip `Check` pijat gusi jari bersih.
-    - **Kartu Kanan — Protokol Cegah Karies Dini (`AAPD Revisi 2025`):**
-      - Badge Navy **`2×/Hari · Pasta Fluoride 1.000 ppm`** (sejak gigi pertama tumbuh).
-      - Perbandingan skala visual akurat (`teething-aapd-kit.svg`): titik **Sebutir Beras (`< 3 thn`)** vs bulatan **Kacang Polong (`3–6 thn`)**.
-      - Chip Star Yellow `#FFF2C7`: **`Dental Home ≤ 12 Bulan`** *(maks 6 bln pasca gigi pertama · hindari gula `< 2 thn` & botol malam `> 12 bln`)*.
-- **Visual Hero:** `teething-aapd-kit.svg` menampilkan kain lembap dingin + perbandingan takaran pasta `1.000 ppm` yang sangat mudah ditiru di rumah.
+  - Header bar atas (`y: 120`): pill **`04 · TUMBUH GIGI AMAN & RAWAT GIGI SEJAK AWAL`** + chip kuning `Gigi Pertama: 6–10 Bulan`.
+  - Split 2 kartu putih bersih (`785×640px`, `rx: 24px`, border keliling `2px`, nol *left-border stripe*) dengan `teething-aapd-kit.svg`:
+    - **Kartu Kiri — Redakan Gusi secara Aman (`AAP 2025 · FDA 2024`):**
+      - Cincin *teether* karet padat dingin kulkas + kain lipat lembap bersih dingin + chip silang es batu **`Bukan Beku Keras!`**.
+      - Chip Teal **`Pijat lembut gusi jari bersih`** + chip sekunder **`Menu lunak hangat kuku / sejuk`**.
+    - **Kartu Kanan — Cegah Karies Dini (`AAPD Revisi 2025`):**
+      - Badge Navy **`Sikat 2×/Hari · Sejak Gigi Pertama · Fluoride 1.000 ppm`**.
+      - Perbandingan skala visual akurat: titik **Sebutir Beras (`< 3 thn`)** vs bulatan **Kacang Polong (`3–6 thn`)**.
+      - Chip Star Yellow `#FFF2C7`: **`Dental Home ≤ 12 Bulan`** *(hindari gula `< 2 thn` & botol tidur malam `> 12 bln`)*.
+- **Visual Hero:** `teething-aapd-kit.svg` menampilkan cara menenangkan gusi yang aman sekaligus perbandingan takaran pasta gigi `1.000 ppm` yang langsung bisa dipraktikkan malam ini juga.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `2:47` Saat VO: *"enam sampai sepuluh bulan dan lengkap dua puluh gigi di usia tiga tahun"* → Garis timeline atas tergambar mulus, angka `6–10 bln` dan `20 gigi` menyala kuning.
-  - `2:53` Saat VO: *"kain lembap dingin bukan beku keras, teether karet padat, dan pijat gusi bersih"* → 3 ikon aman di Kartu Kiri tercentang berurutan (`stagger 0.35s`).
-  - `3:03` Saat VO: *"sikat gigi dua kali sehari memakai pasta berfluoride seribu ppm, takaran sebutir beras... kacang polong..."* → Badge `2×/Hari · 1.000 ppm` pop-in, lalu kedua skala takaran pasta membesar mikro secara bergantian.
-  - `3:16` Saat VO: *"kunjungan dokter gigi maksimal usia dua belas bulan"* → Chip kalender **`≤ 12 Bulan`** menyala.
-- **Sitasi Mikro (`source_on_screen`):** `Sumber: AAP (2025); FDA (2024); AAPD Policy on Early Childhood Caries (revisi 2025)` (`Poppins 24px`, `#D5F1E8`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Drift tenang kiri → kanan. **Transisi keluar (`3:21.2–3:22.0`):** tirai **Alert Crimson Deep `#B82B2B`** menyapu naik secara diagonal (*diagonal alert sweep*) langsung mengunci perhatian untuk `s08`.
-- **Cue Musik & SFX:** `sfx_wood_tick` pada tiap protokol; marimba & gitar berhenti tepat di `3:21`, masuk `sfx_caution_pulse` lembut membuka `s08`.
+  - `2:40` Saat VO: *"Gigi pertama muncul usia enam sampai sepuluh bulan"* → Chip `6–10 Bulan` menyala Star Yellow.
+  - `2:44` Saat VO: *"teether karet padat atau kain lembap bersih dingin, bukan beku keras, plus pijat lembut gusi jari bersih"* → Ikon *teether* & kain dingin tercentang, chip **`Bukan Beku Keras!`** mengunci, lalu chip pijat gusi menyala.
+  - `2:55` Saat VO: *"AAPD, sikat gigi dua kali sehari sejak gigi pertama dengan pasta fluoride seribu ppm"* → Badge **`2×/Hari · 1.000 ppm`** memantul masuk.
+  - `3:02` Saat VO: *"sebutir beras di bawah tiga tahun, kacang polong tiga sampai enam tahun, dan ke dokter gigi maksimal dua belas bulan"* → Kedua skala pasta membesar mikro bergantian, lalu chip kalender **`≤ 12 Bulan`** menyala.
+- **Sitasi Mikro (`source_on_screen`):** `Sumber: AAP Section on Oral Health (2025); FDA (2024); AAPD Policy on Early Childhood Caries (2025)` (`Poppins 24px`, `#D5F1E8`, `y: 1018`).
+- **Gerak Kamera & Transisi Morfik:** Drift tenang kiri → kanan. **Transisi keluar (`3:11.2–3:12.0`):** tirai **Alert Crimson Deep `#B82B2B`** menyapu naik miring (**Diagonal Curtain Sweep**) mengunci fokus penuh untuk `s08`.
+- **Cue Musik & SFX:** `sfx_wood_tick` pada tiap protokol; marimba & gitar berhenti total di `3:11`, masuk `sfx_caution_pulse` lembut membuka `s08`.
 
 ---
 
-### Scene `s08` — Area 4b: Peringatan Keras AAP 2025 & FDA 2024 (Alert Crimson)
-- **Timing & Act:** `3:22–3:43` (`21s`) · Act 3: Keselamatan Keras Tumbuh Gigi
+### Scene `s08` — Larangan Tegas AAP & FDA (Layar Alert Crimson)
+- **Timing & Act:** `3:12–3:35` (`23s`) · Act 4: Keselamatan Keras Tumbuh Gigi
 - **Stage & Layer Permukaan:**
-  - Lapis 1: **Alert Crimson Deep** `#B82B2B` (panggung peringatan resmi, kontras terukur dan berwibawa).
-  - Lapis 2: Grid geometris halus `#D93B3B` (`opacity 0.35`) + bingkai kartu putih bersih `#FFFFFF` untuk keterbacaan maksimum.
+  - Lapis 1: **Alert Crimson Deep** `#B82B2B` (panggung peringatan resmi, berwibawa, mudah diingat).
+  - Lapis 2: Grid geometris halus `#D93B3B` (`opacity 0.35`) + kartu putih bersih `#FFFFFF` untuk rasio kontras maksimal.
 - **Komposisi Layar (`1920×1080`):**
   - Teks hantu latar: `LARANGAN` (`Fredoka 700`, `230px`, `#FFFFFF`, `opacity 0.06`).
-  - Header pill miring `-2deg` `#FFFFFF` teks `#B82B2B` + chip Lucide `ShieldAlert`: **`PERINGATAN KERAS · AAP (2025) & FDA (2024)`**.
-  - Baris atas (`y: 250–670`): 2 kartu bahaya putih bersih berdampingan (`770×380px`, `rx: 24px`, border keliling `2px` `#FDECEC`, nol *left-border stripe*) dengan `crimson-ban-benzocaine.svg`:
-    - **Kartu Kiri (`Ban` Merah):** **`DILARANG: Gel Benzokain`** → sorotan tegas **`Risiko Methemoglobinemia Fatal`** *(oksigen darah turun berbahaya; gel juga cepat tersapu air liur)*.
-    - **Kartu Kanan (`Ban` Merah):** **`DILARANG: Lidokain Topikal & Lainnya`** → 3 chip bahaya `#FDECEC`: `Lidokain (kejang / jantung / cedera otak)`, `Produk Homeopati Belladonna & Alkohol`, `Kalung Amber / Manik (risiko tercekik)`.
-  - Banner bawah penuh (`1580×140px`, `rx: 22px`, fill `#1A2744`, border keliling `2px` `#FCBF10`): **`Tumbuh Gigi ≠ Demam Tinggi / Diare`** — sublabel putih `"Bila muncul, segera periksa dokter untuk menyaring infeksi!"`.
-- **Visual Hero:** `crimson-ban-benzocaine.svg` — tube gel polos dan kalung manik dicoret palang Crimson rapi (nol merek obat, nol gambar mengerikan).
+  - Header pill miring `-2deg` `#FFFFFF` teks `#B82B2B` + chip Lucide `ShieldAlert`: **`LARANGAN TEGAS · AAP (2025) & FDA (2024)`**.
+  - Baris atas (`y: 245–660`): 2 kartu bahaya putih bersih berdampingan (`775×385px`, `rx: 24px`, border keliling `2px` `#FDECEC`, nol *left-border stripe*) dengan `crimson-ban-teething.svg`:
+    - **Kartu Kiri (`Ban` Merah):** **`DILARANG: Gel Benzokain`** → sorotan tegas Crimson **`Risiko Methemoglobinemia Fatal`** *(gangguan serius pengangkutan oksigen darah)*.
+    - **Kartu Kanan (`Ban` Merah):** **`DILARANG: Lidokain & Kalung Manik`** → 2 chip bahaya `#FDECEC`: **`Lidokain Topikal`** *(risiko kejang & gangguan jantung)* + **`Kalung Amber / Manik`** *(risiko tercekik / tersedak)*.
+  - Banner bawah penuh (`1580×145px`, `rx: 22px`, fill `#1A2744`, border keliling `2px` `#FCBF10`): **`Tumbuh Gigi ≠ Demam Tinggi / Diare`** — sublabel putih *"Bila muncul demam tinggi atau diare, segera periksa dokter karena kemungkinan infeksi lain"*.
+- **Visual Hero:** `crimson-ban-teething.svg` — siluet tube gel polos & kalung manik dicoret palang Alert Crimson rapi (nol merek dagang, nol visual seram).
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `3:23` Saat VO: *"jangan pernah oleskan gel tumbuh gigi berbahan benzokain... methemoglobinemia fatal"* → Kartu Kiri pop-in, palang `Ban` mengunci, kata **`Methemoglobinemia`** menyala Crimson tegas.
-  - `3:31` Saat VO: *"hindari lidokain topikal, produk belladonna, alkohol, dan kalung amber"* → Kartu Kanan pop-in, 3 chip bahaya muncul berurutan (`stagger 0.25s`).
-  - `3:36` Saat VO: *"tumbuh gigi tidak menyebabkan demam tinggi maupun diare; bila muncul, segera periksa dokter"* → Banner Navy bawah melesat masuk dengan simbol **`≠`** besar Star Yellow.
-- **Sitasi Mikro (`source_on_screen`):** `Sumber: U.S. FDA Consumer Updates (26 Juni 2024) & AAP Section on Oral Health (HealthyChildren.org, 9 Juli 2025)` (`Poppins 24px`, `#FDECEC`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Kamera stabil terkendali (`scale 1.00→1.015`). **Transisi keluar (`3:42.2–3:43.0`):** kedua kartu bahaya melakukan **3D flip (`rotateY 0→180deg`)** membuka panggung tenang **Off-white `#F6F7F4`** untuk `s09`.
-- **Cue Musik & SFX:** Perkusi off sepanjang `s08`, hanya *calm low cello/pad* `-19 dB`; 2 ketukan lembut teredam pada Kartu Kiri & Banner Bawah; musik felt piano hangat kembali saat flip ke `s09`.
+  - `3:14` Saat VO: *"gel tumbuh gigi berbahan benzokain karena berisiko memicu methemoglobinemia fatal"* → Kartu Kiri pop-in, ikon `Ban` mengunci, kata **`Methemoglobinemia`** menyala Crimson tegas.
+  - `3:21` Saat VO: *"lidokain topikal yang berisiko memicu kejang dan gangguan jantung. Hindari juga kalung amber atau manik"* → Kartu Kanan pop-in, kedua chip bahaya menyala berurutan (`stagger 0.3s`).
+  - `3:28` Saat VO: *"tumbuh gigi bukan penyebab demam tinggi atau diare; bila muncul, segera periksa dokter"* → Banner Navy bawah melesat masuk dengan simbol **`≠`** Star Yellow besar.
+- **Sitasi Mikro (`source_on_screen`):** `Sumber: AAP Section on Oral Health (HealthyChildren.org, 2025) & U.S. FDA Consumer Updates (2024)` (`Poppins 24px`, `#FDECEC`, `y: 1018`).
+- **Gerak Kamera & Transisi Morfik:** Kamera mantap terkendali (`scale 1.00→1.015`). **Transisi keluar (`3:34.2–3:35.0`):** kedua kartu bahaya melakukan **3D Perspective Flip (`rotateY 0→180deg`)** membuka panggung tenang **Off-white `#F6F7F4`** untuk `s09`.
+- **Cue Musik & SFX:** Perkusi & marimba off sepanjang `s08`, hanya *calm low cello/pad* `-19 dB`; denyut bass lembut pada Kartu Kiri & Banner Bawah; felt piano hangat kembali saat flip ke `s09`.
 
 ---
 
-### Scene `s09` — Audit 3 Hari di Rumah & 4 Tanda Kapan Harus ke Dokter
-- **Timing & Act:** `3:43–4:11` (`28s`) · Act 4: Langkah Praktis & Kesiapsiagaan Klinis
+### Scene `s09` — Kapan Harus ke Dokter?
+- **Timing & Act:** `3:35–4:00` (`25s`) · Act 4: Kesiapsiagaan Klinis Tanpa Panik
 - **Stage & Layer Permukaan:**
   - Lapis 1: **Off-white** `#F6F7F4`.
-  - Lapis 2: Split aura kiri **Teal Tint** `#D5F1E8` (`opacity 0.5`) & kanan **Crimson Tint** `#FDECEC` (`opacity 0.55`) + dot-grid halus `#E8EBF2`.
+  - Lapis 2: Aura lembut **Crimson Tint** `#FDECEC` (`opacity 0.55`, kanan) + dot-grid halus `#E8EBF2` (`36px`).
 - **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `AUDIT 3H` (`Fredoka 700 tabular-nums`, `240px`, `#1A2744`, `opacity 0.05`).
-  - **Kolom Kiri (`780×730px`, fill `#FFFFFF`, border keliling `2px` `#12977A`, `rx: 24px`, nol *left-border stripe*) — `AUDIT 3 HARI DI RUMAH` (`illo-journal.svg`):**
-    - 4 baris checklist chip Teal: `01 Cek lemak sehat 30–45% & suhu hangat kuku`, `02 Catat kapan diemut vs dilepeh`, `03 Jadwalkan 1 sesi messy play (10–15 mnt)`, `04 Intip mulut & singkirkan gel benzokain/lidokain`.
-  - **Kolom Kanan (`780×730px`, fill `#FDECEC`, border keliling `2px` `#D93B3B`, `rx: 24px`, nol *left-border stripe*) — `KAPAN KE Sp.A / Sp.KGA?` (`AlertTriangle`):**
-    - 4 kartu putih mini: (1) `Demam tinggi / diare / lemas saat tumbuh gigi`, (2) `Bercak putih kapur, lubang, gusi bernanah, atau meringis`, (3) `Mengemut persisten + tersedak / muntah / > 30 menit`, (4) `Menetap > 2 minggu atau BB KIA mendatar/turun`.
-- **Visual Hero:** Split dua papan berdampingan (papan jurnal Teal `Audit 3 Hari` vs papan perisai Alert Crimson `Kapan ke Dokter`) agar Bunda/Ayah tahu persis batas aksi rumah dan batas rujukan medis.
+  - Teks hantu latar: `DOKTER` (`Fredoka 700`, `250px`, `#1A2744`, `opacity 0.05`).
+  - Header pill miring `-2deg` Alert Crimson `#D93B3B` teks putih + chip Lucide `Stethoscope`: **`KAPAN HARUS KE DOKTER (Sp.A / Sp.KGA)?`**.
+  - Grid 2×2 empat kartu putih bersih (`760×285px`, `rx: 24px`, border keliling `2px` `#D93B3B`, nol *left-border stripe*), masing-masing dengan chip angka tint `#FDECEC` & ikon `AlertTriangle`:
+    1. **`01 · Gejala Sakit saat Tumbuh Gigi`:** **Demam tinggi, diare, ruam luas, atau anak tampak lemas**.
+    2. **`02 · Tanda Nyeri Rongga Mulut`:** **Bercak putih kapur, lubang gigi, gusi bengkak bernanah, sariawan luas**, atau anak selalu meringis.
+    3. **`03 · Hambatan Mengunyah Persisten`:** Mengemut hampir tiap makan (**`> 30 menit`**) atau di atas **`10–12 bulan`** sering **tersedak / muntah**.
+    4. **`04 · Durasi & Tren Pertumbuhan`:** Penolakan menetap **`> 2 minggu`** atau **berat badan buku KIA mendatar / turun**.
+- **Visual Hero:** Grid 4 kartu rujukan super terbaca dengan angka kunci (`> 30 menit`, `10–12 bln`, `> 2 minggu`) dalam tipografi `Fredoka 700 tabular-nums` Crimson.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `3:44`–`3:55` Saat VO membacakan 4 langkah Audit 3 Hari → 4 baris Kolom Kiri tercentang satu per satu (`stagger 0.3s`).
-  - `3:56`–`4:10` Saat VO membacakan 4 kriteria ke dokter → Kolom Kanan menyala terukur, 4 kartu alarm muncul sinkron dengan angka **`> 30 mnt`** dan **`> 2 minggu`** ditebalkan.
-- **Sitasi Mikro (`source_on_screen`):** `Checklist & rujukan keselamatan klinis Lesson 2.1 · AAP (2025), AAPD (2025), & evaluasi Sp.A / Sp.KGA` (`Poppins 24px`, `#45557A`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Pan perlahan dari kolom kiri ke kanan. **Transisi keluar (`4:10.2–4:11.0`):** kedua papan menyatu dan menyusut masuk ke kartu jembatan saat latar menyapu gelap (*horizontal whip-wipe*) menjadi **Deep Navy `#0F1A30`** untuk `s10`.
-- **Cue Musik & SFX:** `sfx_wood_tick` 4× di checklist kiri; *low bass pulse* sangat lembut di `3:56`; `sfx_soft_whoosh` ke `s10`.
+  - `3:38` Saat VO: *"tumbuh gigi disertai demam tinggi, diare, atau lemas"* → Kartu `01` pop-in mantap.
+  - `3:43` Saat VO: *"bercak putih kapur, lubang gigi, gusi bernanah, atau anak meringis"* → Kartu `02` pop-in.
+  - `3:49` Saat VO: *"mengemut hampir tiap makan lebih dari tiga puluh menit atau sering tersedak dan muntah"* → Kartu `03` pop-in dengan chip **`> 30 mnt`** menyala.
+  - `3:55` Saat VO: *"penolakan lebih dari dua minggu atau berat badan buku KIA mendatar"* → Kartu `04` pop-in dengan chip **`> 2 Minggu`** & **`Buku KIA`** menyala.
+- **Sitasi Mikro (`source_on_screen`):** `Rujukan keselamatan klinis Lesson 2.1 · Evaluasi Dokter Spesialis Anak (Sp.A) / Dokter Gigi Anak (Sp.KGA)` (`Poppins 24px`, `#45557A`, `y: 1018`).
+- **Gerak Kamera & Transisi Morfik:** Drift halus mengikuti urutan baca kiri-atas → kanan-bawah. **Transisi keluar (`3:59.2–4:00.0`):** keempat kartu menyusut rapi masuk ke samping saat tirai **Horizontal Whip-Wipe** menyapu kanvas menjadi **Deep Navy `#0F1A30`** untuk `s10`.
+- **Cue Musik & SFX:** 4× `sfx_wood_tick` terukur sinkron 4 kartu rujukan; `sfx_soft_whoosh` ke `s10`.
 
 ---
 
 ### Scene `s10` — Penutup & Jembatan ke Lesson 2.2
-- **Timing & Act:** `4:11–4:23` (`12s`) · Act 4: Penutup & Langkah Lanjut
+- **Timing & Act:** `4:00–4:15` (`15s`, termasuk 1.5s hold & tail musik bersih) · Act 4: Penutup & Langkah Lanjut
 - **Stage & Layer Permukaan:**
   - Lapis 1: **Deep Navy** `#0F1A30`.
   - Lapis 2: Dual radial glow **Teal** `#12977A` (`opacity 0.22`, kiri-bawah) & **Star Yellow** `#FCBF10` (`opacity 0.14`, kanan-atas).
 - **Komposisi Layar (`1920×1080`):**
   - Teks hantu latar: `NEXT 2.2` (`Fredoka 700 tabular-nums`, `260px`, `#FFFFFF`, `opacity 0.06`).
   - Pojok kanan-atas: `logo-mark.svg` (`56×56px`).
-  - Tengah-atas (`y: 235`): Headline kinetik besar `Fredoka 700`, `64px`, `#FFFFFF`: **`Piring & Mulut Tercek — Kini Cek Suasana Meja Makan`**.
-  - Tengah-bawah (`y: 470`): 2 kartu aksi sejajar (`rx: 22px`, border keliling `1.5px`, nol *left-border stripe*):
-    - Kiri (`#0E7C64` fill): **`Coba Simulasi Kasus, Mitos vs Fakta & Kuis 2.1`** (`di halaman bacaan`).
-    - Kanan (`#1A2744` fill, border `#12977A`): **`Lanjut: Lesson 2.2 →`** — *Suasana Meja Makan, Emosi, Konsistensi Pengasuh & Matriks 11 Pemicu*.
-- **Visual Hero:** 4 titik centang mini (Area 1–4) berbaris menyala Teal di atas judul, terhubung panah halus ke kartu jembatan `Lesson 2.2`.
+  - Tengah-atas (`y: 225`): 4 titik centang mini Teal (4 hal Lesson 2.1) + headline kinetik `Fredoka 700`, `62px`, `#FFFFFF`: **`Piring & Mulut Nyaman — Kini Cek Meja Makan`**.
+  - Tengah-bawah (`y: 465`): 2 kartu aksi sejajar (`rx: 24px`, border keliling `1.5px`, nol *left-border stripe*):
+    - **Kartu Kiri (`#0E7C64` fill):** **`Coba Mitos vs Fakta, Studi Kasus & Kuis 2.1`** *(di halaman bacaan)*.
+    - **Kartu Kanan (`#1A2744` fill, border `#12977A`) + `illo-video.svg` + `ArrowRight`:** **`Lanjut: Lesson 2.2 →`** — **`Suasana Meja Makan, Screen Time & Pola Pengasuh`**.
+- **Visual Hero:** 4 titik centang Teal berbaris rapi terhubung panah bercahaya Star Yellow menuju kartu jembatan **Lesson 2.2**.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `4:12` Saat VO: *"menu sudah gurih dan gusi nyaman tapi kursi makan tetap ditolak"* → 4 titik centang + headline pop-in.
-  - `4:17` Saat VO: *"lanjut ke Lesson dua titik dua tentang suasana meja makan, emosi, dan kesepakatan pengasuh"* → Kartu kanan `Lesson 2.2` menyala Star Yellow pada tombol panah.
+  - `4:01` Saat VO: *"masakan sudah gurih dan gusinya nyaman, tapi si kecil tetap butuh layar ponsel atau aturan pengasuh bertabrakan"* → 4 titik centang + headline pop-in, ikon `illo-video.svg` berkedip lembut.
+  - `4:08` Saat VO: *"lanjut ke Lesson dua titik dua: Suasana Meja Makan, Screen Time, dan Pola Pengasuh"* → Kartu kanan **`Lesson 2.2`** menyala Star Yellow pada tombol panah.
 - **Sitasi Mikro (`source_on_screen`):** `—` *(penutup & jembatan ke Lesson 2.2)*
-- **Gerak Kamera & Transisi Morfik:** Hold bersih dengan *ambient glow breathing* `0.8s` di akhir sebelum fade audio rapi.
-- **Cue Musik & SFX:** *Warm G-Major chord resolve* + `sfx_chime_clear` di `4:18`; musik tail berakhir halus di `4:23`.
+- **Gerak Kamera & Transisi Morfik:** Hold bersih dengan *ambient glow breathing* `1.2s` sebelum musik berakhir mulus di `4:15`.
+- **Cue Musik & SFX:** Resolusi akor G Mayor penuh + `sfx_chime_warm` di `4:09`; fade-out audio rapi di `4:15`.
 
 ---
 
@@ -378,48 +406,54 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 
 | Angka / Klaim di Video | Cocok dengan MDX (`02-01`)? | Sumber Primer & Kekuatan Bukti | Catatan Kalibrasi |
 | :--- | :--- | :--- | :--- |
-| Penyebab tersering GTM batita adalah faktor non-medis & *inappropriate feeding practice* → Modul 2 mulai dari 5 fondasi non-medis (`2.1–2.5`) sebelum 2 akar medis (`2.6–2.7`) | Ya (100% cocok) | `idai-2015-gtm` (`edukasi_klinis`) | Tetap sertakan disclaimer bahwa gejala berat/menetap memerlukan evaluasi Sp.A / Sp.KGA |
-| Bosan menu monoton, variasi karbo/lauk/warna, suhu hangat kuku; *finger food* aman usia **9–11 bulan** | Ya | `rsa-ugm-2025-gtm` & `idai-2020-nutrisi-bayi-batita` (`edukasi_klinis`) | Suhu nyaman: hangat kuku (tidak terlalu panas menyengat / dingin menggumpal) |
-| Makronutrien MPASI: karbohidrat **35–60%**, protein **10–15%**, **lemak sehat 30–45% total kalori** (`50 g` santan atau `1 sdt` mentega/margarin/minyak per makan); variasi penampilan & rasa | Ya | `idai-2020-nutrisi-bayi-batita` (`edukasi_klinis`) | **WAJIB PISAHKAN:** rempah dapur Nusantara (bawang, daun salam, serai, kaldu rumahan) dibingkai sebagai **kiat kuliner praktis**, BUKAN kutipan verbatim IDAI (2020) |
-| *Scoping review* **21 studi** (dari 1.410 artikel): **52% (11/21)** berfokus pada anak *cerebral palsy*, hanya **1 studi kasus (`n = 1`, 2,5 thn)** anak tipikal, tidak menguji *pocketing*/renyah khusus, **belum ada konsensus baku** | Ya | `wilson-2021-oral-sensorimotor` (`PMC8585681`, `systematic_review`) | Tegaskan cek lapar, tekstur, & suap kecil adalah **strategi praktis harian**, bukan klaim terapi klinis ajaib; *pocketing* persisten butuh evaluasi oromotor |
-| Pilot RCT *messy play* 4 lengan: **100 direkrut, `n = 83` selesai**, usia **18 bln–4 thn**, **5 minggu** di Inggris → meningkatkan penerimaan & kesenangan terhadap **buah** | Ya | `coulthard-2018-sensory-play` (`PMID 29017905`, `rct` pilot) | **WAJIB JUJUR:** studi khusus menguji penerimaan **buah** (bukan sayur, bukan penurunan skor *food neophobia* langsung); dilakukan di luar jam makan |
-| Gigi susu pertama usia **6–10 bulan** (AAP; rata-rata 4–7 bln FDA), lengkap **20 gigi sulung** di usia **3 tahun** | Ya | `aap-healthychildren-2025-teething` (`edukasi_klinis`) & `fda-2024-teething-benzocaine` (`pedoman`) | Solusi aman: **kain lembap dingin (bukan beku keras)**, *teether* karet padat (bukan cairan/kalung *amber*), pijat gusi jari bersih |
-| Larangan keras gel **benzokain** (risiko ***methemoglobinemia* fatal**; tidak efektif karena tersapu air liur) & **lidokain topikal** (kejang, jantung, cedera otak, kematian), *belladonna*, alkohol; **tumbuh gigi TIDAK menyebabkan demam tinggi atau diare** | Ya | `aap-healthychildren-2025-teething` & `fda-2024-teething-benzocaine` (`pedoman`) | Mendapat layar khusus **Alert Crimson Deep (`s08`)** yang tegas dan mudah diingat |
-| Pencegahan karies dini (**ECC**): sikat gigi **2×/hari** pasta fluoride **1.000 ppm** sejak gigi pertama (**sebutir beras `< 3 thn`**, **kacang polong `3–6 thn`**), ***dental home* ≤ 12 bulan** (maks 6 bln pasca erupsi), hindari gula `< 2 thn` & botol malam `> 12 bln` | Ya | `aapd-2025-ecc-policy` (`pedoman`, revisi 2025) | Rujukan lanjutan oromotor & rahang di Lesson 2.4 |
+| Penyebab tersering GTM batita adalah praktik makan harian, bukan penyakit langka; materi adalah edukasi harian (bukan pengganti Sp.A / Sp.KGA) | Ya (100% cocok) | `idai-2015-gtm` (`edukasi_klinis`) | Modul 2 dimulai dari 3 pelajaran harian (`2.1–2.3`) sebelum 1 pelajaran kondisi kesehatan (`2.4`) |
+| Menu monoton memicu bosan; suhu terlalu panas atau dingin menggumpal bikin menolak di suapan pertama | Ya | `rsa-ugm-2025-gtm` (`edukasi_klinis`) | Sajikan hangat kuku dan variasikan karbohidrat & lauk hewani |
+| **Lemak sehat `30–45%` total kalori** (santan, mentega, minyak) + variasi penampilan & rasa agar menu menarik dan padat energi | Ya | `idai-2020-nutrisi-bayi-batita` (`edukasi_klinis`) | **WAJIB PISAHKAN:** rempah dapur alami (bawang, daun salam, serai, jahe, kaldu) dibingkai sebagai **kiat kuliner rumahan**, BUKAN kutipan resmi/verbatim IDAI (2020) |
+| *Messy play* ringan di luar jam makan (meremas potongan **buah matang** tanpa target dimakan) membantu indra anak akrab dengan tekstur basah/licin | Ya | `coulthard-2018-sensory-play` (pilot RCT, `n = 83`, 5 minggu) | **WAJIB JUJUR:** contoh di VO & visual khusus **buah matang** karena studi menguji penerimaan buah (tidak menguji sayur) |
+| Bagan cepat diemut (*pocketing*) vs dilepeh: jeda lapar **`2–3 jam`** & batas **`30 menit`**, perkecil suapan, tambah kuah/lemak; bila menetap + tersedak/muntah → evaluasi oromotor | Ya | `wilson-2021-oral-sensorimotor` (`systematic_review`, 21 studi) | Menyesuaikan tekstur & mengecilkan suapan adalah **kiat praktis harian**, bukan klaim terapi klinis ajaib penyembuh *pocketing* |
+| Setelah MPASI **`6 bulan`**, **sebelum usia `9–10 bulan`** adalah jendela emas mengenalkan makanan bergumpal lunak (*lumpy solids*) lulus **"uji penyet dua jari"**; bila terlanjur lewat tetap bisa dilatih bertahap | Ya | `idai-2020-nutrisi-bayi-batita` & `coulthard-2009-lumpy-solids-alspac` (kohort ALSPAC, `n = 7.821`) | Sifatnya asosiasi risiko jangka panjang, **bukan vonis permanen** — wajib sertakan kalimat penenang untuk orang tua |
+| Mengunyah tepat waktu melatih otot pipi & rahang bertahap serta mengurangi sisa makanan lunak lengket pemicu plak dan gigi berlubang | Ya | `almotairy-2021-food-hardness-chewing`, `ugolini-2025-diet-consistency-crossbite`, `boo-gordillo-2024-nutrition-jaws-pilot` | **JANGAN KLAIM BERLEBIH:** jangan sebut diet lunak pasti menyebabkan gigi berjejal (*crowding*, `p = 0,333`) atau *overjet* |
+| Gigi pertama muncul sekitar **`6–10 bulan`**; redakan aman dengan *teether* karet padat dingin kulkas / kain lembap bersih dingin (**bukan beku keras**) + pijat lembut gusi jari bersih | Ya | `aap-healthychildren-2025-teething` (`edukasi_klinis`) & `fda-2024-teething-benzocaine` (`pedoman`) | Jangan tampilkan es batu atau *teether* beku padat sebagai anjuran |
+| Larangan keras gel **benzokain** (risiko ***methemoglobinemia* fatal**), **lidokain topikal** (risiko kejang & gangguan jantung), dan kalung *amber*/manik; **tumbuh gigi BUKAN penyebab demam tinggi atau diare** | Ya | `aap-healthychildren-2025-teething` & `fda-2024-teething-benzocaine` (`pedoman`) | Wajib tampil di layar khusus **Alert Crimson Deep (`s08`)** |
+| Sikat gigi **`2×/hari` sejak gigi pertama tumbuh** memakai pasta **fluoride `1.000 ppm`** (**sebutir beras `< 3 thn`**, **kacang polong `3–6 thn`**), hindari gula `< 2 thn` & botol tidur malam `> 12 bln`, ***dental home* maksimal `12 bulan`** | Ya | `aapd-2025-ecc-policy` (`pedoman`, revisi 2025) | Nyeri karies dini (bercak putih kapur) sering menyamar menjadi GTM |
+| 4 tanda wajib ke Sp.A / Sp.KGA: demam tinggi/diare/lemas saat tumbuh gigi; bercak putih kapur/lubang/gusi bernanah/meringis; mengemut hampir tiap makan `> 30 menit` atau tersedak/muntah di atas `10–12 bulan`; penolakan `> 2 minggu` atau BB buku KIA mendatar/turun | Ya | Sintesis klinis MDX `02-01` (AAP 2025, AAPD 2025, evaluasi Sp.A / Sp.KGA) | Ditampilkan bersih di `s09` dengan angka kontras tinggi |
 
 ### Daftar Keras DO NOT SAY / DO NOT SHOW (`l-2-1`)
-1. **DILARANG** menyebut rempah dapur Nusantara / *"bumbu aromatik"* sebagai kutipan resmi atau verbatim **IDAI (2020)** — selalu pisahkan tegas antara anjuran IDAI (`lemak 30–45% kalori` + variasi tampilan/rasa) dan kiat kuliner praktis.
-2. **DILARANG** mengklaim makanan renyah "terbukti klinis menyembuhkan *pocketing*" merujuk Wilson et al. (2021; `PMC8585681`).
-3. **DILARANG** mengklaim pilot RCT Coulthard et al. (2018; `n = 83`) membuktikan *messy play* meningkatkan makan **sayur** atau menurunkan skor *food neophobia* secara langsung — khusus menguji **buah**.
-4. **DILARANG** menampilkan benda beku keras (es batu / *teether* beku padat), *teether* cair, kalung *amber*/manik, gel benzokain, lidokain, *belladonna*, atau alkohol sebagai anjuran tumbuh gigi; dan **DILARANG** menyebut demam tinggi atau diare sebagai gejala normal tumbuh gigi.
-5. **DILARANG** menyarankan pasta gigi tanpa fluoride hingga usia 3–4 tahun (bertentangan dengan AAPD 2025 `1.000 ppm` sejak gigi pertama).
-6. **DILARANG** menyebut/menampilkan **merek komersial apa pun**, **maskot**, **wajah/karakter manusia**, **emoji**, atau ***left-border stripe*** pada kartu UI.
+
+1. **DILARANG** menjejali VO dengan deretan nama peneliti, *aOR*, *p-value*, atau statistik studi mentah (biarkan rincian metodologi tetap di bagian *Dasar Ilmiah* bacaan MDX; VO harus tetap hangat, empatik, dan mudah dipahami Bunda dan Ayah).
+2. **DILARANG** mengklaim rempah dapur alami sebagai kutipan resmi/verbatim **IDAI (2020)** — pisahkan tegas anjuran IDAI (`lemak sehat 30–45% kalori` + variasi menu) dari **kiat kuliner rumahan**.
+3. **DILARANG** mengklaim *messy play* terbukti meningkatkan makan **sayur** berdasarkan Coulthard et al. (2018) — studi khusus menguji **buah**.
+4. **DILARANG** mengklaim tekstur tertentu "terbukti klinis menyembuhkan *pocketing*" atau membuat orang tua yang terlanjur lewat usia `10 bulan` merasa bersalah / panik (selalu bingkai sebagai hal yang tetap bisa dilatih bertahap).
+5. **DILARANG** mengklaim makanan lunak "pasti menyebabkan gigi berjejal (*crowding*) atau *overjet*/*tonggos*" (bertentangan dengan temuan nol-signifikansi pada Ugolini 2025 & Boo Gordillo 2024).
+6. **DILARANG** menganjurkan benda beku keras, gel benzokain, lidokain topikal, atau kalung *amber*/manik saat tumbuh gigi, dan **DILARANG** menyebut demam tinggi atau diare sebagai gejala wajar tumbuh gigi.
+7. **DILARANG** menyarankan pasta gigi non-fluoride hingga usia 3 tahun (bertentangan dengan pedoman AAPD 2025 `1.000 ppm` sejak gigi pertama).
+8. **DILARANG** menggunakan kata singkatan informal sapaan orang tua, merek komersial apa pun, **maskot**, **wajah/karakter manusia**, **emoji**, atau ***left-border stripe*** pada kartu UI.
 
 ---
 
 ## 6. Brief Thumbnail / Poster (`1920×1080`) & Peta Saran `<Timestamp />` MDX
 
 ### Brief Thumbnail / Poster (`/videos/l-2-1.jpg` · `1920×1080`)
-- **Latar & Kontras:** Deep Navy `#0F1A30` dengan radial glow Teal `#12977A` di kanan, Star Yellow `#FCBF10` tipis di kiri-bawah, dan angka hantu `2.1` (`opacity 0.08`).
-- **Zona Kiri (`x: 110–980`):**
+- **Latar & Kontras:** Deep Navy `#0F1A30` dengan radial glow Teal `#12977A` di kanan, Star Yellow `#FCBF10` halus di kiri-bawah, serta angka hantu `2.1` (`opacity 0.08`).
+- **Zona Kiri (`x: 110–990`):**
   - Pill atas miring `-2deg`: `MODUL 2 · LESSON 2.1` (Teal `#12977A` teks putih, `Poppins 600 28px`).
-  - Judul utama (`Fredoka 700`, `96px`, 3 baris, terbaca jelas pada skala kecil `320×180`):
-    - Baris 1: **`RASA, SENSORI`** (`#FCBF10`)
+  - Judul utama (`Fredoka 700`, `92px`, 3 baris, terbaca tajam pada skala kecil `320×180`):
+    - Baris 1: **`RASA, TEKSTUR`** (`#FCBF10`)
     - Baris 2: **`& TUMBUH GIGI`** (`#FFFFFF`)
-    - Baris 3: **`PEMICU GTM #1`** (`#D5F1E8`)
-  - Sub-pill bawah (`#FDECEC` fill, `#B82B2B` teks, `Poppins 600 28px`): `Pocketing · Messy Play · Larangan Benzokain`.
-- **Zona Kanan (`x: 1020–1810`):** Komposisi flat-vector kontras tinggi: donat lemak sehat `30–45%` + nampan buah sensori + ikon kain dingin vs siluet gel dicoret Alert Crimson (100% geometris bersih).
+    - Baris 3: **`CEK PIRING & MULUT`** (`#D5F1E8`)
+  - Sub-pill bawah (`#FDECEC` fill, `#B82B2B` teks, `Poppins 600 28px`): `Lemak 30–45% · Naik Tekstur <10 Bln · Tanpa Gel Benzokain`.
+- **Zona Kanan (`x: 1030–1810`):** Komposisi flat-vector kontras tinggi: cincin lemak sehat `30–45%` + kubus lunak "Uji Penyet Dua Jari" + ikon kain dingin vs siluet tube gel polos dicoret Alert Crimson (100% geometris bersih).
 - **Branding:** `logo-mark.svg` KidoMido di pojok kanan-atas (`64×64px`). **Nol wajah manusia, nol maskot, nol emoji, nol left-border stripe.**
 
-### Peta Saran `<Timestamp />` untuk `content/modul-02/02-01-pemicu-non-medis-sensori-gigi.mdx`
+### Peta Saran `<Timestamp />` untuk `content/modul-02/02-01-rasa-tekstur-oromotor-gigi.mdx`
 *(Saran penempatan setelah video dirender — jangan mengubah file MDX pada tahap brief produksi ini)*
 
-| Bagian / Heading MDX | Saran Tag `<Timestamp />` | Konteks Sinkronisasi |
+| Bagian / Heading MDX (`02-01-rasa-tekstur-oromotor-gigi.mdx`) | Saran Tag `<Timestamp />` | Konteks Sinkronisasi |
 | :--- | :--- | :--- |
-| Tepat di atas `<Diagram title="Peta Investigasi Lesson 2.1...">` | `<Timestamp t="0:29" label="Lihat peta 4 area dekat piring & mulut di video" />` | `s02` — Peta 4 kuadran pembuka Lesson 2.1 |
-| `## 1. Bosan Menu, Suhu Makanan & Rasa MPASI Terlalu Hambar` | `<Timestamp t="0:44" label="Simak porsi lemak 30–45% IDAI & kiat rempah Nusantara" />` | `s03` — Donat makronutrien IDAI 2020 vs kiat kuliner |
-| `## 2. Makanan Diemut (Pocketing) vs Dilepeh` | `<Timestamp t="1:24" label="Audit bukti Wilson (2021) & bagan cepat diemut vs dilepeh" />` | `s04`–`s05` — Kejujuran `52%` CP & triase cepat meja makan |
-| `## 3. Kepekaan Sensori & Messy Play di Luar Jam Makan` | `<Timestamp t="2:15" label="Hasil pilot RCT messy play Coulthard (2018; n = 83)" />` | `s06` — Eksplorasi buah tanpa tekanan di luar jam makan |
-| `## 4. Tumbuh Gigi (Teething) yang Aman & Kenyamanan Rongga Mulut` | `<Timestamp t="2:44" label="Cara aman teething & protokol gigi AAPD 2025" />` | `s07` — Kain lembap dingin & pasta 1.000 ppm |
-| Tepat di atas `<Callout type="warning" title="Peringatan Keras AAP (2025) & FDA (2024)...">` | `<Timestamp t="3:22" label="Peringatan keras larangan gel benzokain & lidokain" />` | `s08` — Layar Alert Crimson risiko *methemoglobinemia* |
-| `## Coba di Rumah: Audit 3 Hari Piring, Sensori & Mulut` | `<Timestamp t="3:43" label="Ringkasan Audit 3 Hari & 4 tanda wajib ke dokter" />` | `s09` — Checklist rumah + rujukan Sp.A / Sp.KGA |
+| Tepat di bawah `<Callout type="story" title="Sebelum panik memikirkan penyakit berat, cek dulu isi piring dan mulutnya">` | `<Timestamp t="0:26" label="Lihat peta 4 hal dekat piring & mulut di video" />` | `s02` — Peta 4 kuadran pembuka Lesson 2.1 |
+| `## 1. Bosan Rasa, Suhu, atau Menu Terlalu Hambar` | `<Timestamp t="0:41" label="Simak lemak sehat 30–45% IDAI, rempah rumahan & messy play buah" />` | `s03` — Cincin lemak sehat IDAI 2020 & kiat dapur |
+| `## 2. Makanan Diemut (*Pocketing*) vs Dilepeh` | `<Timestamp t="1:17" label="Lihat bagan cepat membedakan diemut vs dilepeh" />` | `s04` — Diagram 2 jalur cepat di meja makan |
+| `## 3. Kenapa Naik Tekstur Tepat Waktu Penting untuk Mengunyah & Gigi?` | `<Timestamp t="1:45" label="Pahami jendela emas <9–10 bulan, 3 manfaat & penenang bila lewat" />` | `s05`–`s06` — Uji penyet dua jari, 3 manfaat, & pelukan tanpa panik |
+| `## 4. Tumbuh Gigi yang Aman & Kesehatan Rongga Mulut` | `<Timestamp t="2:37" label="Cara aman tenangkan gusi & sikat gigi 2×/hari 1.000 ppm" />` | `s07` — *Teether*/kain dingin bersih & protokol AAPD 2025 |
+| Tepat di atas `<Callout type="warning" title="Larangan Tegas: Hindari Gel Benzokain/Lidokain & Waspadai Demam Tinggi">` | `<Timestamp t="3:12" label="Peringatan tegas larangan gel benzokain & lidokain (AAP/FDA)" />` | `s08` — Layar Alert Crimson risiko *methemoglobinemia* & bukan demam tinggi/diare |
+| Tepat di atas `<Callout type="doctor" title="Kapan Harus ke Dokter?">` | `<Timestamp t="3:35" label="Cek 4 tanda kapan si kecil harus segera ke dokter" />` | `s09` — Grid 4 tanda rujukan Sp.A / Sp.KGA |

@@ -1,10 +1,10 @@
 # Master Video Production Playbook & Index — Kursus Anti-GTM KidoMido
 
-Dokumen ini adalah pusat kendali untuk memproduksi **26 video lesson** Kursus Anti-GTM KidoMido satu per satu secara konsisten — baik memakai **HyperFrames** (HTML + CSS + GSAP `1920×1080`, 30 fps) maupun studio motion graphic (*After Effects / DaVinci / Motion*).
+Dokumen ini adalah pusat kendali untuk memproduksi **11 video inti** Kursus Anti-GTM KidoMido (dari total **21 unit**: **11 unit video inti + 10 unit panduan interaktif tanpa video**) satu per satu secara konsisten — baik memakai **HyperFrames** (HTML + CSS + GSAP `1920×1080`, 30 fps) maupun studio motion graphic (*After Effects / DaVinci / Motion*).
 
-- **Total Video:** **26 video** (`l-0-0` s.d. `l-6-0`, dengan Modul 2 berstruktur **70:30 — 5 Non-Medis `2.1–2.5` → 2 Medis `2.6–2.7`**)
-- **Total Adegan (*Scenes*):** **258 scene**
-- **Total Naskah VO:** **14.315 kata** (`~110 menit 04 detik` / `~1,83 jam` total durasi pada ritme hangat `~130 kata/menit`)
+- **Total Video Inti:** **11 video** (`l-0-0`, `l-1-1`, `l-1-2`, `l-2-1`, `l-2-2`, `l-2-3`, `l-3-1`, `l-3-2`, `l-4-1`, `l-4-2`, `l-5-1`)
+- **Total Adegan (*Scenes*):** **109 scene**
+- **Total Naskah VO:** **5.992 kata** (`~46 menit 04 detik` / `~0,77 jam` total durasi pada ritme hangat `~130 kata/menit`)
 - **Kelengkapan per Folder (`videos/l-X-Y/`):**
   1. `PRODUCTION-BRIEF.md` (`40–56 KB` per video) — Kartu produksi, Visual DNA, panduan pelafalan, arahan suara & CLI TTS, desain musik/SFX, *Director's Read* VO beranotasi, *Shot Sheet* scene-by-scene lengkap (`1920×1080`, hex Palette v1.1, spesifikasi SVG & grafik data, kinetic word-sync, sitasi mikro di layar, transisi morfik nol *fade-slide*), guardrail akurasi medis + tabel verifikasi angka, brief thumbnail `1920×1080`, dan peta saran `<Timestamp />` MDX.
   2. `vo-script.txt` — **100% plain text bersih siap rekam / TTS** (tanpa `#`, `[...]`, markdown, atau emoji; paragraf dipisah baris kosong tepat per scene; angka & satuan ditulis ramah telinga).
@@ -24,7 +24,7 @@ Dokumen ini adalah pusat kendali untuk memproduksi **26 video lesson** Kursus An
 | **Alert Crimson (Khusus Red Flags & IGD)** | `#D93B3B` · `#B82B2B` · `#FDECEC` | **Hanya** untuk tanda bahaya klinis/pertumbuhan, larangan bahaya, & Kapan ke Dokter |
 | **Off-White (Kanvas Terang)** | `#F6F7F4` · `#FFFFFF` | Kanvas utama terang, kartu instrumen, tabel/grafik bersih |
 
-### Aturan Visual & Motion Keras (Berlaku untuk Seluruh 26 Video)
+### Aturan Visual & Motion Keras (Berlaku untuk Seluruh 11 Video Inti)
 1. **Resolusi & Frame Rate:** `1920×1080`, `30 fps`, *safe area* tipografi `96px` horizontal × `72px` vertikal agar terbaca nyaman di layar HP (mayoritas orang tua menonton dari HP).
 2. **Tipografi:** **Fredoka** (`600`–`700`, sentence-case display kinetik + `font-variant-numeric: tabular-nums` wajib untuk angka/grafik) + **Poppins** (`400`–`600`, label instrumen & sitasi mikro `24px–28px` di pojok bawah layar). File font: `public/fonts/Fredoka.woff2`.
 3. **Nol Maskot, Nol Wajah/Karakter Manusia, Nol Emoji, Nol *Left-Border Stripe*:** Kehangatan dibangun dari objek flat-vector SVG (mangkuk, sendok, Buku KIA, grafik, gelas ukur, kursi makan, stetoskop datar, dsb.), ikon Lucide `stroke-width: 2px` dalam **chip lingkaran tint-100**, serta aset brand siap pakai di `public/brand/` (`logo-mark.svg` + 15 `illo-*.svg`).
@@ -57,7 +57,7 @@ Untuk setiap video `videos/l-X-Y/`:
    - Ikuti **Bagian 4 (Shot Sheet)** di `PRODUCTION-BRIEF.md` untuk komposisi, hex, aset SVG, pemicu *kinetic word-sync*, sitasi layar, dan transisi morfik.
    - Cek **Bagian 5 (Guardrail Akurasi Medis & DO NOT SAY/SHOW)** sebelum *final export*.
 4. **Export & Integrasi ke Platform Web (`public/videos/`):**
-   - Simpan hasil render ke jalur yang sudah terhubung di frontmatter seluruh 26 `.mdx`:
+   - Simpan hasil render ke jalur yang sudah terhubung di frontmatter seluruh 11 unit video `.mdx`:
      - HTML generatif (bila memakai HyperFrames): `public/videos/l-X-Y/index.html`
      - Video MP4 (`H.264`, `1920×1080`, `30 fps`, AAC stereo `-14 LUFS`): `public/videos/l-X-Y.mp4`
      - Subtitle: `public/videos/l-X-Y.vtt`
@@ -73,65 +73,54 @@ Untuk setiap video `videos/l-X-Y/`:
 | **IDAI** | "i-de-a-i" (atau "Ikatan Dokter Anak Indonesia" pada penyebutan pertama) | Hampir semua video |
 | **WHO / AAP / AAPD / ESPGHAN / NASPGHAN / NIAID / IAUI** | "we-ha-o", "a-a-pe", "a-a-pe-de", "es-pe-gan", "nas-pe-gan", "ni-aid", "i-a-u-i" | M1–M5 |
 | **Food Neophobia** | "fud ni-o-fo-bi-a" | `1.1`, `4.4` |
-| **Mindless Eating** | "maind-les i-ting" | `1.4` |
-| **Weight Faltering / Growth Faltering** | "weit fol-te-ring" / "grot fol-te-ring" | `1.3`, `5.1`, `5.3` |
-| **Ghrelin** | "gre-lin" | `2.6` |
-| **APSS / CMPA** | "a-pe-es-es" (Alergi Protein Susu Sapi) | `2.6`, `4.3` |
-| **mBSFS-C** | "em-be-es-ef-es-se" (skala feses anak 5 tipe) | `2.6`, `4.3`, `5.3`, `6.0` |
-| **Stool Withholding** | "stul wit-hol-ding" | `2.6` |
-| **GER / GERD / Sandifer Syndrome** | "ger", "gerd", "sen-di-fer sin-drom" | `2.6`, `5.3` |
-| **Fimosis / Laringomalasia / Stridor / Silent Aspiration** | "fi-mo-sis", "la-ri-ngo-ma-la-si-a", "stri-dor", "sai-lent as-pi-rei-syen" | `2.7`, `5.1` |
-| **Pocketing / Messy Play** | "po-ke-ting", "me-si plei" | `1.1`, `2.1`, `2.2` |
-| **Benzocaine / Methemoglobinemia** | "ben-zo-kain", "met-he-mo-glo-bi-ne-mi-a" | `2.1`, `4.5`, `5.2` |
+| **Mindless Eating** | "maind-les i-ting" | `2.2` |
+| **Weight Faltering / Growth Faltering** | "weit fol-te-ring" / "grot fol-te-ring" | `5.1` |
+| **Pocketing / Messy Play** | "po-ke-ting", "me-si plei" | `1.1`, `2.1` |
+| **Benzocaine / Methemoglobinemia** | "ben-zo-kain", "met-he-mo-glo-bi-ne-mi-a" | `2.1` |
 | **Grazing / Self-Regulation** | "grei-zing", "self-re-gyu-lei-syen" | `2.3`, `4.1` |
-| **PFD / Infantile Anorexia / PTFD** | "pe-ef-de" (*Pediatric Feeding Disorder*), "in-fan-tail a-no-rek-si-a", "pe-te-ef-de" | `2.5`, `5.3`, `6.0` |
-| **Lumpy Solids / ALSPAC / Masseter / Posterior Crossbite** | "lam-pi so-lids", "al-spak", "ma-se-ter", "pos-te-ri-or kros-bait" | `2.4`, `3.2` |
-| **Early Satiety / Double Protein** | "er-li se-tai-e-ti", "da-bel pro-tein" | `2.6`, `3.3` |
-| **LEAP / LEAP-On / EAT / APAPARI** | "lip", "lip-on", "it", "a-pa-pa-ri" | `3.4` |
-| **sDOR (Ellyn Satter)** | "es-de-o-er" / "e-lin se-ter" | `2.2`, `4.2`, `6.0` |
-| **Food Chaining / Repeated Exposure / USDA NESR** | "fud cei-ning", "ri-pi-ted eks-po-syur", "yu-es-de-a nes-er" | `4.4`, `6.0` |
-| **ECC / Dental Home / Fluoride 1.000 ppm** | "i-si-si", "den-tal hom", "flu-o-raid seribu pe-pe-em" | `2.1`, `2.4`, `4.5`, `5.2` |
-| **Disfagia / NICE NG75 / Sp.KGA / Sp.KFR** | "dis-fa-gi-a", "nais en-ge tujuh lima", "dokter gigi spesialis anak", "dokter rehabilitasi medik" | `5.1`, `5.2`, `5.3` |
+| **PFD (Pediatric Feeding Disorder)** | "pe-ef-de" | `2.3` |
+| **Lumpy Solids / ALSPAC** | "lam-pi so-lids", "al-spak" | `2.1`, `3.2` |
+| **sDOR (Ellyn Satter)** | "es-de-o-er" / "e-lin se-ter" | `2.2`, `4.2` |
+| **ECC / Dental Home / Fluoride 1.000 ppm** | "i-si-si", "den-tal hom", "flu-o-raid seribu pe-pe-em" | `2.1` |
+| **Disfagia / NICE NG75** | "dis-fa-gi-a", "nais en-ge tujuh lima" | `5.1` |
 
 ---
 
-## 4. Indeks Lengkap 26 Video Produksi (`videos/l-0-0/` s.d. `l-6-0/`)
+## 4. Indeks 11 Video Inti Produksi
 
 | ID | Folder | Judul Lesson | Scene | Kata VO | Est. Durasi (`~130 WPM`) | Brief (`KB`) | Berkas Siap Pakai |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| **0.0** | `l-0-0` | Trailer & Cara Belajar | 9 | 367 | `2:49` | `41.8 KB` | `videos/l-0-0/PRODUCTION-BRIEF.md` · `videos/l-0-0/vo-script.txt` |
-| **1.1** | `l-1-1` | Apa itu GTM? Normal vs Bermasalah | 9 | 502 | `3:52` | `41.3 KB` | `videos/l-1-1/PRODUCTION-BRIEF.md` · `videos/l-1-1/vo-script.txt` |
+| **0.0** | `l-0-0` | Trailer & Cara Belajar | 9 | 369 | `2:50` | `41.8 KB` | `videos/l-0-0/PRODUCTION-BRIEF.md` · `videos/l-0-0/vo-script.txt` |
+| **1.1** | `l-1-1` | Apa itu GTM? Normal vs Bermasalah | 9 | 501 | `3:51` | `41.3 KB` | `videos/l-1-1/PRODUCTION-BRIEF.md` · `videos/l-1-1/vo-script.txt` |
 | **1.2** | `l-1-2` | Tiga Jebakan Pengasuhan | 10 | 499 | `3:50` | `44.8 KB` | `videos/l-1-2/PRODUCTION-BRIEF.md` · `videos/l-1-2/vo-script.txt` |
-| **1.3** | `l-1-3` | Data Epidemiologi & Kenapa GTM Serius | 10 | 497 | `3:49` | `43.0 KB` | `videos/l-1-3/PRODUCTION-BRIEF.md` · `videos/l-1-3/vo-script.txt` |
-| **1.4** | `l-1-4` | Screen Time & Makan Pasif | 9 | 461 | `3:33` | `40.3 KB` | `videos/l-1-4/PRODUCTION-BRIEF.md` · `videos/l-1-4/vo-script.txt` |
-| **1.5** | `l-1-5` | Feeding Rules: Data Penerapannya di Indonesia | 9 | 449 | `3:27` | `41.5 KB` | `videos/l-1-5/PRODUCTION-BRIEF.md` · `videos/l-1-5/vo-script.txt` |
-| **2.1** | `l-2-1` | Rasa, Tekstur, Sensori & Tumbuh Gigi | 10 | 570 | `4:23` | `49.5 KB` | `videos/l-2-1/PRODUCTION-BRIEF.md` · `videos/l-2-1/vo-script.txt` |
-| **2.2** | `l-2-2` | Suasana Meja Makan, Emosi & Konsistensi Pengasuh | 10 | 580 | `4:28` | `49.0 KB` | `videos/l-2-2/PRODUCTION-BRIEF.md` · `videos/l-2-2/vo-script.txt` |
-| **2.3** | `l-2-3` | Sinyal Lapar–Kenyang Rusak: Grazing, Kontrol & Overfeeding Susu | 11 | 605 | `4:39` | `54.7 KB` | `videos/l-2-3/PRODUCTION-BRIEF.md` · `videos/l-2-3/vo-script.txt` |
-| **2.4** | `l-2-4` | Oromotor, Keterlambatan Tekstur & Kesehatan Gigi-Mulut | 10 | 646 | `4:58` | `50.3 KB` | `videos/l-2-4/PRODUCTION-BRIEF.md` · `videos/l-2-4/vo-script.txt` |
-| **2.5** | `l-2-5` | Peta Perilaku Makan: Picky Eater vs Problem Feeder & PFD | 11 | 666 | `5:07` | `54.1 KB` | `videos/l-2-5/PRODUCTION-BRIEF.md` · `videos/l-2-5/vo-script.txt` |
-| **2.6** | `l-2-6` | Anemia Defisiensi Besi (ADB) & Saluran Cerna (APSS, Konstipasi, GERD) | 11 | 629 | `4:50` | `53.0 KB` | `videos/l-2-6/PRODUCTION-BRIEF.md` · `videos/l-2-6/vo-script.txt` |
-| **2.7** | `l-2-7` | ISK/Fimosis & Laringomalasia | 10 | 561 | `4:19` | `45.8 KB` | `videos/l-2-7/PRODUCTION-BRIEF.md` · `videos/l-2-7/vo-script.txt` |
+| **2.1** | `l-2-1` | Rasa, Tekstur, Oromotor & Tumbuh Gigi | 10 | 555 | `4:16` | `53.5 KB` | `videos/l-2-1/PRODUCTION-BRIEF.md` · `videos/l-2-1/vo-script.txt` |
+| **2.2** | `l-2-2` | Suasana Meja Makan, Screen Time & Pola Pengasuh | 10 | 587 | `4:31` | `60.2 KB` | `videos/l-2-2/PRODUCTION-BRIEF.md` · `videos/l-2-2/vo-script.txt` |
+| **2.3** | `l-2-3` | Sinyal Lapar–Kenyang, Susu Berlebih & Pola Perilaku Anak | 10 | 592 | `4:33` | `54.8 KB` | `videos/l-2-3/PRODUCTION-BRIEF.md` · `videos/l-2-3/vo-script.txt` |
 | **3.1** | `l-3-1` | Empat Pilar MPASI WHO & IDAI | 10 | 570 | `4:23` | `46.1 KB` | `videos/l-3-1/PRODUCTION-BRIEF.md` · `videos/l-3-1/vo-script.txt` |
 | **3.2** | `l-3-2` | Tangga Tekstur, Frekuensi & Porsi per Usia | 10 | 619 | `4:46` | `45.1 KB` | `videos/l-3-2/PRODUCTION-BRIEF.md` · `videos/l-3-2/vo-script.txt` |
-| **3.3** | `l-3-3` | Kepadatan Energi & Komposisi Menu | 10 | 612 | `4:42` | `47.3 KB` | `videos/l-3-3/PRODUCTION-BRIEF.md` · `videos/l-3-3/vo-script.txt` |
-| **3.4** | `l-3-4` | Pengenalan Alergen Dini | 10 | 606 | `4:40` | `48.5 KB` | `videos/l-3-4/PRODUCTION-BRIEF.md` · `videos/l-3-4/vo-script.txt` |
 | **4.1** | `l-4-1` | Tiga Pilar Feeding Rules & Ergonomi Duduk | 10 | 533 | `4:06` | `45.6 KB` | `videos/l-4-1/PRODUCTION-BRIEF.md` · `videos/l-4-1/vo-script.txt` |
 | **4.2** | `l-4-2` | Division of Responsibility + Protokol 7 Langkah | 11 | 560 | `4:18` | `47.2 KB` | `videos/l-4-2/PRODUCTION-BRIEF.md` · `videos/l-4-2/vo-script.txt` |
-| **4.3** | `l-4-3` | Food Journaling & Skala BAB mBSFS-C | 10 | 579 | `4:27` | `45.3 KB` | `videos/l-4-3/PRODUCTION-BRIEF.md` · `videos/l-4-3/vo-script.txt` |
-| **4.4** | `l-4-4` | Food Chaining & Paparan Berulang | 10 | 547 | `4:12` | `44.1 KB` | `videos/l-4-4/PRODUCTION-BRIEF.md` · `videos/l-4-4/vo-script.txt` |
-| **4.5** | `l-4-5` | Latihan Oromotor & Kebersihan Gigi-Mulut | 10 | 555 | `4:16` | `46.9 KB` | `videos/l-4-5/PRODUCTION-BRIEF.md` · `videos/l-4-5/vo-script.txt` |
 | **5.1** | `l-5-1` | Red Flags Pertumbuhan & Klinis | 10 | 607 | `4:40` | `56.3 KB` | `videos/l-5-1/PRODUCTION-BRIEF.md` · `videos/l-5-1/vo-script.txt` |
-| **5.2** | `l-5-2` | Evaluasi Gigi & Rongga Mulut (Dental Home) | 9 | 507 | `3:54` | `47.2 KB` | `videos/l-5-2/PRODUCTION-BRIEF.md` · `videos/l-5-2/vo-script.txt` |
-| **5.3** | `l-5-3` | Jalur Kolaborasi Multidisiplin | 10 | 573 | `4:24` | `52.0 KB` | `videos/l-5-3/PRODUCTION-BRIEF.md` · `videos/l-5-3/vo-script.txt` |
-| **6.0** | `l-6-0` | Rencana Aksi 14 Hari + Post-Test + Sertifikat | 9 | 415 | `3:12` | `45.2 KB` | `videos/l-6-0/PRODUCTION-BRIEF.md` · `videos/l-6-0/vo-script.txt` |
-| **TOTAL** | **26 folder** | **Seluruh Kurikulum Kursus Anti-GTM** | **258** | **14.315** | **110:04 (~1,83 jam)** | **~1,20 MB** | **52 berkas inti terverifikasi (0 pelanggaran guardrail)** |
+| **TOTAL** | **11 folder inti** | **11 Video Inti Kursus Anti-GTM** | **109** | **5.992** | **46:04 (~0,77 jam)** | **~0,52 MB** | **22 berkas inti terverifikasi (0 pelanggaran guardrail)** |
+
+### Unit Panduan Interaktif (Tanpa Video di Versi Rilis)
+Sepuluh unit berikut berformat **Panduan Interaktif & Alat Praktik** langsung di platform web (tanpa kotak video):
+- **`1.3`** Kenapa GTM Perlu Ditangani Serius *(arsip brief opsional tersimpan di `videos/l-1-3/`)*
+- **`2.4`** Kondisi Kesehatan yang Sering Menyamar Jadi GTM *(panduan skrining interaktif murni)*
+- **`3.3`** Kepadatan Energi & Komposisi Menu *(arsip brief opsional di `videos/l-3-3/`)*
+- **`3.4`** Pengenalan Alergen Dini *(arsip brief opsional di `videos/l-3-4/`)*
+- **`4.3`** Food Journaling & Skala BAB mBSFS-C *(arsip brief opsional di `videos/l-4-3/`)*
+- **`4.4`** Food Chaining & Paparan Berulang *(arsip brief opsional di `videos/l-4-4/`)*
+- **`4.5`** Latihan Oromotor & Kebersihan Gigi-Mulut *(arsip brief opsional di `videos/l-4-5/`)*
+- **`5.2`** Evaluasi Gigi & Rongga Mulut (Dental Home) *(arsip brief opsional di `videos/l-5-2/`)*
+- **`5.3`** Jalur Kolaborasi Tenaga Kesehatan *(arsip brief opsional di `videos/l-5-3/`)*
+- **`6.0`** Rencana Aksi 14 Hari + Post-Test + Sertifikat *(arsip brief opsional di `videos/l-6-0/`)*
 
 ---
 
-## 5. Hasil Audit Otomatis Lintas 52 Berkas (2026-12-15 · Pasca-Restrukturisasi Modul 2 70:30)
+## 5. Hasil Audit Otomatis Lintas 22 Berkas Video Inti (2026-12-16)
 
-- **Kelengkapan:** `26/26` `PRODUCTION-BRIEF.md` (`40,3–56,3 KB` per video) dan `26/26` `vo-script.txt` tersedia & non-kosong (`l-2-8` telah diringkas & dilebur utuh tanpa kehilangan satu pun klaim ilmiah).
-- **Kebersihan TTS (`vo-script.txt`):** `0` karakter markdown (`#`, `[`, `]`, `*`, `_`, backtick, `<`, `>`, `%`), `0` emoji, pemisahan paragraf tepat `258` adegan, satuan diucapkan ramah telinga, konsisten menyapa **`Bunda dan Ayah`** (`0` `Bun/Ayah`).
-- **Akurasi Medis & Etika:** `0` klaim nasional `60,3%` / `41,9%` di VO, `0` sitasi keliru `PMC7272047` (Ghrayeb dewasa), `0` klaim median tak terverifikasi `5 → 20,5` Fishbein di VO, `0` merek produk komersial, `0` maskot/wajah manusia/emoji, dan seluruh 26 brief dilengkapi `source_on_screen`, tabel verifikasi angka, `DO NOT SAY/SHOW`, perintah CLI `tts-openrouter.mjs`, brief thumbnail `1920×1080`, serta peta estimasi `<Timestamp />`.
-- **Urutan Produksi yang Disarankan:** Mulai dari **`l-0-0` (Trailer)** → **`l-1-1` (Preview Gratis)** sebagai *golden master* template visual HyperFrames, lalu lanjut berurutan Modul 1 → Modul 5 → Penutup `l-6-0`.
+- **Kelengkapan:** `11/11` `PRODUCTION-BRIEF.md` (`41,3–60,2 KB` per video) dan `11/11` `vo-script.txt` tersedia & non-kosong.
+- **Kebersihan TTS (`vo-script.txt`):** `0` karakter markdown (`#`, `[`, `]`, `*`, `_`, backtick, `<`, `>`, `%`), `0` emoji, pemisahan paragraf tepat `109` adegan, satuan diucapkan ramah telinga, konsisten menyapa **`Bunda dan Ayah`** (`0` `Bun/Ayah`, `0` `"detektif"`).
+- **Akurasi Medis & Etika:** `0` klaim nasional `60,3%` / `41,9%` di VO, `0` sitasi keliru `PMC7272047` (Ghrayeb dewasa), `0` merek produk komersial, `0` maskot/wajah manusia/emoji, dan seluruh 11 brief dilengkapi `source_on_screen`, tabel verifikasi angka, `DO NOT SAY/SHOW`, perintah CLI `tts-openrouter.mjs`, brief thumbnail `1920×1080`, serta peta estimasi `<Timestamp />`.
+- **Urutan Produksi yang Disarankan:** **`l-1-1` (Preview Gratis)** → **`l-0-0` (Trailer)** → **`l-1-2`** → **`l-2-1` s.d. `l-2-3`** → **`l-3-1` & `l-3-2`** → **`l-4-1` & `l-4-2`** → **`l-5-1`**.
