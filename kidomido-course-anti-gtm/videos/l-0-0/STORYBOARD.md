@@ -1,5 +1,7 @@
 # Storyboard — Lesson 0.0: Trailer & Cara Belajar (Kidomido Course Anti-GTM)
 
+> **Catatan Sinkronisasi (Prinsip *Voice Guides, Visual Details*):** Dokumen ini adalah arsip storyboard konsep awal. Naskah VO natural terbaru (`399 kata` · target `3:03`), timing scene final (`s01`–`s09`), serta spesifikasi **Detail Visual di Luar VO (Balanced Presentation)** mengacu penuh pada [PRODUCTION-BRIEF.md](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-0-0/PRODUCTION-BRIEF.md) dan [vo-script.txt](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-0-0/vo-script.txt).
+
 ## Style Brief (HyperFrames Kinetic × Motion Graphic × Data Explainer — Palette v1.1 "Teal Kalem")
 
 - **Resolusi & Mesin:** `1920×1080`, 30 fps, HTML + CSS + GSAP 3 (`window.__timelines`), 100% orisinal untuk Kursus Anti-GTM Kidomido.
