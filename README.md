@@ -1,6 +1,6 @@
 # Kidomido — Design System & Platform Kelas Parenting (Kursus Anti-GTM)
 
-Repositori terpadu **Kidomido Kelas Parenting** berisi Master Design System v1.1 ("Teal Kalem"), platform web kursus multi-kelas (*a la carte*, beli terpisah per kelas), kurikulum & 26 materi bacaan interaktif berbasis 106 sumber ilmiah terverifikasi (dengan proporsi Modul 2: 70% Non-Medis → 30% Medis), 4 worksheet PDF siap cetak, serta 26 paket brief produksi video & naskah VO siap rekam.
+Repositori terpadu **Kidomido Kelas Parenting** berisi Master Design System v1.1 ("Teal Kalem"), platform web kursus multi-kelas (*a la carte*, beli terpisah per kelas), kurikulum & 21 unit belajar ringkas (**11 video inti + 10 panduan interaktif**) berbasis 106 sumber ilmiah terverifikasi, 4 worksheet PDF siap cetak, serta paket brief produksi video & naskah VO siap rekam.
 
 ---
 
@@ -13,8 +13,8 @@ Seluruh aset disimpan dalam **branch terpisah sesuai domain kerja** dan tergabun
 | **`main`** | Gabungan lengkap seluruh branch — siap clone dan dijalankan langsung | Semua folder di bawah |
 | **`design-system`** | Master Design System Kidomido (Palette v1.1 "Teal Kalem", brand guidelines HTML standalone, token CSS, UI kits, aset SVG/PWA, Etsy kit) | `design-system/` |
 | **`course-platform`** | Aplikasi web Next.js 15 App Router multi-kelas (`/` Katalog, `/dashboard` Kelasku, `/alat` Alat Praktik adaptif, `/kelas/[slug]`, `/sertifikat`), 21 komponen interaktif, generator & 4 worksheet PDF A4 | `kidomido-course-anti-gtm/{app,lib,public,scripts,*.json,*.ts,*.mjs,ASSET-LICENSES.md}` |
-| **`course-content`** | Peta Kurikulum acuan, 106 sumber ilmiah terverifikasi (`bibliography.json`), bukti riset M1–M5, 26 unit bacaan `.mdx`, Sales Syllabus, Style Guide, Glosarium, & laporan QA lintas modul | `kidomido-course-anti-gtm/{content,research,qa,docs}` |
-| **`video-production`** | Playbook produksi video global + 26 paket all-out (`PRODUCTION-BRIEF.md` + `vo-script.txt` polos siap TTS/talent) + 6 storyboard awal M0–M1 | `kidomido-course-anti-gtm/videos/` & `kidomido-course-anti-gtm/docs/VIDEO-PRODUCTION-INDEX.md` |
+| **`course-content`** | Peta Kurikulum acuan, 106 sumber ilmiah terverifikasi (`bibliography.json`), bukti riset M1–M5, 21 unit bacaan `.mdx`, Sales Syllabus, Style Guide, Glosarium, & laporan QA lintas modul | `kidomido-course-anti-gtm/{content,research,qa,docs}` |
+| **`video-production`** | Playbook produksi video global + 11 paket video inti (`PRODUCTION-BRIEF.md` + `vo-script.txt` polos siap TTS/talent) + arsip opsional | `kidomido-course-anti-gtm/videos/` & `kidomido-course-anti-gtm/docs/VIDEO-PRODUCTION-INDEX.md` |
 
 ---
 
