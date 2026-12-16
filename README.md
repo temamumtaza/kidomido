@@ -14,7 +14,7 @@ Seluruh aset disimpan dalam **branch terpisah sesuai domain kerja** dan tergabun
 | **`design-system`** | Master Design System Kidomido (Palette v1.1 "Teal Kalem", brand guidelines HTML standalone, token CSS, UI kits, aset SVG/PWA, Etsy kit) | `design-system/` |
 | **`course-platform`** | Aplikasi web Next.js 15 App Router multi-kelas (`/` Katalog, `/dashboard` Kelasku, `/alat` Alat Praktik adaptif, `/kelas/[slug]`, `/sertifikat`), 21 komponen interaktif, generator & 4 worksheet PDF A4 | `kidomido-course-anti-gtm/{app,lib,public,scripts,*.json,*.ts,*.mjs,ASSET-LICENSES.md}` |
 | **`course-content`** | Peta Kurikulum acuan, 106 sumber ilmiah terverifikasi (`bibliography.json`), bukti riset M1–M5, 21 unit bacaan `.mdx`, Sales Syllabus, Style Guide, Glosarium, & laporan QA lintas modul | `kidomido-course-anti-gtm/{content,research,qa,docs}` |
-| **`video-production`** | Playbook produksi video global + 11 paket video inti (`PRODUCTION-BRIEF.md` + `vo-script.txt` polos siap TTS/talent) + arsip opsional | `kidomido-course-anti-gtm/videos/` & `kidomido-course-anti-gtm/docs/VIDEO-PRODUCTION-INDEX.md` |
+| **`video-production`** | Playbook produksi video global + 11 paket video inti (`PRODUCTION-BRIEF.md` + `vo-script.txt` polos siap TTS/talent) + Prompt Kit HyperFrames.app | `kidomido-course-anti-gtm/videos/` & `kidomido-course-anti-gtm/docs/{VIDEO-PRODUCTION-INDEX,HYPERFRAMES-APP-PROMPT-KIT}.md` |
 
 ---
 
