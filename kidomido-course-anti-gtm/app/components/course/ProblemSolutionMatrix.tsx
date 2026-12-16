@@ -1,7 +1,10 @@
 "use client";
 
-import React, { useState } from "react";
-import { SlidersHorizontal } from "lucide-react";
+import React, { useEffect, useState } from "react";
+import { SlidersHorizontal, Check, X } from "lucide-react";
+
+const STORAGE_KEY = "kidomido_matrix_focus_v1";
+const MAX_FOCUS = 2;
 
 type Category = "Semua" | "Menu & Rasa" | "Oral & Sensori" | "Jadwal & Fisik" | "Emosi & Lingkungan";
 
@@ -43,7 +46,7 @@ const TRIGGERS: TriggerRow[] = [
     trigger: "Distraksi layar (screen time / mainan)",
     category: "Emosi & Lingkungan",
     solution:
-      "Matikan TV, jauhkan ponsel dan mainan saat makan, lalu bangun rutinitas makan bersama di meja makan bebas layar.",
+      "Matikan TV, jauhkan ponsel dan mainan saat makan, lalu sepakati aturan bebas layar yang seragam bersama pasangan, kakek-nenek, dan pengasuh agar rutinitas meja makan konsisten.",
     sourceLabel: "IDAI / WHO / AAP / Dewi et al., 2025",
   },
   {
@@ -56,10 +59,10 @@ const TRIGGERS: TriggerRow[] = [
   },
   {
     id: "trauma",
-    trigger: "Trauma dipaksa makan",
+    trigger: "Trauma dipaksa makan & beda pola pengasuh",
     category: "Emosi & Lingkungan",
     solution:
-      "Hentikan suap paksa segera dan netralkan emosi di meja makan agar anak kembali merasa aman (pembagian peran makan resminya kita latih di Lesson 4.2).",
+      "Hentikan suap paksa segera, netralkan emosi di meja makan, dan samakan 3 aturan sederhana bersama pasangan, kakek-nenek, serta pengasuh — termasuk membebaskan pengasuh dari rasa takut dimarahi bila mangkuk tidak habis (pembagian peran makan resminya kita latih di Lesson 4.2).",
     sourceLabel: "IDAI / Wang et al., 2022",
   },
   {
@@ -114,7 +117,59 @@ const CATS: Category[] = [
 
 export function ProblemSolutionMatrix() {
   const [cat, setCat] = useState<Category>("Semua");
-  const [selectedId, setSelectedId] = useState<string>(TRIGGERS[0].id);
+  const [focusIds, setFocusIds] = useState<string[]>([]);
+  const [hydrated, setHydrated] = useState(false);
+  const [limitNotice, setLimitNotice] = useState(false);
+
+  useEffect(() => {
+    try {
+      const raw = window.localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        const parsed: unknown = JSON.parse(raw);
+        if (Array.isArray(parsed)) {
+          const validIds = new Set(TRIGGERS.map((t) => t.id));
+          const unique = Array.from(
+            new Set(
+              parsed.filter(
+                (item): item is string =>
+                  typeof item === "string" && validIds.has(item)
+              )
+            )
+          ).slice(0, MAX_FOCUS);
+          setFocusIds(unique);
+        }
+      }
+    } catch {
+      // Ignore storage read errors
+    } finally {
+      setHydrated(true);
+    }
+  }, []);
+
+  useEffect(() => {
+    if (!hydrated) return;
+    try {
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(focusIds));
+    } catch {
+      // Ignore storage write errors
+    }
+  }, [hydrated, focusIds]);
+
+  const toggleFocus = (id: string) => {
+    if (focusIds.includes(id)) {
+      setFocusIds((prev) => prev.filter((x) => x !== id));
+      setLimitNotice(false);
+      return;
+    }
+    if (focusIds.length >= MAX_FOCUS) {
+      setLimitNotice(true);
+      return;
+    }
+    setFocusIds((prev) => [...prev, id]);
+    setLimitNotice(false);
+  };
+
+  const selectedTriggers = TRIGGERS.filter((t) => focusIds.includes(t.id));
 
   const visible =
     cat === "Semua" ? TRIGGERS : TRIGGERS.filter((t) => t.category === cat);
@@ -130,9 +185,59 @@ export function ProblemSolutionMatrix() {
             MATRIKS INTERAKTIF · 11 PEMICU HARIAN
           </span>
           <h4 className="font-display text-lg font-bold text-[#1A2744]">
-            Pilih Situasi yang Paling Mirip dengan si Kecil
+            Pilih 1–2 Situasi yang Paling Mirip dengan si Kecil
           </h4>
         </div>
+      </div>
+
+      <div className="mb-4 rounded-2xl border border-[#E7E5DD] bg-[#F6F7F4] p-3.5">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="inline-flex rounded-full bg-[#1A2744] px-3 py-1 font-display text-xs font-bold tabular-nums text-white">
+              Fokus Minggu Ini ({focusIds.length}/{MAX_FOCUS} terpilih)
+            </span>
+            {focusIds.length === 0 && (
+              <span className="text-xs text-[#4A546B]">
+                Klik hingga 2 kartu pemicu paling dominan di rumah (tersimpan otomatis)
+              </span>
+            )}
+          </div>
+          {focusIds.length > 0 && (
+            <button
+              type="button"
+              onClick={() => {
+                setFocusIds([]);
+                setLimitNotice(false);
+              }}
+              className="text-xs font-display font-semibold text-[#5B6B8F] hover:text-[#1A2744] underline underline-offset-2"
+            >
+              Reset pilihan
+            </button>
+          )}
+        </div>
+
+        {selectedTriggers.length > 0 && (
+          <div className="mt-2.5 flex flex-wrap gap-2">
+            {selectedTriggers.map((t) => (
+              <button
+                key={t.id}
+                type="button"
+                onClick={() => toggleFocus(t.id)}
+                className="inline-flex min-h-[34px] items-center gap-1.5 rounded-full border border-[#12977A]/35 bg-[#D5F1E8] px-3 py-1 font-display text-xs font-semibold text-[#0E7C64] hover:bg-[#12977A] hover:text-white transition-colors"
+              >
+                <Check className="h-3.5 w-3.5 shrink-0" />
+                <span>{t.trigger}</span>
+                <X className="h-3.5 w-3.5 shrink-0 opacity-80" />
+              </button>
+            ))}
+          </div>
+        )}
+
+        {limitNotice && (
+          <p className="mt-2.5 rounded-xl bg-[#FFF2C7] px-3 py-2 text-xs font-medium text-[#1A2744] mb-0!">
+            Agar tidak kewalahan, pilih maksimal 2 fokus minggu ini ya, Bunda/Ayah. Klik salah satu fokus terpilih untuk melepasnya lebih dulu.
+          </p>
+        )}
       </div>
 
       <div className="flex flex-wrap gap-2 mb-5">
@@ -154,12 +259,13 @@ export function ProblemSolutionMatrix() {
 
       <div className="grid gap-3 sm:grid-cols-2">
         {visible.map((row) => {
-          const active = row.id === selectedId;
+          const active = focusIds.includes(row.id);
           return (
             <button
               key={row.id}
               type="button"
-              onClick={() => setSelectedId(row.id)}
+              aria-pressed={active}
+              onClick={() => toggleFocus(row.id)}
               className={`rounded-2xl border p-4 text-left transition-all ${
                 active
                   ? "border-[#12977A] bg-[#D5F1E8]/55 shadow-sm"
@@ -167,9 +273,17 @@ export function ProblemSolutionMatrix() {
               }`}
             >
               <div className="flex items-center justify-between gap-2 mb-1.5">
-                <span className="rounded-full bg-white px-2.5 py-0.5 text-[11px] font-display font-semibold text-[#5B6B8F]">
-                  {row.category}
-                </span>
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <span className="rounded-full bg-white px-2.5 py-0.5 text-[11px] font-display font-semibold text-[#5B6B8F]">
+                    {row.category}
+                  </span>
+                  {active && (
+                    <span className="inline-flex items-center gap-1 rounded-full bg-[#12977A] px-2 py-0.5 text-[11px] font-display font-semibold text-white">
+                      <Check className="h-3 w-3" />
+                      Fokus
+                    </span>
+                  )}
+                </div>
                 <span className="text-[11px] font-medium text-[#4A546B]">
                   {row.sourceLabel}
                 </span>

@@ -11,7 +11,7 @@ const STAGES = [
     texture: "Bubur kental / lumat (puree / mashed) — tidak encer menetes dari sendok",
     freq: "2–3× makan utama + 1–2× selingan",
     energy: "200 kkal/hari",
-    volume: "2–3 sdm bertahap hingga ~125 ml",
+    volume: "2–3 sdm bertahap hingga ~125 mL",
     goal: "Mengenal sendok, menutup bibir, dan menggeser makanan ke belakang untuk ditelan.",
   },
   {
@@ -22,8 +22,8 @@ const STAGES = [
     texture: "Cincang halus (minced), cincang kasar (chopped) & finger food lunak mudah digenggam",
     freq: "3–4× makan utama + 1–2× selingan",
     energy: "300 kkal/hari",
-    volume: "~125 ml (½ mangkuk 250 ml) per sesi (IDAI)",
-    goal: "Jendela kritis naik tekstur (≤ 9 bulan) untuk melatih gerak lidah lateral dan mengunyah.",
+    volume: "~125 mL (½ mangkuk 250 mL) per sesi (IDAI)",
+    goal: "Jendela kritis naik tekstur (sebelum 9–10 bulan) untuk melatih gerak lidah lateral dan mengunyah.",
   },
   {
     id: "12-23" as const,
@@ -33,7 +33,7 @@ const STAGES = [
     texture: "Makanan keluarga yang dicincang/dipotong seperlunya",
     freq: "3–4× makan utama + 1–2× selingan",
     energy: "550 kkal/hari (70% MPASI : 30% ASI/susu)",
-    volume: "~150–250 ml per sesi",
+    volume: "~150–250 mL per sesi",
     goal: "Makan mandiri penuh bersama keluarga dengan gizi seimbang dan jadwal teratur.",
   },
 ];

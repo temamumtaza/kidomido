@@ -52,7 +52,7 @@ const SCENARIOS: Record<
       "Kenaikan berat badan melambat hingga mendatar (weight increment di bawah kecepatan tumbuh ideal WHO). Segera evaluasi asupan padat gizi, cek pola makan, dan diskusikan ke dokter anak sebelum memburuk.",
   },
   drop: {
-    label: "Turun memotong 2 garis utama",
+    label: "Turun memotong garis Z-score / persentil",
     badge: "Red Flag — Segera ke Sp.A",
     badgeTone: "bg-[#FDECEC] text-[#B82B2B]",
     points: "80,150 160,145 240,158 320,178 400,198 480,214",
@@ -66,7 +66,7 @@ const SCENARIOS: Record<
     ],
     stroke: "#D93B3B",
     summary:
-      "Kurva turun memotong 2 garis persentil/SD utama pada KMS/kurva WHO. Ini merupakan tanda bahaya (Red Flag) gagal tumbuh yang wajib dievaluasi dokter spesialis anak untuk menyingkirkan penyebab medis dan menyusun rencana catch-up growth.",
+      "Kurva memotong garis Z-score ke bawah atau turun ≥ 1–3 ruang persentil sesuai berat lahir (NICE NG75: bayi lahir kecil < P9 cukup turun ≥ 1 ruang; berat lahir P9–P91 turun ≥ 2 ruang; > P91 turun ≥ 3 ruang). Ini merupakan tanda bahaya (Red Flag) gagal tumbuh yang wajib dievaluasi dokter spesialis anak untuk menyingkirkan penyebab medis dan menyusun rencana catch-up growth.",
   },
 };
 

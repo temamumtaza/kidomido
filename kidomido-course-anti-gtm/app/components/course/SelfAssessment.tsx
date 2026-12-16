@@ -46,13 +46,17 @@ export function SelfAssessment({
   const sortedBands = [...bands].sort((a, b) => b.minScore - a.minScore);
   const scoreBand =
     sortedBands.find((b) => score >= b.minScore) ?? sortedBands[sortedBands.length - 1];
-  const escalatedBand =
-    hasRedFlag && scoreBand?.tone === "teal"
-      ? sortedBands.find((b) => b.tone === "yellow") ??
-        sortedBands.find((b) => b.tone === "crimson") ??
-        scoreBand
-      : scoreBand;
-  const activeBand = escalatedBand;
+  const crimsonBand = sortedBands.find((b) => b.tone === "crimson");
+  const yellowBand = sortedBands.find((b) => b.tone === "yellow");
+
+  let activeBand: AssessmentBand | undefined = scoreBand;
+  if (hasRedFlag) {
+    if (score >= 5 && crimsonBand) {
+      activeBand = crimsonBand;
+    } else if (scoreBand?.tone === "teal") {
+      activeBand = yellowBand ?? crimsonBand ?? scoreBand;
+    }
+  }
 
   const toneStyle = {
     teal: "bg-[#D5F1E8] border border-[#12977A]/30 text-[#0F1A30]",

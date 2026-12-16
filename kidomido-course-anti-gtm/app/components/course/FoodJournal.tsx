@@ -52,10 +52,10 @@ export function FoodJournal() {
       "Menu",
       "Tekstur",
       "Asupan (%)",
-      "Susu (ml)",
+      "Susu (mL)",
       "BAB mBSFS-C",
       "Respons",
-      "Reaksi Fisik/Catatan",
+      "Reaksi Fisik/Suasana/Catatan",
     ];
     const rows = state.foodJournal.map((e) => [
       e.date,
@@ -208,7 +208,7 @@ export function FoodJournal() {
         </label>
 
         <label className="block text-xs font-semibold text-[#1A2744]">
-          Susu di sesi ini (ml)
+          Susu di sesi ini (mL)
           <input
             type="number"
             min={0}
@@ -255,10 +255,10 @@ export function FoodJournal() {
         </label>
 
         <label className="block text-xs font-semibold text-[#1A2744] sm:col-span-2">
-          Reaksi fisik / catatan (ruam, gumoh, kembung, 48–72 jam pasca alergen)
+          Catatan: Ruam, gumoh, kembung (48–72 jam pasca alergen), serta suasana makan &amp; respons pengasuh
           <input
             type="text"
-            placeholder="Opsional: misal pipi agak merah, atau makan lahap setelah jeda 3 jam"
+            placeholder="Opsional: ruam, gumoh, kembung (48–72 jam), atau suasana makan & respons pengasuh"
             value={reaction}
             onChange={(e) => setReaction(e.target.value)}
             className="mt-1 w-full min-h-[44px] rounded-xl border border-[#E7E5DD] bg-white px-3 text-base text-[#1A2744]"
@@ -280,14 +280,14 @@ export function FoodJournal() {
         <div className="rounded-2xl bg-[#F6F7F4] p-6 text-center">
           <img
             src="/brand/illo-journal.svg"
-            alt="Ilustrasi buku jurnal makan Kidomido"
+            alt="Ilustrasi buku jurnal makan KidoMido"
             className="mx-auto mb-3 h-24 w-24"
           />
           <p className="font-display text-base font-bold text-[#1A2744] mb-1!">
             Belum ada catatan hari ini
           </p>
           <p className="text-xs text-[#4A546B] mb-0!">
-            Catat 1 menit saja setelah sesi makan, Bun — dalam 7 hari pola makan si kecil akan terlihat jauh lebih jernih.
+            Catat 1 menit saja setelah sesi makan, Bunda/Ayah — dalam 7 hari pola makan si kecil akan terlihat jauh lebih jernih.
           </p>
         </div>
       ) : (
@@ -310,7 +310,7 @@ export function FoodJournal() {
                   </span>
                   {item.milkMl > 0 && (
                     <span className="rounded-full bg-[#E8EBF2] px-2.5 py-0.5 font-display text-[11px] font-semibold tabular-nums text-[#45557A]">
-                      Susu {item.milkMl} ml
+                      Susu {item.milkMl} mL
                     </span>
                   )}
                   {item.stoolType > 0 && (

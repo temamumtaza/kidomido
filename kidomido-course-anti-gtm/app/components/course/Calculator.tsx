@@ -18,21 +18,21 @@ export function Calculator({
       "6-8": {
         kcal: "200 kkal/hari",
         meals: "2–3× makan utama + 1–2× selingan",
-        volume: "Mulai 2–3 sdm bertahap hingga ~125 ml (½ mangkuk 250 ml)",
+        volume: "Mulai 2–3 sdm bertahap hingga ~125 mL (½ mangkuk 250 mL)",
         texture: "Bubur kental / lumat (puree/mashed)",
         ratio: "ASI/susu masih menjadi sumber energi utama (~70%), MPASI ~30%",
       },
       "9-11": {
         kcal: "300 kkal/hari",
         meals: "3–4× makan utama + 1–2× selingan",
-        volume: "~125 ml (½ mangkuk 250 ml) sesuai tabel IDAI",
+        volume: "~125 mL (½ mangkuk 250 mL) sesuai tabel IDAI",
         texture: "Cincang halus, cincang kasar & finger food lunak",
         ratio: "Proporsi seimbang: ~50% MPASI dan ~50% ASI/susu",
       },
       "12-23": {
         kcal: "550 kkal/hari",
         meals: "3–4× makan utama + 1–2× selingan",
-        volume: "~150–250 ml (¾ hingga 1 mangkuk 250 ml)",
+        volume: "~150–250 mL (¾ hingga 1 mangkuk 250 mL)",
         texture: "Makanan keluarga dicincang/dihaluskan seperlunya",
         ratio: "70% dari makanan padat (MPASI/keluarga), 30% dari ASI/susu",
       },
@@ -41,7 +41,7 @@ export function Calculator({
         meals: "3× makan utama + 2× selingan terjadwal",
         volume: "Porsi piring keluarga disesuaikan sinyal lapar–kenyang",
         texture: "Makanan keluarga penuh",
-        ratio: "Makanan padat utama; susu sebagai pelengkap (≤ 500 ml/hari)",
+        ratio: "Makanan padat utama; susu sebagai pelengkap (500–600 mL/hari IDAI; batas konservatif < 500 mL/hari ESPGHAN)",
       },
     }[ageGroup];
 
@@ -110,26 +110,26 @@ export function Calculator({
     const status =
       hasCaloricDrinkBetween
         ? {
-            tone: "bg-[#FDECEC] border-[#E5544B]",
-            title: "Waspada Pola Grazing Cair",
-            desc: "Minuman berkalori (susu, jus, teh manis) di sela jam makan menciptakan rasa kenyang semu sebelum anak duduk di meja makan. Ganti sela makan dengan air putih saja.",
+            tone: "bg-[#FDECEC] border-[#D93B3B]/35",
+            title: "Waspada Pola Grazing (Ngemil/Minum Berkalori Sela)",
+            desc: "Camilan padat (biskuit, kue, potongan roti) maupun minuman berkalori (susu, jus, teh manis) di sela jam makan menciptakan rasa kenyang semu sebelum anak duduk di meja makan. Ganti sela jadwal dengan air putih saja.",
           }
         : gapHours < 2
           ? {
-              tone: "bg-[#FFF5D6] border-[#F5C842]",
+              tone: "bg-[#FFF2C7] border-[#FCBF10]/40",
               title: "Jarak Terlalu Dekat (< 2 Jam)",
               desc: "Lambung anak kemungkinan belum cukup kosong untuk memunculkan sinyal lapar optimal. Coba renggangkan jeda ke 2–3 jam (kecuali penyesuaian khusus small eater).",
             }
-          : gapHours <= 3.5
+          : gapHours <= 3
             ? {
-                tone: "bg-[#D5F1E8] border-[#12977A]",
+                tone: "bg-[#D5F1E8] border-[#12977A]/30",
                 title: "Jarak Ideal (2–3 Jam)",
                 desc: "Rentang ini memberi kesempatan sinyal lapar alami muncul tanpa membuat anak terlalu lapar dan rewel.",
               }
             : {
-                tone: "bg-[#FFE8DB] border-[#E8935A]",
-                title: "Jarak Terlalu Lama (> 3,5 Jam)",
-                desc: "Anak berisiko terlalu lapar, lelah, atau rewel di meja makan. Pastikan jadwal makan utama & selingan teratur.",
+                tone: "bg-[#FFF2C7] border-[#FCBF10]/40",
+                title: "Jarak Cukup Panjang (> 3 Jam)",
+                desc: "Jeda lebih dari 3 jam membuat sebagian batita berisiko telanjur terlalu lapar, lelah, atau mengantuk saat tiba di meja makan. Perhatikan sinyal lapar lebih dini agar jadwal makan utama dan selingan tetap nyaman.",
               };
 
     return (
@@ -212,7 +212,7 @@ export function Calculator({
         <div className="flex justify-between text-sm font-medium mb-1.5">
           <span>Total susu (UHT / formula / susu sapi) per hari:</span>
           <span className="font-display text-xl font-bold tabular-nums text-[#1A2744]">
-            {milkMl} ml
+            {milkMl} mL
           </span>
         </div>
         <input
@@ -225,11 +225,11 @@ export function Calculator({
           aria-label="Total konsumsi susu harian dalam mililiter"
           className="w-full accent-[#1D6FB8]"
         />
-        <div className="flex justify-between text-[11px] text-[#4A546B] tabular-nums mt-1">
-          <span>0 ml</span>
-          <span>ESPGHAN: &lt;500 ml</span>
-          <span>IDAI: 500–600 ml</span>
-          <span>RWJF-HER/AAP: 473–710 ml</span>
+        <div className="flex flex-wrap justify-between gap-x-2 gap-y-1 text-[11px] text-[#4A546B] tabular-nums mt-1">
+          <span>0 mL</span>
+          <span>ESPGHAN (2014): &lt;500 mL</span>
+          <span>IDAI (2015): 500–600 mL</span>
+          <span>RWJF-HER/AAP (2019): 473–710 mL (16–24 oz)</span>
         </div>
       </div>
 
@@ -244,17 +244,17 @@ export function Calculator({
       >
         <div className="font-display text-base font-bold text-[#1A2744] mb-1">
           {overIdai
-            ? "Melebihi Batas Anjuran IDAI (> 600 ml/hari)"
+            ? "Melebihi Batas Anjuran IDAI (> 600 mL/hari)"
             : nearLimit
-              ? "Mendekati Batas Atas IDAI (500–600 ml/hari)"
+              ? "Mendekati Batas Atas IDAI (500–600 mL/hari)"
               : "Dalam Rentang Aman untuk Batita ≥ 12 Bulan"}
         </div>
         <p className="text-sm text-[#1E2A45] leading-relaxed mb-0!">
           {overIdai
-            ? "Asupan susu melebihi 600 ml/hari pada batita berisiko membuat lambung penuh cairan, menekan rasa lapar untuk makanan padat, dan meningkatkan risiko Anemia Defisiensi Besi (ADB). Panduan ESPGHAN (2014) dan RWJF-HER (2017) bahkan lebih ketat (<500 ml atau ≤473 ml/hari). Kurangi bertahap dan utamakan makanan padat lebih dulu."
+            ? "Asupan susu melebihi 600 mL/hari pada batita berisiko membuat lambung penuh cairan, menekan rasa lapar untuk makanan padat, dan meningkatkan risiko Anemia Defisiensi Besi (ADB). Sebagai pembanding pedoman: IDAI (2015) menganjurkan 500–600 mL/hari, ESPGHAN (2014) lebih ketat di < 500 mL/hari, sedangkan RWJF-HER/AAP (2019) memberi rentang 473–710 mL/hari (16–24 oz) dengan 473 mL (16 oz, RWJF-HER 2017) sebagai batas bawah/konservatif dan 710 mL (24 oz) sebagai batas atas. Kurangi bertahap dan utamakan makanan padat lebih dulu."
             : nearLimit
-              ? "Pastikan susu diberikan di luar jadwal makan utama (2–3×/hari) agar tidak menggantikan porsi makanan padat. Untuk bayi < 12 bulan, susu sapi murni belum dianjurkan sebagai minuman utama (RWJF-HER/AAP 2019; ESPGHAN 2014). Catatan: WHO (2023) tidak menetapkan batas mL/hari baku (angka 200–500 ml sebelumnya berasal dari WHO 2005 khusus anak non-ASI)."
-              : "Bagus! Susu tetap berfungsi sebagai pelengkap sementara kebutuhan utama batita dipenuhi dari makanan padat bergizi seimbang."}
+              ? "Masih dalam rentang IDAI (2015: 500–600 mL/hari), sedikit di atas batas konservatif ESPGHAN (2014: < 500 mL/hari), dan berada di dalam rentang RWJF-HER/AAP (2019: 473–710 mL/hari atau 16–24 oz, dengan 473 mL / 16 oz sebagai batas bawah konservatif dan 710 mL / 24 oz sebagai batas atas). Pastikan susu diberikan di luar jadwal makan utama (2–3×/hari). Untuk bayi < 12 bulan, susu sapi murni belum dianjurkan sebagai minuman utama. Catatan: WHO (2023) tidak menetapkan batas mL/hari baku (angka 200–500 mL sebelumnya berasal dari WHO 2005 khusus anak non-ASI)."
+              : "Bagus! Susu tetap berfungsi sebagai pelengkap sementara kebutuhan utama batita dipenuhi dari makanan padat bergizi seimbang (IDAI 2015: 500–600 mL/hari; ESPGHAN 2014: < 500 mL/hari; RWJF-HER/AAP 2019: rentang 473–710 mL/hari atau 16–24 oz, dengan 473 mL / 16 oz sebagai batas bawah konservatif)."}
         </p>
       </div>
     </section>
