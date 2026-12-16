@@ -1,4 +1,4 @@
-# Glosarium Istilah Medis, Gizi & Pengasuhan — Kursus Anti-GTM KidoMido
+# Glosarium Istilah Medis, Gizi & Pengasuhan — Kursus Anti-GTM Kidomido
 
 Glosarium ini menjadi sumber rujukan bersama untuk bacaan MDX (`<Glossary term="..." />`) dan halaman referensi pengguna. Setiap istilah dijelaskan dengan bahasa hangat, mudah dipahami orang tua, namun tetap akurat secara klinis.
 

@@ -1,4 +1,4 @@
-# Audit Alur Belajar Sekuensial (Blind Sequential Learner Audit) — Kursus Anti-GTM KidoMido
+# Audit Alur Belajar Sekuensial (Blind Sequential Learner Audit) — Kursus Anti-GTM Kidomido
 
 > **Peran Auditor:** Peserta Awam (Orang Tua Indonesia / Bunda-Ayah) & Auditor Alur Belajar.  
 > **Metode:** Simulasi belajar murni dari nol secara berurutan (Unit 0.0 → 6.0), satu unit per satu unit tanpa mengintip unit berikutnya maupun dokumen internal lainnya. Setiap evaluasi ditulis tuntas sebelum membuka unit selanjutnya.
@@ -14,7 +14,7 @@
   - **Cacat Kritis (Teks Draf Internal Bocor):** Pada baris 40 MDX tertulis *"Video pengantar orisinal untuk Lesson 0 akan segera diproduksi pada Fase 3 setelah seluruh data ilmiah terverifikasi (mengikuti standar visual Kidomido). Sambil menantikan video final, Bunda/Ayah sudah bisa mempelajari peta 5 modul kursus di bawah ini:"* — padahal video `l-0-0` sudah ada dan baru saja selesai ditonton di bagian atas halaman! Ini langsung membingungkan peserta awam dan merusak kredibilitas produk di halaman pertama.
   - **Ekspektasi Video per Lesson Kurang Sinkron:** Di VO video dijelaskan secara akurat *"Tonton ringkasan video untuk topik inti"* (menyiratkan tidak semua unit bervideo), sedangkan di Diagram MDX *"Ritme Belajar 15 Menit per Lesson"* tertulis *"1. Tonton Video — 2–6 menit ringkasan visual kunci di bagian atas"* tanpa menyebut bahwa sebagian lesson hanya bacaan interaktif.
   - **Tumpang Tindih Konten:** Sekitar 80–85% isi bacaan (validasi emosional, peta 5 modul, ritme 4 langkah, kutipan "proses bertahap bukan sulap", daftar persiapan) mengulang langsung apa yang baru saja didengar di video 2,5 menit. Nilai tambah sejati dari teks hanyalah kotak *Disclaimer Medis* lengkap, *Checklist*, dan *Pre-Test*.
-  - **Detail Kecil:** Inkonsistensi penulisan merek antara VO/Brief (`KidoMido`) dan MDX (`Kidomido`); durasi video di frontmatter MDX `2:47` vs Brief `2:49`.
+  - **Detail Kecil:** Inkonsistensi penulisan merek antara VO/Brief (`Kidomido`) dan MDX (`Kidomido`); durasi video di frontmatter MDX `2:47` vs Brief `2:49`.
 - **Redundansi / Overlap dengan Unit Sebelumnya:** Bersih / tidak ada (unit pertama).
 - **Premature Spoiler / Terlalu Cepat Dijelaskan:**
   - Di Diagram Modul 4 pada MDX langsung muncul singkatan **`sDOR`** tanpa kepanjangan maupun penjelasan (sementara di VO disebut dengan bahasa ramah awam *"pembagian tanggung jawab makan"*). Peserta awam baru tahu kepanjangan sDOR nanti saat membaca soal Pre-Test nomor 3.
@@ -360,7 +360,7 @@
 ## Unit 4.2 — Division of Responsibility + Protokol 7 Langkah (Video + Bacaan)
 - **Potongan Puzzle Baru (Pertumbuhan Pemahaman):**
   - **Sangat mencerahkan soal nuansa usia sDOR:** Meluruskan kesalahpahaman medsos bahwa bayi `0–6 bulan` (sebelum MPASI) masih *on demand* (orang tua hanya menentukan *what*), `6–12 bulan` masa transisi, barulah batita menerapkan sDOR penuh.
-  - **Kalibrasi KidoMido yang sangat teliti & bertanggung jawab:** Menolak adopsi saran *dessert* manis bersamaan makan utama (dari literatur asli Ellyn Satter) khusus untuk anak `< 2 tahun` demi mematuhi batas nol gula tambahan WHO (2023) & AAPD — diganti buah segar atau 1–2 komponen lauk familier di piring.
+  - **Kalibrasi Kidomido yang sangat teliti & bertanggung jawab:** Menolak adopsi saran *dessert* manis bersamaan makan utama (dari literatur asli Ellyn Satter) khusus untuk anak `< 2 tahun` demi mematuhi batas nol gula tambahan WHO (2023) & AAPD — diganti buah segar atau 1–2 komponen lauk familier di piring.
   - Memberi **Protokol 7 Langkah** yang merangkum alur 1 sesi makan dari awal sampai akhir, termasuk dua kebijaksanaan penting: (1) boleh **mengakhiri sesi lebih awal (mis. menit 5–7)** jika anak stres/menangis tegas tanpa harus menunggu penuh 10–15 menit; (2) antisipasi fenomena wajar **protes awal sempat menguat sementara** saat rumah baru beralih dari paksaan ke sDOR (agar orang tua tidak menyerah di hari ke-2).
   - Menambahkan hasil kuantitatif 26 RCT *responsive feeding* WHO (Elorriaga et al., 2021: penolakan makan turun `MD −0,69`, suapan mandiri naik `+14,42%`).
 - **Sinkronisasi Video ↔ Bacaan (jika ada video):**
@@ -551,7 +551,7 @@
   - Tidak ada premature spoiler (unit penutup).
   - **Celah Keadilan Soal Post-Test (Q3):** Q3 menguji temuan spesifik **`Avery et al. (2017)`** (*makan bersama keluarga tidak meniadakan dampak buruk TV yang menyala*), padahal di Unit 2.2 temuan itu hanya disimpan di dalam **Accordion opsional** *"Ingin tahu dasar ilmiah & catatan studinya?"* (tidak muncul di teks utama maupun video 2.2). Sementara materi inti seperti membaca kurva pertumbuhan (`5.1`) dan *Repeated Exposure 8–10 hari / Food Chaining* (`4.4`) justru tidak mendapat slot soal tersendiri di Post-Test.
 - **Kontradiksi / Gesekan Fakta & Nada:**
-  - **Inkonsistensi Ejaan Brand:** Kembali memakai **`Kidomido`** (m kecil, sama seperti Unit 0.0) padahal Modul 1–5 dan seluruh VO/Brief memakai **`KidoMido`** (M kapital).
+  - **Inkonsistensi Ejaan Brand:** Kembali memakai **`Kidomido`** (m kecil, sama seperti Unit 0.0) padahal Modul 1–5 dan seluruh VO/Brief memakai **`Kidomido`** (M kapital).
   - **Celah Kalender Kecil di Tracker (baris 107):** Tertulis *"Hari 8–11: Isi Food Journal minimal 4–7 hari berturut-turut"* — rentang Hari 8 hingga Hari 11 hanya berdurasi **4 hari**, sehingga target 7 hari berturut-turut baru selesai di Hari ke-14 (sebaiknya ditulis *"Mulai Hari 8–14: Isi Food Journal 4–7 hari berturut-turut"*).
   - Nada penutup hangat, realistis, bebas rasa bersalah, dan terasa menuntaskan perjalanan belajar dengan bermakna.
 - **Hasil Uji Tugas & Kuis:**
@@ -566,7 +566,7 @@
 
 ## 1. Evaluasi Pertumbuhan Pemahaman (Puzzle-by-Puzzle Arc)
 
-Secara **arsitektur besar 5 modul**, alur belajar Kursus Anti-GTM KidoMido sebenarnya dirancang dengan **empati dan logika pedagogis yang sangat kuat**: menenangkan rasa bersalah dulu (*Modul 1*) → menelusuri pemicu rumah tangga & menyaring akar medis secara anti-panik (*Modul 2*) → menata fondasi gizi/tekstur/alergen (*Modul 3*) → menerapkan praktik meja makan & ekspansi menu (*Modul 4*) → memegang kompas pertumbuhan, *Red Flags*, & jalur rujukan dokter (*Modul 5*) → mengeksekusi bertahap lewat Rencana Aksi 14 Hari (*Unit 6.0*). Fondasi bukti ilmiahnya juga luar biasa jujur, mutakhir, dan sangat berhati-hati melindungi keselamatan anak Indonesia.
+Secara **arsitektur besar 5 modul**, alur belajar Kursus Anti-GTM Kidomido sebenarnya dirancang dengan **empati dan logika pedagogis yang sangat kuat**: menenangkan rasa bersalah dulu (*Modul 1*) → menelusuri pemicu rumah tangga & menyaring akar medis secara anti-panik (*Modul 2*) → menata fondasi gizi/tekstur/alergen (*Modul 3*) → menerapkan praktik meja makan & ekspansi menu (*Modul 4*) → memegang kompas pertumbuhan, *Red Flags*, & jalur rujukan dokter (*Modul 5*) → mengeksekusi bertahap lewat Rencana Aksi 14 Hari (*Unit 6.0*). Fondasi bukti ilmiahnya juga luar biasa jujur, mutakhir, dan sangat berhati-hati melindungi keselamatan anak Indonesia.
 
 Namun, saat dijalani murni secara berurutan dari Unit `0.0` hingga `6.0` sebagai peserta awam, **pengalaman belajarnya terasa bergelombang ("naik-turun")** alih-alih melesat mulus dari satu *aha-moment* ke *aha-moment* berikutnya:
 
@@ -668,7 +668,7 @@ Namun, saat dijalani murni secara berurutan dari Unit `0.0` hingga `6.0` sebagai
 #### [MINOR]
 6. **Tiga Nama Berbeda untuk Satu Tes Tekstur yang Sama:** `uji penyet dua jari` (`2.1`) → `Uji Cubit Dua Jari` (`3.2`) → `Tes Pencet Dua Jari` (`4.5`).
 7. **Inkonsistensi Ejaan Brand, Satuan, Sitasi & Kalender Kecil:**
-   - Brand: **`Kidomido`** (`0.0` & `6.0`) vs **`KidoMido`** (`1.1`–`5.3` & seluruh VO/Brief).
+   - Brand: **`Kidomido`** (`0.0` & `6.0`) vs **`Kidomido`** (`1.1`–`5.3` & seluruh VO/Brief).
    - Satuan volume: **`mL`** (Modul 1–3 & `6.0`) vs **`ml`** (Modul 4–5).
    - Sitasi & konversi AAPD yang sama: **`AAPD (2025)` & `~120 ml`** (`4.5`) vs **`AAPD (2026)` & `~118 ml`** (`5.2`).
    - Singkatan ambigu di SVG `2.4` baris 291: `diare > 14 h` (bisa terbaca *14 hours*, seharusnya `14 hr`).
@@ -730,7 +730,7 @@ Namun, saat dijalani murni secara berurutan dari Unit `0.0` hingga `6.0` sebagai
 1. **Terapkan "Standar Emas Modul 2" untuk Semua Jargon Riset:** Pindahkan seluruh koefisien statistik, `P-value`, `OR`, `SMD`, `ICC`, `ITT/per-protocol`, `IQR`, `GRADE`, dan koreksi bibliografi (`Pergeline vs Kerzner`, `2009 bukan 2006`, `18 bidan Sari Pediatri`) ke dalam satu `<Accordion title="Ingin tahu dasar ilmiah & catatan studinya?" />` opsional di tiap unit. Teks utama & VO tetap 100% bahasa orang tua Indonesia yang hangat, jernih, dan aplikatif.
 2. **Kalibrasi Ulang Seluruh 94 Soal Kuis & Post-Test:** Acak posisi kunci jawaban mendekati merata **~25% A, ~25% B, ~25% C, ~25% D**; samakan panjang opsi; ganti pengecoh karikatural dengan dilema nyata orang tua; dan ubah 14 soal hafalan peneliti/statistik menjadi soal **studi kasus pengambilan keputusan praktis di rumah**.
 3. **Hapus Metadata `video:` & `duration_video:` Yatim** pada 8 unit tanpa video (`3.3, 3.4, 4.3, 4.4, 4.5, 5.2, 5.3, 6.0`) dan samakan `duration_video` MDX dengan durasi aktual render pada 6 unit bervideo (`1.2, 3.1, 3.2, 4.1, 4.2, 5.1`).
-4. **Seragamkan Identitas & Istilah Global:** `KidoMido` (M kapital), `mL` (L kapital), satu nama istilah **`Uji Penyet Dua Jari`**, sitasi AAPD seragam (`AAPD, 2025` & `~120 mL`), dan letakkan blok *"Lanjut ke Lesson berikutnya"* konsisten **setelah Kuis** di semua unit.
+4. **Seragamkan Identitas & Istilah Global:** `Kidomido` (M kapital), `mL` (L kapital), satu nama istilah **`Uji Penyet Dua Jari`**, sitasi AAPD seragam (`AAPD, 2025` & `~120 mL`), dan letakkan blok *"Lanjut ke Lesson berikutnya"* konsisten **setelah Kuis** di semua unit.
 5. **Satu Topik = Satu "Rumah Utama" (Single Source of Truth):**
 
 | Topik Rawan Overlap | Rumah Utama (Bedah Penuh + Widget) | Unit Lain (Cukup Pengait 1–2 Kalimat) |
@@ -749,7 +749,7 @@ Namun, saat dijalani murni secara berurutan dari Unit `0.0` hingga `6.0` sebagai
 - **Unit `0.0` (Trailer & Cara Belajar):**
   - **Hapus segera** kalimat draf bocor baris 40 (*"akan segera diproduksi pada Fase 3..."*).
   - Perjelas di Diagram Ritme Belajar bahwa **11 topik inti dilengkapi video ringkas, sedangkan unit pendalaman berformat Panduan Interaktif**.
-  - Ganti akronim mentah `sDOR` di Diagram Modul 4 menjadi *"pembagian peran makan (sDOR)"*; seragamkan ejaan `KidoMido`; tambahkan 1 kalimat jembatan antusias menuju `1.1` setelah Pre-Test; acak kunci Pre-Test.
+  - Ganti akronim mentah `sDOR` di Diagram Modul 4 menjadi *"pembagian peran makan (sDOR)"*; seragamkan ejaan `Kidomido`; tambahkan 1 kalimat jembatan antusias menuju `1.1` setelah Pre-Test; acak kunci Pre-Test.
 - **Unit `1.1` (Apa itu GTM? Normal vs Bermasalah):**
   - Ringkas pembuka agar tidak mengulang adegan mangkuk penuh dari `0.0`; tambah 1 kalimat penjelasan awam mengapa rentang prevalensi *food neophobia* `12,8%–100%` sangat lebar; ubah langkah 3 *"Coba di Rumah"* (Buku KIA) agar cukup mencatat angka timbangan terakhir dulu (cara baca kurva dibahas di `5.1`); ganti Kuis Q1 agar tidak menduplikasi Pre-Test `0.0` Q1.
 - **Unit `1.2` (Tiga Jebakan Pengasuhan):**
@@ -816,4 +816,4 @@ Namun, saat dijalani murni secara berurutan dari Unit `0.0` hingga `6.0` sebagai
 - **Unit `6.0` (Rencana Aksi 14 Hari + Post-Test + Sertifikat):**
   - **Hapus blok `video:` & `duration_video:` yatim** dari frontmatter MDX.
   - **PERBAIKAN DARURAT POST-TEST SERTIFIKAT:** Acak ulang kunci jawaban 10 soal agar seimbang (mis. `3 A, 2 B, 3 C, 2 D`), samakan panjang opsi pengecoh, dan **ganti Q3 (`Avery et al., 2017` dari Accordion opsional `2.2`)** dengan soal membaca kurva pertumbuhan / *Red Flags* (`5.1`) atau *Repeated Exposure 8–10 hari / Food Chaining* (`4.4`) agar seluruh 5 modul terwakili adil!
-  - Perbaiki kalimat Tracker baris 107 menjadi *"Mulai Hari 8–14: Isi Food Journal minimal 4–7 hari berturut-turut..."* dan seragamkan ejaan **`KidoMido`**.
+  - Perbaiki kalimat Tracker baris 107 menjadi *"Mulai Hari 8–14: Isi Food Journal minimal 4–7 hari berturut-turut..."* dan seragamkan ejaan **`Kidomido`**.
