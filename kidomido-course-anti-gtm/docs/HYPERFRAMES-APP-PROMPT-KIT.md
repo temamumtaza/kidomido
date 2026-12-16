@@ -1,6 +1,6 @@
-# KidoMido × HyperFrames.app — Prompt Kit Produksi 11 Video Inti
+# Kidomido × HyperFrames.app — Prompt Kit Produksi 11 Video Inti
 
-Dokumen ini menyediakan **11 prompt siap copy-paste per lesson** langsung ke **HyperFrames.app (Framey)** untuk seluruh **11 video inti** Kursus Anti-GTM KidoMido (`l-0-0`, `l-1-1`, `l-1-2`, `l-2-1`, `l-2-2`, `l-2-3`, `l-3-1`, `l-3-2`, `l-4-1`, `l-4-2`, `l-5-1`).
+Dokumen ini menyediakan **11 prompt siap copy-paste per lesson** langsung ke **HyperFrames.app (Framey)** untuk seluruh **11 video inti** Kursus Anti-GTM Kidomido (`l-0-0`, `l-1-1`, `l-1-2`, `l-2-1`, `l-2-2`, `l-2-3`, `l-3-1`, `l-3-2`, `l-4-1`, `l-4-2`, `l-5-1`).
 
 - **Konteks tetap di project:** Kamu **tidak perlu** menempelkan isi panjang `PRODUCTION-BRIEF.md` atau `vo-script.txt` ke chat. Setiap prompt langsung mengarahkan HyperFrames membaca file konteks asli di dalam repo ini.
 - **Lokasi output eksplisit di setiap prompt:** Semua jalur proyek HyperFrames (`public/videos/<id>/index.html`) serta hasil render final (`public/videos/<id>.mp4`, `.jpg`, `.vtt`) sudah dicantumkan persis sesuai kontrak `lib/curriculum.ts` & `app/components/course/VideoPlayer.tsx`.
@@ -105,7 +105,7 @@ Pilih **1 mekanik visual utama berbeda untuk setiap scene** dalam satu video (ja
 ### Prompt Lesson 0.0 — Trailer & Cara Belajar (`l-0-0`)
 
 ```text
-Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course Anti-GTM di HyperFrames (1920×1080, 30 fps).
+Kamu adalah Director & Motion Designer untuk video edukasi Kidomido — Course Anti-GTM di HyperFrames (1920×1080, 30 fps).
 
 ### TARGET LESSON
 - Lesson ID: l-0-0
@@ -137,7 +137,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 
 ### ARAHAN KHUSUS & GUARDRAIL LESSON 0.0
 - Fokus visual hero: jam meja 30 menit, rasio 5 mangkuk normalisasi data, peta 5 modul kursus, tangga tekstur MPASI, dan stetoskop + Buku KIA untuk batas aman medis.
-- Patuhi Bagian 5 PRODUCTION-BRIEF.md: 100% orisinal (dilarang daur ulang KidoMido Intro), dilarang menyebut angka sekunder 60,3% / 41,9% nasional, dilarang mengklaim "sembuh dalam X hari" atau menggantikan Sp.A, dilarang kata "detektif" atau singkatan "Bun/Ayah" (wajib "Bunda/Ayah"), nol maskot/wajah/tangan/emoji/left-border stripe/merek komersial.
+- Patuhi Bagian 5 PRODUCTION-BRIEF.md: 100% orisinal (dilarang daur ulang Kidomido Intro), dilarang menyebut angka sekunder 60,3% / 41,9% nasional, dilarang mengklaim "sembuh dalam X hari" atau menggantikan Sp.A, dilarang kata "detektif" atau singkatan "Bun/Ayah" (wajib "Bunda/Ayah"), nol maskot/wajah/tangan/emoji/left-border stripe/merek komersial.
 - GAYA WAJIB (7 HUKUM): (1) BOLD KINETIK (tipografi raksasa berdaya hentak, variable-weight morph, slab pill miring, sinkron per ketukan VO); (2) TIDAK BOLEH KAYA WEBSITE (nol layout landing page, nol card-grid SaaS/UI web, nol kotak Tailwind statis); (3) TIDAK BOLEH KAYA SLIDE (nol PowerPoint, nol bullet list, nol fade-slide generik); (4) ANIMASI ALL OUT (multi-layer parallax, kamera morfik, fisika elastis/overshoot, secondary motion hidup setiap detik — 1 mekanik berbeda per scene dari Bank 11 Mekanik di Bagian 1); (5) PAKAI ASET YANG ADA di project (font, brand SVG, audio/SFX, custom aset relevan); (6) SANGAT DIREKOMENDASIKAN BIKIN ASET VEKTOR SVG BARU multi-part animatable (`assets/custom/illo-*.svg` / inline SVG presisi) untuk ilustrasi tambahan agar tiap bagian objek bergerak hidup; (7) GAYA EKSPLAINER INTERAKTIF YANG CIAMIK, SUPER DUPER NIAT & TERASA MAHAL (dial/gauge/scrubber/scanner/toggle yang bergerak responsif memicu reaksi satu panggung, Palette v1.1 "Teal Kalem" WCAG AA ≥ 4.5:1, selang-seling latar tiap scene, sitasi mikro tiap data, pelafalan IDAI = "i-de-a-i").
 
 ### VERIFIKASI & BATAS BERHENTI
@@ -153,7 +153,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 > **Catatan:** Folder `public/videos/l-1-1/` sudah ada sebagai acuan visual utama. Gunakan prompt ini bila ingin menyinkronkan/memperbarui `public/videos/l-1-1/` ke naskah terbaru `videos/l-1-1/vo-script.txt` (518 kata) tanpa merusak kualitas ilustrasionalnya.
 
 ```text
-Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course Anti-GTM di HyperFrames (1920×1080, 30 fps).
+Kamu adalah Director & Motion Designer untuk video edukasi Kidomido — Course Anti-GTM di HyperFrames (1920×1080, 30 fps).
 
 ### TARGET LESSON
 - Lesson ID: l-1-1
@@ -195,7 +195,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 ### Prompt Lesson 1.2 — Tiga Jebakan Pengasuhan (`l-1-2`)
 
 ```text
-Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course Anti-GTM di HyperFrames (1920×1080, 30 fps).
+Kamu adalah Director & Motion Designer untuk video edukasi Kidomido — Course Anti-GTM di HyperFrames (1920×1080, 30 fps).
 
 ### TARGET LESSON
 - Lesson ID: l-1-2
@@ -241,7 +241,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 ### Prompt Lesson 2.1 — Rasa, Tekstur, Oromotor & Tumbuh Gigi (`l-2-1`)
 
 ```text
-Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course Anti-GTM di HyperFrames (1920×1080, 30 fps).
+Kamu adalah Director & Motion Designer untuk video edukasi Kidomido — Course Anti-GTM di HyperFrames (1920×1080, 30 fps).
 
 ### TARGET LESSON
 - Lesson ID: l-2-1
@@ -287,7 +287,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 ### Prompt Lesson 2.2 — Suasana Meja Makan, Screen Time & Pola Pengasuh (`l-2-2`)
 
 ```text
-Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course Anti-GTM di HyperFrames (1920×1080, 30 fps).
+Kamu adalah Director & Motion Designer untuk video edukasi Kidomido — Course Anti-GTM di HyperFrames (1920×1080, 30 fps).
 
 ### TARGET LESSON
 - Lesson ID: l-2-2
@@ -333,7 +333,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 ### Prompt Lesson 2.3 — Sinyal Lapar–Kenyang, Susu Berlebih & Pola Perilaku Anak (`l-2-3`)
 
 ```text
-Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course Anti-GTM di HyperFrames (1920×1080, 30 fps).
+Kamu adalah Director & Motion Designer untuk video edukasi Kidomido — Course Anti-GTM di HyperFrames (1920×1080, 30 fps).
 
 ### TARGET LESSON
 - Lesson ID: l-2-3
@@ -379,7 +379,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 ### Prompt Lesson 3.1 — Empat Pilar MPASI WHO & IDAI (`l-3-1`)
 
 ```text
-Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course Anti-GTM di HyperFrames (1920×1080, 30 fps).
+Kamu adalah Director & Motion Designer untuk video edukasi Kidomido — Course Anti-GTM di HyperFrames (1920×1080, 30 fps).
 
 ### TARGET LESSON
 - Lesson ID: l-3-1
@@ -425,7 +425,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 ### Prompt Lesson 3.2 — Tangga Tekstur, Frekuensi & Porsi per Usia (`l-3-2`)
 
 ```text
-Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course Anti-GTM di HyperFrames (1920×1080, 30 fps).
+Kamu adalah Director & Motion Designer untuk video edukasi Kidomido — Course Anti-GTM di HyperFrames (1920×1080, 30 fps).
 
 ### TARGET LESSON
 - Lesson ID: l-3-2
@@ -471,7 +471,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 ### Prompt Lesson 4.1 — Tiga Pilar Feeding Rules & Ergonomi Duduk (`l-4-1`)
 
 ```text
-Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course Anti-GTM di HyperFrames (1920×1080, 30 fps).
+Kamu adalah Director & Motion Designer untuk video edukasi Kidomido — Course Anti-GTM di HyperFrames (1920×1080, 30 fps).
 
 ### TARGET LESSON
 - Lesson ID: l-4-1
@@ -517,7 +517,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 ### Prompt Lesson 4.2 — Division of Responsibility + Protokol 7 Langkah (`l-4-2`)
 
 ```text
-Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course Anti-GTM di HyperFrames (1920×1080, 30 fps).
+Kamu adalah Director & Motion Designer untuk video edukasi Kidomido — Course Anti-GTM di HyperFrames (1920×1080, 30 fps).
 
 ### TARGET LESSON
 - Lesson ID: l-4-2
@@ -563,7 +563,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 ### Prompt Lesson 5.1 — Red Flags Pertumbuhan & Klinis (`l-5-1`)
 
 ```text
-Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course Anti-GTM di HyperFrames (1920×1080, 30 fps).
+Kamu adalah Director & Motion Designer untuk video edukasi Kidomido — Course Anti-GTM di HyperFrames (1920×1080, 30 fps).
 
 ### TARGET LESSON
 - Lesson ID: l-5-1
@@ -611,7 +611,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 ### Prompt B1 — Bikin Aset Vektor SVG Kustom Animatable Baru *(Sangat Direkomendasikan)*
 
 ```text
-Buatkan 1 aset ilustrasi vektor SVG kustom multi-part yang SIAP DIANIMASIKAN untuk video KidoMido yang menggambarkan: <DESKRIPSI OBJEK/INSTRUMEN>.
+Buatkan 1 aset ilustrasi vektor SVG kustom multi-part yang SIAP DIANIMASIKAN untuk video Kidomido yang menggambarkan: <DESKRIPSI OBJEK/INSTRUMEN>.
 
 Aturan gaya & craft wajib:
 - Flat-vector editorial Kidomido dengan garis luar dark navy-slate (#3A4B6C) tebal membulat (`stroke-linecap="round" stroke-linejoin="round"`), proporsi chunky, super niat & mahal (bukan ikon standar generik).
@@ -624,7 +624,7 @@ Aturan gaya & craft wajib:
 ### Prompt B2 — Generate Aset Ilustrasi PNG Cutout Baru *(Pelengkap Hero Visual)*
 
 ```text
-Buatkan 1 ilustrasi editorial flat-vector untuk video KidoMido yang menggambarkan: <DESKRIPSI OBJEK>.
+Buatkan 1 ilustrasi editorial flat-vector untuk video Kidomido yang menggambarkan: <DESKRIPSI OBJEK>.
 
 Aturan gaya wajib:
 - Flat-vector edukasi gizi anak modern dengan soft cel-shading halus, garis luar dark navy-slate (#3A4B6C) tebal membulat, proporsi ramah & chunky.

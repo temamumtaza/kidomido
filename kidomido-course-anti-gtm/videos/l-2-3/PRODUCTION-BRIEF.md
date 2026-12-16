@@ -1,7 +1,7 @@
 # Production Brief — Lesson 2.3: Sinyal Lapar–Kenyang, Susu Berlebih & Pola Perilaku Anak
 
 > **Paket Produksi Siap Eksekusi (HyperFrames / Motion Graphics · Palette v1.1 "Teal Kalem")**
-> Dokumen ini adalah spesifikasi penyutradaraan, audio, koreografi visual, dan verifikasi medis lengkap untuk video **Lesson 2.3** Kursus Anti-GTM KidoMido (struktur Modul 2: **3 Video Faktor Non-Medis `2.1`–`2.3` → 1 Panduan Skrining Interaktif Kondisi Kesehatan `2.4`**). Seluruh alur narasi hangat, mekanisme *grazing* dan susu berlebih, batas volume susu antar-pedoman, klarifikasi WHO 2023, pemulihan sinyal lapar, 4 domain PFD (`≥ 2 minggu`), perbandingan pilih-pilih wajar vs perlu bantuan ahli, serta jembatan ke Lesson 2.4 telah disinkronkan 100% dengan `content/modul-02/02-03-sinyal-lapar-susu-perilaku.mdx`.
+> Dokumen ini adalah spesifikasi penyutradaraan, audio, koreografi visual, dan verifikasi medis lengkap untuk video **Lesson 2.3** Kursus Anti-GTM Kidomido (struktur Modul 2: **3 Video Faktor Non-Medis `2.1`–`2.3` → 1 Panduan Skrining Interaktif Kondisi Kesehatan `2.4`**). Seluruh alur narasi hangat, mekanisme *grazing* dan susu berlebih, batas volume susu antar-pedoman, klarifikasi WHO 2023, pemulihan sinyal lapar, 4 domain PFD (`≥ 2 minggu`), perbandingan pilih-pilih wajar vs perlu bantuan ahli, serta jembatan ke Lesson 2.4 telah disinkronkan 100% dengan `content/modul-02/02-03-sinyal-lapar-susu-perilaku.mdx`.
 
 ---
 
@@ -16,7 +16,7 @@
 | **Jumlah Kata VO & Ritme** | **590 kata** (plain text eksak di `videos/l-2-3/vo-script.txt`), ritme hangat-akrab **~131,1 WPM** (rentang target `~130 WPM`) |
 | **Jumlah Scene** | **10 Scene** (`s01`–`s10`), 4 Act terstruktur |
 | **Arc Emosi** | "Aha!" instan yang hangat (sup ayam jam 12.00 siang baru 2 suap, padahal sejak pagi 3–4 botol susu & biskuit) → Pencerahan praktis bebas rasa bersalah (ngemil sela/*grazing*, susu berlebih & batas aman `< 12 bln` vs `≥ 12 bln` + WHO 2023 + risiko kurang zat besi) → Lega & berdaya (sinyal lapar tidak rusak permanen + 3 langkah jeda makan tenang 5–7 hari) → Jernih & tenang (4 domain PFD `≥ 2 minggu`, beda pilih-pilih wajar vs perlu evaluasi ahli + refleksi non-diagnostik) → Kesiapsiagaan protektif (Alert Crimson kapan ke Sp.A) → Aksi langsung (2 kalkulator & refleksi di halaman → jembatan ke Lesson 2.4 sebagai panduan skrining ringkas interaktif) |
-| **Palet Dominan (v1.1 "Teal Kalem")** | Navy `#1A2744` / `#0F1A30` · Teal `#12977A` / `#0E7C64` / `#D5F1E8` · KidoMido Red `#FF5757` / `#E5483F` / `#FFE4E0` · Star Yellow `#FCBF10` / `#C99300` / `#FFF2C7` · Slate `#5B6B8F` / `#45557A` / `#E8EBF2` · Alert Crimson `#D93B3B` / `#B82B2B` / `#FDECEC` · Off-white `#F6F7F4` / `#FFFFFF` |
+| **Palet Dominan (v1.1 "Teal Kalem")** | Navy `#1A2744` / `#0F1A30` · Teal `#12977A` / `#0E7C64` / `#D5F1E8` · Kidomido Red `#FF5757` / `#E5483F` / `#FFE4E0` · Star Yellow `#FCBF10` / `#C99300` / `#FFF2C7` · Slate `#5B6B8F` / `#45557A` / `#E8EBF2` · Alert Crimson `#D93B3B` / `#B82B2B` / `#FDECEC` · Off-white `#F6F7F4` / `#FFFFFF` |
 | **Tipografi** | **Fredoka** (`600`–`700`, `font-variant-numeric: tabular-nums`) untuk angka volume mL, jam, batas jenis makanan, judul, & slab pill · **Poppins** (`400`–`600`) untuk label grafik, tabel perbandingan, & sitasi mikro (`24–26px`, kontras ≥ 4.5:1) |
 
 ### Daftar Aset SVG & Brand Wajib
@@ -173,7 +173,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
   - Lapis 2: 3 pita zona horizontal lembut di area plot (`Zona Lapar Sehat` `#D5F1E8` 55%, `Zona Kenyang Semu` `#FFF2C7` 55%, `Zona Kenyang Puas` `#E8EBF2` 55%) + garis sumbu Navy bersih.
 - **Komposisi Layar (`1920×1080`):**
   - Teks hantu latar: `GRAZING` (`Fredoka 700`, `230px`, `#1A2744`, `opacity 0.05`).
-  - Header pill miring `-2deg` KidoMido Red `#FF5757` teks putih: **`#1 NGEMIL SELA (GRAZING) → KENYANG SEMU`**.
+  - Header pill miring `-2deg` Kidomido Red `#FF5757` teks putih: **`#1 NGEMIL SELA (GRAZING) → KENYANG SEMU`**.
   - Hero grafik tengah (`1560×500px`, `y: 225–725`): `hunger-satiety-waves.svg` (sinkron 100% dengan Diagram MDX `02-03`) — sumbu `07.00 Sarapan · 09.30 Camilan · 12.00 Makan Siang · 15.00 Camilan · 18.00 Makan Malam`:
     - **Kurva Coral putus-putus (`#FF5757`):** zig-zag pendek terjebak di tengah **Zona Kenyang Semu (*Early Satiety*)** + 3 chip pemicu kecil polos (`2 Biskuit · Teguk Jus · ½ Kotak Susu −45 mnt`).
     - **Kurva Teal solid (`#12977A`):** naik tinggi ke puncak Zona Lapar Sehat lalu turun puas pascamakan + 4 tetes air putih di sela jadwal `2–3 jam`.
@@ -437,7 +437,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
     - Baris 3: **`STOP GRAZING`** (`#D5F1E8`)
   - Sub-pill bawah (`#D5F1E8` fill, `#0E7C64` teks, `Poppins 600 26px`): `IDAI 500–600 mL · Pilih-Pilih Wajar vs Ahli`.
 - **Zona Kanan (`x: 1030–1810`):** Komposisi flat-vector kontras tinggi: grafik mini gelombang lapar Teal vs zig-zag Coral + bejana ukur susu polos + chip `≥ 30 vs < 20 Jenis`.
-- **Branding:** `logo-mark.svg` KidoMido di pojok kanan-atas (`64×64px`). **Nol wajah manusia, nol merek komersial, nol maskot, nol emoji, nol left-border stripe.**
+- **Branding:** `logo-mark.svg` Kidomido di pojok kanan-atas (`64×64px`). **Nol wajah manusia, nol merek komersial, nol maskot, nol emoji, nol left-border stripe.**
 
 ### Peta Saran `<Timestamp />` untuk `content/modul-02/02-03-sinyal-lapar-susu-perilaku.mdx`
 *(Saran penempatan setelah video dirender — jangan mengubah file MDX pada tahap brief produksi ini)*

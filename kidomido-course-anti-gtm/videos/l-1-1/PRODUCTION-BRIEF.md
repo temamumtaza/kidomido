@@ -1,7 +1,7 @@
 # Production Brief — Lesson 1.1: Apa itu GTM? Normal vs Bermasalah (`l-1-1`)
 
 > **Status:** Siap Produksi Penuh (HyperFrames `1920×1080` · 30 fps · HTML + CSS + GSAP 3 `window.__timelines`).  
-> **Peringatan Orisinalitas:** 100% produksi orisinal Kursus Anti-GTM KidoMido — **DILARANG** mendaur ulang aset/komposisi `KidoMido Intro`.
+> **Peringatan Orisinalitas:** 100% produksi orisinal Kursus Anti-GTM Kidomido — **DILARANG** mendaur ulang aset/komposisi `Kidomido Intro`.
 
 ---
 
@@ -23,7 +23,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **Panggung Gelap & Teks Utama** | Navy | `#1A2744` | `#0F1A30` | `#E8EBF2` |
 | **Ketenangan, Solusi & Zona Wajar** | Teal | `#12977A` | `#0E7C64` | `#D5F1E8` |
-| **Sorotan Masalah & Penolakan** | KidoMido Red | `#FF5757` | `#E5483F` | `#FFE4E0` |
+| **Sorotan Masalah & Penolakan** | Kidomido Red | `#FF5757` | `#E5483F` | `#FFE4E0` |
 | **Zona *Food Neophobia* & Sorotan** | Star Yellow | `#FCBF10` | `#C99300` | `#FFF2C7` |
 | **Klasifikasi Ilmiah & Sitasi** | Slate | `#5B6B8F` | `#45557A` | `#E8EBF2` |
 | **Zona 3 GTM Bermasalah & Rujukan** | Alert Crimson | `#D93B3B` | `#B82B2B` | `#FDECEC` |
@@ -35,7 +35,7 @@
 > **TANPA maskot, TANPA wajah atau karakter manusia, TANPA emoji, TANPA garis tepi kiri tebal (*left-border stripe*) pada kartu.** Semua kategori kartu ditandai memakai **ikon Lucide (stroke `2px`) di dalam chip tint-100** atau **slab pill badge**.
 
 1. **Aset Brand Eksisting (`public/brand/`):**
-   - `logo-mark.svg` — Wordmark KidoMido (`s01`, `s09`).
+   - `logo-mark.svg` — Wordmark Kidomido (`s01`, `s09`).
    - `illo-bowl.svg` — Motif dasar mangkuk & sendok (`s01`, `s02`, `s07`).
    - `illo-sprout.svg` — Motif daun/sayuran baru untuk perisai *food neophobia* (`s05`).
    - `illo-journal.svg` — Referensi catatan pengamatan 3 hari (`s08`).
@@ -161,7 +161,7 @@ Sekarang kita jadi lebih paham: **GTM itu cara si kecil menyampaikan sesuatu**, 
 - **Visual Hero:** Flat-vector `illo-bowl.svg` (`300×300px`) dengan sendok geometris datar datang dari kanan (`x: +140 → +26`) lalu berhenti mendadak dengan getaran halus `±3px` di depan mangkuk (tanpa wajah manusia), ditemani 3 garis tanda jeda Star Yellow `#FCBF10`.
 - **Teks On-Screen & Kinetic Word-Sync:**
   - `Saat VO: "nasi dan lauknya habis lahap ... brokoli baru"` (`0:02.8`) → Mangkuk terbit lembut; potongan brokoli hijau hadir lalu sendok mengerem seketika di udara.
-  - `Saat VO: "GTM itu apa, sih"` (`0:10.8`) → Slab pill miring `-2.5deg` KidoMido Red `#FF5757` (teks putih `Fredoka 700 · 74px`): `"Apa itu GTM?"` masuk dinamis (`back.out(1.5)`).
+  - `Saat VO: "GTM itu apa, sih"` (`0:10.8`) → Slab pill miring `-2.5deg` Kidomido Red `#FF5757` (teks putih `Fredoka 700 · 74px`): `"Apa itu GTM?"` masuk dinamis (`back.out(1.5)`).
   - `Saat VO: "tergolong wajar"` (`0:14.2`) → Pill miring `+2deg` Teal `#12977A` (`Fredoka 600 · 44px`, putih): `"Normal vs Bermasalah"` memantul tepat di bawah kanan.
 - **Sitasi Mikro di Layar:** Tidak ada (pembuka Lesson 1.1).
 - **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift `scale: 1.00 → 1.03`. **Transisi keluar (`0:16.2–0:17.0`):** Kepala sendok berayun ke tengah lalu melingkar membesar (`scale: 1 → 22`, fill `#F6F7F4`) menjadi **iris wipe** terang membuka `s02`.
@@ -347,7 +347,7 @@ Sekarang kita jadi lebih paham: **GTM itu cara si kecil menyampaikan sesuatu**, 
 - **DILARANG** memasukkan kata *"mengemut"* ke dalam daftar 5 perilaku yang diatribusikan langsung ke teks artikel IDAI (2015) — wajib dipisahkan tegas seperti pada `s03`.
 - **DILARANG** menyamakan *food neophobia* (menolak makanan baru saja) dengan GTM bermasalah/*picky eating* (menolak menu familier maupun baru hingga variasi gizi menyempit/BB melambat).
 - **DILARANG** mengutip angka prevalensi sekunder viral yang belum terverifikasi sebagai data GTM nasional atau provinsi resmi.
-- **DILARANG** menyebut WHO 2023 menetapkan batas susu mL/hari atau mendaur ulang `KidoMido Intro` mentah.
+- **DILARANG** menyebut WHO 2023 menetapkan batas susu mL/hari atau mendaur ulang `Kidomido Intro` mentah.
 - **DILARANG** menampilkan maskot, wajah/karakter manusia, emoji, merek komersial, atau *left-border stripe* pada kartu.
 - **DILARANG** memakai transisi *fade-slide* generik.
 

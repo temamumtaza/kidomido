@@ -1,4 +1,4 @@
-# Storyboard — Lesson 1.1: Apa itu GTM? Normal vs Bermasalah (KidoMido Course Anti-GTM)
+# Storyboard — Lesson 1.1: Apa itu GTM? Normal vs Bermasalah (Kidomido Course Anti-GTM)
 
 ## Style Brief (HyperFrames Kinetic × Motion Graphic × Data Explainer — Palette v1.1 "Teal Kalem")
 

@@ -1,7 +1,7 @@
 # Production Brief — Lesson 5.1: Red Flags Pertumbuhan & Klinis (`l-5-1`)
 
 > **Paket Produksi Siap Eksekusi (HyperFrames / Motion Graphics · Palette v1.1 "Teal Kalem")**
-> Dokumen ini adalah spesifikasi penyutradaraan, audio, koreografi visual, dan verifikasi medis lengkap untuk video pembuka Modul 5 — Lesson `5.1` Kursus Anti-GTM KidoMido. Seluruh angka ambang pertumbuhan (**Permenkes RI No. 2 Tahun 2020** = **P5 WHO Growth Velocity 2009**; **NICE Guideline NG75 2017**), dua kelompok *Red Flags* **Kerzner et al. (2015)**, data klinis **Jung et al. (2016)**, serta pembagian dua tingkat urgensi (IGD vs Sp.A) telah disinkronkan 100% dengan [05-01-red-flags-pertumbuhan-klinis.mdx](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/content/modul-05/05-01-red-flags-pertumbuhan-klinis.mdx) dan [modul-05-evidence.md](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/research/modul-05-evidence.md) (`M5-C01`, `M5-C02`).
+> Dokumen ini adalah spesifikasi penyutradaraan, audio, koreografi visual, dan verifikasi medis lengkap untuk video pembuka Modul 5 — Lesson `5.1` Kursus Anti-GTM Kidomido. Seluruh angka ambang pertumbuhan (**Permenkes RI No. 2 Tahun 2020** = **P5 WHO Growth Velocity 2009**; **NICE Guideline NG75 2017**), dua kelompok *Red Flags* **Kerzner et al. (2015)**, data klinis **Jung et al. (2016)**, serta pembagian dua tingkat urgensi (IGD vs Sp.A) telah disinkronkan 100% dengan [05-01-red-flags-pertumbuhan-klinis.mdx](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/content/modul-05/05-01-red-flags-pertumbuhan-klinis.mdx) dan [modul-05-evidence.md](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/research/modul-05-evidence.md) (`M5-C01`, `M5-C02`).
 
 ---
 
@@ -24,7 +24,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **Panggung Gelap & Teks Utama** | Navy | `#1A2744` | `#0F1A30` | `#E8EBF2` |
 | **Pola Tumbuh Baik, Kompas & Aman Rumah** | Teal | `#12977A` | `#0E7C64` | `#D5F1E8` |
-| **Kelompok Perilaku & Sorotan Utama** | KidoMido Red | `#FF5757` | `#E5483F` | `#FFE4E0` |
+| **Kelompok Perilaku & Sorotan Utama** | Kidomido Red | `#FF5757` | `#E5483F` | `#FFE4E0` |
 | **Alarm Dini Garis Mendatar & Data Angka** | Star Yellow | `#FCBF10` | `#C99300` | `#FFF2C7` |
 | **Kerangka Ilmiah, Kerzner & Behavioral** | Slate | `#5B6B8F` | `#45557A` | `#E8EBF2` |
 | **Red Flag Kritis, IGD & Rujuk Sp.A** | Alert Crimson | `#D93B3B` | `#B82B2B` | `#FDECEC` |
@@ -36,7 +36,7 @@
 > **TANPA maskot, TANPA wajah atau karakter manusia, TANPA emoji, dan TANPA garis tepi kiri (*left-border stripe* / bilah aksen vertikal di sisi kiri kartu).** Seluruh visual timbangan, kurva Buku KIA, tanda klinis organik & perilaku, hingga triase IGD/Sp.A wajib menggunakan **objek flat-vector geometris murni, instrumen grafik presisi, dan ikon Lucide 2px dalam chip tint-100** dengan border keliling utuh (`border: 1.8px solid ...`, `rx: 18–24px`).
 
 - **Aset Brand Eksisting (`/public/brand/`):**
-  - `logo-mark.svg` — identitas KidoMido pojok kanan-atas (`s01`, `s10`) & thumbnail poster.
+  - `logo-mark.svg` — identitas Kidomido pojok kanan-atas (`s01`, `s10`) & thumbnail poster.
   - `illo-journal.svg` — simbol *Food Journal* & catatan objektif saat optimasi di rumah (`s08`).
   - `illo-heart.svg` — simbol ketenangan tanpa menyalahkan diri (`s08`).
   - `illo-sprout.svg` — motif pertumbuhan sehat pada kompas pembuka & penutup (`s01`, `s10`).
@@ -267,7 +267,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 - **Timing & Act:** `2:00–2:23` (`23s`) · Act 3: Dua Kelompok Red Flags Klinis (Kerzner, 2015)
 - **Stage & Layer Permukaan:**
   - Lapis 1: **Deep Navy** `#0F1A30`.
-  - Lapis 2: Glow halus **KidoMido Red** `#FF5757` (`opacity 0.14`) di kiri + **Teal** `#12977A` (`opacity 0.16`) di kanan + blueprint grid `#1A2744`.
+  - Lapis 2: Glow halus **Kidomido Red** `#FF5757` (`opacity 0.14`) di kiri + **Teal** `#12977A` (`opacity 0.16`) di kanan + blueprint grid `#1A2744`.
 - **Komposisi Layar (`1920×1080`):**
   - Teks hantu latar: `2 GRUP` (`Fredoka 700 tabular-nums`, `240px`, `#FFFFFF`, `opacity 0.06`).
   - Header (`y: 95`): slab pill miring `-2deg` `#FCBF10` teks `#1A2744`: **`DUA KELOMPOK TANDA BAHAYA KLINIS (KERZNER, 2015)`**.
@@ -318,10 +318,10 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 - **Timing & Act:** `2:51–3:19` (`28s`) · Act 3: Bedah Kelompok B (Perilaku & Interaksi)
 - **Stage & Layer Permukaan:**
   - Lapis 1: **Color-block Slate** `#45557A`.
-  - Lapis 2: Radial glow hangat **KidoMido Red** `#FF5757` (`opacity 0.16`) di kanan-bawah + grid tipis `#5B6B8F`.
+  - Lapis 2: Radial glow hangat **Kidomido Red** `#FF5757` (`opacity 0.16`) di kanan-bawah + grid tipis `#5B6B8F`.
 - **Komposisi Layar (`1920×1080`):**
   - Teks hantu latar: `65,5%` (`Fredoka 700 tabular-nums`, `260px`, `#FFFFFF`, `opacity 0.06`).
-  - Header (`y: 90`): slab pill miring `-2deg` KidoMido Red `#FF5757` teks `#FFFFFF`: **`KELOMPOK B · 5 RED FLAGS PERILAKU & INTERAKSI (KERZNER, 2015)`**.
+  - Header (`y: 90`): slab pill miring `-2deg` Kidomido Red `#FF5757` teks `#FFFFFF`: **`KELOMPOK B · 5 RED FLAGS PERILAKU & INTERAKSI (KERZNER, 2015)`**.
   - Kiri–Tengah (`x: 120–1220, y: 225–910`): `behavioral-redflags-5cards.svg` — 5 kartu horizontal ringkas bertumpuk rapi (`1080×118px`, `#FFFFFF`, `rx: 18px`, border keliling `1.8px` `#FFE4E0`, nol left-border stripe):
     1. **`01 · Fiksasi Makanan Ekstrem`** (*Food fixation*) — Kaku pada segelintir jenis/tekstur, membuang kelompok gizi.
     2. **`02 · Praktik Makan Memaksa / Berbahaya`** (*Noxious / forceful feeding*) — Suap paksa, menahan kepala/tangan, mengancam.
@@ -457,7 +457,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
     - Baris 3: **`& KLINIS ANAK`** (`#D5F1E8`)
   - Sub-pill bawah miring `-2deg` (`#FDECEC` fill, `#B82B2B` teks): `Kurva KMS / P5 WHO 2009 · 2 Grup Kerzner · IGD vs Sp.A`.
 - **Zona Kanan (`x: 1050–1810`):** Kartu grafik 3-kurva mini (`Tumbuh Baik` Teal vs `Mendatar` Star Yellow vs `Turun Z-Score` Crimson) dipadukan ikon kompas Teal besar yang jernih.
-- **Branding:** `logo-mark.svg` KidoMido di pojok kanan-atas (`64×64px`). **Nol wajah manusia, nol maskot, nol emoji, nol left-border stripe.**
+- **Branding:** `logo-mark.svg` Kidomido di pojok kanan-atas (`64×64px`). **Nol wajah manusia, nol maskot, nol emoji, nol left-border stripe.**
 
 ### Peta Saran `<Timestamp>` untuk `content/modul-05/05-01-red-flags-pertumbuhan-klinis.mdx`
 

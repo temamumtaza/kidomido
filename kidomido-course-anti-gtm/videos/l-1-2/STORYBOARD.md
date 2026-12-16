@@ -1,4 +1,4 @@
-# Storyboard — Lesson 1.2: Tiga Jebakan Pengasuhan (KidoMido Course Anti-GTM)
+# Storyboard — Lesson 1.2: Tiga Jebakan Pengasuhan (Kidomido Course Anti-GTM)
 
 ## Style Brief (HyperFrames Kinetic × Motion Graphic × Data Explainer — Palette v1.1 "Teal Kalem")
 

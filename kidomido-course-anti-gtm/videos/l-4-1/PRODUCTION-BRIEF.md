@@ -1,7 +1,7 @@
 # Production Brief — Lesson 4.1: Tiga Pilar Feeding Rules & Ergonomi Duduk (`l-4-1`)
 
 > **Status:** Siap Produksi Penuh (HyperFrames `1920×1080` · 30 fps · HTML + CSS + GSAP 3 `window.__timelines`).  
-> **Peringatan Orisinalitas:** 100% produksi orisinal Kursus Anti-GTM KidoMido — **DILARANG** mendaur ulang aset/komposisi `KidoMido Intro`.
+> **Peringatan Orisinalitas:** 100% produksi orisinal Kursus Anti-GTM Kidomido — **DILARANG** mendaur ulang aset/komposisi `Kidomido Intro`.
 
 ---
 
@@ -35,7 +35,7 @@
 > **TANPA maskot, TANPA wajah atau karakter manusia, TANPA emoji, TANPA garis tepi kiri tebal (*left-border stripe*) pada kartu.** Semua penanda kategori kartu memakai **ikon Lucide (stroke `2px`) dalam chip tint-100 (`56×56px` / `64×64px`)** atau **slab pill badge miring (`-2deg` s.d. `-3deg`)**. Zero merek komersial kursi makan atau perlengkapan makan.
 
 1. **Aset Brand Eksisting (`public/brand/`):**
-   - `logo-mark.svg` — Wordmark KidoMido (`s01`, `s10`).
+   - `logo-mark.svg` — Wordmark Kidomido (`s01`, `s10`).
    - `illo-bowl.svg` — Mangkuk makan hangat & porsi kecil (`s01`, `s06`).
    - `illo-video.svg` — Motif layar/distraksi untuk larangan layar (`s05`).
    - `illo-heart.svg` — Aksen suasana makan tenang & hangat (`s05`, `s10`).

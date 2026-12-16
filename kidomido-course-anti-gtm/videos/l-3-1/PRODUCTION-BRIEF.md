@@ -1,7 +1,7 @@
 # Production Brief — Lesson 3.1: Empat Pilar MPASI WHO & IDAI
 
 > **Paket Produksi Siap Eksekusi (HyperFrames / Motion Graphics · Palette v1.1 "Teal Kalem")**
-> Dokumen ini adalah spesifikasi penyutradaraan, audio, koreografi visual, dan verifikasi medis lengkap untuk video pembuka Modul 3 — Lesson `3.1` Kursus Anti-GTM KidoMido. Seluruh klaim mengenai Empat Pilar MPASI WHO & IDAI (2018), pembaruan praktis WHO (2023), tanda kesiapan oromotor, serta keamanan dapur telah disinkronkan 100% dengan `content/modul-03/03-01-empat-pilar-mpasi.mdx` dan `research/modul-03-evidence.md` (`M3-C01`).
+> Dokumen ini adalah spesifikasi penyutradaraan, audio, koreografi visual, dan verifikasi medis lengkap untuk video pembuka Modul 3 — Lesson `3.1` Kursus Anti-GTM Kidomido. Seluruh klaim mengenai Empat Pilar MPASI WHO & IDAI (2018), pembaruan praktis WHO (2023), tanda kesiapan oromotor, serta keamanan dapur telah disinkronkan 100% dengan `content/modul-03/03-01-empat-pilar-mpasi.mdx` dan `research/modul-03-evidence.md` (`M3-C01`).
 
 ---
 
@@ -16,7 +16,7 @@
 | **Jumlah Kata VO & Ritme** | **557 kata** (plain text di `videos/l-3-1/vo-script.txt`), ritme hangat-tenang **~129,0 WPM** (rentang target `128–132 WPM`) |
 | **Jumlah Scene** | **10 Scene** (`s01`–`s10`), 4 Act terstruktur + jembatan ke Lesson `3.2` |
 | **Arc Emosi** | Empati hangat ("banjir saran bikin ragu di dapur") → Jernih memahami fisiologi celah energi & zat besi 6 bulan → Lega merangkum Empat Pilar WHO/IDAI + penguatan praktis WHO (2023) → Terstruktur & praktis di dapur (menu lengkap hewani, higiene `<5°C`, nol madu `<1 thn`, responsif tanpa paksaan) → Teliti membaca tanda kesiapan fisik + pengaman klinis `<6 bln` → Sigap konsultasi Sp.A & siap masuk Lesson `3.2` |
-| **Palet Dominan (v1.1 "Teal Kalem")** | Navy `#1A2744` / `#0F1A30` · Teal `#12977A` / `#0E7C64` / `#D5F1E8` · KidoMido Red `#FF5757` / `#E5483F` / `#FFE4E0` · Star Yellow `#FCBF10` / `#FFF2C7` · Slate `#5B6B8F` / `#45557A` / `#E8EBF2` · Alert Crimson `#D93B3B` / `#B82B2B` / `#FDECEC` · Off-white `#F6F7F4` / `#FFFFFF` |
+| **Palet Dominan (v1.1 "Teal Kalem")** | Navy `#1A2744` / `#0F1A30` · Teal `#12977A` / `#0E7C64` / `#D5F1E8` · Kidomido Red `#FF5757` / `#E5483F` / `#FFE4E0` · Star Yellow `#FCBF10` / `#FFF2C7` · Slate `#5B6B8F` / `#45557A` / `#E8EBF2` · Alert Crimson `#D93B3B` / `#B82B2B` / `#FDECEC` · Off-white `#F6F7F4` / `#FFFFFF` |
 | **Tipografi** | **Fredoka** (`600`–`700`, `font-variant-numeric: tabular-nums`) untuk angka usia (`6 bln`, `180 hari`), kalori (`200/300/550 kkal`), suhu (`< 5°C`), & slab pill miring · **Poppins** (`400`–`600`) untuk rincian pilar, ceklis dapur, & sitasi mikro (`24–28px`) |
 
 ### Daftar Aset SVG & Brand Wajib
@@ -362,7 +362,7 @@ PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temam
   - Lapis 2: Tri-tone warm glow lembut (**Teal** `#12977A` 20%, **Star Yellow** `#FCBF10` 14%, **Coral** `#FF5757` 12%).
 - **Komposisi Layar (`1920×1080`):**
   - Teks hantu latar: `03.2` (`Fredoka 700 tabular-nums`, `280px`, `#FFFFFF`, `opacity 0.06`).
-  - Pojok kanan-atas: `logo-mark.svg` KidoMido (`56×56px`).
+  - Pojok kanan-atas: `logo-mark.svg` Kidomido (`56×56px`).
   - Tengah-atas (`y: 170`): `four-pillars-temple.svg` — 4 pilar terkunci rapi (`Timely`, `Adequate`, `Safe`, `Properly Fed`) menyangga balok atap Star Yellow **`FONDASI MPASI ANTI-GTM`**.
   - Tengah-bawah (`y: 590`): Dua kartu langkah berikutnya sejajar (`rx: 22px`):
     - Kiri (`#0E7C64`): **`Kerjakan Kuis Lesson 3.1`** (`4 pertanyaan cek pemahaman`).
@@ -412,7 +412,7 @@ PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temam
     - Baris 3: **`WHO & IDAI`** (`#D5F1E8`)
   - Sub-pill bawah miring `-2deg` (`#FFF2C7` fill, `#1A2744` teks): `6 Bulan (180 Hari) · Hewani Harian · Nol Madu < 1 Thn`.
 - **Zona Kanan (`x: 1020–1810`):** Visual hero `four-pillars-temple.svg` (4 pilar berlabel `Timely · Adequate · Safe · Properly Fed`) menopang `illo-bowl.svg` yang bersinar hangat.
-- **Branding:** `logo-mark.svg` KidoMido di pojok kanan-atas (`64×64px`). **Nol wajah manusia, nol maskot, nol emoji.**
+- **Branding:** `logo-mark.svg` Kidomido di pojok kanan-atas (`64×64px`). **Nol wajah manusia, nol maskot, nol emoji.**
 
 ### Peta Saran `<Timestamp>` untuk `content/modul-03/03-01-empat-pilar-mpasi.mdx`
 

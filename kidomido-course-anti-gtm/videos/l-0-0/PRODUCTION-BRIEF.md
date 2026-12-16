@@ -1,7 +1,7 @@
 # Production Brief — Lesson 0.0: Trailer & Cara Belajar (`l-0-0`)
 
 > **Status:** Siap Produksi Penuh (HyperFrames `1920×1080` · 30 fps · HTML + CSS + GSAP 3 `window.__timelines`).  
-> **Peringatan Orisinalitas:** 100% produksi orisinal Kursus Anti-GTM KidoMido — **DILARANG** mendaur ulang atau menayangkan aset/komposisi mentah `KidoMido Intro`.
+> **Peringatan Orisinalitas:** 100% produksi orisinal Kursus Anti-GTM Kidomido — **DILARANG** mendaur ulang atau menayangkan aset/komposisi mentah `Kidomido Intro`.
 
 ---
 
@@ -23,7 +23,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **Panggung Gelap & Teks Utama** | Navy | `#1A2744` | `#0F1A30` | `#E8EBF2` |
 | **Ketenangan, Solusi & CTA Primer** | Teal | `#12977A` | `#0E7C64` | `#D5F1E8` |
-| **Sorotan Masalah Terkontrol** | KidoMido Red | `#FF5757` | `#E5483F` | `#FFE4E0` |
+| **Sorotan Masalah Terkontrol** | Kidomido Red | `#FF5757` | `#E5483F` | `#FFE4E0` |
 | **Energi, Halo & Sorotan Positif** | Star Yellow | `#FCBF10` | `#C99300` | `#FFF2C7` |
 | **Data Ilmiah, Peta & Sitasi** | Slate | `#5B6B8F` | `#45557A` | `#E8EBF2` |
 | **Khusus Red Flags & Rujukan Sp.A** | Alert Crimson | `#D93B3B` | `#B82B2B` | `#FDECEC` |
@@ -35,7 +35,7 @@
 > **TANPA maskot, TANPA wajah atau karakter manusia, TANPA emoji, TANPA garis tepi kiri tebal (*left-border stripe*) pada kartu.** Semua kategori kartu ditandai memakai **ikon Lucide (stroke `2px`) di dalam chip tint-100** atau **slab pill badge**.
 
 1. **Aset Brand Eksisting (`public/brand/`):**
-   - `logo-mark.svg` — Wordmark & tanda bintang KidoMido (dipakai pada `s01` dan `s09`, tanpa maskot).
+   - `logo-mark.svg` — Wordmark & tanda bintang Kidomido (dipakai pada `s01` dan `s09`, tanpa maskot).
    - `illo-bowl.svg` — Motif dasar flat-vector mangkuk hangat & sendok (`s01`, `s02`, `s03`).
    - `illo-journal.svg` — Motif dasar Food Journal 7 hari (`s05`, `s07`).
    - `illo-sprout.svg` — Motif pertumbuhan & nutrisi bertahap (`s05`).
@@ -54,7 +54,7 @@
 | Tertulis | Cara Pelafalan Natural (Bahasa Indonesia / Gemini TTS) | Catatan |
 | :--- | :--- | :--- |
 | **GTM** | *"ge-te-em"* (dieja huruf per huruf, lembut) | Jangan dibaca *"getem"* |
-| **KidoMido** | *"ki-do-mi-do"* (tekanan ringan di *"ki"* dan *"mi"*) | Hangat, ramah |
+| **Kidomido** | *"ki-do-mi-do"* (tekanan ringan di *"ki"* dan *"mi"*) | Hangat, ramah |
 | **MPASI** | *"em-pe-a-si"* | Standar IDAI/parenting Indonesia |
 | **WHO** | *"we-ha-o"* | Ejaan Indonesia baku |
 | **IDAI** | *"i-de-a-i"* | Jangan dibaca *"ai-dai"* |
@@ -119,7 +119,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 
 ### [s01 · 0:00–0:11] Pembuka Hangat — Mangkuk Utuh & Napas Tenang *(22 kata)*
 `[hangat, ramah, sedikit pelan — beri ruang 0.8s musik pembuka]`  
-Halo Bunda, halo Ayah. Selamat datang di **Kursus Anti-GTM** dari **KidoMido**. `[jeda 0.4s]` Sebelum kita mulai belajar bersama, yuk **tarik napas pelan** dulu, ya. `[jeda 0.6s]`
+Halo Bunda, halo Ayah. Selamat datang di **Kursus Anti-GTM** dari **Kidomido**. `[jeda 0.4s]` Sebelum kita mulai belajar bersama, yuk **tarik napas pelan** dulu, ya. `[jeda 0.6s]`
 
 ### [s02 · 0:11–0:33] Validasi Meja Makan — Bukan Anak Nakal, Bukan Gagal Masak *(47 kata)*
 `[empatik, lembut, seperti mengerti rasa lelah orang tua]`  
@@ -151,7 +151,7 @@ Sebelum masuk ke Modul 1, siapkan **Buku KIA** si kecil tiga bulan terakhir, aja
 
 ### [s09 · 2:35–2:49] Penutup — Proses, Bukan Sulap *(30 kata)*
 `[hangat penuh harapan, tersenyum di akhir kalimat]`  
-Ingat Bunda, ingat Ayah, memperbaiki pola makan si kecil itu **proses, bukan sulap** semalam. `[jeda 0.3s]` Satu kebiasaan kecil dengan **hati tenang** jauh lebih bermakna. `[jeda 0.4s]` Yuk, mulai perjalanan kita bareng **KidoMido** sekarang. `[musik swell & fade out 1.5s]`
+Ingat Bunda, ingat Ayah, memperbaiki pola makan si kecil itu **proses, bukan sulap** semalam. `[jeda 0.3s]` Satu kebiasaan kecil dengan **hati tenang** jauh lebih bermakna. `[jeda 0.4s]` Yuk, mulai perjalanan kita bareng **Kidomido** sekarang. `[musik swell & fade out 1.5s]`
 
 ---
 
@@ -170,7 +170,7 @@ Ingat Bunda, ingat Ayah, memperbaiki pola makan si kecil itu **proses, bukan sul
 - **Teks On-Screen & Kinetic Word-Sync:**
   - `Saat VO: "Halo Bunda, halo Ayah"` (`0:00.8`) → Wordmark `logo-mark.svg` + mangkuk `illo-bowl` naik mantul lembut (`y: +36 → 0`, `back.out(1.4)`).
   - `Saat VO: "Kursus Anti-GTM"` (`0:03.2`) → Slab pill miring `-2.5deg` Teal `#12977A` (teks putih `Fredoka 700 · 64px`, padding `18px 44px`, radius `22px`) menghantam ringan ke `(960, 735)`.
-  - `Saat VO: "dari KidoMido"` (`0:04.8`) → Label `Poppins 500 · 28px` warna `#D5F1E8`: `"Panduan Ilmiah & Tenang untuk Orang Tua"` muncul bersih di bawah pill.
+  - `Saat VO: "dari Kidomido"` (`0:04.8`) → Label `Poppins 500 · 28px` warna `#D5F1E8`: `"Panduan Ilmiah & Tenang untuk Orang Tua"` muncul bersih di bawah pill.
   - `Saat VO: "tarik napas pelan"` (`0:07.6`) → Lingkaran halo di belakang mangkuk membesar perlahan (`scale 1.0 → 1.18 → 1.02`, `2.6s` `sine.inOut`) seirama ritme napas.
 - **Sitasi Mikro di Layar:** Tidak ada (pembuka orientasi tanpa klaim statistik).
 - **Gerak Kamera (`#world` drift) & Transisi Morfik:** `#world` melakukan zoom-in lembut `scale: 1.00 → 1.03`. **Transisi keluar (`0:10.4–0:11.0`):** Piring lingkaran di bawah mangkuk mendadak membesar cepat secara eksponensial (`scale: 1 → 16`, `expo.inOut`, warna berubah ke `#F6F7F4`) menjadi **iris wipe** terang yang membuka `s02`.
@@ -205,7 +205,7 @@ Ingat Bunda, ingat Ayah, memperbaiki pola makan si kecil itu **proses, bukan sul
 - **Komposisi Layar (`1920×1080`):** Layout data 2 kolom (`52%` kiri global, `44%` kanan lokal) dengan judul panggung di atas (`y: 96px`) dan sitasi mikro di pojok kiri bawah (`y: 1016px`).
 - **Visual Hero:**
   - **Kolom Kiri (Global · Cole et al., 2017):** Deretan 5 ikon mangkuk datar identik (`110×88px`, jarak `22px`) dalam satu baris horizontal. Empat mangkuk beroutline Slate `#5B6B8F` (`opacity 0.45`); mangkuk ke-1 menyala penuh Star Yellow `#FCBF10` dengan aura tipis. Di bawahnya angka besar `Fredoka 700 tabular-nums · 84px` Star Yellow: `~22%` + sub-label putih `(~1 dari 5 anak ≤ 30 bln)`.
-  - **Kolom Kanan (Studi Lokal Indonesia · Dewi et al., 2025):** Kartu instrumen Navy-Slate (`#0F1A30`, border `1.5px solid #45557A`, `rx: 24px`, tanpa left-border stripe) dengan chip ikon Lucide `bar-chart-3` tint-100 `#FFE4E0` dan grafik batang horizontal proporsional: batang Global (`22%` = lebar `132px` dari `600px` skala 100%) vs batang Studi Lokal Sumedang (`62,7%` = lebar `376px`, warna KidoMido Red `#FF5757`) berlabel jujur `Poppins 500 · 24px`: `"Cakupan lokal (Sumedang, n = 83) · Bukan fenomena langka"`.
+  - **Kolom Kanan (Studi Lokal Indonesia · Dewi et al., 2025):** Kartu instrumen Navy-Slate (`#0F1A30`, border `1.5px solid #45557A`, `rx: 24px`, tanpa left-border stripe) dengan chip ikon Lucide `bar-chart-3` tint-100 `#FFE4E0` dan grafik batang horizontal proporsional: batang Global (`22%` = lebar `132px` dari `600px` skala 100%) vs batang Studi Lokal Sumedang (`62,7%` = lebar `376px`, warna Kidomido Red `#FF5757`) berlabel jujur `Poppins 500 · 24px`: `"Cakupan lokal (Sumedang, n = 83) · Bukan fenomena langka"`.
 - **Teks On-Screen & Kinetic Word-Sync:**
   - `Saat VO: "satu dari lima anak hingga usia 30 bulan"` (`0:36.5`) → Mangkuk 1 menyala Star Yellow; angka `~22%` count-up cepat `0 → 22%`.
   - `Saat VO: "studi lokal Indonesia angkanya bisa lebih tinggi"` (`0:41.5`) → Kartu kanan terangkat dan batang `62,7%` memanjang halus dengan label jujur `"cakupan lokal"`.
@@ -240,7 +240,7 @@ Ingat Bunda, ingat Ayah, memperbaiki pola makan si kecil itu **proses, bukan sul
   3. Lapisan Kedalaman: Angka hantu `"03–04"` (`Fredoka 700 tabular-nums`, `340px`, Navy `opacity 0.05`, pusat bawah).
 - **Komposisi Layar (`1920×1080`):** Rel progres 5 node di atas (node `03` dan `04` menyala Coral/Teal). Kiri (`x: 130..890`): panggung Tangga MPASI Modul 03. Kanan (`x: 1030..1790`): kartu instrumen Praktik Harian Modul 04.
 - **Visual Hero:**
-  - **Kiri (`Modul 03`):** `mpasi-texture-ladder.svg` — 3 anak tangga menanjak proporsional (`tinggi 110px → 180px → 250px`) dalam kartu putih bersih: Anak tangga 1 `#FFF2C7` (`6–8 bln · Lumat`), Anak tangga 2 `#FFE4E0` (`9–11 bln · Cincang`), Anak tangga 3 `#D5F1E8` (`12–23 bln · Menu Keluarga`), disertai 2 chip kecil `Kepadatan Energi` & `Alergen` serta slab pill miring `-2.5deg` KidoMido Red `#FF5757` `"Modul 03 · Fondasi MPASI"`.
+  - **Kiri (`Modul 03`):** `mpasi-texture-ladder.svg` — 3 anak tangga menanjak proporsional (`tinggi 110px → 180px → 250px`) dalam kartu putih bersih: Anak tangga 1 `#FFF2C7` (`6–8 bln · Lumat`), Anak tangga 2 `#FFE4E0` (`9–11 bln · Cincang`), Anak tangga 3 `#D5F1E8` (`12–23 bln · Menu Keluarga`), disertai 2 chip kecil `Kepadatan Energi` & `Alergen` serta slab pill miring `-2.5deg` Kidomido Red `#FF5757` `"Modul 03 · Fondasi MPASI"`.
   - **Kanan (`Modul 04`):** Kartu putih 3D miring ringan memuat `public/brand/illo-journal.svg` (`220×220px`) dengan 3 lencana kapsul yang menyala berurutan: `Feeding Rules` (Teal), `sDOR · Bagi Peran` (Slate), `Food Journal 7 Hari` (Yellow), dan `Food Chaining` (Teal), di atasnya slab pill miring Star Yellow `#FCBF10` (teks Navy) `"Modul 04 · Praktik Harian"`.
 - **Teks On-Screen & Kinetic Word-Sync:**
   - `Saat VO: "Modul 3 ... WHO dan IDAI ... tangga tekstur, kepadatan energi, sampai pengenalan alergen"` (`1:16.5`) → Ketiga anak tangga MPASI tumbuh naik satu per satu (`scaleY: 0 → 1`, `power3.out`), diikuti 2 chip di puncak.
@@ -263,7 +263,7 @@ Ingat Bunda, ingat Ayah, memperbaiki pola makan si kecil itu **proses, bukan sul
   - `Saat VO: "Modul 5 ... tanda bahaya atau Red Flags"` (`1:38.2`) → Badge miring Navy `"Modul 05"` terkunci di poros tengah; sisi kanan stetoskop menyala tegas.
   - `Saat VO: "kapan cukup ditata di rumah dan kapan harus segera rujuk ke Dokter Spesialis Anak"` (`1:41.8`) → Sisi kiri Teal menyala singkat, lalu sorotan berpindah mantap ke sisi kanan Crimson.
   - `Saat VO: "kelas ini bersifat edukasi ilmiah, bukan pengganti pemeriksaan dokter, melainkan bekal data objektif"` (`1:49.0`) → Pita Dark Navy bawah naik mantap (`y: +184 → 0`) menampilkan teks `Poppins 600 · 30px` putih & aksen Star Yellow `#FCBF10`: `"CATATAN MEDIS: Materi Edukatif · Bukan Pengganti Pemeriksaan Dokter Spesialis Anak · Bekal Data Objektif Konsultasi"`.
-- **Sitasi Mikro di Layar:** `Poppins 400 · 24px`, warna `#D5F1E8`, di dalam pita bawah `left: 96px; bottom: 32px`: `"Standar Edukasi Klinis KidoMido — Evaluasi Langsung ke Sp.A bila Ada Red Flags"`.
+- **Sitasi Mikro di Layar:** `Poppins 400 · 24px`, warna `#D5F1E8`, di dalam pita bawah `left: 96px; bottom: 32px`: `"Standar Edukasi Klinis Kidomido — Evaluasi Langsung ke Sp.A bila Ada Red Flags"`.
 - **Gerak Kamera (`#world` drift) & Transisi Morfik:** Kamera stabil dengan drift sangat minimal (`scale: 1.00 → 1.015`, menumbuhkan rasa mantap). **Transisi keluar (`1:59.2–2:00.0`):** Pita Dark Navy `#0F1A30` di bagian bawah naik penuh ke atas seperti **tirai Navy** menyapu layar menjadi panggung gelap `s07`.
 - **Cue Musik & SFX:** BGM perkusi mereda lembut di `1:37`, menyisakan felt piano hangat (`0.16`). `1:38.5` muted low wood thud (`-19 dB`); `1:49.0` `sfx-wood-pop.wav`; `1:59.2` `sfx-soft-whoosh.wav` (tirai naik, perkusi ringan kembali masuk di `s07`).
 
@@ -320,7 +320,7 @@ Ingat Bunda, ingat Ayah, memperbaiki pola makan si kecil itu **proses, bukan sul
 - **Teks On-Screen & Kinetic Word-Sync:**
   - `Saat VO: "proses, bukan sulap semalam"` (`2:38.2`) → Teks `"Proses, bukan sulap."` terungkap per kata (`y: +30 → 0`), garis swoosh Star Yellow tergambar cepat di bawahnya.
   - `Saat VO: "Satu kebiasaan kecil dengan hati tenang"` (`2:41.5`) → Subjudul `Poppins 500 · 34px` `#D5F1E8`: `"Satu kebiasaan kecil dengan hati tenang jauh lebih bermakna."` muncul halus.
-  - `Saat VO: "mulai perjalanan kita bareng KidoMido"` (`2:44.8`) → Tombol pill Navy memantul masuk + confetti berdenyut halus; hold visual bersih `2.5s` hingga akhir.
+  - `Saat VO: "mulai perjalanan kita bareng Kidomido"` (`2:44.8`) → Tombol pill Navy memantul masuk + confetti berdenyut halus; hold visual bersih `2.5s` hingga akhir.
 - **Sitasi Mikro di Layar:** Tidak ada (penutup motivasi & CTA).
 - **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift tenang `scale: 1.02 → 1.00` (memberi kesan lega saat berhenti). Akhir video: tahan *end card* `2 detik` bersih untuk tombol putar ulang / lanjut baca MDX.
 - **Cue Musik & SFX:** `2:46.2` BGM swell hangat ke `0.40`, lalu *natural acoustic chord resolve* & fade out lembut di `2:48.5–2:49.0`. `2:38.5` `sfx-breath-chime.wav`; `2:44.8` `sfx-check-bell.wav`.
@@ -335,13 +335,13 @@ Ingat Bunda, ingat Ayah, memperbaiki pola makan si kecil itu **proses, bukan sul
 | :--- | :--- | :--- |
 | `~22%` (`~1 dari 5 anak`) *picky eating* global anak usia `≤ 30 bulan` (`s03`) | 100% cocok dengan `modul-01-evidence.md` (`M1-C06`) | **Cole et al. (2017)**, *Nutrition Reviews*, meta-analisis 32 studi internasional (`systematic_review`) |
 | Studi lokal Indonesia (`62,7%`, `52/83` di 2 desa Sumedang, `n = 83`) berlabel jelas **cakupan lokal** (`s03`) | 100% cocok dengan `modul-01-evidence.md` (`M1-C06`) | **Dewi et al. (2025)**, *Jurnal Penelitian Kesehatan Suara Forikes* (`observasional`, potong-lintang lokal — tidak diklaim nasional) |
-| Peta 5 Modul: Modul 1 (fenomena, 3 jebakan, data), Modul 2 (medis & 11 pemicu non-medis), Modul 3 (MPASI WHO & IDAI), Modul 4 (Feeding Rules, sDOR, Food Journal 7 hari, Food Chaining), Modul 5 (Red Flags & rujukan Sp.A) (`s04–s06`) | 100% cocok dengan `00-00-trailer-cara-belajar.mdx` | Kurikulum KidoMido berbasis **WHO (2023)**, **IDAI (2015)**, & **Ellyn Satter Institute (sDOR)** |
-| Materi bersifat edukasi ilmiah, bukan pengganti pemeriksaan/diagnosis/terapi langsung Dokter Spesialis Anak (`s06`) | 100% cocok dengan `<Callout type="disclaimer">` di `00-00-trailer-cara-belajar.mdx` | Standar Edukasi Klinis KidoMido (`STYLE-GUIDE.md`) |
-| Ritme belajar 15 menit/hari (video ringkas 2–5 mnt di 11 topik inti / Panduan Interaktif di 10 unit, baca & klik, catat pribadi, centang 1 aksi kecil & kuis singkat) + persiapan Buku KIA 3 bln terakhir & Pre-test 5 soal (`s07–s08`) | 100% cocok dengan `00-00-trailer-cara-belajar.mdx` | Desain Instruksional Platform KidoMido |
+| Peta 5 Modul: Modul 1 (fenomena, 3 jebakan, data), Modul 2 (medis & 11 pemicu non-medis), Modul 3 (MPASI WHO & IDAI), Modul 4 (Feeding Rules, sDOR, Food Journal 7 hari, Food Chaining), Modul 5 (Red Flags & rujukan Sp.A) (`s04–s06`) | 100% cocok dengan `00-00-trailer-cara-belajar.mdx` | Kurikulum Kidomido berbasis **WHO (2023)**, **IDAI (2015)**, & **Ellyn Satter Institute (sDOR)** |
+| Materi bersifat edukasi ilmiah, bukan pengganti pemeriksaan/diagnosis/terapi langsung Dokter Spesialis Anak (`s06`) | 100% cocok dengan `<Callout type="disclaimer">` di `00-00-trailer-cara-belajar.mdx` | Standar Edukasi Klinis Kidomido (`STYLE-GUIDE.md`) |
+| Ritme belajar 15 menit/hari (video ringkas 2–5 mnt di 11 topik inti / Panduan Interaktif di 10 unit, baca & klik, catat pribadi, centang 1 aksi kecil & kuis singkat) + persiapan Buku KIA 3 bln terakhir & Pre-test 5 soal (`s07–s08`) | 100% cocok dengan `00-00-trailer-cara-belajar.mdx` | Desain Instruksional Platform Kidomido |
 
 ### Daftar DO NOT SAY / DO NOT SHOW (Wajib Dipatuhi)
 - **DILARANG** menyebut angka prevalensi sekunder viral yang belum terverifikasi sebagai data GTM nasional atau provinsi resmi.
-- **DILARANG** mendaur ulang komposisi, teks, atau audio dari `KidoMido Intro` mentah-mentah.
+- **DILARANG** mendaur ulang komposisi, teks, atau audio dari `Kidomido Intro` mentah-mentah.
 - **DILARANG** mengklaim kursus ini "menyembuhkan GTM dalam X hari", "dijamin nafsu makan naik instan", atau menggantikan konsultasi Dokter Spesialis Anak.
 - **DILARANG** menampilkan maskot, wajah/karakter manusia, emoji, merek susu/suplemen komersial, atau garis tepi kiri tebal (*left-border stripe*) pada kartu.
 - **DILARANG** menggunakan transisi *fade-slide* generik antar-scene.
