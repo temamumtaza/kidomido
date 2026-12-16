@@ -1,7 +1,7 @@
-# Sales Copy & Silabus Lengkap — Kursus Anti-GTM KidoMido
+# Sales Copy & Silabus Lengkap — Kursus Anti-GTM Kidomido
 
 > **Dokumen Acuan Halaman Penjualan, Landing Page & Materi Promosi**
-> - **Brand:** KidoMido (`@kidomido`)
+> - **Brand:** Kidomido (`@kidomido`)
 > - **Identitas Visual:** Master Design System Palette v1.1 "Teal Kalem" (Navy `#1A2744`, Teal `#12977A`, Coral `#FF5757`, Star Yellow `#FCBF10`, Slate `#5B6B8F`, Alert Crimson `#D93B3B`, Off-white `#F6F7F4`) · Tipografi `Fredoka` + `Poppins` · Tanpa maskot, tanpa emoji, tanpa garis tepi kiri tebal (*left-border stripe*).
 > - **Total Unit Belajar:** **21 unit ringkas** (**11 video inti + 10 panduan interaktif**: Lesson 0 Trailer + 19 Lesson Inti dalam 5 Modul + 1 Penutup Aksi 14 Hari, Post-Test & Sertifikat).
 
@@ -12,7 +12,7 @@
 ### Janji Inti Kelas
 Membantu **Bunda dan Ayah** mengubah jam makan yang penuh cemas, drama, dan tebak-tebakan menjadi rutinitas yang tenang, terukur, dan berbasis bukti ilmiah — mulai dari membedah akar masalah medis dan non-medis, membangun fondasi MPASI sesuai pedoman **WHO** dan **IDAI**, mempraktikkan *Feeding Rules* dan *Division of Responsibility* (sDOR), hingga mengetahui secara jernih kapan aman dioptimalkan di rumah dan kapan harus segera menemui **Dokter Spesialis Anak (Sp.A)**.
 
-### Empat Pilar Pembeda KidoMido
+### Empat Pilar Pembeda Kidomido
 1. **Bedah akar masalah, bukan sekadar kumpulan resep:** GTM (Gerakan Tutup Mulut) adalah gejala perilaku penolakan makan yang multifaktorial, bukan satu diagnosis tunggal. Kelas ini melatih Bunda/Ayah melihat gambaran utuh — mulai dari Anemia Defisiensi Besi (ADB), Alergi Protein Susu Sapi (APSS), konstipasi fungsional, refluks/GERD, hingga 11 pemicu non-medis sehari-hari.
 2. **100% berbasis pedoman resmi dan literatur terverifikasi:** Merujuk langsung pada pedoman **WHO, IDAI, Kemenkes RI, AAP/RWJF-HER, NASPGHAN/ESPGHAN, NICE, AAPD, IAUI, CDC**, serta **106 sumber ilmiah terverifikasi** — dengan kejujuran penuh terhadap kekuatan bukti (membedakan pedoman resmi, tinjauan sistematis, uji acak terkontrol/RCT, dan studi potong-lintang).
 3. **Alat praktik digital + 4 Worksheet PDF siap cetak:** Bunda/Ayah tidak hanya menonton lalu bingung saat di meja makan. Tersedia **Food Journal digital**, **Skala BAB Anak mBSFS-C**, **Kalkulator Batas Susu & Energi MPASI**, **Simulator Jarak Makan**, **Penyusun Jadwal Harian**, **Food Chain Builder**, **Red Flag Checker**, serta **4 lembar kerja PDF A4 siap cetak**.
@@ -20,9 +20,9 @@ Membantu **Bunda dan Ayah** mengubah jam makan yang penuh cemas, drama, dan teba
 
 ---
 
-## 2. Variasi Hero Copy (Gaya Colored-Verb KidoMido)
+## 2. Variasi Hero Copy (Gaya Colored-Verb Kidomido)
 
-Mengikuti pola tipografi Master Design System KidoMido, kata kerja utama diberi aksen warna semantik Palette v1.1 (`#5B6B8F` Slate untuk memahami, `#12977A` Teal untuk aksi/solusi, `#FF5757` Coral untuk masalah yang diatasi) dengan **satu CTA primer Teal (`#12977A`)**.
+Mengikuti pola tipografi Master Design System Kidomido, kata kerja utama diberi aksen warna semantik Palette v1.1 (`#5B6B8F` Slate untuk memahami, `#12977A` Teal untuk aksi/solusi, `#FF5757` Coral untuk masalah yang diatasi) dengan **satu CTA primer Teal (`#12977A`)**.
 
 ### Varian A — Halaman Landing Utama (Hangat & Terstruktur)
 - **Eyebrow Badge:** `KELAS ONLINE ANTI-GTM · KIDOMIDO`
@@ -60,7 +60,7 @@ Mengikuti pola tipografi Master Design System KidoMido, kata kerja utama diberi 
 - **Orang tua anak prasekolah (>3 tahun)** yang masih ingin menerapkan ulang struktur *Feeding Rules*, sDOR, dan *Food Chaining* di rumah.
 
 ### Wajib Segera ke Dokter / Fasilitas Kesehatan Dulu (Jangan Menunggu Selesai Kelas):
-KidoMido meletakkan keselamatan si kecil di atas segalanya. Segera bawa si kecil ke **IGD** atau jadwalkan konsultasi **Dokter Spesialis Anak (Sp.A)** terlebih dahulu apabila saat ini tampak salah satu tanda bahaya berikut:
+Kidomido meletakkan keselamatan si kecil di atas segalanya. Segera bawa si kecil ke **IGD** atau jadwalkan konsultasi **Dokter Spesialis Anak (Sp.A)** terlebih dahulu apabila saat ini tampak salah satu tanda bahaya berikut:
 - **Kondisi gawat darurat (segera ke IGD):** sesak napas, tersedak akut atau tampak membiru, muntah menyemprot berulang disertai tanda dehidrasi (lemas, jarang buang air kecil, menangis tanpa air mata), BAB berdarah banyak, atau demam tinggi dengan anak tampak sangat lemas/tidak responsif.
 - **Tanda bahaya pertumbuhan (*weight faltering*):** kurva berat badan di Buku KIA/KMS mendatar berturut-turut, kenaikan berat badan usia 0–24 bulan di bawah standar *weight increment* P5 WHO (Permenkes RI No. 2/2020), atau garis berat badan turun memotong garis Z-score / ruang persentil.
 - **Tanda bahaya klinis (Organik & Perilaku):** kesulitan menelan (*disfagia*), batuk/tersedak berulang saat makan, nyeri jelas atau melengkungkan punggung saat makan, bunyi napas *stridor* menetap, muntah/diare berkepanjangan, keterlambatan perkembangan, berhenti makan mendadak setelah insiden tersedak/sakit, atau refleks muntah sebelum makanan masuk mulut.
@@ -158,7 +158,7 @@ Menetapkan batas klinis yang jernih agar Bunda/Ayah tidak terlambat mencari bant
 
 ### Penutup — Rencana Aksi 14 Hari, Post-Test & Sertifikat (1 Unit)
 - **Lesson 6.0 — Rencana Aksi 14 Hari + Post-Test + Sertifikat** *(Panduan Interaktif · Baca 8 menit)*
-  Roadmap bertahap 4 fase selama 14 hari (Hari 1–3 jadwal & bebas layar → Hari 4–7 ergonomi & sDOR → Mulai Hari 8–14 Food Journal 4–7 hari & kepadatan energi → Hari 12–14 Food Chaining & Evaluasi Keputusan Hari ke-14), **Post-Test komprehensif 10 soal** seimbang lintas 5 modul, tautan unduh 4 Worksheet PDF, dan pembukaan **Sertifikat Kelulusan KidoMido** (syarat skor Post-Test `≥75%`).
+  Roadmap bertahap 4 fase selama 14 hari (Hari 1–3 jadwal & bebas layar → Hari 4–7 ergonomi & sDOR → Mulai Hari 8–14 Food Journal 4–7 hari & kepadatan energi → Hari 12–14 Food Chaining & Evaluasi Keputusan Hari ke-14), **Post-Test komprehensif 10 soal** seimbang lintas 5 modul, tautan unduh 4 Worksheet PDF, dan pembukaan **Sertifikat Kelulusan Kidomido** (syarat skor Post-Test `≥75%`).
 - **Hasil konkret:** Seluruh materi tersusun menjadi aksi nyata 2 minggu yang ringan, terukur, dan diakhiri keputusan evaluasi berbasis data.
 
 ---
@@ -201,7 +201,7 @@ Seluruh materi kelas merujuk pada **106 sumber ilmiah terverifikasi** (`research
 - **Konsensus & Kerangka Klinis Terkemuka:** Konsensus *Pediatric Feeding Disorder* (Goday et al., 2019), klasifikasi dan *Red Flags* Kerzner et al. (2015), *Satter Division of Responsibility* (Ellyn Satter Institute), serta skala feses anak **mBSFS-C** (Lane et al., 2011).
 
 ### Komitmen Kejujuran Ilmiah & Disclaimer Medis
-- **Komitmen Kejujuran Ilmiah KidoMido:** Setiap angka, rentang usia, dan rujukan telah diverifikasi langsung ke publikasi primer (termasuk koreksi atas angka sekunder populer yang tidak berdasar survei resmi).
+- **Komitmen Kejujuran Ilmiah Kidomido:** Setiap angka, rentang usia, dan rujukan telah diverifikasi langsung ke publikasi primer (termasuk koreksi atas angka sekunder populer yang tidak berdasar survei resmi).
 - **Disclaimer Medis:** Seluruh materi, video, alat hitung, dan lembar kerja PDF di kelas ini bersifat **edukatif bagi orang tua** dan **bukan pengganti pemeriksaan, diagnosis, maupun tatalaksana medis langsung oleh Dokter Spesialis Anak (Sp.A)** atau tenaga kesehatan berwenang.
 
 ---
@@ -218,7 +218,7 @@ Kurikulum ini dirancang khusus untuk orang tua dengan si kecil usia **6–36 bul
 Bisa, Bunda/Ayah. Kebiasaan makan pasif (*mindless eating*) dan sinyal lapar–kenyang yang terganggu memang butuh proses untuk ditata ulang, bukan berubah dalam semalam. Di Modul 1, Modul 2, dan Modul 4 — lalu dirangkum dalam **Rencana Aksi 14 Hari** — tersedia langkah bertahap menyapih layar dan mengembalikan struktur jadwal makan tanpa memicu konflik keras di meja makan.
 
 ### 4. Apakah di kelas ini ada kumpulan resep MPASI atau rekomendasi merek suplemen/vitamin penambah nafsu makan?
-Kelas ini berfokus pada **akar masalah, komposisi gizi seimbang, tekstur, kepadatan energi, dan strategi meja makan** — bukan kumpulan ratusan resep semata. Sesuai kebijakan netralitas ilmiah KidoMido, kami **tidak menyebutkan atau mempromosikan merek komersial** susu formula, suplemen zat besi, vitamin, maupun makanan bayi kemasan. Bila anak dicurigai membutuhkan suplementasi zat besi atau formula khusus, keputusan dan dosisnya selalu berada di tangan Sp.A.
+Kelas ini berfokus pada **akar masalah, komposisi gizi seimbang, tekstur, kepadatan energi, dan strategi meja makan** — bukan kumpulan ratusan resep semata. Sesuai kebijakan netralitas ilmiah Kidomido, kami **tidak menyebutkan atau mempromosikan merek komersial** susu formula, suplemen zat besi, vitamin, maupun makanan bayi kemasan. Bila anak dicurigai membutuhkan suplementasi zat besi atau formula khusus, keputusan dan dosisnya selalu berada di tangan Sp.A.
 
 ### 5. Berapa lama waktu yang dibutuhkan untuk menyelesaikan seluruh kelas?
 Total ada **21 unit belajar ringkas** (**11 video inti + 10 panduan interaktif**) yang dirancang ramah untuk jadwal orang tua sibuk. Setiap unit cukup membutuhkan **10–15 menit** (video ringkas **3–5 menit** untuk topik inti, atau langsung panduan bacaan interaktif **7–9 menit**). Jika Bunda/Ayah belajar santai **1 unit per hari**, seluruh kurikulum bisa tuntas dalam **3 minggu** sambil langsung mempraktikkan alatnya di rumah.
@@ -230,4 +230,4 @@ Situasi ini sangat umum dialami keluarga di Indonesia. Karena itu, kelas ini men
 Ya. Progres lesson, skor kuis, ceklis harian, catatan pribadi per lesson, dan data Food Journal digital tersimpan otomatis di perangkat Bunda/Ayah. Data Food Journal juga dapat diekspor ke berkas **CSV** atau dicetak langsung ke **PDF** kapan saja saat hendak dibawa kontrol ke dokter.
 
 ### 8. Apakah peserta mendapat sertifikat setelah menyelesaikan kelas?
-Ya. Setelah menyelesaikan materi dan mengerjakan **Post-Test 10 soal** di unit Penutup dengan skor minimal **75% (8 dari 10 jawaban benar)**, halaman **Sertifikat KidoMido** akan terbuka secara otomatis dengan nama orang tua yang dapat diisi dan siap dicetak atau disimpan sebagai PDF.
+Ya. Setelah menyelesaikan materi dan mengerjakan **Post-Test 10 soal** di unit Penutup dengan skor minimal **75% (8 dari 10 jawaban benar)**, halaman **Sertifikat Kidomido** akan terbuka secara otomatis dengan nama orang tua yang dapat diisi dan siap dicetak atau disimpan sebagai PDF.

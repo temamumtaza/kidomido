@@ -1,4 +1,4 @@
-# Learner Journey Audit v2 — Kursus Anti-GTM KidoMido
+# Learner Journey Audit v2 — Kursus Anti-GTM Kidomido
 
 **Persona Auditor:** Ibu muda Indonesia (Bunda awam) yang sedang stres menghadapi batita GTM dan belajar dari nol secara berurutan dari Unit `0.0` hingga `6.0`.  
 **Metode:** Membaca naskah video (`vo-script.txt`) → membaca materi `.mdx` (termasuk komponen interaktif khusus di unit terkait) → mengerjakan tugas/kuis secara mental → mencatat evaluasi jujur sebelum membuka unit berikutnya.
@@ -447,8 +447,8 @@
 - **Apa yang Baru Aku Pahami (Potongan Puzzle Baru):**
   - **Peta peran *Satter Division of Responsibility* (sDOR) yang melegakan:** Orang tua hanya memegang *What, When, Where* (termasuk menyertakan 1–2 lauk familier); anak memegang *Whether & How Much*. Diperkuat data meta-analisis WHO 26 RCT (*responsive feeding* menurunkan penolakan makan dan meningkatkan suapan makan mandiri `> 14%`).
   - **Nuansa usia sDOR yang meluruskan mitos medsos:** `0–6 bulan` masih *on demand* (orang tua hanya menentukan *what*), `6–12 bulan` masa transisi, barulah `1–3 tahun+` menerapkan sDOR penuh tiap 2–3 jam.
-  - **Kalibrasi cerdas KidoMido (nol *dessert* manis `< 2 tahun`):** Tidak mengadopsi anjuran *dessert* manis bersamaan makan dari literatur asli Satter agar selaras penuh dengan WHO (2023) & AAPD (2025) — ganti dengan buah segar potong aman atau 1–2 lauk familier!
-  - **Protokol 7 Langkah Meja Makan KidoMido:** Penyatuan elegan yang menambah dua bekal baru krusial: **izin berhenti lebih awal di menit ke-5–7** bila anak menangis keras/stres (selaras patokan resmi IDAI 10–15 menit), plus cabang observasi Langkah 6 (lepeh di 1–2 suap vs langsung tolak sebelum menyentuh bibir).
+  - **Kalibrasi cerdas Kidomido (nol *dessert* manis `< 2 tahun`):** Tidak mengadopsi anjuran *dessert* manis bersamaan makan dari literatur asli Satter agar selaras penuh dengan WHO (2023) & AAPD (2025) — ganti dengan buah segar potong aman atau 1–2 lauk familier!
+  - **Protokol 7 Langkah Meja Makan Kidomido:** Penyatuan elegan yang menambah dua bekal baru krusial: **izin berhenti lebih awal di menit ke-5–7** bila anak menangis keras/stres (selaras patokan resmi IDAI 10–15 menit), plus cabang observasi Langkah 6 (lepeh di 1–2 suap vs langsung tolak sebelum menyentuh bibir).
   - **Konsep ***extinction burst***:** Peringatan bahwa protes anak bisa sempat menguat sementara di 1–4 hari pertama saat ia "menguji peta baru" — penyelamat utama agar orang tua tidak langsung menyerah di hari ke-2!
 
 - **Rasa Setelah Nonton Video → Lanjut Baca:**
@@ -664,7 +664,7 @@
   - **Cara mengeksekusi seluruh ilmu 5 modul tanpa kewalahan:** Dipecah ke **4 fase bertahap selama 14 hari** (Hari 1–3 jadwal & bebas layar/susu → Hari 4–7 ergonomi, batas 30 mnt & sDOR → Hari 8–11/14 Food Journal, mBSFS-C, audit menu & sikat gigi → Hari 12–14 satu jembatan Food Chaining & Evaluasi Keputusan Hari ke-14).
   - **Alasan jendela 14 hari:** Selaras dengan batas pengamatan harian konsensus PFD (2 minggu, Goday et al. 2019) — cukup untuk adaptasi tenang sekaligus cukup dini agar tidak menunda konsultasi bila perlu.
   - **Matriks Keputusan Mandiri Hari ke-14** (Lanjut Optimalisasi di Rumah vs Jadwalkan Konsultasi ke Sp.A) disertai pagar keselamatan tegas untuk **tidak menunggu Hari ke-14 bila Red Flag muncul kapan saja**.
-  - **4 Paket Unduhan Worksheet PDF siap cetak** (Food Journal 7 Hari + mBSFS-C, Checklist Red Flags, Panduan Jadwal per Usia, Tracker Rencana Aksi 14 Hari) dan syarat kelulusan Post-Test (minimal 75% / 8 dari 10 benar) untuk membuka Sertifikat KidoMido.
+  - **4 Paket Unduhan Worksheet PDF siap cetak** (Food Journal 7 Hari + mBSFS-C, Checklist Red Flags, Panduan Jadwal per Usia, Tracker Rencana Aksi 14 Hari) dan syarat kelulusan Post-Test (minimal 75% / 8 dari 10 benar) untuk membuka Sertifikat Kidomido.
 
 - **Rasa Setelah Nonton Video → Lanjut Baca:**
   - Unit tanpa video (Panduan Interaktif) — sangat pas sebagai halaman rencana eksekusi, unduhan PDF, dan evaluasi akhir.
@@ -801,7 +801,7 @@ Sebagai ibu muda awam yang memulai kelas ini dalam kondisi cemas dan lelah mengh
 
 **Vonis:** **LAYAK REVIEW & SANGAT DEKAT SIAP RILIS — cukup 1 putaran *polish* presisi singkat sebelum peluncuran (tanpa perlu merombak kurikulum maupun merekam ulang video!).**
 
-Sebagai ibu muda yang benar-benar menempuh seluruh 21 unit dari `0.0` sampai `6.0`, **Kursus Anti-GTM KidoMido ini luar biasa hangat, jujur secara ilmiah, terstruktur rapi, tidak menggurui, dan benar-benar membumi untuk rumah tangga Indonesia** (mulai dari skrip komunikasi dengan *Eyang* dan *Mbak* pengasuh, validasi ikan kembung/hati ayam lokal, kalibrasi nol *dessert* manis `< 2 tahun`, empati untuk ibu menyusui `> 12 bulan`, hingga pemetaan profesi RS di Indonesia). Disiplin penahanan *premature spoiler* antar-modul dan kecocokan antara 11 naskah video dengan bacaannya sudah sangat matang.
+Sebagai ibu muda yang benar-benar menempuh seluruh 21 unit dari `0.0` sampai `6.0`, **Kursus Anti-GTM Kidomido ini luar biasa hangat, jujur secara ilmiah, terstruktur rapi, tidak menggurui, dan benar-benar membumi untuk rumah tangga Indonesia** (mulai dari skrip komunikasi dengan *Eyang* dan *Mbak* pengasuh, validasi ikan kembung/hati ayam lokal, kalibrasi nol *dessert* manis `< 2 tahun`, empati untuk ibu menyusui `> 12 bulan`, hingga pemetaan profesi RS di Indonesia). Disiplin penahanan *premature spoiler* antar-modul dan kecocokan antara 11 naskah video dengan bacaannya sudah sangat matang.
 
 ### Rekomendasi Perbaikan Presisi (Urutan Prioritas)
 

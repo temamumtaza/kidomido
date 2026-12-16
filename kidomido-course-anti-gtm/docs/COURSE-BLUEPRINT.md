@@ -1,8 +1,8 @@
-# Course Blueprint — KidoMido Course Anti-GTM
+# Course Blueprint — Kidomido Course Anti-GTM
 
 - **Versi:** 3.2 (All-Out Synced, Deduplicated & Widget-Hardened · 21 Unit: 11 Video Inti + 10 Panduan Interaktif · Terverifikasi 2 Putaran Blind Sequential Learner Audit `0.0 → 6.0`)
 - **Source of Truth Kurikulum:** `/Users/temamumtaza/Downloads/Peta Kurikulum Lengkap_ Kursus Anti-GTM.md`
-- **Referensi Gaya Visual & Motion:** `/Users/temamumtaza/.hyperframes-studio/KidoMido Intro/` (hanya acuan gaya gerak; tidak dipakai mentah)
+- **Referensi Gaya Visual & Motion:** `/Users/temamumtaza/.hyperframes-studio/Kidomido Intro/` (hanya acuan gaya gerak; tidak dipakai mentah)
 - **Total Unit Belajar:** **21 unit** (**11 Video Inti `44:36` / `5.850 kata VO` + 10 Panduan Interaktif**: Lesson 0 Trailer + 19 Lesson Inti di 5 Modul + 1 Penutup)
 - **Status Produksi & QA:** **SELESAI & TERVERIFIKASI** — `21/21` MDX lolos kompilasi, seluruh `<Quote>` bahasa Inggris dilengkapi terjemahan langsung 1 kalimat, `93` soal kuis seimbang (`A:23, B:22, C:23, D:25`), `106` sumber terverifikasi (`bibliography.json`), `11/11` paket video sinkron 3 arah (`curriculum.ts === MDX === Brief === vo-script.txt`), `9` komponen interaktif tersinkronisasi 100% (`0` kontradiksi widget vs teks), `4` worksheet PDF A4 siap cetak, dan `0` overlap / `0` spoiler prematur lintas modul.
 
@@ -14,7 +14,7 @@
 2. **Kelasku (`/dashboard`)**: Hanya menampilkan kartu kelas yang sudah dimiliki pengguna, ringkasan progres, dan tombol **Lanjutkan Belajar**.
 3. **Halaman Utama Kelas (`/kelas/anti-gtm`)**: Peta progres per modul & 21 unit (badge jelas **Video** vs **Panduan Interaktif**), akses cepat Alat Praktik kelas, Daftar Pustaka 106 sumber, dan Sertifikat.
 4. **Halaman Lesson (`/kelas/anti-gtm/[modul]/[lesson]`)**:
-   - **Atas — Video Player KidoMido (khusus 11 unit video inti):** HTML generatif HyperFrames dengan fallback MP4, kontrol play/pause, seek, kecepatan, subtitle `.vtt`, layar penuh, dan sticky mini-player. Pada **10 unit Panduan Interaktif**, kotak video tidak ditampilkan sehingga peserta langsung masuk bacaan interaktif.
+   - **Atas — Video Player Kidomido (khusus 11 unit video inti):** HTML generatif HyperFrames dengan fallback MP4, kontrol play/pause, seek, kecepatan, subtitle `.vtt`, layar penuh, dan sticky mini-player. Pada **10 unit Panduan Interaktif**, kotak video tidak ditampilkan sehingga peserta langsung masuk bacaan interaktif.
    - **Kiri / Drawer — Navigasi Kurikulum:** Modul collapsible + status selesai + durasi baca/video + badge Preview Gratis (`0.0` & `1.1`).
    - **Tengah — Bacaan Interaktif MDX (`max-w-[70ch]`):** Kanvas `#F6F7F4` + kartu putih bersih `#FFFFFF`, sitasi inline popover (`<Cite>`), tooltip glosarium (`<Glossary>`), diagram SVG, blok interaktif, statistik/audit literatur ditaruh rapi di `<Accordion>` opsional (*Standar Emas Modul 2*), kuis tersimpan, jembatan ke unit berikutnya **setelah `<Quiz />`**, daftar pustaka, dan tombol **"Tandai Selesai"**.
    - **Kanan / Tab — TOC & Catatan Pribadi (`localStorage`).**

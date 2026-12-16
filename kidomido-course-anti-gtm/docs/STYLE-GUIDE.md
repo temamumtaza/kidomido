@@ -1,6 +1,6 @@
-# Style Guide & Kontrak Produksi — KidoMido Course Anti-GTM
+# Style Guide & Kontrak Produksi — Kidomido Course Anti-GTM
 
-Dokumen ini menjadi acuan tunggal untuk seluruh **Content Writer**, **Research Verifier**, **Motion Designer**, **Frontend Engineer**, dan **QA Reviewer** agar seluruh bacaan, video HyperFrames, dan tampilan web terasa seperti satu karya terpadu dari **KidoMido**.
+Dokumen ini menjadi acuan tunggal untuk seluruh **Content Writer**, **Research Verifier**, **Motion Designer**, **Frontend Engineer**, dan **QA Reviewer** agar seluruh bacaan, video HyperFrames, dan tampilan web terasa seperti satu karya terpadu dari **Kidomido**.
 
 ---
 
@@ -80,7 +80,7 @@ Dokumen ini menjadi acuan tunggal untuk seluruh **Content Writer**, **Research V
    - Rentang menggunakan tanda en-dash (`–`) tanpa spasi: `6–23 bulan`, `2–3 jam`.
    - **Sinkronisasi lintas lapis:** Setiap angka di **video** HARUS identik 100% dengan **bacaan MDX** dan **file riset (`research/modul-0X-evidence.md`)**.
 5. **Sitasi Inline:**
-   - Gunakan `<Cite id="source-id" />` tepat setelah klaim ilmiah (sebelum atau sesudah tanda baca titik secara konsisten — standar KidoMido: **tepat sebelum titik** atau langsung setelah klaim kunci, misal: `…mencapai 60,3% <Cite id="dewi-2025" />.`).
+   - Gunakan `<Cite id="source-id" />` tepat setelah klaim ilmiah (sebelum atau sesudah tanda baca titik secara konsisten — standar Kidomido: **tepat sebelum titik** atau langsung setelah klaim kunci, misal: `…mencapai 60,3% <Cite id="dewi-2025" />.`).
    - Setiap `id` pada `<Cite id="..." />` **wajib terdaftar** di array `sources` pada frontmatter lesson tersebut.
 6. **Kutipan Langsung:** Maksimal **≤ 25 kata**, wajib memakai `<Quote by="..." source="..." />`. Jangan menyalin paragraf dari sumber.
 7. **Larangan Merek Komersial:** Jangan menyebut merek susu formula, suplemen zat besi, vitamin, atau makanan bayi komersial. Sebutkan kandungan/kategorinya saja (misal: *"formula terhidrolisis ekstensif sesuai resep dokter"*).
@@ -178,8 +178,8 @@ sources:
 
 ## 5. Standar Video HyperFrames (`videos/l-X-Y/`)
 
-1. **Resolusi & Mesin:** `1920×1080`, HTML + CSS + GSAP 3 (`window.__timelines`), mengikuti kontrak `KidoMido Intro` (`CLAUDE.md` / `AGENTS.md`).
-2. **Referensi Gaya (Bukan Dipakai Mentah):** Proyek `/Users/temamumtaza/.hyperframes-studio/KidoMido Intro/` adalah **contoh referensi gaya visual, ritme gerak, dan standar teknis HyperFrames semata**. **Jangan pernah menyalin atau menayangkan video contoh tersebut mentah-mentah** ke produksi maupun draft (termasuk untuk Lesson 0). Seluruh lesson (`l-0-0` hingga `l-6-0`) harus diproduksi orisinal dengan naskah, storyboard, data terverifikasi, VO baru, dan komposisi baru yang mengacu pada Master Design System Kidomido (Palette v1.1 "Teal Kalem", `Fredoka`, `Poppins`, `public/brand/`). Jangan pernah mengubah folder asli `KidoMido Intro/`.
+1. **Resolusi & Mesin:** `1920×1080`, HTML + CSS + GSAP 3 (`window.__timelines`), mengikuti kontrak `Kidomido Intro` (`CLAUDE.md` / `AGENTS.md`).
+2. **Referensi Gaya (Bukan Dipakai Mentah):** Proyek `/Users/temamumtaza/.hyperframes-studio/Kidomido Intro/` adalah **contoh referensi gaya visual, ritme gerak, dan standar teknis HyperFrames semata**. **Jangan pernah menyalin atau menayangkan video contoh tersebut mentah-mentah** ke produksi maupun draft (termasuk untuk Lesson 0). Seluruh lesson (`l-0-0` hingga `l-6-0`) harus diproduksi orisinal dengan naskah, storyboard, data terverifikasi, VO baru, dan komposisi baru yang mengacu pada Master Design System Kidomido (Palette v1.1 "Teal Kalem", `Fredoka`, `Poppins`, `public/brand/`). Jangan pernah mengubah folder asli `Kidomido Intro/`.
 3. **Bahasa Visual Wajib:**
    - Selang-seling panggung gelap (`#0F1A30` / `#1A2744`) ↔ terang (`#F6F7F4` / `#F8F7F3`) ↔ color-block semantik (Teal `#12977A`, Coral `#FF5757`, Yellow `#FCBF10`, Slate/Blue `#45557A`/`#4E9FE5`, Crimson `#B82B2B`).
    - Minimal 2 lapis permukaan per adegan (dot-grid / radial bloom + foreground).
@@ -187,7 +187,7 @@ sources:
    - **Sitasi Mikro di Layar:** Setiap kali angka/klaim ilmiah muncul di layar, tampilkan sumber singkat di pojok bawah (misal: `Sumber: WHO Guideline 2023`, ukuran `24px–28px`, kontras jelas).
 4. **Alur Produksi Wajib per Video:**
    1. Naskah VO bercerita (2–6 menit, ringkasan visual kunci — bukan membaca ulang teks bacaan secara verbatim).
-   2. `STORYBOARD.md` (format sama seperti `KidoMido Intro`: Frame, act, words, description, transisi).
+   2. `STORYBOARD.md` (format sama seperti `Kidomido Intro`: Frame, act, words, description, transisi).
    3. Generate VO via **Gemini TTS (OpenRouter)** + timestamp kata (`voiceover.transcript.json`).
    4. Bangun komposisi `index.html` + `compositions/s01.html`…`sNN.html` dengan sinkronisasi kata tepat ke VO dan ducking BGM (`data-volume` ~0.18–0.28).
    5. Jalankan `npm run check` (wajib 0 error) → `npx hyperframes snapshot --at ...` (inspeksi visual tiap adegan) → `npm run render` ke MP4.
