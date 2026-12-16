@@ -61,7 +61,7 @@
 | **Ellyn Satter Institute** | *"e-lin se-ter in-sti-tyut"* | Nama lembaga konseling nutrisi |
 | **responsive feeding** | *"res-pon-sif fi-ding"* | Lembut dan jelas |
 | **WHO** | *"we-ha-o"* | Ejaan baku Indonesia |
-| **IDAI** | *"i-da-i"* | Ikatan Dokter Anak Indonesia |
+| **IDAI** | *"i-de-a-i"* | Ikatan Dokter Anak Indonesia |
 | **AAPD** | *"a-a-pe-de"* | American Academy of Pediatric Dentistry |
 | **Elorriaga** | *"e-lo-ri-a-ga"* | Penulis utama SRMA WHO 2021 |
 | **Perez-Escamilla** | *"pe-res es-ka-mi-lya"* | Penulis tinjauan *responsive feeding* 2021 |
@@ -93,7 +93,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
   --file videos/l-4-2/vo-script.txt \
   --out videos/l-4-2/assets/vo.wav \
   --voice Zephyr \
-  --instructions "Bacakan dalam Bahasa Indonesia yang hangat, tenang, melegakan, dan sangat praktis untuk orang tua Indonesia yang sedang menghadapi stres di meja makan. Tempo sekitar 130 kata per menit, sedikit lebih pelan dan jernih saat membacakan angka 26 uji acak terkontrol, 10.009 anak, minus 0,69, 14,42 persen, dan batas 10 sampai 15 menit. Eja akronim Indonesia secara natural: IDAI (i-da-i), WHO (we-ha-o), AAPD (a-a-pe-de), ASI (a-si), MPASI (em-pe-a-si), BAB (be-a-be). Lafalkan Satter Division of Responsibility, sDOR (es-dor), Ellyn Satter, responsive feeding, on demand, dessert, Feeding Rules, dan Food Journaling dengan lancar dan ramah telinga."
+  --instructions "Bacakan dalam Bahasa Indonesia yang hangat, tenang, melegakan, dan sangat praktis untuk orang tua Indonesia yang sedang menghadapi stres di meja makan. Tempo sekitar 130 kata per menit, sedikit lebih pelan dan jernih saat membacakan angka 26 uji acak terkontrol, 10.009 anak, minus 0,69, 14,42 persen, dan batas 10 sampai 15 menit. Eja akronim Indonesia secara natural: IDAI (i-de-a-i), WHO (we-ha-o), AAPD (a-a-pe-de), ASI (a-si), MPASI (em-pe-a-si), BAB (be-a-be). Lafalkan Satter Division of Responsibility, sDOR (es-dor), Ellyn Satter, responsive feeding, on demand, dessert, Feeding Rules, dan Food Journaling dengan lancar dan ramah telinga."
 ```
 
 ### Arahan Musik Bed (BGM) & Ducking

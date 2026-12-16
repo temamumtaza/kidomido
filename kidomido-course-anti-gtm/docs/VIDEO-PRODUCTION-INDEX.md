@@ -4,7 +4,7 @@ Dokumen ini adalah pusat kendali untuk memproduksi **11 video inti** Kursus Anti
 
 - **Total Video Inti:** **11 video** (`l-0-0`, `l-1-1`, `l-1-2`, `l-2-1`, `l-2-2`, `l-2-3`, `l-3-1`, `l-3-2`, `l-4-1`, `l-4-2`, `l-5-1`)
 - **Total Adegan (*Scenes*):** **109 scene**
-- **Total Naskah VO:** **5.992 kata** (`~46 menit 04 detik` / `~0,77 jam` total durasi pada ritme hangat `~130 kata/menit`)
+- **Total Naskah VO:** **5.994 kata** (`~46 menit 05 detik` / `~0,77 jam` total durasi pada ritme hangat `~130 kata/menit`)
 - **Kelengkapan per Folder (`videos/l-X-Y/`):**
   1. `PRODUCTION-BRIEF.md` (`40–56 KB` per video) — Kartu produksi, Visual DNA, panduan pelafalan, arahan suara & CLI TTS, desain musik/SFX, *Director's Read* VO beranotasi, *Shot Sheet* scene-by-scene lengkap (`1920×1080`, hex Palette v1.1, spesifikasi SVG & grafik data, kinetic word-sync, sitasi mikro di layar, transisi morfik nol *fade-slide*), guardrail akurasi medis + tabel verifikasi angka, brief thumbnail `1920×1080`, dan peta saran `<Timestamp />` MDX.
   2. `vo-script.txt` — **100% plain text bersih siap rekam / TTS** (tanpa `#`, `[...]`, markdown, atau emoji; paragraf dipisah baris kosong tepat per scene; angka & satuan ditulis ramah telinga).
@@ -90,7 +90,7 @@ Untuk setiap video `videos/l-X-Y/`:
 
 | ID | Folder | Judul Lesson | Scene | Kata VO | Est. Durasi (`~130 WPM`) | Brief (`KB`) | Berkas Siap Pakai |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| **0.0** | `l-0-0` | Trailer & Cara Belajar | 9 | 369 | `2:50` | `41.8 KB` | `videos/l-0-0/PRODUCTION-BRIEF.md` · `videos/l-0-0/vo-script.txt` |
+| **0.0** | `l-0-0` | Trailer & Cara Belajar | 9 | 371 | `2:51` | `41.8 KB` | `videos/l-0-0/PRODUCTION-BRIEF.md` · `videos/l-0-0/vo-script.txt` |
 | **1.1** | `l-1-1` | Apa itu GTM? Normal vs Bermasalah | 9 | 501 | `3:51` | `41.3 KB` | `videos/l-1-1/PRODUCTION-BRIEF.md` · `videos/l-1-1/vo-script.txt` |
 | **1.2** | `l-1-2` | Tiga Jebakan Pengasuhan | 10 | 499 | `3:50` | `44.8 KB` | `videos/l-1-2/PRODUCTION-BRIEF.md` · `videos/l-1-2/vo-script.txt` |
 | **2.1** | `l-2-1` | Rasa, Tekstur, Oromotor & Tumbuh Gigi | 10 | 555 | `4:16` | `53.5 KB` | `videos/l-2-1/PRODUCTION-BRIEF.md` · `videos/l-2-1/vo-script.txt` |
@@ -101,20 +101,20 @@ Untuk setiap video `videos/l-X-Y/`:
 | **4.1** | `l-4-1` | Tiga Pilar Feeding Rules & Ergonomi Duduk | 10 | 533 | `4:06` | `45.6 KB` | `videos/l-4-1/PRODUCTION-BRIEF.md` · `videos/l-4-1/vo-script.txt` |
 | **4.2** | `l-4-2` | Division of Responsibility + Protokol 7 Langkah | 11 | 560 | `4:18` | `47.2 KB` | `videos/l-4-2/PRODUCTION-BRIEF.md` · `videos/l-4-2/vo-script.txt` |
 | **5.1** | `l-5-1` | Red Flags Pertumbuhan & Klinis | 10 | 607 | `4:40` | `56.3 KB` | `videos/l-5-1/PRODUCTION-BRIEF.md` · `videos/l-5-1/vo-script.txt` |
-| **TOTAL** | **11 folder inti** | **11 Video Inti Kursus Anti-GTM** | **109** | **5.992** | **46:04 (~0,77 jam)** | **~0,52 MB** | **22 berkas inti terverifikasi (0 pelanggaran guardrail)** |
+| **TOTAL** | **11 folder inti** | **11 Video Inti Kursus Anti-GTM** | **109** | **5.994** | **46:05 (~0,77 jam)** | **~0,52 MB** | **22 berkas inti terverifikasi (0 pelanggaran guardrail)** |
 
 ### Unit Panduan Interaktif (Tanpa Video di Versi Rilis)
-Sepuluh unit berikut berformat **Panduan Interaktif & Alat Praktik** langsung di platform web (tanpa kotak video):
-- **`1.3`** Kenapa GTM Perlu Ditangani Serius *(arsip brief opsional tersimpan di `videos/l-1-3/`)*
-- **`2.4`** Kondisi Kesehatan yang Sering Menyamar Jadi GTM *(panduan skrining interaktif murni)*
-- **`3.3`** Kepadatan Energi & Komposisi Menu *(arsip brief opsional di `videos/l-3-3/`)*
-- **`3.4`** Pengenalan Alergen Dini *(arsip brief opsional di `videos/l-3-4/`)*
-- **`4.3`** Food Journaling & Skala BAB mBSFS-C *(arsip brief opsional di `videos/l-4-3/`)*
-- **`4.4`** Food Chaining & Paparan Berulang *(arsip brief opsional di `videos/l-4-4/`)*
-- **`4.5`** Latihan Oromotor & Kebersihan Gigi-Mulut *(arsip brief opsional di `videos/l-4-5/`)*
-- **`5.2`** Evaluasi Gigi & Rongga Mulut (Dental Home) *(arsip brief opsional di `videos/l-5-2/`)*
-- **`5.3`** Jalur Kolaborasi Tenaga Kesehatan *(arsip brief opsional di `videos/l-5-3/`)*
-- **`6.0`** Rencana Aksi 14 Hari + Post-Test + Sertifikat *(arsip brief opsional di `videos/l-6-0/`)*
+Sepuluh unit berikut berformat **Panduan Interaktif & Alat Praktik** langsung di platform web (tanpa kotak video dan tanpa folder brief di `videos/`):
+- **`1.3`** Kenapa GTM Perlu Ditangani Serius
+- **`2.4`** Kondisi Kesehatan yang Sering Menyamar Jadi GTM
+- **`3.3`** Kepadatan Energi & Komposisi Menu
+- **`3.4`** Pengenalan Alergen Dini
+- **`4.3`** Food Journaling & Skala BAB mBSFS-C
+- **`4.4`** Food Chaining & Paparan Berulang
+- **`4.5`** Latihan Oromotor & Kebersihan Gigi-Mulut
+- **`5.2`** Evaluasi Gigi & Rongga Mulut (Dental Home)
+- **`5.3`** Jalur Kolaborasi Tenaga Kesehatan
+- **`6.0`** Rencana Aksi 14 Hari + Post-Test + Sertifikat
 
 ---
 

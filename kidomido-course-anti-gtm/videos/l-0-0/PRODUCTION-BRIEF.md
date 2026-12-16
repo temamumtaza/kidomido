@@ -141,9 +141,9 @@ Lanjut ke **Modul 3**, kita menata fondasi **MPASI** sesuai pedoman **WHO** dan 
 `[mantap, bertanggung jawab, tenang — jangan menakutkan]`  
 Dan di **Modul 5**, kita belajar mengenali tanda bahaya atau **Red Flags**, kapan cukup ditata di rumah dan kapan harus segera rujuk ke **Dokter Spesialis Anak**. `[jeda 0.4s]` `[nada jujur & jelas]` Ingat ya, kelas ini bersifat **edukasi ilmiah**, **bukan pengganti** pemeriksaan dokter, melainkan **bekal data objektif** saat Bunda dan Ayah berkonsultasi. `[jeda 0.5s]`
 
-### [s07 · 2:00–2:19] Cara Belajar Ringan — Ritme 15 Menit per Lesson *(43 kata)*
+### [s07 · 2:00–2:19] Cara Belajar Ringan — Ritme 15 Menit per Lesson *(45 kata)*
 `[ringan, praktis, memotivasi]`  
-Supaya belajar tetap ringan di sela mengurus si kecil, cukup luangkan sekitar **lima belas menit per hari** untuk satu lesson. `[jeda 0.3s]` **Tonton** ringkasan videonya, **baca** pendalaman sambil klik sitasi dan alat interaktifnya, **centang** satu praktik kecil di rumah, lalu **kunci** pemahaman lewat kuis singkat. `[jeda 0.4s]`
+Supaya belajar tetap ringan di sela mengurus si kecil, cukup luangkan sekitar **lima belas menit per hari** untuk satu lesson. `[jeda 0.3s]` **Tonton** ringkasan video untuk topik inti, **baca** panduan sambil klik sitasi dan alat interaktifnya, **centang** satu praktik kecil di rumah, lalu **kunci** pemahaman lewat kuis singkat. `[jeda 0.4s]`
 
 ### [s08 · 2:19–2:35] Persiapan 2 Menit — Buku KIA & Pre-Test Tanpa Tekanan *(38 kata)*
 `[ramah, mengajak pelan]`  
@@ -275,14 +275,14 @@ Ingat Bunda, ingat Ayah, memperbaiki pola makan si kecil itu **proses, bukan sul
   3. Lapisan Kedalaman: Angka hantu `"15 MIN"` (`Fredoka 700 tabular-nums`, `320px`, putih `opacity 0.05`, atas tengah).
 - **Komposisi Layar (`1920×1080`):** Puncak (`y: 120px`): timer kapsul Star Yellow `"15 Menit / Hari · 1 Lesson"`. Tengah (`y: 350..780px`): 4 kartu kapsul vertikal sejajar (`lebar 380px`, `tinggi 410px`, gap `40px`, total `1640px` di dalam safe area `x: 140..1780`) duduk di atas rel progres horizontal yang menyala dari kiri ke kanan.
 - **Visual Hero:** Empat kartu permukaan Navy-terang (`#1A2744`, border `2px solid #45557A` yang berubah menyala `#12977A` / `#FCBF10` saat aktif, `rx: 24px`, tanpa left-border stripe):
-  1. **`1. Tonton Video`** (`2–6 menit`) — chip ikon Lucide `play` dalam `#D5F1E8`.
-  2. **`2. Baca & Klik`** (`sitasi & kartu interaktif`) — chip ikon Lucide `book-open` dalam `#E8EBF2`.
+  1. **`1. Video Topik Inti`** (`3–5 menit`) — chip ikon Lucide `play` dalam `#D5F1E8`.
+  2. **`2. Panduan & Klik`** (`sitasi & kartu interaktif`) — chip ikon Lucide `book-open` dalam `#E8EBF2`.
   3. **`3. Catat & Praktik`** (`ceklis Coba di Rumah`) — chip ikon Lucide `check-square` dalam `#D5F1E8`.
   4. **`4. Jurnal & Kuis`** (`Food Journal & kuis`) — chip ikon Lucide `clipboard-list` dalam `#FFF2C7`.
 - **Teks On-Screen & Kinetic Word-Sync:**
   - `Saat VO: "lima belas menit per hari"` (`2:03.5`) → Timer kapsul `tabular-nums` berhitung cepat `00 → 15 Menit / Hari` (`Fredoka 700 · 52px`, Star Yellow).
-  - `Saat VO: "Tonton ringkasan videonya"` (`2:07.8`) → Kartu 1 terangkat (`y: -14px`), border menyala Teal.
-  - `Saat VO: "baca pendalaman sambil klik sitasi"` (`2:10.0`) → Sorotan Star Yellow meluncur di rel ke Kartu 2.
+  - `Saat VO: "Tonton ringkasan video untuk topik inti"` (`2:07.8`) → Kartu 1 terangkat (`y: -14px`), border menyala Teal.
+  - `Saat VO: "baca panduan sambil klik sitasi"` (`2:10.0`) → Sorotan Star Yellow meluncur di rel ke Kartu 2.
   - `Saat VO: "centang satu praktik kecil"` (`2:13.4`) → Sorotan meluncur ke Kartu 3, ikon ceklis tercentang.
   - `Saat VO: "kunci pemahaman lewat kuis singkat"` (`2:16.2`) → Sorotan meluncur ke Kartu 4, ikon bintang menyala.
 - **Sitasi Mikro di Layar:** Tidak ada (panduan tata cara memakai platform belajar).

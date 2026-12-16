@@ -55,7 +55,7 @@
 | Tertulis | Cara Pelafalan Natural (Bahasa Indonesia / Gemini TTS) | Catatan |
 | :--- | :--- | :--- |
 | **Feeding Rules** | *"fi-ding ruls"* | Lancar natural, bukan dieja kaku |
-| **IDAI / UKK** | *"i-da-i"* / *"u-ka-ka"* | Akronim resmi Indonesia |
+| **IDAI / UKK** | *"i-de-a-i"* / *"u-ka-ka"* | Akronim resmi Indonesia |
 | **Bernard-Bonnin** | *"ber-nar bo-nin"* | Nama penulis tinjauan 2006 |
 | **grazing** | *"grei-zing"* | Diikuti langsung padanan *"ngemil sedikit-sedikit"* |
 | **Pediatric Feeding Disorder** | *"pe-di-a-trik fi-ding dis-or-der"* | Pelan dan jelas |
@@ -91,7 +91,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
   --file videos/l-4-1/vo-script.txt \
   --out videos/l-4-1/assets/vo.wav \
   --voice Zephyr \
-  --instructions "Bacakan dalam Bahasa Indonesia yang hangat, praktis, tenang, dan menenangkan stres di meja makan untuk orang tua muda Indonesia. Tempo sekitar 130 kata per menit, sedikit lebih pelan dan jernih saat menyebut angka 500 sampai 600 mililiter, batas 30 menit, 10 sampai 15 menit, serta 8 dari 21 studi atau 38 persen. Eja akronim Indonesia secara natural: IDAI (i-da-i), UKK (u-ka-ka). Lafalkan feeding rules, grazing, Pediatric Feeding Disorder, solid first fluid last, scoping review, cerebral palsy, proximal stability, footrest, dan Schedule Builder dengan natural dan jelas."
+  --instructions "Bacakan dalam Bahasa Indonesia yang hangat, praktis, tenang, dan menenangkan stres di meja makan untuk orang tua muda Indonesia. Tempo sekitar 130 kata per menit, sedikit lebih pelan dan jernih saat menyebut angka 500 sampai 600 mililiter, batas 30 menit, 10 sampai 15 menit, serta 8 dari 21 studi atau 38 persen. Eja akronim Indonesia secara natural: IDAI (i-de-a-i), UKK (u-ka-ka). Lafalkan feeding rules, grazing, Pediatric Feeding Disorder, solid first fluid last, scoping review, cerebral palsy, proximal stability, footrest, dan Schedule Builder dengan natural dan jelas."
 ```
 
 ### Arahan Musik Bed (BGM) & Ducking
