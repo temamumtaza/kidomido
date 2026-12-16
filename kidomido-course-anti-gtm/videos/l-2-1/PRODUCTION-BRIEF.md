@@ -12,8 +12,8 @@
 | **ID Lesson / Folder** | `2.1` · `videos/l-2-1/` (HTML: `/videos/l-2-1/index.html`, MP4: `/videos/l-2-1.mp4`, Poster: `/videos/l-2-1.jpg`, Captions: `/videos/l-2-1.vtt`) |
 | **Judul & Subjudul** | **Rasa, Tekstur, Oromotor & Tumbuh Gigi** — *Kenapa si kecil bosan, mengemut, kesulitan mengunyah, atau menolak makan saat tumbuh gigi* |
 | **Sumber MDX & Evidence** | `content/modul-02/02-01-rasa-tekstur-oromotor-gigi.mdx` · 12 sumber terverifikasi (`idai-2015-gtm`, `rsa-ugm-2025-gtm`, `idai-2020-nutrisi-bayi-batita`, `wilson-2021-oral-sensorimotor`, `coulthard-2018-sensory-play`, `coulthard-2009-lumpy-solids-alspac`, `almotairy-2021-food-hardness-chewing`, `ugolini-2025-diet-consistency-crossbite`, `boo-gordillo-2024-nutrition-jaws-pilot`, `aap-healthychildren-2025-teething`, `fda-2024-teething-benzocaine`, `aapd-2025-ecc-policy`) |
-| **Target Durasi & Frame** | **4:15** (`255 detik`, `7.650 frame` @ `30 fps`, resolusi `1920×1080`, HTML + CSS + GSAP 3 `window.__timelines`) |
-| **Jumlah Kata VO & Ritme** | **552 kata** (plain text eksak di `videos/l-2-1/vo-script.txt`), ritme hangat **~129,9 WPM** (rentang nyaman `128–132 WPM`) |
+| **Target Durasi & Frame** | **4:17** (`257 detik`, `7.710 frame` @ `30 fps`, resolusi `1920×1080`, HTML + CSS + GSAP 3 `window.__timelines`) |
+| **Jumlah Kata VO & Ritme** | **557 kata** (plain text eksak di `videos/l-2-1/vo-script.txt`), ritme hangat **~130,0 WPM** (rentang nyaman `128–132 WPM`) |
 | **Jumlah Scene** | **10 Scene** (`s01`–`s10`), 4 Act terstruktur |
 | **Arc Emosi** | Empati menenangkan (pembuka Modul 2 anti-panik: mulai dari hal terdekat dengan piring & mulut) → Keteraturan praktis (peta 4 hal, lemak sehat `30–45%` IDAI + rempah rumahan, bagan cepat diemut vs dilepeh) → Melegakan & memberdayakan (jendela naik tekstur sebelum `9–10 bulan` dengan Uji Penyet Dua Jari, 3 manfaat mengunyah, penenang bila terlanjur lewat) → Hangat lalu tegas-protektif (tumbuh gigi aman + kenali bercak putih kapur/ECC pemicu ngilu + rujuk silang Lesson 4.5 & 5.2 → layar Alert Crimson larangan benzokain/lidokain AAP/FDA) → Siaga terukur (4 tanda kapan ke dokter) → Antusias menuju Lesson 2.2 |
 | **Tipografi** | **Fredoka** (`600`–`700`, `public/fonts/Fredoka.woff2`, `font-variant-numeric: tabular-nums`) untuk headline kinetik, angka, & slab pill · **Poppins** (`400`–`600`) untuk label kartu, instrumen data, & sitasi mikro (`24–26px`, rasio kontras ≥ 4.5:1) |
@@ -112,7 +112,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 
 ## 3. Naskah VO Lengkap — Director's Read (Beranotasi)
 
-> **Catatan Sinkronisasi:** Seluruh kata lisan di bawah ini (tanpa tag `[...]` dan tanda `**`) **100% identik kata-per-kata (552 kata)** dengan plain text di `videos/l-2-1/vo-script.txt`. Tanda `[...]` adalah arahan delivery dan **bold** adalah pemicu *kinetic pop* di layar.
+> **Catatan Sinkronisasi:** Seluruh kata lisan di bawah ini (tanpa tag `[...]` dan tanda `**`) **100% identik kata-per-kata (557 kata)** dengan plain text di `videos/l-2-1/vo-script.txt`. Tanda `[...]` adalah arahan delivery dan **bold** adalah pemicu *kinetic pop* di layar.
 
 ### [s01 · 0:00–0:26] Pembuka Modul 2 & Catatan Medis *(57 kata)*
 [hangat, empatik, menenangkan] Bunda dan Ayah, saat si kecil **mengemut**, **melepeh**, atau **menutup mulut rapat**, wajar hati cemas soal penyakit berat. [jeda 0.4s] [lembut melegakan] Tarik napas pelan dulu. Menurut **i-de-a-i**, penyebab tersering GTM batita justru **praktik makan harian**, bukan penyakit langka. [cerah, rapi] **Modul Dua** dimulai dari **tiga fondasi harian** sebelum **kondisi kesehatan**. [jeda 0.35s] [jernih] Materi ini **edukasi**, bukan pengganti pemeriksaan dokter anak maupun dokter gigi anak.
@@ -135,13 +135,13 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 ### [s07 · 2:38–3:13] Tumbuh Gigi Aman & Tanda Nyeri Rongga Mulut *(75 kata)*
 [lembut, praktis] Keempat, **tumbuh gigi aman** dan **tanda nyeri rongga mulut**. Gigi pertama muncul usia **enam sampai sepuluh bulan**. Saat gusi ngilu, tenangkan dengan **teether karet padat** atau **kain lembap bersih dingin**, **bukan beku keras**, plus **pijat lembut gusi jari bersih**. [jeda 0.4s] [teliti, jelas] Intip juga **bercak putih kapur** di garis gusi depan atas, tanda awal **karies dini** pemicu ngilu. Rutinitas **sikat gigi berfluoride** kita bahas di **Lesson empat titik lima**, dan **kunjungan gigi pertama** di **Lesson lima titik dua**.
 
-### [s08 · 3:13–3:35] Larangan Tegas AAP & FDA (Layar Alert Crimson) *(48 kata)*
-[tempo sedikit melambat, tegas, protektif tanpa menakuti] **Peringatan tegas AAP dan FDA**: jangan pernah oleskan gel tumbuh gigi berbahan **benzokain** karena berisiko memicu **methemoglobinemia fatal**, maupun **lidokain topikal** yang berisiko memicu **kejang dan gangguan jantung**. Hindari juga **kalung amber atau manik**. [jeda 0.35s] Ingat, tumbuh gigi **bukan penyebab demam tinggi atau diare**; bila muncul, segera periksa dokter.
+### [s08 · 3:13–3:37] Larangan Tegas AAP & FDA (Layar Alert Crimson) *(53 kata)*
+[tempo sedikit melambat, tegas, protektif tanpa menakuti] **Peringatan tegas AAP dan FDA**: jangan pernah oleskan gel tumbuh gigi berbahan **benzokain** karena berisiko memicu **methemoglobinemia atau gangguan oksigen darah yang fatal**, maupun **lidokain topikal** yang berisiko memicu **kejang dan gangguan jantung**. Hindari juga **kalung amber atau manik**. [jeda 0.35s] Ingat, tumbuh gigi **bukan penyebab demam tinggi atau diare**; bila muncul, segera periksa dokter.
 
-### [s09 · 3:35–3:59] Kapan Harus ke Dokter? *(52 kata)*
+### [s09 · 3:37–4:01] Kapan Harus ke Dokter? *(52 kata)*
 [jernih, siaga terukur] **Segera ke dokter anak atau dokter gigi anak** bila tumbuh gigi disertai **demam tinggi, diare, atau lemas**; terlihat **bercak putih kapur, lubang gigi, gusi bernanah**, atau anak **meringis**; **mengemut berlama-lama hampir di setiap sesi makan** atau sering **tersedak dan muntah**; maupun penolakan **lebih dari dua minggu** atau berat badan **buku KIA mendatar**.
 
-### [s10 · 3:59–4:15] Penutup & Jembatan ke Lesson 2.2 *(32 kata)*
+### [s10 · 4:01–4:17] Penutup & Jembatan ke Lesson 2.2 *(32 kata)*
 [hangat, menyemangati] Bila masakan sudah gurih dan gusinya nyaman, tapi si kecil tetap butuh **layar ponsel** atau **aturan pengasuh bertabrakan**, lanjut ke **Lesson dua titik dua**: **Suasana Meja Makan, Screen Time, dan Pola Pengasuh**.
 
 ---
@@ -328,7 +328,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 ---
 
 ### Scene `s08` — Larangan Tegas AAP & FDA (Layar Alert Crimson)
-- **Timing & Act:** `3:13–3:35` (`22s`) · Act 4: Keselamatan Keras Tumbuh Gigi
+- **Timing & Act:** `3:13–3:37` (`24s`) · Act 4: Keselamatan Keras Tumbuh Gigi
 - **Stage & Layer Permukaan:**
   - Lapis 1: **Alert Crimson Deep** `#B82B2B` (panggung peringatan resmi, berwibawa, mudah diingat).
   - Lapis 2: Grid geometris halus `#D93B3B` (`opacity 0.35`) + kartu putih bersih `#FFFFFF` untuk rasio kontras maksimal.
@@ -341,17 +341,17 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
   - Banner bawah penuh (`1580×145px`, `rx: 22px`, fill `#1A2744`, border keliling `2px` `#FCBF10`): **`Tumbuh Gigi ≠ Demam Tinggi / Diare`** — sublabel putih *"Bila muncul demam tinggi atau diare, segera periksa dokter karena kemungkinan infeksi lain"*.
 - **Visual Hero:** `crimson-ban-teething.svg` — siluet tube gel polos & kalung manik dicoret palang Alert Crimson rapi (nol merek dagang, nol visual seram).
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `3:14` Saat VO: *"gel tumbuh gigi berbahan benzokain karena berisiko memicu methemoglobinemia fatal"* → Kartu Kiri pop-in, ikon `Ban` mengunci, kata **`Methemoglobinemia`** menyala Crimson tegas.
-  - `3:21` Saat VO: *"lidokain topikal yang berisiko memicu kejang dan gangguan jantung. Hindari juga kalung amber atau manik"* → Kartu Kanan pop-in, kedua chip bahaya menyala berurutan (`stagger 0.3s`).
-  - `3:28` Saat VO: *"tumbuh gigi bukan penyebab demam tinggi atau diare; bila muncul, segera periksa dokter"* → Banner Navy bawah melesat masuk dengan simbol **`≠`** Star Yellow besar.
+  - `3:14` Saat VO: *"gel tumbuh gigi berbahan benzokain karena berisiko memicu methemoglobinemia atau gangguan oksigen darah yang fatal"* → Kartu Kiri pop-in, ikon `Ban` mengunci, kata **`Methemoglobinemia`** menyala Crimson tegas.
+  - `3:23` Saat VO: *"lidokain topikal yang berisiko memicu kejang dan gangguan jantung. Hindari juga kalung amber atau manik"* → Kartu Kanan pop-in, kedua chip bahaya menyala berurutan (`stagger 0.3s`).
+  - `3:30` Saat VO: *"tumbuh gigi bukan penyebab demam tinggi atau diare; bila muncul, segera periksa dokter"* → Banner Navy bawah melesat masuk dengan simbol **`≠`** Star Yellow besar.
 - **Sitasi Mikro (`source_on_screen`):** `Sumber: AAP Section on Oral Health (HealthyChildren.org, 2025) & U.S. FDA Consumer Updates (2024)` (`Poppins 24px`, `#FDECEC`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Kamera mantap terkendali (`scale 1.00→1.015`). **Transisi keluar (`3:34.2–3:35.0`):** kedua kartu bahaya melakukan **3D Perspective Flip (`rotateY 0→180deg`)** membuka panggung tenang **Off-white `#F6F7F4`** untuk `s09`.
+- **Gerak Kamera & Transisi Morfik:** Kamera mantap terkendali (`scale 1.00→1.015`). **Transisi keluar (`3:36.2–3:37.0`):** kedua kartu bahaya melakukan **3D Perspective Flip (`rotateY 0→180deg`)** membuka panggung tenang **Off-white `#F6F7F4`** untuk `s09`.
 - **Cue Musik & SFX:** Perkusi & marimba off sepanjang `s08`, hanya *calm low cello/pad* `-19 dB`; denyut bass lembut pada Kartu Kiri & Banner Bawah; felt piano hangat kembali saat flip ke `s09`.
 
 ---
 
 ### Scene `s09` — Kapan Harus ke Dokter?
-- **Timing & Act:** `3:35–3:59` (`24s`) · Act 4: Kesiapsiagaan Klinis Tanpa Panik
+- **Timing & Act:** `3:37–4:01` (`24s`) · Act 4: Kesiapsiagaan Klinis Tanpa Panik
 - **Stage & Layer Permukaan:**
   - Lapis 1: **Off-white** `#F6F7F4`.
   - Lapis 2: Aura lembut **Crimson Tint** `#FDECEC` (`opacity 0.55`, kanan) + dot-grid halus `#E8EBF2` (`36px`).
@@ -365,18 +365,18 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
     4. **`04 · Durasi & Tren Pertumbuhan`:** Penolakan menetap **`> 2 minggu`** atau **berat badan buku KIA mendatar / turun**.
 - **Visual Hero:** Grid 4 kartu rujukan super terbaca dengan angka kunci (`10–12 bln`, `> 2 minggu`) dalam tipografi `Fredoka 700 tabular-nums` Crimson.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `3:38` Saat VO: *"tumbuh gigi disertai demam tinggi, diare, atau lemas"* → Kartu `01` pop-in mantap.
-  - `3:43` Saat VO: *"bercak putih kapur, lubang gigi, gusi bernanah, atau anak meringis"* → Kartu `02` pop-in.
-  - `3:48` Saat VO: *"mengemut berlama-lama hampir di setiap sesi makan atau sering tersedak dan muntah"* → Kartu `03` pop-in dengan chip **`Persisten`** menyala.
-  - `3:54` Saat VO: *"penolakan lebih dari dua minggu atau berat badan buku KIA mendatar"* → Kartu `04` pop-in dengan chip **`> 2 Minggu`** & **`Buku KIA`** menyala.
+  - `3:40` Saat VO: *"tumbuh gigi disertai demam tinggi, diare, atau lemas"* → Kartu `01` pop-in mantap.
+  - `3:45` Saat VO: *"bercak putih kapur, lubang gigi, gusi bernanah, atau anak meringis"* → Kartu `02` pop-in.
+  - `3:50` Saat VO: *"mengemut berlama-lama hampir di setiap sesi makan atau sering tersedak dan muntah"* → Kartu `03` pop-in dengan chip **`Persisten`** menyala.
+  - `3:56` Saat VO: *"penolakan lebih dari dua minggu atau berat badan buku KIA mendatar"* → Kartu `04` pop-in dengan chip **`> 2 Minggu`** & **`Buku KIA`** menyala.
 - **Sitasi Mikro (`source_on_screen`):** `Rujukan keselamatan klinis Lesson 2.1 · Evaluasi Dokter Spesialis Anak (Sp.A) / Dokter Gigi Anak (Sp.KGA)` (`Poppins 24px`, `#45557A`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Drift halus mengikuti urutan baca kiri-atas → kanan-bawah. **Transisi keluar (`3:58.2–3:59.0`):** keempat kartu menyusut rapi masuk ke samping saat tirai **Horizontal Whip-Wipe** menyapu kanvas menjadi **Deep Navy `#0F1A30`** untuk `s10`.
+- **Gerak Kamera & Transisi Morfik:** Drift halus mengikuti urutan baca kiri-atas → kanan-bawah. **Transisi keluar (`4:00.2–4:01.0`):** keempat kartu menyusut rapi masuk ke samping saat tirai **Horizontal Whip-Wipe** menyapu kanvas menjadi **Deep Navy `#0F1A30`** untuk `s10`.
 - **Cue Musik & SFX:** 4× `sfx_wood_tick` terukur sinkron 4 kartu rujukan; `sfx_soft_whoosh` ke `s10`.
 
 ---
 
 ### Scene `s10` — Penutup & Jembatan ke Lesson 2.2
-- **Timing & Act:** `3:59–4:15` (`16s`, termasuk 1.5s hold & tail musik bersih) · Act 4: Penutup & Langkah Lanjut
+- **Timing & Act:** `4:01–4:17` (`16s`, termasuk 1.5s hold & tail musik bersih) · Act 4: Penutup & Langkah Lanjut
 - **Stage & Layer Permukaan:**
   - Lapis 1: **Deep Navy** `#0F1A30`.
   - Lapis 2: Dual radial glow **Teal** `#12977A` (`opacity 0.22`, kiri-bawah) & **Star Yellow** `#FCBF10` (`opacity 0.14`, kanan-atas).
@@ -389,11 +389,11 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
     - **Kartu Kanan (`#1A2744` fill, border `#12977A`) + `illo-video.svg` + `ArrowRight`:** **`Lanjut: Lesson 2.2 →`** — **`Suasana Meja Makan, Screen Time & Pola Pengasuh`**.
 - **Visual Hero:** 4 titik centang Teal berbaris rapi terhubung panah bercahaya Star Yellow menuju kartu jembatan **Lesson 2.2**.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `4:01` Saat VO: *"masakan sudah gurih dan gusinya nyaman, tapi si kecil tetap butuh layar ponsel atau aturan pengasuh bertabrakan"* → 4 titik centang + headline pop-in, ikon `illo-video.svg` berkedip lembut.
-  - `4:08` Saat VO: *"lanjut ke Lesson dua titik dua: Suasana Meja Makan, Screen Time, dan Pola Pengasuh"* → Kartu kanan **`Lesson 2.2`** menyala Star Yellow pada tombol panah.
+  - `4:03` Saat VO: *"masakan sudah gurih dan gusinya nyaman, tapi si kecil tetap butuh layar ponsel atau aturan pengasuh bertabrakan"* → 4 titik centang + headline pop-in, ikon `illo-video.svg` berkedip lembut.
+  - `4:10` Saat VO: *"lanjut ke Lesson dua titik dua: Suasana Meja Makan, Screen Time, dan Pola Pengasuh"* → Kartu kanan **`Lesson 2.2`** menyala Star Yellow pada tombol panah.
 - **Sitasi Mikro (`source_on_screen`):** `—` *(penutup & jembatan ke Lesson 2.2)*
-- **Gerak Kamera & Transisi Morfik:** Hold bersih dengan *ambient glow breathing* `1.2s` sebelum musik berakhir mulus di `4:15`.
-- **Cue Musik & SFX:** Resolusi akor G Mayor penuh + `sfx_chime_warm` di `4:09`; fade-out audio rapi di `4:15`.
+- **Gerak Kamera & Transisi Morfik:** Hold bersih dengan *ambient glow breathing* `1.2s` sebelum musik berakhir mulus di `4:17`.
+- **Cue Musik & SFX:** Resolusi akor G Mayor penuh + `sfx_chime_warm` di `4:11`; fade-out audio rapi di `4:17`.
 
 ---
 
@@ -453,4 +453,4 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 | `## 3. Kenapa Naik Tekstur Tepat Waktu Penting untuk Mengunyah & Gigi?` | `<Timestamp t="1:45" label="Pahami jendela emas <9–10 bulan, 3 manfaat & penenang bila lewat" />` | `s05`–`s06` — Uji Penyet Dua Jari, 3 manfaat, & pelukan tanpa panik |
 | `## 4. Tumbuh Gigi yang Aman & Kesehatan Rongga Mulut` | `<Timestamp t="2:38" label="Cara aman tenangkan gusi & kenali bercak putih kapur (ECC)" />` | `s07` — *Teether*/kain dingin bersih, bercak putih kapur (ECC), & rujuk silang Lesson 4.5 / 5.2 |
 | Tepat di atas `<Callout type="warning" title="Larangan Tegas: Hindari Gel Benzokain/Lidokain & Waspadai Demam Tinggi">` | `<Timestamp t="3:13" label="Peringatan tegas larangan gel benzokain & lidokain (AAP/FDA)" />` | `s08` — Layar Alert Crimson risiko *methemoglobinemia* & bukan demam tinggi/diare |
-| Tepat di atas `<Callout type="doctor" title="Kapan Harus ke Dokter?">` | `<Timestamp t="3:35" label="Cek 4 tanda kapan si kecil harus segera ke dokter" />` | `s09` — Grid 4 tanda rujukan Sp.A / Sp.KGA |
+| Tepat di atas `<Callout type="doctor" title="Kapan Harus ke Dokter?">` | `<Timestamp t="3:37" label="Cek 4 tanda kapan si kecil harus segera ke dokter" />` | `s09` — Grid 4 tanda rujukan Sp.A / Sp.KGA |
