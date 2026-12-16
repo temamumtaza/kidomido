@@ -291,7 +291,7 @@ export function AdaptiveToolsHub() {
                   Buka Food Journal 7 Hari, Jadwal Makan, Red Flag Checker & 4 PDF
                 </h2>
                 <p className="text-xs sm:text-sm text-[#D5F1E8] leading-relaxed">
-                  Kalkulator Susu di atas dapat digunakan gratis. Untuk membuka seluruh alat praktik Anti-GTM beserta 26 unit belajarnya, beli Kursus Anti-GTM secara terpisah sekali saja.
+                  Kalkulator Susu di atas dapat digunakan gratis. Untuk membuka seluruh alat praktik Anti-GTM beserta 21 unit belajarnya, beli Kursus Anti-GTM secara terpisah sekali saja.
                 </p>
               </div>
               <div className="flex flex-wrap items-center gap-2.5">

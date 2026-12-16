@@ -75,12 +75,17 @@ export function LessonShell({
   }, [isLessonUnlocked, lesson.id, lesson.moduleSlug, lesson.slug, markVisited]);
 
   const completed = isLessonCompleted(lesson.id);
-  const totalLessons = getAllLessons().length;
-  const completedCount = state.completedLessons.length;
+  const allLessons = getAllLessons();
+  const totalLessons = allLessons.length;
+  const completedCount = allLessons.filter((l) => isLessonCompleted(l.id)).length;
   const progressPct = Math.round((completedCount / totalLessons) * 100);
   const sources: CourseSource[] = frontmatter?.sources ?? [];
   const noteVal = state.notes[lesson.id] ?? "";
-  const videoCfg = frontmatter?.video ?? lesson.video;
+  const hasVideo = Boolean(lesson.video);
+  const videoCfg = hasVideo ? (frontmatter?.video ?? lesson.video) : undefined;
+  const videoDuration = hasVideo
+    ? (frontmatter?.duration_video ?? lesson.durationVideo)
+    : undefined;
 
   const currentModule = COURSE_MODULES.find((m) => m.slug === lesson.moduleSlug);
 
@@ -130,7 +135,11 @@ export function LessonShell({
                   ) : done ? (
                     <CheckCircle2 className="h-4 w-4 text-[#12977A]" />
                   ) : active ? (
-                    <PlayCircle className="h-4 w-4 text-[#C99300]" />
+                    l.video ? (
+                      <PlayCircle className="h-4 w-4 text-[#C99300]" />
+                    ) : (
+                      <BookOpen className="h-4 w-4 text-[#0E7C64]" />
+                    )
                   ) : (
                     <Circle className="h-4 w-4 text-[#8A91A3]" />
                   )}
@@ -141,6 +150,14 @@ export function LessonShell({
                   </span>
                   {l.title}
                 </span>
+                {l.video && (
+                  <PlayCircle
+                    className={`mt-0.5 h-3.5 w-3.5 shrink-0 ${
+                      active ? "text-[#C99300]" : "text-[#8A91A3]/70"
+                    }`}
+                    aria-label="Materi video"
+                  />
+                )}
               </Link>
             );
           })}
@@ -258,32 +275,36 @@ export function LessonShell({
                 {frontmatter?.subtitle ?? lesson.subtitle}
               </p>
 
-              <div className="flex flex-wrap items-center gap-4 text-xs font-medium text-[#5B6B8F]">
-                <span className="inline-flex items-center gap-1.5">
-                  <PlayCircle className="h-4 w-4 text-[#12977A]" />
-                  Video {frontmatter?.duration_video ?? lesson.durationVideo}
-                </span>
+              <div className="flex flex-wrap items-center gap-3 text-xs font-medium text-[#5B6B8F]">
+                {hasVideo && videoDuration ? (
+                  <span className="inline-flex items-center gap-1.5">
+                    <PlayCircle className="h-4 w-4 text-[#12977A]" />
+                    Video {videoDuration}
+                  </span>
+                ) : (
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-[#D5F1E8] px-2.5 py-0.5 font-display text-[11px] font-semibold text-[#0E7C64]">
+                    <BookOpen className="h-3.5 w-3.5" />
+                    Panduan Interaktif
+                  </span>
+                )}
                 <span className="inline-flex items-center gap-1.5">
                   <Clock className="h-4 w-4 text-[#5B6B8F]" />
                   Baca {frontmatter?.duration_read ?? lesson.durationRead}
                 </span>
-                {frontmatter?.reviewed_by && (
-                  <span className="rounded-full bg-white border border-[#E7E5DD] px-2.5 py-0.5 text-[11px] text-[#4A546B]">
-                    Review klinis: {frontmatter.reviewed_by}
-                  </span>
-                )}
               </div>
             </header>
 
-            {/* TOP VIDEO STAGE */}
+            {/* TOP VIDEO STAGE (ONLY FOR VIDEO UNITS) */}
             {isLessonUnlocked ? (
-              <div className="mb-7">
-                <VideoPlayer
-                  video={videoCfg}
-                  title={frontmatter?.title ?? lesson.title}
-                  fallbackDurationLabel={frontmatter?.duration_video ?? lesson.durationVideo}
-                />
-              </div>
+              hasVideo && videoCfg ? (
+                <div className="mb-7">
+                  <VideoPlayer
+                    video={videoCfg}
+                    title={frontmatter?.title ?? lesson.title}
+                    fallbackDurationLabel={videoDuration}
+                  />
+                </div>
+              ) : null
             ) : (
               <div className="mb-7 rounded-[24px] bg-[#1A2744] p-6 sm:p-8 text-white shadow-[0_14px_36px_rgba(26,39,68,0.16)]">
                 <div className="flex flex-wrap items-center gap-2 mb-3">
@@ -296,10 +317,12 @@ export function LessonShell({
                   </span>
                 </div>
                 <h2 className="font-display text-xl sm:text-2xl font-bold mb-2">
-                  Buka akses penuh Kursus Anti-GTM untuk menonton video & bacaan lesson ini
+                  {hasVideo
+                    ? "Buka akses penuh Kursus Anti-GTM untuk menonton video & bacaan lesson ini"
+                    : "Buka akses penuh Kursus Anti-GTM untuk membaca panduan interaktif lesson ini"}
                 </h2>
                 <p className="text-sm text-[#D5F1E8] max-w-2xl mb-5 leading-relaxed">
-                  Lesson <strong>{lesson.id} — {frontmatter?.title ?? lesson.title}</strong> adalah bagian dari 26 unit lengkap Kursus Anti-GTM. Di Kidomido, setiap kelas dibeli terpisah satu kali tanpa langganan bulanan.
+                  Lesson <strong>{lesson.id} — {frontmatter?.title ?? lesson.title}</strong> adalah bagian dari {totalLessons} unit lengkap Kursus Anti-GTM. Di Kidomido, setiap kelas dibeli terpisah satu kali tanpa langganan bulanan.
                 </p>
                 <div className="flex flex-wrap items-center gap-3">
                   <button
@@ -424,7 +447,7 @@ export function LessonShell({
                   Bacaan interaktif & kuis lesson ini terkunci
                 </h3>
                 <p className="text-sm text-[#4A546B] max-w-md mx-auto mb-5">
-                  Aktifkan akses penuh Kursus Anti-GTM untuk membuka seluruh 26 bacaan interaktif, 6 alat praktik, kuis, dan sertifikat kelulusan.
+                  Aktifkan akses penuh Kursus Anti-GTM untuk membuka seluruh {totalLessons} unit materi & panduan interaktif, 6 alat praktik, kuis, dan sertifikat kelulusan.
                 </p>
                 <div className="flex flex-wrap items-center justify-center gap-3">
                   <button

@@ -45,15 +45,15 @@ export const CATALOG_COURSES: CatalogCourse[] = [
     chipClass: "bg-[#D5F1E8] text-[#0E7C64]",
     badgeLabel: "Tersedia Sekarang",
     modulesCount: 5,
-    lessonsCount: 26,
-    durationLabel: "26 unit · video + bacaan interaktif",
+    lessonsCount: 21,
+    durationLabel: "21 unit · 11 video + 10 panduan interaktif",
     priceLabel: "Rp 249.000",
     originalPriceLabel: "Rp 399.000",
     accessModel: "Beli terpisah · Akses selamanya",
     detailHref: "/kelas/anti-gtm",
     previewHref: "/kelas/anti-gtm/modul-00/trailer-cara-belajar",
     highlights: [
-      "5 Modul inti + Trailer & Rencana Aksi 14 Hari (26 unit lengkap)",
+      "5 Modul inti + Trailer & Rencana Aksi 14 Hari (21 unit ringkas: 11 video inti + 10 panduan interaktif)",
       "6 alat interaktif (Food Journal, mBSFS-C, Kalkulator Susu/MPASI, Jadwal, Food Chaining, Red Flag Checker)",
       "4 Worksheet PDF A4 siap cetak + 106 referensi ilmiah terverifikasi",
       "Pre-test, kuis per lesson, Post-test, & Sertifikat Kidomido",
@@ -61,13 +61,13 @@ export const CATALOG_COURSES: CatalogCourse[] = [
     plannedModules: [
       {
         code: "01",
-        title: "Problem, Realitas di Rumah & Data Ilmiah GTM",
-        summary: "Definisi operasional GTM, 3 jebakan pengasuhan, epidemiologi, screen time, & bukti feeding rules.",
+        title: "Memahami GTM & Realitas di Rumah",
+        summary: "Definisi operasional GTM, 3 jebakan pengasuhan tersering, & alasan pentingnya jendela usia 6–23 bulan.",
       },
       {
         code: "02",
         title: "Membedah Akar Masalah",
-        summary: "Rasa & sensori, suasana meja makan, sinyal lapar & overfeeding susu, oromotor, peta perilaku PFD, hingga ADB, APSS, konstipasi, GERD, ISK, & laringomalasia.",
+        summary: "Rasa, tekstur & tumbuh gigi, suasana meja makan & screen time, sinyal lapar–susu & pola perilaku, hingga 6 kondisi kesehatan yang menyamar jadi GTM.",
       },
       {
         code: "03",
