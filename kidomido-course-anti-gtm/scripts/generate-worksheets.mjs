@@ -1047,10 +1047,10 @@ function buildRedFlagsHtml() {
 
         <div class="p5-grid tabular">
           <div class="p5-cell"><strong>0–3 bln (3-bln P5)</strong>Lk 2.083 g · Pr 1.784 g</div>
-          <div class="p5-cell"><strong>3–6 bln (3-bln P5)</strong>Lk 940 g (cek Buku KIA)</div>
+          <div class="p5-cell"><strong>3–6 bln (3-bln P5)</strong>Lk 940 g · Pr 913 g</div>
           <div class="p5-cell"><strong>6–9 bln (3-bln P5)</strong>Lk 436 g · Pr 400 g</div>
           <div class="p5-cell"><strong>12–15 bln (3-bln P5)</strong>Lk 88 g · Pr 102 g</div>
-          <div class="p5-cell"><strong>21–24 bln (3-bln P5)</strong>Lk 10 g (pantau arah kurva)</div>
+          <div class="p5-cell"><strong>21–24 bln (3-bln P5)</strong>Lk 10 g · Pr 8 g</div>
         </div>
       </div>
 
@@ -1689,7 +1689,7 @@ function buildRencanaAksiHtml() {
       chipClass: "chip-yellow",
       icon: ICONS.notebook,
       items: [
-        "Isi <strong>Food Journal</strong> minimal 4–7 hari (menu, tekstur, durasi, susu mL, skor BAB mBSFS-C 1–5, dan pantau reaksi lambat 48–72 jam).",
+        "Mulai <strong>Hari 8–14</strong>, isi <strong>Food Journal</strong> minimal 4–7 hari berturut-turut (menu, tekstur, durasi, susu mL, skor BAB mBSFS-C 1–5, dan pantau reaksi lambat 48–72 jam).",
         "Audit komposisi menu harian sesuai <strong>Tabel 2 IDAI (2020)</strong>: <strong>Karbohidrat 35–60%</strong> · <strong>Protein Hewani (Prohe) 10–15%</strong> (ESPGHAN ≤15%) · <strong>Lemak Sehat 30–45%</strong> (9 kkal/g).",
         "Pastikan sikat gigi <strong>2×/hari</strong> pasta berfluoride <strong>1.000 ppm</strong> (sebutir beras &lt;3 thn; AAPD 2025) &amp; cek kenyamanan rongga mulut.",
       ],
