@@ -99,7 +99,7 @@ Memahami apa itu GTM secara objektif, mengenali tiga jebakan pengasuhan terserin
 ---
 
 ### Modul 2 — Membedah Akar Masalah (7 Unit)
-Menjadi "detektif tenang" dimulai dari penyebab tersering sehari-hari (**5 unit non-medis = 71%**: 11 pemicu harian, kerusakan sinyal lapar–kenyang & *overfeeding* susu, oromotor/tekstur, peta perilaku PFD), lalu dilanjutkan **2 unit skrining akar medis ringkas (29%)** yang sering menyamar sebagai GTM. *(Seluruh unit Modul 2 dilengkapi disclaimer medis dan kotak "Kapan Harus ke Dokter?").*
+Menelusuri akar penyebab GTM dengan tenang dimulai dari faktor tersering sehari-hari (**5 unit faktor harian & perilaku**: 11 pemicu di rumah, sinyal lapar–kenyang & *overfeeding* susu, oromotor/tekstur, peta perilaku PFD), lalu dilanjutkan **2 unit skrining ringkas kondisi kesehatan** yang sering menyamar sebagai GTM. *(Seluruh unit Modul 2 dilengkapi disclaimer medis dan kotak "Kapan Harus ke Dokter?").*
 
 - **Lesson 2.1 — Rasa, Tekstur, Sensori & Tumbuh Gigi** *(Video 4:15 · Baca 10 menit)*
   Membedah penyebab GTM tersering di rumah: bosan rasa/suhu/menu, kebiasaan mengemut (*pocketing*) vs dilepeh (dengan kejujuran *scoping review* Wilson 2021), kepekaan sensori & *messy play* buah (Coulthard 2018), serta panduan aman tumbuh gigi (*teething*) termasuk larangan keras gel benzokain/lidokain (AAP 2025 & FDA 2024).
