@@ -25,3 +25,9 @@ Thumbs.db
 npm-debug.log*
 yarn-debug.log*
 pnpm-debug.log*
+
+# HyperFrames & asset render caches (regenerable)
+.hyperframes/
+.thumbnails/
+.waveform-cache/
+.tmp-html/
