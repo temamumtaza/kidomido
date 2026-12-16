@@ -66,8 +66,8 @@ export const CATALOG_COURSES: CatalogCourse[] = [
       },
       {
         code: "02",
-        title: "Membedah Akar Masalah (Non-Medis 70% → Medis 30%)",
-        summary: "11 pemicu non-medis, sinyal lapar–kenyang & overfeeding susu, oromotor, peta perilaku PFD, lalu skrining ringkas ADB, APSS, konstipasi, GERD, ISK, & laringomalasia.",
+        title: "Membedah Akar Masalah",
+        summary: "Rasa & sensori, suasana meja makan, sinyal lapar & overfeeding susu, oromotor, peta perilaku PFD, hingga ADB, APSS, konstipasi, GERD, ISK, & laringomalasia.",
       },
       {
         code: "03",
