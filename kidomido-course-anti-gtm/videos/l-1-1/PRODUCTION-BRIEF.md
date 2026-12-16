@@ -11,8 +11,8 @@
 | :--- | :--- |
 | **ID Video & Lesson** | `l-1-1` · Modul 1 — Lesson `1.1`: **Apa itu GTM? Normal vs Bermasalah** |
 | **Sumber MDX & Evidence** | [01-01-apa-itu-gtm.mdx](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/content/modul-01/01-01-apa-itu-gtm.mdx) · [STORYBOARD.md](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-1-1/STORYBOARD.md) · [modul-01-evidence.md](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/research/modul-01-evidence.md) (`M1-C01`, `M1-C02`) |
-| **Target Durasi** | **3:29** (`209 detik` · `6.270 frame` pada 30 fps) |
-| **Jumlah Kata VO** | **508 kata** (`videos/l-1-1/vo-script.txt`) · Ritme **~145,8 WPM** (lugas, hangat, artikulasi jernih) |
+| **Target Durasi** | **3:33** (`213 detik` · `6.390 frame` pada 30 fps) |
+| **Jumlah Kata VO** | **518 kata** (`videos/l-1-1/vo-script.txt`) · Ritme **~145,9 WPM** (lugas, hangat, artikulasi jernih) |
 | **Jumlah Scene** | **9 scene** (`s01`–`s09`) dalam 3 Act |
 | **Arc Emosi** | **Relatable & Hentikan Panik** (`s01`) → **Kejelasan Definisi Ilmiah (Analogi Demam)** (`s02–s04`) → **Lega Memahami Fase Evolusioner *Food Neophobia*** (`s05–s06`) → **Berdaya di 60 Detik Pertama & Pengamatan 3 Hari** (`s07–s09`) |
 | **Mesin & Tipografi** | HyperFrames (`1920×1080`, 30 fps, GSAP 3) · **Fredoka** (`600–700`, `public/fonts/Fredoka.woff2`, sentence-case, `font-variant-numeric: tabular-nums`) + **Poppins** (`400–600`, label instrumen & sitasi mikro `24–28px`) |
@@ -44,9 +44,8 @@
    - `analysis-funnel-dual.svg` — Corong pemilah dua cabang (*Inappropriate Feeding Practice* vs *Faktor Fisik/Medis*) (`s04`).
    - `brain-shield-timeline.svg` — Perisai pelindung geometris + garis waktu usia `18–24 bln → 2–5 thn → 2–6 thn` (`s05`).
    - `spectrum-ruler-3zone.svg` — Bilah spektrum 3 zona proporsional (Teal / Star Yellow / Alert Crimson) (`s06`).
-   - `stopwatch-60s.svg` — Stopwatch datar `00:60` dengan busur progres detik (`s07`).
-   - `kia-curve-mini.svg` — Kartu Buku KIA dengan garis tren timbangan (`s08`).
-3. **Ikon Lucide (`stroke-width: 2px`, dalam chip tint-100 `56×56px`):** `thermometer`, `help-circle`, `clock`, `layers`, `alert-circle`, `shield-check`, `timer`, `tag`, `eye`, `book-open`, `stethoscope`, `arrow-right`.
+   - `stopwatch-60s.svg` — Stopwatch datar `00:60` dengan busur progres detik (`s07`, `s08`).
+3. **Ikon Lucide (`stroke-width: 2px`, dalam chip tint-100 `56×56px`):** `thermometer`, `help-circle`, `clock`, `layers`, `alert-circle`, `shield-check`, `timer`, `tag`, `eye`, `stethoscope`, `arrow-right`.
 
 ### Panduan Pelafalan Istilah Medis & Bahasa Inggris
 
@@ -60,7 +59,6 @@
 | **food neophobia** | *"fud ne-o-fo-bi-a"* | Pelafalan ilmiah jernih & ramah |
 | **picky eating** | *"pi-ki i-ting"* | Natural Inggris-Indonesia |
 | **familier** | *"fa-mi-li-er"* | Baku KBBI |
-| **Buku KIA** | *"bu-ku ka-i-a"* | Kesehatan Ibu dan Anak |
 | **inappropriate feeding practice** *(on-screen)* | Diucapkan dalam Bahasa Indonesia: *"praktik pemberian makan yang tidak tepat atau belum sesuai usia"* | Hindari jargon Inggris terlalu panjang di VO |
 
 ---
@@ -86,7 +84,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
   --file videos/l-1-1/vo-script.txt \
   --out videos/l-1-1/assets/vo.wav \
   --voice Zephyr \
-  --instructions "Bacakan dalam Bahasa Indonesia yang hangat, jernih, menenangkan, dan terstruktur secara ilmiah serta empatik untuk orang tua Indonesia. Tempo nyaman sekitar 130 kata per menit, beri jeda mikro saat menyebut daftar lima perilaku dan saat membedakan food neophobia dengan GTM bermasalah. Eja akronim secara natural Indonesia: GTM (ge-te-em), IDAI (i-de-a-i), RSA UGM (er-es-a u-ge-em), KIA (ka-i-a). Lafalkan food neophobia (fud ne-o-fo-bi-a), pocketing (po-ke-ting), dan picky eating (pi-ki i-ting) secara jelas dan mengalir."
+  --instructions "Bacakan dalam Bahasa Indonesia yang hangat, jernih, menenangkan, dan terstruktur secara ilmiah serta empatik untuk orang tua Indonesia. Tempo nyaman sekitar 130 kata per menit, beri jeda mikro saat menyebut daftar lima perilaku dan saat membedakan food neophobia dengan GTM bermasalah. Eja akronim secara natural Indonesia: GTM (ge-te-em), IDAI (i-de-a-i), RSA UGM (er-es-a u-ge-em). Lafalkan food neophobia (fud ne-o-fo-bi-a), pocketing (po-ke-ting), dan picky eating (pi-ki i-ting) secara jelas dan mengalir."
 ```
 
 ### Arahan Musik Bed (BGM) & Ducking
@@ -94,7 +92,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 - **Instrumen:** Pizzicato string/plucked acoustic guitar halus, felt piano hangat, marimba kayu lembut, dan *soft shaker* ringan mulai `s03`.
 - **Aturan Mixing & Ducking:**
   - **Saat VO aktif:** Ducking **`-16` s.d. `-18 dB`** di bawah VO (`data-volume="0.18"` s.d. `"0.21"`).
-  - **Swell antar-Act (`1:28`, `2:25`) & Outro (`3:24–3:29`):** Naik lembut ke **`-10 dB`** (`data-volume="0.34"` s.d. `"0.40"`).
+  - **Swell antar-Act (`1:28`, `2:25`) & Outro (`3:28–3:33`):** Naik lembut ke **`-10 dB`** (`data-volume="0.34"` s.d. `"0.40"`).
   - **Saat rujukan Sp.A di ujung `s08`:** Perkusi melandai 2 detik agar pesan klinis terdengar bersih.
 
 ### Palet SFX Mikro Halus
@@ -141,11 +139,11 @@ Menurut edukasi **RSA UGM** dan tinjauan **19 studi** internasional, **food neop
 `[sigap namun lembut]`  
 Hati-hati, fase yang tadinya normal bisa memanjang kalau respons kita di **60 detik pertama** keliru. Misalnya **memaksa sendok masuk**, atau kapok lalu **berhenti menyuguhkan sayur** itu selamanya. `[jeda 0.4s]` Kata **i-de-a-i**, saat si kecil memalingkan kepala, **tetap tenang**. Biarkan makanan baru tetap ada di piringnya, lalu **tawarkan lagi nanti, tanpa memaksa**. `[jeda 0.4s]`
 
-### [s08 · 2:47–3:11] Coba di Rumah — Latihan Pengamatan Tenang 3 Hari *(60 kata)*
+### [s08 · 2:47–3:15] Coba di Rumah — Latihan Pengamatan Tenang 3 Hari *(70 kata)*
 `[praktis, mengajak bertindak ringan]`  
-Minggu ini, coba lakukan pengamatan tenang selama **tiga hari**. Satu, **stop bilang "anak susah makan"** di depan si kecil. Dua, **amati**: yang ditolak cuma menu baru, atau menu kesukaannya juga? Tiga, **siapkan Buku KIA** dan **catat tiga penimbangan terakhir** sebagai modal membaca kurva di **Modul Lima**. `[jeda 0.4s]` `[mantap, peduli]` Kalau penolakan menetap, nyeri menelan, atau berat badan turun, segera ke **dokter spesialis anak**. `[jeda 0.4s]`
+Minggu ini, coba lakukan pengamatan tenang selama **tiga hari**. Satu, **stop bilang "anak susah makan"** di depan si kecil. Dua, **amati**: yang ditolak cuma menu baru, atau menu kesukaannya juga? Tiga, **latih jeda 60 detik pertama** saat si kecil menolak menu baru: **tarik napas**, **jaga ekspresi tetap netral**, dan **tawarkan kembali di lain hari tanpa memaksa**. `[jeda 0.4s]` `[mantap, peduli]` Kalau penolakan menetap, nyeri menelan, atau berat badan turun, segera ke **dokter spesialis anak**. `[jeda 0.4s]`
 
-### [s09 · 3:11–3:29] Penutup & Jembatan ke Lesson 1.2 *(46 kata)*
+### [s09 · 3:15–3:33] Penutup & Jembatan ke Lesson 1.2 *(46 kata)*
 `[hangat, memotivasi ke langkah berikutnya]`  
 Sekarang kita jadi lebih paham: **GTM itu cara si kecil menyampaikan sesuatu**, bukan tanda dia membangkang. `[jeda 0.3s]` Di **Lesson satu titik dua** nanti, kita bongkar **tiga jebakan pengasuhan** yang tanpa sadar paling sering bikin GTM di rumah makin panjang. Yuk, lanjut ke simulasi dan kuis di bawah. `[musik swell & fade out 1.5s]`
 
@@ -290,7 +288,7 @@ Sekarang kita jadi lebih paham: **GTM itu cara si kecil menyampaikan sesuatu**, 
 - **Cue Musik & SFX:** BGM `0.18`. `2:28.5` `sfx-tick-60s.wav`; `2:34.0` `sfx-pencil-strike.wav`; `2:40.0` `sfx-check-bell.wav`; `2:46.2` `sfx-soft-whoosh.wav`.
 
 ### Scene `s08` — Coba di Rumah: Latihan Pengamatan Tenang 3 Hari
-- **Timing & Durasi + Act/Beat:** `2:47–3:11` (`24s` · frame `5010–5730`) · **Act 3** · Beat 2 (Aksi Praktis & Peringatan Rujukan Klinis).
+- **Timing & Durasi + Act/Beat:** `2:47–3:15` (`28s` · frame `5010–5850`) · **Act 3** · Beat 2 (Aksi Praktis & Peringatan Rujukan Klinis).
 - **Stage & Layer Permukaan (3 lapis):**
   1. Dasar: Color-block Deep Teal `#0E7C64`.
   2. Tekstur: Dot-grid halus `#D5F1E8` (`opacity 0.14`, spacing `38px`).
@@ -299,19 +297,19 @@ Sekarang kita jadi lebih paham: **GTM itu cara si kecil menyampaikan sesuatu**, 
 - **Visual Hero:**
   - **Kartu 1:** Chip `#FFE4E0` (ikon `tag`) — **`1. Hentikan Label "Anak Susah Makan"`** *(Ganti komentar netral di depan si kecil)*.
   - **Kartu 2:** Chip `#E8EBF2` (ikon `eye`) — **`2. Amati Pola Penolakan`** *(Menu baru saja vs menu familier ikut ditolak?)*.
-  - **Kartu 3:** Chip `#D5F1E8` (ikon `book-open`) — **`3. Siapkan Buku KIA & Catat 3 Penimbangan Terakhir`** *(Modal membaca kurva pertumbuhan nanti di Modul 5)*.
+  - **Kartu 3:** Chip `#D5F1E8` (ikon `timer`) — **`3. Latih Jeda 60 Detik Pertama`** *(Tarik napas, jaga ekspresi netral, tawarkan kembali di lain hari tanpa memaksa)*.
   - **Strip Bawah Alert Crimson (`#B82B2B`, `rx: 18px`, ikon `stethoscope` putih):** `"Penolakan Menetap · Nyeri / Tersedak Saat Menelan · Berat Badan Turun → Segera Cek Dokter Spesialis Anak (Sp.A)"`.
 - **Teks On-Screen & Kinetic Word-Sync:**
   - `Saat VO: "stop bilang anak susah makan"` (`2:50.8`) → Kartu 1 masuk + centang animasi Teal.
   - `Saat VO: "yang ditolak cuma menu baru, atau menu kesukaannya juga"` (`2:54.5`) → Kartu 2 masuk + centang animasi Teal.
-  - `Saat VO: "siapkan Buku KIA dan catat tiga penimbangan terakhir ... Modul Lima"` (`2:59.0`) → Kartu 3 masuk + centang animasi Teal + miniatur catatan Buku KIA.
-  - `Saat VO: "penolakan menetap, nyeri menelan, atau berat badan turun ... dokter spesialis anak"` (`3:02.8`) → Strip Alert Crimson di bawah naik mantap dan menyala jelas.
+  - `Saat VO: "latih jeda 60 detik pertama saat si kecil menolak menu baru ... tawarkan kembali di lain hari tanpa memaksa"` (`2:59.0`) → Kartu 3 masuk + centang animasi Teal + miniatur ikon stopwatch `60s` berdenyut lembut seirama napas.
+  - `Saat VO: "penolakan menetap, nyeri menelan, atau berat badan turun ... dokter spesialis anak"` (`3:06.8`) → Strip Alert Crimson di bawah naik mantap dan menyala jelas.
 - **Sitasi Mikro di Layar:** `Poppins 400 · 24px`, `#D5F1E8`, `left: 96px; bottom: 38px`: `"Sumber: Adaptasi Edukasi Klinis IDAI (2015) & RSA UGM (2025)"` — tampil `2:50.0`.
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift vertikal halus `y: +8px → -8px`. **Transisi keluar (`3:10.2–3:11.0`):** Kartu ketiga berputar **3D flip horizontal** (`rotateY: 0 → 180deg`) membalik kanvas menuju panggung gelap Navy `s09`.
-- **Cue Musik & SFX:** BGM `0.18` (perkusi melandai lembut pada `3:02.8` saat strip Crimson masuk). 3 ketukan `sfx-check-bell.wav`; `3:10.2` `sfx-card-flip.wav`.
+- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift vertikal halus `y: +8px → -8px`. **Transisi keluar (`3:14.2–3:15.0`):** Kartu ketiga berputar **3D flip horizontal** (`rotateY: 0 → 180deg`) membalik kanvas menuju panggung gelap Navy `s09`.
+- **Cue Musik & SFX:** BGM `0.18` (perkusi melandai lembut pada `3:06.8` saat strip Crimson masuk). 3 ketukan `sfx-check-bell.wav`; `3:14.2` `sfx-card-flip.wav`.
 
 ### Scene `s09` — Penutup & Jembatan ke Lesson 1.2
-- **Timing & Durasi + Act/Beat:** `3:11–3:29` (`18s` · frame `5730–6270`) · **Act 3** · Beat 3 (Kesimpulan & Preview Lesson Berikutnya).
+- **Timing & Durasi + Act/Beat:** `3:15–3:33` (`18s` · frame `5850–6390`) · **Act 3** · Beat 3 (Kesimpulan & Preview Lesson Berikutnya).
 - **Stage & Layer Permukaan (3 lapis):**
   1. Dasar: Dark Navy `#1A2744`.
   2. Dual Bloom: Radial glow Teal `#12977A` (`opacity 0.24`, kiri) + Star Yellow `#FCBF10` (`opacity 0.14`, kanan).
@@ -319,12 +317,12 @@ Sekarang kita jadi lebih paham: **GTM itu cara si kecil menyampaikan sesuatu**, 
 - **Komposisi Layar (`1920×1080`):** Atas (`y: 130px`): `logo-mark.svg` versi terang. Tengah-atas (`y: 260..440`): tipografi kinetik kesimpulan. Tengah-bawah (`y: 520..730`): kartu preview `Lesson 1.2` dengan 3 ikon jebakan. Bawah (`y: 800..920`): tombol pill Teal CTA.
 - **Visual Hero:** Teks `Fredoka 700 · 78px` putih `"GTM = Pesan Komunikasi,"` / `"Bukan Pembangkangan."` (kata `"Pesan Komunikasi"` digarisbawahi swoosh Star Yellow `#FCBF10`). Kartu preview Navy-terang (`#0F1A30`, border `#45557A`) bertajuk `"Berikutnya · Lesson 1.2: Tiga Jebakan Pengasuhan"` dengan 3 chip ikon tint-100: sendok (`Suap Paksa`), layar (`Distraksi`), botol (`Susu Berlebih`). Tombol pill Teal `#12977A`: `"Lanjut Simulasi Brokoli & Kuis di Bawah →"`.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `Saat VO: "GTM adalah pesan komunikasi, bukan pembangkangan"` (`3:13.2`) → Tipografi hero muncul per kata + swoosh kuning.
-  - `Saat VO: "Lesson satu titik dua ... tiga jebakan pengasuhan"` (`3:18.2`) → Kartu preview Lesson 1.2 dan 3 chip ikon memantul masuk berurutan.
-  - `Saat VO: "lanjut ke simulasi dan kuis di bawah"` (`3:24.0`) → Tombol CTA Teal memantul masuk + hold bersih `2.5s`.
+  - `Saat VO: "GTM adalah pesan komunikasi, bukan pembangkangan"` (`3:17.2`) → Tipografi hero muncul per kata + swoosh kuning.
+  - `Saat VO: "Lesson satu titik dua ... tiga jebakan pengasuhan"` (`3:22.2`) → Kartu preview Lesson 1.2 dan 3 chip ikon memantul masuk berurutan.
+  - `Saat VO: "lanjut ke simulasi dan kuis di bawah"` (`3:28.0`) → Tombol CTA Teal memantul masuk + hold bersih `2.5s`.
 - **Sitasi Mikro di Layar:** Tidak ada (ringkasan & jembatan ke Lesson 1.2).
 - **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift `scale: 1.02 → 1.00`, berhenti tenang di *end card*.
-- **Cue Musik & SFX:** `3:25.5` BGM swell ke `0.38`, resolve chord & fade out di `3:28.0–3:29.0`. `3:13.5` `sfx-breath-chime.wav`; `3:18.5` `sfx-wood-pop.wav`; `3:24.2` `sfx-check-bell.wav`.
+- **Cue Musik & SFX:** `3:29.5` BGM swell ke `0.38`, resolve chord & fade out di `3:32.0–3:33.0`. `3:17.5` `sfx-breath-chime.wav`; `3:22.5` `sfx-wood-pop.wav`; `3:28.2` `sfx-check-bell.wav`.
 
 ---
 

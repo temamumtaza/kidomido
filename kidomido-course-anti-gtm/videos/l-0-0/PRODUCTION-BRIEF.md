@@ -278,7 +278,7 @@ Ingat Bunda, ingat Ayah, memperbaiki pola makan si kecil itu **proses, bukan sul
   1. **`1. Video Topik Inti`** (`3–5 menit`) — chip ikon Lucide `play` dalam `#D5F1E8`.
   2. **`2. Panduan & Klik`** (`sitasi & kartu interaktif`) — chip ikon Lucide `book-open` dalam `#E8EBF2`.
   3. **`3. Catat & Praktik`** (`ceklis Coba di Rumah`) — chip ikon Lucide `check-square` dalam `#D5F1E8`.
-  4. **`4. Jurnal & Kuis`** (`Food Journal & kuis`) — chip ikon Lucide `clipboard-list` dalam `#FFF2C7`.
+  4. **`4. Praktik & Kuis`** (`1 aksi kecil & kuis singkat`) — chip ikon Lucide `clipboard-list` dalam `#FFF2C7`.
 - **Teks On-Screen & Kinetic Word-Sync:**
   - `Saat VO: "lima belas menit per hari"` (`2:03.5`) → Timer kapsul `tabular-nums` berhitung cepat `00 → 15 Menit / Hari` (`Fredoka 700 · 52px`, Star Yellow).
   - `Saat VO: "Tonton ringkasan video untuk topik inti"` (`2:07.8`) → Kartu 1 terangkat (`y: -14px`), border menyala Teal.
@@ -337,7 +337,7 @@ Ingat Bunda, ingat Ayah, memperbaiki pola makan si kecil itu **proses, bukan sul
 | Studi lokal Indonesia (`62,7%`, `52/83` di 2 desa Sumedang, `n = 83`) berlabel jelas **cakupan lokal** (`s03`) | 100% cocok dengan `modul-01-evidence.md` (`M1-C06`) | **Dewi et al. (2025)**, *Jurnal Penelitian Kesehatan Suara Forikes* (`observasional`, potong-lintang lokal — tidak diklaim nasional) |
 | Peta 5 Modul: Modul 1 (fenomena, 3 jebakan, data), Modul 2 (medis & 11 pemicu non-medis), Modul 3 (MPASI WHO & IDAI), Modul 4 (Feeding Rules, sDOR, Food Journal 7 hari, Food Chaining), Modul 5 (Red Flags & rujukan Sp.A) (`s04–s06`) | 100% cocok dengan `00-00-trailer-cara-belajar.mdx` | Kurikulum KidoMido berbasis **WHO (2023)**, **IDAI (2015)**, & **Ellyn Satter Institute (sDOR)** |
 | Materi bersifat edukasi ilmiah, bukan pengganti pemeriksaan/diagnosis/terapi langsung Dokter Spesialis Anak (`s06`) | 100% cocok dengan `<Callout type="disclaimer">` di `00-00-trailer-cara-belajar.mdx` | Standar Edukasi Klinis KidoMido (`STYLE-GUIDE.md`) |
-| Ritme belajar 15 menit/hari (video ringkas 2–5 mnt di 11 topik inti / Panduan Interaktif di 10 unit, baca & klik, praktik/catat, jurnal & kuis) + persiapan Buku KIA 3 bln terakhir & Pre-test 5 soal (`s07–s08`) | 100% cocok dengan `00-00-trailer-cara-belajar.mdx` | Desain Instruksional Platform KidoMido |
+| Ritme belajar 15 menit/hari (video ringkas 2–5 mnt di 11 topik inti / Panduan Interaktif di 10 unit, baca & klik, catat pribadi, centang 1 aksi kecil & kuis singkat) + persiapan Buku KIA 3 bln terakhir & Pre-test 5 soal (`s07–s08`) | 100% cocok dengan `00-00-trailer-cara-belajar.mdx` | Desain Instruksional Platform KidoMido |
 
 ### Daftar DO NOT SAY / DO NOT SHOW (Wajib Dipatuhi)
 - **DILARANG** menyebut angka prevalensi sekunder viral yang belum terverifikasi sebagai data GTM nasional atau provinsi resmi.

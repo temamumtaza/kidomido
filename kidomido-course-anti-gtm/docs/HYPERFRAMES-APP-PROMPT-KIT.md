@@ -13,9 +13,9 @@ Dokumen ini menyediakan **11 prompt siap copy-paste per lesson** langsung ke **H
 | ID | Folder Konteks (Baca) | Folder Proyek HyperFrames (Output HTML) | Output Render Final (`public/videos/`) | Scene · Kata · Durasi |
 | :---: | :--- | :--- | :--- | :---: |
 | **`l-0-0`** | `videos/l-0-0/` | `public/videos/l-0-0/` (`index.html`) | `l-0-0.mp4` · `l-0-0.jpg` · `l-0-0.vtt` | 9 · 372 · `2:49` |
-| **`l-1-1`** | `videos/l-1-1/` | `public/videos/l-1-1/` *(sudah ada — acuan visual)* | `l-1-1.mp4` · `l-1-1.jpg` · `l-1-1.vtt` | 9 · 508 · `3:29` |
+| **`l-1-1`** | `videos/l-1-1/` | `public/videos/l-1-1/` *(sudah ada — acuan visual)* | `l-1-1.mp4` · `l-1-1.jpg` · `l-1-1.vtt` | 9 · 518 · `3:33` |
 | **`l-1-2`** | `videos/l-1-2/` | `public/videos/l-1-2/` (`index.html`) | `l-1-2.mp4` · `l-1-2.jpg` · `l-1-2.vtt` | 8 · 414 · `3:13` |
-| **`l-2-1`** | `videos/l-2-1/` | `public/videos/l-2-1/` (`index.html`) | `l-2-1.mp4` · `l-2-1.jpg` · `l-2-1.vtt` | 10 · 552 · `4:15` |
+| **`l-2-1`** | `videos/l-2-1/` | `public/videos/l-2-1/` (`index.html`) | `l-2-1.mp4` · `l-2-1.jpg` · `l-2-1.vtt` | 10 · 557 · `4:17` |
 | **`l-2-2`** | `videos/l-2-2/` | `public/videos/l-2-2/` (`index.html`) | `l-2-2.mp4` · `l-2-2.jpg` · `l-2-2.vtt` | 10 · 583 · `4:30` |
 | **`l-2-3`** | `videos/l-2-3/` | `public/videos/l-2-3/` (`index.html`) | `l-2-3.mp4` · `l-2-3.jpg` · `l-2-3.vtt` | 10 · 590 · `4:30` |
 | **`l-3-1`** | `videos/l-3-1/` | `public/videos/l-3-1/` (`index.html`) | `l-3-1.mp4` · `l-3-1.jpg` · `l-3-1.vtt` | 10 · 557 · `4:19` |
@@ -150,7 +150,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 
 ### Prompt Lesson 1.1 — Apa itu GTM? Normal vs Bermasalah (`l-1-1`)
 
-> **Catatan:** Folder `public/videos/l-1-1/` sudah ada sebagai acuan visual utama. Gunakan prompt ini bila ingin menyinkronkan/memperbarui `public/videos/l-1-1/` ke naskah terbaru `videos/l-1-1/vo-script.txt` (508 kata) tanpa merusak kualitas ilustrasionalnya.
+> **Catatan:** Folder `public/videos/l-1-1/` sudah ada sebagai acuan visual utama. Gunakan prompt ini bila ingin menyinkronkan/memperbarui `public/videos/l-1-1/` ke naskah terbaru `videos/l-1-1/vo-script.txt` (518 kata) tanpa merusak kualitas ilustrasionalnya.
 
 ```text
 Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course Anti-GTM di HyperFrames (1920×1080, 30 fps).
@@ -158,7 +158,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 ### TARGET LESSON
 - Lesson ID: l-1-1
 - Judul: Apa itu GTM? Normal vs Bermasalah
-- Spesifikasi Target: 9 scene (s01..s09) · 508 kata VO · Estimasi durasi 3:29
+- Spesifikasi Target: 9 scene (s01..s09) · 518 kata VO · Estimasi durasi 3:33
 - Status Folder: public/videos/l-1-1/ SUDAH ADA sebagai acuan standar visual. Audit & sinkronkan komposisi serta timing terhadap PRODUCTION-BRIEF.md dan vo-script.txt terbaru tanpa menurunkan kualitas ilustrasionalnya.
 
 ### BACA KONTEKS LANGSUNG DARI PROJECT (JANGAN MINTA SAYA PASTE ULANG)
@@ -180,7 +180,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
   - Subtitle WebVTT: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/public/videos/l-1-1.vtt
 
 ### ARAHAN KHUSUS & GUARDRAIL LESSON 1.1
-- Fokus visual hero: termometer analogi demam, corong pemilah 2 penyebab (praktik makan vs medis), perisai evolusioner food neophobia, spektrum 3 zona (Wajar / Food Neophobia / GTM Bermasalah), stopwatch 60 detik, dan kurva Buku KIA.
+- Fokus visual hero: termometer analogi demam, corong pemilah 2 penyebab (praktik makan vs medis), perisai evolusioner food neophobia, spektrum 3 zona (Wajar / Food Neophobia / GTM Bermasalah), dan stopwatch 60 detik + kartu pengamatan 3 hari (tanpa mengulang tugas Buku KIA agar 0 overlap dengan Lesson 1.3!).
 - Patuhi Bagian 5 PRODUCTION-BRIEF.md: pisahkan tegas "mengemut" dari daftar 5 perilaku verbatim artikel IDAI (2015), bedakan food neophobia vs GTM bermasalah, dilarang angka 60,3% / 41,9% nasional, dilarang menyebut WHO 2023 menetapkan batas susu mL/hari, nol maskot/wajah/tangan/emoji/left-border stripe/merek komersial.
 - GAYA WAJIB (7 HUKUM): (1) BOLD KINETIK (tipografi raksasa berdaya hentak, variable-weight morph, slab pill miring, sinkron per ketukan VO); (2) TIDAK BOLEH KAYA WEBSITE (nol layout landing page, nol card-grid SaaS/UI web, nol kotak Tailwind statis); (3) TIDAK BOLEH KAYA SLIDE (nol PowerPoint, nol bullet list, nol fade-slide generik); (4) ANIMASI ALL OUT (multi-layer parallax, kamera morfik, fisika elastis/overshoot, secondary motion hidup setiap detik — 1 mekanik berbeda per scene dari Bank 11 Mekanik di Bagian 1); (5) PAKAI ASET YANG ADA di project (font, brand SVG, audio/SFX, custom aset relevan); (6) SANGAT DIREKOMENDASIKAN BIKIN ASET VEKTOR SVG BARU multi-part animatable (`assets/custom/illo-*.svg` / inline SVG presisi) untuk ilustrasi tambahan agar tiap bagian objek bergerak hidup; (7) GAYA EKSPLAINER INTERAKTIF YANG CIAMIK, SUPER DUPER NIAT & TERASA MAHAL (dial/gauge/scrubber/scanner/toggle yang bergerak responsif memicu reaksi satu panggung, Palette v1.1 "Teal Kalem" WCAG AA ≥ 4.5:1, selang-seling latar tiap scene, sitasi mikro tiap data, pelafalan IDAI = "i-de-a-i").
 
@@ -246,7 +246,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 ### TARGET LESSON
 - Lesson ID: l-2-1
 - Judul: Rasa, Tekstur, Oromotor & Tumbuh Gigi
-- Spesifikasi Target: 10 scene (s01..s10) · 552 kata VO · Estimasi durasi 4:15
+- Spesifikasi Target: 10 scene (s01..s10) · 557 kata VO · Estimasi durasi 4:17
 
 ### BACA KONTEKS LANGSUNG DARI PROJECT (JANGAN MINTA SAYA PASTE ULANG)
 1. Brief & Shot Sheet Lengkap: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-2-1/PRODUCTION-BRIEF.md
