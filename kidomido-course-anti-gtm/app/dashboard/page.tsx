@@ -7,11 +7,13 @@ import {
   Award,
   BookOpen,
   Compass,
+  KeyRound,
   PlayCircle,
   Sparkles,
 } from "lucide-react";
 import { CATALOG_COURSES } from "@/lib/catalog";
 import { getAllLessons, lessonHref } from "@/lib/curriculum";
+import { getMarketingHref } from "@/lib/domains";
 import { useCourse } from "../components/course/CourseContext";
 import { CourseHeader } from "../components/course/CourseHeader";
 
@@ -19,20 +21,22 @@ export default function DashboardPage() {
   const {
     state,
     hydrated,
+    authLoading,
+    authUser,
     isLessonCompleted,
     isCourseOwned,
-    setCourseOwned,
+    hasExtraTools,
   } = useCourse();
 
   const allLessons = getAllLessons();
-  const antiGtmOwned = hydrated ? isCourseOwned("anti-gtm") : true;
   const doneTotal = allLessons.filter((l) => isLessonCompleted(l.id)).length;
   const pctTotal = Math.round((doneTotal / allLessons.length) * 100);
   const posttestPassed = Boolean(state.quizScores["posttest-gtm"]?.passed);
 
   const ownedCourses = CATALOG_COURSES.filter((c) =>
-    hydrated ? isCourseOwned(c.slug) : c.slug === "anti-gtm"
+    hydrated ? isCourseOwned(c.slug) : false
   );
+  const antiGtmHasExtra = hydrated && hasExtraTools("anti-gtm");
 
   const resumeLesson =
     (state.lastVisited &&
@@ -56,41 +60,24 @@ export default function DashboardPage() {
               KELASKU · KIDOMIDO
             </span>
             <h1 className="font-display text-2xl sm:text-3xl font-bold text-[#1A2744] mt-0.5">
-              Halo Bunda & Ayah, siap lanjut belajar pelan-pelan hari ini?
+              Halo {authUser?.name ? authUser.name : "Bunda & Ayah"}, siap lanjut belajar pelan-pelan hari ini?
             </h1>
             <p className="text-xs sm:text-sm text-[#4A546B] mt-1">
-              Progres belajar Anda tersimpan otomatis di perangkat ini. Pilih kelas yang sudah dimiliki untuk melihat daftar modul dan melanjutkan belajar.
+              {authUser
+                ? `Terhubung sebagai ${authUser.email}. Progres belajar Anda tersimpan otomatis di akun Kidomido.`
+                : "Masuk menggunakan email pembelian untuk membuka kelas dan menyinkronkan progres belajar Anda."}
             </p>
           </div>
 
-          {/* Demo toggle: Sudah Beli vs Belum Beli */}
-          <div className="flex flex-wrap items-center gap-2 rounded-2xl border border-[#E7E5DD] bg-white px-3.5 py-2 text-xs">
-            <span className="font-medium text-[#5B6B8F]">
-              Status Anti-GTM:
-            </span>
-            <button
-              type="button"
-              onClick={() => setCourseOwned("anti-gtm", true)}
-              className={`rounded-full px-3 py-1 font-display font-semibold cursor-pointer transition-colors ${
-                antiGtmOwned
-                  ? "bg-[#D5F1E8] text-[#0E7C64]"
-                  : "text-[#5B6B8F] hover:bg-[#F6F7F4]"
-              }`}
+          {!authLoading && !authUser && (
+            <Link
+              href="/login"
+              className="km-btn-primary inline-flex min-h-[44px] items-center gap-2 rounded-xl px-5 text-sm no-underline"
             >
-              Sudah Beli
-            </button>
-            <button
-              type="button"
-              onClick={() => setCourseOwned("anti-gtm", false)}
-              className={`rounded-full px-3 py-1 font-display font-semibold cursor-pointer transition-colors ${
-                !antiGtmOwned
-                  ? "bg-[#FFF2C7] text-[#8A5F00]"
-                  : "text-[#5B6B8F] hover:bg-[#F6F7F4]"
-              }`}
-            >
-              Belum Beli
-            </button>
-          </div>
+              <KeyRound className="h-4 w-4" aria-hidden="true" />
+              <span>Masuk Akun Member</span>
+            </Link>
+          )}
         </div>
 
         {/* OWNED COURSES ONLY */}
@@ -162,6 +149,11 @@ export default function DashboardPage() {
                           <span className="rounded-full bg-[#F6F7F4] px-3 py-1 font-display font-semibold text-[#1A2744]">
                             {course.modulesCount} Modul · {total} Unit
                           </span>
+                          {isAntiGtm && (
+                            <span className="rounded-full bg-[#D5F1E8] px-3 py-1 font-display font-semibold text-[#0E7C64]">
+                              {antiGtmHasExtra ? "Paket Lengkap + Ekstra Tools" : "Paket Belajar"}
+                            </span>
+                          )}
                           <span className="inline-flex items-center gap-1 rounded-full bg-[#FFF2C7] px-3 py-1 font-display font-semibold text-[#8A5F00]">
                             <Award className="h-3.5 w-3.5" aria-hidden="true" />
                             {posttestPassed
@@ -214,20 +206,24 @@ export default function DashboardPage() {
               Setiap kelas di Kidomido dibeli terpisah sesuai kebutuhan usia si kecil. Jelajahi katalog kelas kami atau coba Preview Gratis Lesson 0 & 1.1 dari Kursus Anti-GTM terlebih dulu.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3">
-              <Link
-                href="/"
-                className="km-btn-primary inline-flex min-h-[48px] items-center gap-2 rounded-[14px] px-6 text-sm no-underline"
+              {!authUser && (
+                <Link
+                  href="/login"
+                  className="km-btn-primary inline-flex min-h-[48px] items-center gap-2 rounded-[14px] px-6 text-sm no-underline"
+                >
+                  <KeyRound className="h-4 w-4" aria-hidden="true" />
+                  <span>Masuk Akun Pembeli</span>
+                </Link>
+              )}
+              <a
+                href={getMarketingHref("/kelas/anti-gtm")}
+                className={`${
+                  authUser ? "km-btn-primary" : "border border-[#E7E5DD] bg-[#F6F7F4] text-[#1A2744] hover:bg-[#E8EBF2]"
+                } inline-flex min-h-[48px] items-center gap-2 rounded-[14px] px-5 font-display text-sm font-semibold no-underline transition-colors`}
               >
                 <Compass className="h-4 w-4" aria-hidden="true" />
-                <span>Jelajahi Katalog Kelas</span>
-              </Link>
-              <Link
-                href="/kelas/anti-gtm"
-                className="inline-flex min-h-[48px] items-center gap-2 rounded-[14px] border border-[#E7E5DD] bg-[#F6F7F4] px-5 font-display text-sm font-semibold text-[#1A2744] hover:bg-[#E8EBF2] no-underline transition-colors"
-              >
-                <PlayCircle className="h-4 w-4" aria-hidden="true" />
                 <span>Lihat Detail Kursus Anti-GTM</span>
-              </Link>
+              </a>
             </div>
           </section>
         )}
@@ -242,13 +238,13 @@ export default function DashboardPage() {
               Lihat katalog lengkap Kidomido (termasuk {comingSoonCount} kelas baru yang segera hadir dan bisa diikuti daftar tunggunya).
             </p>
           </div>
-          <Link
-            href="/#katalog"
+          <a
+            href={getMarketingHref("/#katalog")}
             className="inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-[#F6F7F4] border border-[#E7E5DD] px-5 font-display text-sm font-bold text-[#1A2744] hover:bg-[#D5F1E8] hover:text-[#0E7C64] transition-colors no-underline"
           >
             <span>Lihat Katalog Kelas</span>
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
-          </Link>
+          </a>
         </section>
       </main>
     </div>

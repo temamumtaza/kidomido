@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import {
   ArrowLeft,
@@ -23,7 +23,10 @@ import {
 } from "lucide-react";
 import { COURSE_MODULES, getAllLessons, lessonHref } from "@/lib/curriculum";
 import { getComingSoonCourses, getCourseBySlug } from "@/lib/catalog";
+import { getLmsHref } from "@/lib/domains";
 import { useCourse } from "@/app/components/course/CourseContext";
+import { CheckoutModal, type LivePricingData } from "@/app/components/course/CheckoutModal";
+import { trackMetaPixel } from "@/app/components/course/MetaPixel";
 
 const MODULE_ILLOS: Record<number, string> = {
   0: "/brand/illo-video.svg",
@@ -91,17 +94,50 @@ const FAQS = [
   },
 ];
 
-export function AntiGtmCourseDetailClient() {
+export function AntiGtmCourseDetailClient({
+  surface = "hybrid",
+  livePricing,
+}: {
+  surface?: "marketing" | "lms" | "hybrid";
+  livePricing?: LivePricingData;
+}) {
   const {
     state,
     hydrated,
     isCourseOwned,
-    setCourseOwned,
+    hasExtraTools,
     isLessonCompleted,
   } = useCourse();
 
+  const [checkoutOpen, setCheckoutOpen] = useState(false);
+  const [checkoutPlan, setCheckoutPlan] = useState<"basic" | "extra">("extra");
+
   const course = getCourseBySlug("anti-gtm")!;
-  const owned = hydrated ? isCourseOwned("anti-gtm") : true;
+  // On marketing domain (kidomido.id/kelas/anti-gtm), ALWAYS show VIEW B (Sales Page).
+  // On LMS domain (learn.kidomido.id) or hybrid, show VIEW A only if member actually owns Anti-GTM.
+  const owned =
+    surface === "marketing" ? false : hydrated ? isCourseOwned("anti-gtm") : false;
+  const ownsExtraTools = hydrated && hasExtraTools("anti-gtm");
+
+  const basicAmount = livePricing?.basic.amount ?? 109_000;
+  const extraAmount = livePricing?.extra.amount ?? 129_000;
+
+  useEffect(() => {
+    if (!owned) {
+      trackMetaPixel("ViewContent", {
+        currency: "IDR",
+        value: extraAmount,
+        content_ids: ["anti-gtm"],
+        content_type: "product",
+        content_name: course.shortTitle,
+      });
+    }
+  }, [owned, extraAmount, course.shortTitle]);
+
+  const openCheckout = (plan: "basic" | "extra") => {
+    setCheckoutPlan(plan);
+    setCheckoutOpen(true);
+  };
   const allLessons = getAllLessons();
   const doneTotal = allLessons.filter((l) => isLessonCompleted(l.id)).length;
   const pctTotal = Math.round((doneTotal / allLessons.length) * 100);
@@ -138,14 +174,22 @@ export function AntiGtmCourseDetailClient() {
             <span className="font-semibold text-[#1A2744]">Kursus Anti-GTM</span>
           </nav>
 
-          <button
-            type="button"
-            onClick={() => setCourseOwned("anti-gtm", false)}
-            className="rounded-full border border-[#E7E5DD] bg-white px-3.5 py-1.5 font-display text-xs font-semibold text-[#5B6B8F] hover:bg-[#FFF2C7] hover:text-[#8A5F00] transition-colors cursor-pointer"
-          >
-            Lihat tampilan belum beli
-          </button>
+          {!ownsExtraTools && (
+            <button
+              type="button"
+              onClick={() => openCheckout("extra")}
+              className="rounded-full border border-[#12977A]/30 bg-[#D5F1E8] px-3.5 py-1.5 font-display text-xs font-semibold text-[#0E7C64] hover:bg-[#12977A] hover:text-white transition-colors cursor-pointer"
+            >
+              Upgrade + Ekstra Tools (Rp {extraAmount.toLocaleString("id-ID")})
+            </button>
+          )}
         </div>
+        <CheckoutModal
+          open={checkoutOpen}
+          onClose={() => setCheckoutOpen(false)}
+          initialPlan={checkoutPlan}
+          pricing={livePricing}
+        />
 
         {/* Course Home Hero & Continue Learning */}
         <section className="rounded-[24px] bg-[#1A2744] p-6 sm:p-8 text-white shadow-[0_18px_48px_rgba(26,39,68,0.16)] mb-8 grid gap-6 md:grid-cols-[1fr_auto] items-center">
@@ -488,37 +532,53 @@ export function AntiGtmCourseDetailClient() {
                   className="mx-auto h-36 w-36 mb-4"
                 />
 
-                <div className="rounded-2xl bg-white p-4 shadow-xs mb-4">
-                  <div className="font-display text-2xl font-bold tabular-nums text-[#1A2744]">
-                    {course.priceLabel}
-                  </div>
-                  {course.originalPriceLabel && (
-                    <div className="text-xs text-[#7A849A]">
-                      <span className="line-through mr-1.5">
-                        {course.originalPriceLabel}
-                      </span>
-                      <span>· Beli sekali, akses selamanya</span>
+                <div className="rounded-2xl bg-white p-4 shadow-xs mb-4 space-y-2.5">
+                  <div className="flex items-baseline justify-between gap-2">
+                    <div>
+                      <div className="text-[11px] font-display font-semibold text-[#5B6B8F]">
+                        Paket Belajar (21 Unit)
+                      </div>
+                      <div className="font-display text-xl font-bold tabular-nums text-[#1A2744]">
+                        Rp {basicAmount.toLocaleString("id-ID")}
+                      </div>
                     </div>
-                  )}
+                    <div className="text-right">
+                      <div className="text-[11px] font-display font-semibold text-[#0E7C64]">
+                        + Ekstra Tools &amp; 4 PDF
+                      </div>
+                      <div className="font-display text-xl font-bold tabular-nums text-[#0E7C64]">
+                        Rp {extraAmount.toLocaleString("id-ID")}
+                      </div>
+                    </div>
+                  </div>
+                  <div className="text-xs text-[#7A849A] pt-1 border-t border-[#F1F0EA]">
+                    <span>Beli sekali, akses selamanya · Tanpa langganan bulanan</span>
+                  </div>
                 </div>
 
                 <div className="space-y-2.5">
                   <button
                     type="button"
-                    onClick={() => setCourseOwned("anti-gtm", true)}
+                    onClick={() => openCheckout("extra")}
                     className="km-btn-primary inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-[14px] px-5 text-sm cursor-pointer"
                   >
                     <Unlock className="h-4 w-4" aria-hidden="true" />
-                    <span>Beli Kelas Ini · Buka Semua 21 Unit</span>
+                    <span>Beli Kelas Ini · Mulai Rp {basicAmount.toLocaleString("id-ID")}</span>
                   </button>
-                  <Link
-                    href="/kelas/anti-gtm/modul-00/trailer-cara-belajar"
+                  <a
+                    href={getLmsHref("/kelas/anti-gtm/modul-00/trailer-cara-belajar")}
                     className="inline-flex min-h-[42px] w-full items-center justify-center gap-1.5 rounded-xl bg-white border border-[#E7E5DD] px-4 font-display text-xs font-semibold text-[#1A2744] hover:bg-[#D5F1E8] hover:text-[#0E7C64] transition-colors no-underline"
                   >
                     <PlayCircle className="h-4 w-4" aria-hidden="true" />
                     <span>Coba Preview Gratis (Lesson 0.0 & 1.1)</span>
-                  </Link>
+                  </a>
                 </div>
+                <CheckoutModal
+                  open={checkoutOpen}
+                  onClose={() => setCheckoutOpen(false)}
+                  initialPlan={checkoutPlan}
+                  pricing={livePricing}
+                />
               </div>
             </div>
           </div>

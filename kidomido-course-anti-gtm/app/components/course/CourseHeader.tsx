@@ -1,7 +1,6 @@
 "use client";
 
 import React from "react";
-import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
   Compass,
@@ -9,17 +8,22 @@ import {
   Award,
   LayoutDashboard,
   PlayCircle,
+  LogIn,
+  LogOut,
 } from "lucide-react";
-
-const NAV_LINKS = [
-  { href: "/", label: "Katalog", Icon: Compass, match: "catalog" as const },
-  { href: "/dashboard", label: "Kelasku", Icon: LayoutDashboard, match: "dashboard" as const },
-  { href: "/alat", label: "Alat Praktik", Icon: Wrench, match: "tools" as const },
-  { href: "/sertifikat", label: "Sertifikat", Icon: Award, match: "certificate" as const },
-];
+import { useCourse } from "./CourseContext";
+import { getLmsHref, getMarketingHref } from "@/lib/domains";
 
 export function CourseHeader({ compact = false }: { compact?: boolean }) {
   const pathname = usePathname();
+  const { authUser, logout } = useCourse();
+
+  const navLinks = [
+    { href: getMarketingHref("/"), label: "Katalog", Icon: Compass, match: "catalog" as const },
+    { href: getLmsHref("/dashboard"), label: "Kelasku", Icon: LayoutDashboard, match: "dashboard" as const },
+    { href: getLmsHref("/alat"), label: "Alat Praktik", Icon: Wrench, match: "tools" as const },
+    { href: getLmsHref("/sertifikat"), label: "Sertifikat", Icon: Award, match: "certificate" as const },
+  ];
 
   const isNavActive = (match: "catalog" | "dashboard" | "tools" | "certificate") => {
     if (!pathname) return false;
@@ -54,8 +58,8 @@ export function CourseHeader({ compact = false }: { compact?: boolean }) {
         }`}
       >
         {/* Official Kidomido Lockup: K lettermark + live Fredoka wordmark + KELAS PARENTING */}
-        <Link
-          href="/"
+        <a
+          href={getMarketingHref("/")}
           className="flex items-center gap-2.5 no-underline focus:outline-none focus:ring-2 focus:ring-[#12977A] rounded-xl"
         >
           <img
@@ -71,15 +75,15 @@ export function CourseHeader({ compact = false }: { compact?: boolean }) {
               KELAS PARENTING
             </span>
           </span>
-        </Link>
+        </a>
 
         {/* Desktop Nav — Clean 4-item multi-course global bar */}
         <nav aria-label="Navigasi utama" className="hidden md:flex items-center gap-1">
-          {NAV_LINKS.map(({ href, label, Icon, match }) => {
+          {navLinks.map(({ href, label, Icon, match }) => {
             const active = isNavActive(match);
             return (
-              <Link
-                key={href}
+              <a
+                key={label}
                 href={href}
                 className={`inline-flex min-h-[40px] items-center gap-2 rounded-xl px-3.5 py-2 font-display text-sm font-semibold transition-colors no-underline ${
                   active
@@ -89,20 +93,42 @@ export function CourseHeader({ compact = false }: { compact?: boolean }) {
               >
                 <Icon className="h-4 w-4" aria-hidden="true" />
                 <span>{label}</span>
-              </Link>
+              </a>
             );
           })}
         </nav>
 
-        {/* Single Teal Primary CTA */}
+        {/* Single Teal Primary CTA / Member Session Control */}
         <div className="flex items-center gap-2">
-          <Link
-            href="/dashboard"
-            className="km-btn-primary inline-flex min-h-[42px] items-center gap-2 rounded-xl px-4 text-sm no-underline"
-          >
-            <PlayCircle className="h-4 w-4" aria-hidden="true" />
-            <span>Mulai belajar</span>
-          </Link>
+          {authUser ? (
+            <>
+              <a
+                href={getLmsHref("/dashboard")}
+                className="km-btn-primary inline-flex min-h-[42px] items-center gap-2 rounded-xl px-4 text-sm no-underline"
+              >
+                <PlayCircle className="h-4 w-4" aria-hidden="true" />
+                <span>Kelasku</span>
+              </a>
+              <button
+                type="button"
+                onClick={() => void logout()}
+                title={`Keluar (${authUser.email})`}
+                aria-label="Keluar dari akun member"
+                className="inline-flex min-h-[42px] items-center gap-1.5 rounded-xl border border-[#E7E5DD] bg-white px-3 font-display text-xs font-semibold text-[#5B6B8F] hover:bg-[#F6F7F4] hover:text-[#1A2744] transition-colors cursor-pointer"
+              >
+                <LogOut className="h-4 w-4" aria-hidden="true" />
+                <span className="hidden sm:inline">Keluar</span>
+              </button>
+            </>
+          ) : (
+            <a
+              href={getLmsHref("/login")}
+              className="km-btn-primary inline-flex min-h-[42px] items-center gap-2 rounded-xl px-4 text-sm no-underline"
+            >
+              <LogIn className="h-4 w-4" aria-hidden="true" />
+              <span>Masuk</span>
+            </a>
+          )}
         </div>
       </div>
 
@@ -111,11 +137,11 @@ export function CourseHeader({ compact = false }: { compact?: boolean }) {
         aria-label="Navigasi cepat mobile"
         className="flex md:hidden items-center justify-around border-t border-[#EFEEE8] bg-white px-2 py-1"
       >
-        {NAV_LINKS.map(({ href, label, Icon, match }) => {
+        {navLinks.map(({ href, label, Icon, match }) => {
           const active = isNavActive(match);
           return (
-            <Link
-              key={href}
+            <a
+              key={label}
               href={href}
               className={`flex min-h-[44px] flex-col items-center justify-center gap-0.5 rounded-xl px-2.5 text-[11px] font-display font-semibold no-underline ${
                 active ? "text-[#0E7C64]" : "text-[#4A546B]"
@@ -123,7 +149,7 @@ export function CourseHeader({ compact = false }: { compact?: boolean }) {
             >
               <Icon className="h-4 w-4" aria-hidden="true" />
               <span>{label}</span>
-            </Link>
+            </a>
           );
         })}
       </nav>

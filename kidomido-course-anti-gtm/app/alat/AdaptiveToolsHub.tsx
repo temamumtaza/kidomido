@@ -22,6 +22,8 @@ import { ScheduleBuilder } from "@/app/components/course/ScheduleBuilder";
 import { RedFlagChecker } from "@/app/components/course/RedFlagChecker";
 import { FoodChainBuilder } from "@/app/components/course/FoodChainBuilder";
 import { WorksheetDownloadsCard } from "@/app/components/course/WorksheetDownloadsCard";
+import { CheckoutModal } from "@/app/components/course/CheckoutModal";
+import { getMarketingHref } from "@/lib/domains";
 
 function renderToolWidget(key: ToolWidgetKey) {
   switch (key) {
@@ -45,8 +47,7 @@ function renderToolWidget(key: ToolWidgetKey) {
 export function AdaptiveToolsHub() {
   const {
     hydrated,
-    isCourseOwned,
-    setCourseOwned,
+    hasExtraTools,
     isToolHidden,
     toggleToolHidden,
     resetHiddenTools,
@@ -56,11 +57,12 @@ export function AdaptiveToolsHub() {
 
   const [activeTab, setActiveTab] = useState<"active" | "other">("active");
   const [manageOpen, setManageOpen] = useState(false);
+  const [checkoutOpen, setCheckoutOpen] = useState(false);
 
   const isToolUnlocked = (tool: CourseToolItem) => {
     if (tool.status !== "available") return false;
-    const owned = hydrated ? isCourseOwned(tool.courseSlug) : tool.courseSlug === "anti-gtm";
-    return owned || Boolean(tool.freePreview);
+    const ownedTools = hydrated ? hasExtraTools(tool.courseSlug) : false;
+    return ownedTools || Boolean(tool.freePreview);
   };
 
   const unlockedTools = COURSE_TOOLS.filter(isToolUnlocked);
@@ -70,7 +72,7 @@ export function AdaptiveToolsHub() {
     (t) => !(hydrated && isToolHidden(t.id))
   );
   const hiddenCount = unlockedTools.length - visibleTools.length;
-  const antiGtmOwned = hydrated ? isCourseOwned("anti-gtm") : true;
+  const antiGtmOwned = hydrated ? hasExtraTools("anti-gtm") : false;
 
   return (
     <main className="mx-auto max-w-5xl px-4 sm:px-6 py-8">
@@ -297,19 +299,19 @@ export function AdaptiveToolsHub() {
               <div className="flex flex-wrap items-center gap-2.5">
                 <button
                   type="button"
-                  onClick={() => setCourseOwned("anti-gtm", true)}
+                  onClick={() => setCheckoutOpen(true)}
                   className="km-btn-primary inline-flex min-h-[46px] items-center gap-2 rounded-xl px-5 text-sm cursor-pointer"
                 >
                   <Unlock className="h-4 w-4" aria-hidden="true" />
-                  <span>Buka Akses Anti-GTM</span>
+                  <span>Buka Paket + Ekstra Tools</span>
                 </button>
-                <Link
-                  href="/kelas/anti-gtm"
+                <a
+                  href={getMarketingHref("/kelas/anti-gtm")}
                   className="inline-flex min-h-[46px] items-center gap-1.5 rounded-xl border border-white/25 bg-white/10 px-4 font-display text-xs sm:text-sm font-semibold text-white hover:bg-white/20 no-underline"
                 >
                   <span>Detail Kelas</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </Link>
+                </a>
               </div>
             </section>
           )}
@@ -378,21 +380,18 @@ export function AdaptiveToolsHub() {
                       <>
                         <button
                           type="button"
-                          onClick={() => {
-                            setCourseOwned("anti-gtm", true);
-                            setActiveTab("active");
-                          }}
+                          onClick={() => setCheckoutOpen(true)}
                           className="km-btn-primary inline-flex min-h-[42px] flex-1 items-center justify-center gap-1.5 rounded-xl px-4 text-xs sm:text-sm cursor-pointer"
                         >
                           <Unlock className="h-4 w-4" aria-hidden="true" />
-                          <span>Buka Kelas Anti-GTM</span>
+                          <span>Buka + Ekstra Tools</span>
                         </button>
-                        <Link
-                          href="/kelas/anti-gtm"
+                        <a
+                          href={getMarketingHref("/kelas/anti-gtm")}
                           className="inline-flex min-h-[42px] items-center justify-center rounded-xl border border-[#E7E5DD] bg-[#F6F7F4] px-3.5 font-display text-xs font-semibold text-[#1A2744] no-underline"
                         >
                           Detail
-                        </Link>
+                        </a>
                       </>
                     ) : (
                       <>
@@ -432,6 +431,11 @@ export function AdaptiveToolsHub() {
           </div>
         </section>
       )}
+      <CheckoutModal
+        open={checkoutOpen}
+        onClose={() => setCheckoutOpen(false)}
+        initialPlan="extra"
+      />
     </main>
   );
 }

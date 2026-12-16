@@ -324,13 +324,27 @@ export default function HomePage() {
         </div>
       </section>
 
-      <footer className="border-t border-[#E7E5DD] bg-white py-8 text-center text-xs text-[#4A546B]">
+      <footer className="border-t border-[#E7E5DD] bg-white py-8 text-center text-xs text-[#4A546B] px-4">
         <p className="font-display font-semibold text-[#1A2744] mb-1">
-          Kidomido · Kelas Parenting Berbasis Bukti Ilmiah (@kidomido)
+          Kidomido · Kelas Parenting Berbasis Bukti Ilmiah (@kidomido.id)
         </p>
-        <p>
+        <p className="mb-3">
           Konten ini disusun untuk tujuan edukasi orang tua dan bukan pengganti pemeriksaan medis langsung oleh dokter spesialis anak.
         </p>
+        <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-[11px] font-medium text-[#5B6B8F]">
+          <Link href="/syarat-ketentuan" className="hover:text-[#1A2744] no-underline">
+            Syarat &amp; Ketentuan
+          </Link>
+          <Link href="/kebijakan-privasi" className="hover:text-[#1A2744] no-underline">
+            Kebijakan Privasi
+          </Link>
+          <Link href="/kebijakan-pengembalian" className="hover:text-[#1A2744] no-underline">
+            Kebijakan Pengembalian
+          </Link>
+          <Link href="/kontak" className="hover:text-[#1A2744] no-underline">
+            Kontak &amp; Bantuan
+          </Link>
+        </div>
       </footer>
     </div>
   );

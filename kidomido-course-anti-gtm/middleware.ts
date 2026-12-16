@@ -1,0 +1,117 @@
+import { NextRequest, NextResponse } from "next/server";
+import {
+  LMS_BASE_URL,
+  MARKETING_BASE_URL,
+  MARKETING_HOST,
+  isLmsHost,
+  isMarketingHost,
+} from "@/lib/domains";
+
+const LMS_ONLY_PATHS = [
+  "/login",
+  "/atur-password",
+  "/lupa-password",
+  "/reset-password",
+  "/dashboard",
+  "/alat",
+  "/sertifikat",
+  "/kelas/anti-gtm/alat",
+  "/kelas/anti-gtm/sumber",
+];
+
+const MARKETING_ONLY_PATHS = [
+  "/checkout",
+  "/syarat-ketentuan",
+  "/kebijakan-privasi",
+  "/kebijakan-pengembalian",
+  "/kontak",
+];
+
+export function middleware(req: NextRequest) {
+  const host = (req.headers.get("x-forwarded-host") || req.headers.get("host") || "").toLowerCase();
+  const hostNoPort = host.split(":")[0];
+  const { pathname, search } = req.nextUrl;
+
+  // Never intercept API, Next internals, static assets, or healthz
+  if (
+    pathname.startsWith("/api/") ||
+    pathname.startsWith("/_next/") ||
+    pathname.startsWith("/brand/") ||
+    pathname.startsWith("/fonts/") ||
+    pathname.startsWith("/videos/") ||
+    pathname === "/healthz" ||
+    pathname === "/favicon.ico"
+  ) {
+    return NextResponse.next();
+  }
+
+  // Canonicalize www.kidomido.id -> kidomido.id (301)
+  if (hostNoPort === `www.${MARKETING_HOST}`) {
+    return NextResponse.redirect(`${MARKETING_BASE_URL}${pathname}${search}`, 301);
+  }
+
+  // Shortlink /anti-gtm -> /kelas/anti-gtm (friendly for Meta Ads URLs)
+  if (pathname === "/anti-gtm") {
+    const target = isMarketingHost(hostNoPort)
+      ? `${MARKETING_BASE_URL}/kelas/anti-gtm${search}`
+      : new URL(`/kelas/anti-gtm${search}`, req.url);
+    return NextResponse.redirect(target, 308);
+  }
+
+  const requestHeaders = new Headers(req.headers);
+
+  // Split-domain enforcement when live on kidomido.id / learn.kidomido.id
+  if (isMarketingHost(hostNoPort)) {
+    requestHeaders.set("x-km-surface", "marketing");
+
+    // Redirect LMS-only member paths cleanly to learn.kidomido.id
+    if (
+      LMS_ONLY_PATHS.some((p) => pathname === p || pathname.startsWith(`${p}/`)) ||
+      pathname.startsWith("/kelas/anti-gtm/modul-") ||
+      pathname.startsWith("/kelas/anti-gtm/penutup")
+    ) {
+      return NextResponse.redirect(`${LMS_BASE_URL}${pathname}${search}`, 307);
+    }
+
+    const res = NextResponse.next({ request: { headers: requestHeaders } });
+    // Public marketing pages are safe for short Cloudflare edge caching
+    if (
+      pathname === "/" ||
+      pathname === "/kelas/anti-gtm" ||
+      pathname.startsWith("/kelas/")
+    ) {
+      res.headers.set("Cache-Control", "public, s-maxage=120, stale-while-revalidate=600");
+    }
+    return res;
+  }
+
+  if (isLmsHost(hostNoPort)) {
+    requestHeaders.set("x-km-surface", "lms");
+
+    // Root of learn.kidomido.id -> /dashboard (which redirects to /login if unauthenticated)
+    if (pathname === "/") {
+      return NextResponse.redirect(new URL("/dashboard", req.url), 307);
+    }
+
+    // Redirect checkout/legal/coming-soon sales pages cleanly to kidomido.id
+    if (
+      MARKETING_ONLY_PATHS.some((p) => pathname === p || pathname.startsWith(`${p}/`))
+    ) {
+      return NextResponse.redirect(`${MARKETING_BASE_URL}${pathname}${search}`, 307);
+    }
+
+    const res = NextResponse.next({ request: { headers: requestHeaders } });
+    res.headers.set("Cache-Control", "private, no-store");
+    return res;
+  }
+
+  // Single-host mode (localhost, LAN IP, staging)
+  requestHeaders.set("x-km-surface", "hybrid");
+  return NextResponse.next({ request: { headers: requestHeaders } });
+}
+
+export const config = {
+  matcher: [
+    "/((?!_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|webp|woff2|mp3|mp4|vtt|json)$).*)",
+  ],
+};

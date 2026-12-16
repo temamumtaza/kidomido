@@ -1,6 +1,14 @@
 "use client";
 
-import React, { createContext, useCallback, useContext, useEffect, useState } from "react";
+import React, {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useRef,
+  useState,
+} from "react";
+import { usePathname, useRouter } from "next/navigation";
 import {
   CourseState,
   DEFAULT_COURSE_STATE,
@@ -9,9 +17,21 @@ import {
   localCourseStorage,
 } from "@/lib/storage";
 
+export interface AuthUserClient {
+  email: string;
+  name: string;
+  mustSetPassword: boolean;
+  ownedCourses: string[];
+  extraToolsCourses: string[];
+}
+
 interface CourseContextValue {
   state: CourseState;
   hydrated: boolean;
+  authLoading: boolean;
+  authUser: AuthUserClient | null;
+  refreshAuth: () => Promise<void>;
+  logout: () => Promise<void>;
   isLessonCompleted: (lessonId: string) => boolean;
   toggleLessonComplete: (lessonId: string) => void;
   markVisited: (lessonId: string, moduleSlug: string, slug: string) => void;
@@ -23,6 +43,7 @@ interface CourseContextValue {
   deleteFoodJournalEntry: (id: string) => void;
   setCertificateName: (name: string) => void;
   isCourseOwned: (courseSlug: string) => boolean;
+  hasExtraTools: (courseSlug: string) => boolean;
   setCourseOwned: (courseSlug: string, owned: boolean) => void;
   isWaitlisted: (courseSlug: string) => boolean;
   toggleWaitlist: (courseSlug: string) => void;
@@ -35,21 +56,129 @@ interface CourseContextValue {
 const CourseContext = createContext<CourseContextValue | null>(null);
 
 export function CourseProvider({ children }: { children: React.ReactNode }) {
+  const pathname = usePathname();
+  const router = useRouter();
   const [state, setState] = useState<CourseState>(DEFAULT_COURSE_STATE);
   const [hydrated, setHydrated] = useState(false);
+  const [authLoading, setAuthLoading] = useState(true);
+  const [authUser, setAuthUser] = useState<AuthUserClient | null>(null);
+
+  const authUserRef = useRef<AuthUserClient | null>(null);
+  const syncTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const scheduleServerSync = useCallback((nextState: CourseState) => {
+    if (!authUserRef.current) return;
+    if (syncTimerRef.current) clearTimeout(syncTimerRef.current);
+    syncTimerRef.current = setTimeout(() => {
+      void fetch("/api/me/state", {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          completedLessons: nextState.completedLessons,
+          lastVisited: nextState.lastVisited,
+          quizScores: nextState.quizScores,
+          checklists: nextState.checklists,
+          notes: nextState.notes,
+          foodJournal: nextState.foodJournal,
+          certificateName: nextState.certificateName,
+          hiddenTools: nextState.hiddenTools,
+        }),
+      }).catch(() => {});
+    }, 600);
+  }, []);
+
+  const refreshAuth = useCallback(async () => {
+    setAuthLoading(true);
+    try {
+      const res = await fetch("/api/me/state", { cache: "no-store" });
+      if (res.ok) {
+        const data = (await res.json()) as {
+          authenticated?: boolean;
+          user?: AuthUserClient | null;
+          state?: Partial<CourseState> | null;
+        };
+        if (data.authenticated && data.user) {
+          authUserRef.current = data.user;
+          setAuthUser(data.user);
+          setState((prev) => {
+            const merged: CourseState = {
+              ...prev,
+              ...(data.state ?? {}),
+              ownedCourses: data.user?.ownedCourses ?? [],
+              extraToolsCourses: data.user?.extraToolsCourses ?? [],
+              waitlistCourses: prev.waitlistCourses,
+              waitlistContact: prev.waitlistContact,
+            };
+            localCourseStorage.save(merged);
+            return merged;
+          });
+          setAuthLoading(false);
+          return;
+        }
+      }
+      authUserRef.current = null;
+      setAuthUser(null);
+      setState((prev) => ({
+        ...prev,
+        ownedCourses: [],
+        extraToolsCourses: [],
+      }));
+    } catch {
+      authUserRef.current = null;
+      setAuthUser(null);
+    } finally {
+      setAuthLoading(false);
+    }
+  }, []);
 
   useEffect(() => {
-    setState(localCourseStorage.load());
+    const local = localCourseStorage.load();
+    setState(local);
     setHydrated(true);
-  }, []);
+    void refreshAuth();
+  }, [refreshAuth]);
 
-  const updateState = useCallback((updater: (prev: CourseState) => CourseState) => {
-    setState((prev) => {
-      const next = updater(prev);
-      localCourseStorage.save(next);
-      return next;
-    });
-  }, []);
+  // Mandatory first-login password setup guard:
+  // If user logged in with temporary purchase password, force /atur-password before accessing LMS pages.
+  useEffect(() => {
+    if (!authUser?.mustSetPassword || !pathname) return;
+    const isProtectedMemberRoute =
+      pathname.startsWith("/dashboard") ||
+      pathname.startsWith("/alat") ||
+      pathname.startsWith("/sertifikat") ||
+      pathname.startsWith("/kelas/anti-gtm");
+    if (isProtectedMemberRoute && pathname !== "/atur-password") {
+      router.replace("/atur-password");
+    }
+  }, [authUser, pathname, router]);
+
+  const logout = useCallback(async () => {
+    try {
+      await fetch("/api/auth/logout", { method: "POST" });
+    } catch {
+      // Ignore network errors on logout
+    }
+    authUserRef.current = null;
+    setAuthUser(null);
+    setState((prev) => ({
+      ...prev,
+      ownedCourses: [],
+      extraToolsCourses: [],
+    }));
+    router.replace("/login");
+  }, [router]);
+
+  const updateState = useCallback(
+    (updater: (prev: CourseState) => CourseState) => {
+      setState((prev) => {
+        const next = updater(prev);
+        localCourseStorage.save(next);
+        scheduleServerSync(next);
+        return next;
+      });
+    },
+    [scheduleServerSync]
+  );
 
   const isLessonCompleted = useCallback(
     (lessonId: string) => state.completedLessons.includes(lessonId),
@@ -183,24 +312,15 @@ export function CourseProvider({ children }: { children: React.ReactNode }) {
     [state.ownedCourses]
   );
 
-  const setCourseOwned = useCallback(
-    (courseSlug: string, owned: boolean) => {
-      updateState((prev) => {
-        const exists = prev.ownedCourses.includes(courseSlug);
-        if (owned && !exists) {
-          return { ...prev, ownedCourses: [...prev.ownedCourses, courseSlug] };
-        }
-        if (!owned && exists) {
-          return {
-            ...prev,
-            ownedCourses: prev.ownedCourses.filter((s) => s !== courseSlug),
-          };
-        }
-        return prev;
-      });
-    },
-    [updateState]
+  const hasExtraTools = useCallback(
+    (courseSlug: string) => state.extraToolsCourses.includes(courseSlug),
+    [state.extraToolsCourses]
   );
+
+  // Entitlements are strictly server-authoritative in production (no-op on client)
+  const setCourseOwned = useCallback((_courseSlug: string, _owned: boolean) => {
+    // Server webhook grants entitlements after Midtrans settlement
+  }, []);
 
   const isWaitlisted = useCallback(
     (courseSlug: string) => state.waitlistCourses.includes(courseSlug),
@@ -258,6 +378,10 @@ export function CourseProvider({ children }: { children: React.ReactNode }) {
       value={{
         state,
         hydrated,
+        authLoading,
+        authUser,
+        refreshAuth,
+        logout,
         isLessonCompleted,
         toggleLessonComplete,
         markVisited,
@@ -269,6 +393,7 @@ export function CourseProvider({ children }: { children: React.ReactNode }) {
         deleteFoodJournalEntry,
         setCertificateName,
         isCourseOwned,
+        hasExtraTools,
         setCourseOwned,
         isWaitlisted,
         toggleWaitlist,
