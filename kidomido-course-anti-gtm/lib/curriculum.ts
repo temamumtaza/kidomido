@@ -202,9 +202,9 @@ export const COURSE_MODULES: ModuleMeta[] = [
     slug: "modul-02",
     code: "02",
     title: "Membedah Akar Masalah",
-    shortTitle: "Detektif Akar GTM",
+    shortTitle: "Akar Penyebab GTM",
     description:
-      "Menjadi detektif tenang dari faktor sehari-hari tersering dulu — rasa, suasana meja makan, sinyal lapar & susu, oromotor, dan pola perilaku — hingga kondisi kesehatan seperti ADB, saluran cerna, ISK, dan laringomalasia.",
+      "Menelusuri penyebab GTM dengan tenang dari faktor sehari-hari tersering dulu — rasa, suasana meja makan, sinyal lapar & susu, oromotor, dan pola perilaku — hingga kondisi kesehatan seperti ADB, saluran cerna, ISK, dan laringomalasia.",
     color: "teal",
     lessons: [
       {
