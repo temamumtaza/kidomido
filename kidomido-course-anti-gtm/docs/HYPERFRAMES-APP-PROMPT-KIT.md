@@ -1,4 +1,4 @@
-# Kidomido × HyperFrames.app — Prompt Kit Produksi 11 Video Inti
+# KidoMido × HyperFrames.app — Prompt Kit Produksi 11 Video Inti
 
 Dokumen ini menyediakan **11 prompt siap copy-paste per lesson** langsung ke **HyperFrames.app (Framey)** untuk seluruh **11 video inti** Kursus Anti-GTM KidoMido (`l-0-0`, `l-1-1`, `l-1-2`, `l-2-1`, `l-2-2`, `l-2-3`, `l-3-1`, `l-3-2`, `l-4-1`, `l-4-2`, `l-5-1`).
 
@@ -12,17 +12,17 @@ Dokumen ini menyediakan **11 prompt siap copy-paste per lesson** langsung ke **H
 
 | ID | Folder Konteks (Baca) | Folder Proyek HyperFrames (Output HTML) | Output Render Final (`public/videos/`) | Scene · Kata · Durasi |
 | :---: | :--- | :--- | :--- | :---: |
-| **`l-0-0`** | `videos/l-0-0/` | `public/videos/l-0-0/` (`index.html`) | `l-0-0.mp4` · `l-0-0.jpg` · `l-0-0.vtt` | 9 · 371 · `2:51` |
-| **`l-1-1`** | `videos/l-1-1/` | `public/videos/l-1-1/` *(sudah ada — acuan visual)* | `l-1-1.mp4` · `l-1-1.jpg` · `l-1-1.vtt` | 9 · 501 · `3:51` |
-| **`l-1-2`** | `videos/l-1-2/` | `public/videos/l-1-2/` (`index.html`) | `l-1-2.mp4` · `l-1-2.jpg` · `l-1-2.vtt` | 10 · 499 · `3:51` |
-| **`l-2-1`** | `videos/l-2-1/` | `public/videos/l-2-1/` (`index.html`) | `l-2-1.mp4` · `l-2-1.jpg` · `l-2-1.vtt` | 10 · 555 · `4:15` |
-| **`l-2-2`** | `videos/l-2-2/` | `public/videos/l-2-2/` (`index.html`) | `l-2-2.mp4` · `l-2-2.jpg` · `l-2-2.vtt` | 10 · 587 · `4:30` |
-| **`l-2-3`** | `videos/l-2-3/` | `public/videos/l-2-3/` (`index.html`) | `l-2-3.mp4` · `l-2-3.jpg` · `l-2-3.vtt` | 10 · 592 · `4:30` |
-| **`l-3-1`** | `videos/l-3-1/` | `public/videos/l-3-1/` (`index.html`) | `l-3-1.mp4` · `l-3-1.jpg` · `l-3-1.vtt` | 10 · 570 · `4:24` |
-| **`l-3-2`** | `videos/l-3-2/` | `public/videos/l-3-2/` (`index.html`) | `l-3-2.mp4` · `l-3-2.jpg` · `l-3-2.vtt` | 10 · 619 · `4:47` |
-| **`l-4-1`** | `videos/l-4-1/` | `public/videos/l-4-1/` (`index.html`) | `l-4-1.mp4` · `l-4-1.jpg` · `l-4-1.vtt` | 10 · 533 · `4:06` |
-| **`l-4-2`** | `videos/l-4-2/` | `public/videos/l-4-2/` (`index.html`) | `l-4-2.mp4` · `l-4-2.jpg` · `l-4-2.vtt` | 11 · 560 · `4:18` |
-| **`l-5-1`** | `videos/l-5-1/` | `public/videos/l-5-1/` (`index.html`) | `l-5-1.mp4` · `l-5-1.jpg` · `l-5-1.vtt` | 10 · 607 · `4:40` |
+| **`l-0-0`** | `videos/l-0-0/` | `public/videos/l-0-0/` (`index.html`) | `l-0-0.mp4` · `l-0-0.jpg` · `l-0-0.vtt` | 9 · 372 · `2:49` |
+| **`l-1-1`** | `videos/l-1-1/` | `public/videos/l-1-1/` *(sudah ada — acuan visual)* | `l-1-1.mp4` · `l-1-1.jpg` · `l-1-1.vtt` | 9 · 508 · `3:29` |
+| **`l-1-2`** | `videos/l-1-2/` | `public/videos/l-1-2/` (`index.html`) | `l-1-2.mp4` · `l-1-2.jpg` · `l-1-2.vtt` | 8 · 414 · `3:13` |
+| **`l-2-1`** | `videos/l-2-1/` | `public/videos/l-2-1/` (`index.html`) | `l-2-1.mp4` · `l-2-1.jpg` · `l-2-1.vtt` | 10 · 552 · `4:15` |
+| **`l-2-2`** | `videos/l-2-2/` | `public/videos/l-2-2/` (`index.html`) | `l-2-2.mp4` · `l-2-2.jpg` · `l-2-2.vtt` | 10 · 583 · `4:30` |
+| **`l-2-3`** | `videos/l-2-3/` | `public/videos/l-2-3/` (`index.html`) | `l-2-3.mp4` · `l-2-3.jpg` · `l-2-3.vtt` | 10 · 590 · `4:30` |
+| **`l-3-1`** | `videos/l-3-1/` | `public/videos/l-3-1/` (`index.html`) | `l-3-1.mp4` · `l-3-1.jpg` · `l-3-1.vtt` | 10 · 557 · `4:19` |
+| **`l-3-2`** | `videos/l-3-2/` | `public/videos/l-3-2/` (`index.html`) | `l-3-2.mp4` · `l-3-2.jpg` · `l-3-2.vtt` | 10 · 600 · `4:39` |
+| **`l-4-1`** | `videos/l-4-1/` | `public/videos/l-4-1/` (`index.html`) | `l-4-1.mp4` · `l-4-1.jpg` · `l-4-1.vtt` | 10 · 520 · `4:00` |
+| **`l-4-2`** | `videos/l-4-2/` | `public/videos/l-4-2/` (`index.html`) | `l-4-2.mp4` · `l-4-2.jpg` · `l-4-2.vtt` | 11 · 548 · `4:13` |
+| **`l-5-1`** | `videos/l-5-1/` | `public/videos/l-5-1/` (`index.html`) | `l-5-1.mp4` · `l-5-1.jpg` · `l-5-1.vtt` | 10 · 591 · `4:33` |
 
 > **Cara Pakai Manual di HyperFrames.app (3 Langkah):**
 > 1. Buat atau buka folder output lesson di `/Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/public/videos/<lesson-id>/` via HyperFrames.app (`File → Open`).
@@ -110,7 +110,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 ### TARGET LESSON
 - Lesson ID: l-0-0
 - Judul: Trailer & Cara Belajar
-- Spesifikasi Target: 9 scene (s01..s09) · 371 kata VO · Estimasi durasi ~2:51
+- Spesifikasi Target: 9 scene (s01..s09) · 372 kata VO · Estimasi durasi 2:49
 
 ### BACA KONTEKS LANGSUNG DARI PROJECT (JANGAN MINTA SAYA PASTE ULANG)
 1. Brief & Shot Sheet Lengkap: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-0-0/PRODUCTION-BRIEF.md
@@ -150,7 +150,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 
 ### Prompt Lesson 1.1 — Apa itu GTM? Normal vs Bermasalah (`l-1-1`)
 
-> **Catatan:** Folder `public/videos/l-1-1/` sudah ada sebagai acuan visual utama. Gunakan prompt ini bila ingin menyinkronkan/memperbarui `public/videos/l-1-1/` ke naskah terbaru `videos/l-1-1/vo-script.txt` (501 kata) tanpa merusak kualitas ilustrasionalnya.
+> **Catatan:** Folder `public/videos/l-1-1/` sudah ada sebagai acuan visual utama. Gunakan prompt ini bila ingin menyinkronkan/memperbarui `public/videos/l-1-1/` ke naskah terbaru `videos/l-1-1/vo-script.txt` (508 kata) tanpa merusak kualitas ilustrasionalnya.
 
 ```text
 Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course Anti-GTM di HyperFrames (1920×1080, 30 fps).
@@ -158,7 +158,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 ### TARGET LESSON
 - Lesson ID: l-1-1
 - Judul: Apa itu GTM? Normal vs Bermasalah
-- Spesifikasi Target: 9 scene (s01..s09) · 501 kata VO · Estimasi durasi ~3:51
+- Spesifikasi Target: 9 scene (s01..s09) · 508 kata VO · Estimasi durasi 3:29
 - Status Folder: public/videos/l-1-1/ SUDAH ADA sebagai acuan standar visual. Audit & sinkronkan komposisi serta timing terhadap PRODUCTION-BRIEF.md dan vo-script.txt terbaru tanpa menurunkan kualitas ilustrasionalnya.
 
 ### BACA KONTEKS LANGSUNG DARI PROJECT (JANGAN MINTA SAYA PASTE ULANG)
@@ -200,7 +200,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 ### TARGET LESSON
 - Lesson ID: l-1-2
 - Judul: Tiga Jebakan Pengasuhan
-- Spesifikasi Target: 10 scene (s01..s10) · 499 kata VO · Estimasi durasi ~3:51
+- Spesifikasi Target: 8 scene (s01..s08) · 414 kata VO · Estimasi durasi 3:13
 
 ### BACA KONTEKS LANGSUNG DARI PROJECT (JANGAN MINTA SAYA PASTE ULANG)
 1. Brief & Shot Sheet Lengkap: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-1-2/PRODUCTION-BRIEF.md
@@ -218,7 +218,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 - Folder Proyek HyperFrames (bangun di sini sekarang):
   /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/public/videos/l-1-2/
   - Host timeline: public/videos/l-1-2/index.html
-  - Adegan modular: public/videos/l-1-2/compositions/s01.html s.d. s10.html
+  - Adegan modular: public/videos/l-1-2/compositions/s01.html s.d. s08.html
   - Aset proyek: public/videos/l-1-2/assets/ (fonts/, brand/, custom/, audio/)
 - Jalur Render Final (HANYA saat saya minta render nanti, JANGAN render sekarang):
   - Video MP4 (1920×1080, 30 fps): /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/public/videos/l-1-2.mp4
@@ -226,8 +226,8 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
   - Subtitle WebVTT: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/public/videos/l-1-2.vtt
 
 ### ARAHAN KHUSUS & GUARDRAIL LESSON 1.2
-- Fokus visual hero: dial ganda WLZ (Lumeng 2018), eksperimen 2 mangkuk sup (Galloway 2006), siklus tekanan 4 kuadran + kapsul pemutus Teal, 4 larangan distraksi IDAI + gawai, gelas ukur lambung susu 80% & domino ADB, grafik multi-bar batas susu lintas pedoman, serta pelurusan WHO 2023 vs WHO 2005. Buat hero PNG cutout baru bila perlu (sendok suap paksa, layar magnet, timbangan botol susu vs mangkuk nasi).
-- Patuhi Bagian 5 PRODUCTION-BRIEF.md: DILARANG mengklaim WHO 2023 menetapkan batas 200–500 mL/hari (wajib jujur: WHO 2023 mencatat research gap, angka 200–500 mL dari panduan WHO 2005 anak non-ASI), nyatakan Lumeng (2018) sebagai asosiasi konkuren (bukan kausal longitudinal WLZ), pisahkan tegas usia < 12 bln (Alert Crimson nol susu sapi) vs ≥ 12 bln, nol merek susu/suplemen komersial, nol maskot/wajah/tangan/emoji/left-border stripe.
+- Fokus visual hero: eksperimen 2 mangkuk sup tanpa paksaan, siklus tekanan 4 kuadran + kapsul pemutus Teal, 4 larangan distraksi IDAI + gawai, gelas ukur lambung susu 80% & domino ADB, serta patokan pengaman 12 bulan (arahkan hitung batas mL/hari & kalkulator susu ke Lesson 2.3 agar 0 overlap!). Buat hero PNG cutout / SVG kustom baru bila perlu (sendok suap paksa, layar magnet, timbangan botol susu vs mangkuk nasi).
+- Patuhi Bagian 5 PRODUCTION-BRIEF.md: JANGAN tumpahkan tabel 6 pedoman susu atau kalkulator mL di video ini (rumah utamanya Lesson 2.3), pisahkan tegas usia < 12 bln (Alert Crimson nol susu sapi) vs ≥ 12 bln, nol merek susu/suplemen komersial, nol maskot/wajah/tangan/emoji/left-border stripe.
 - GAYA WAJIB (7 HUKUM): (1) BOLD KINETIK (tipografi raksasa berdaya hentak, variable-weight morph, slab pill miring, sinkron per ketukan VO); (2) TIDAK BOLEH KAYA WEBSITE (nol layout landing page, nol card-grid SaaS/UI web, nol kotak Tailwind statis); (3) TIDAK BOLEH KAYA SLIDE (nol PowerPoint, nol bullet list, nol fade-slide generik); (4) ANIMASI ALL OUT (multi-layer parallax, kamera morfik, fisika elastis/overshoot, secondary motion hidup setiap detik — 1 mekanik berbeda per scene dari Bank 11 Mekanik di Bagian 1); (5) PAKAI ASET YANG ADA di project (font, brand SVG, audio/SFX, custom aset relevan); (6) SANGAT DIREKOMENDASIKAN BIKIN ASET VEKTOR SVG BARU multi-part animatable (`assets/custom/illo-*.svg` / inline SVG presisi) untuk ilustrasi tambahan agar tiap bagian objek bergerak hidup; (7) GAYA EKSPLAINER INTERAKTIF YANG CIAMIK, SUPER DUPER NIAT & TERASA MAHAL (dial/gauge/scrubber/scanner/toggle yang bergerak responsif memicu reaksi satu panggung, Palette v1.1 "Teal Kalem" WCAG AA ≥ 4.5:1, selang-seling latar tiap scene, sitasi mikro tiap data, pelafalan IDAI = "i-de-a-i").
 
 ### VERIFIKASI & BATAS BERHENTI
@@ -246,7 +246,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 ### TARGET LESSON
 - Lesson ID: l-2-1
 - Judul: Rasa, Tekstur, Oromotor & Tumbuh Gigi
-- Spesifikasi Target: 10 scene (s01..s10) · 555 kata VO · Estimasi durasi ~4:15
+- Spesifikasi Target: 10 scene (s01..s10) · 552 kata VO · Estimasi durasi 4:15
 
 ### BACA KONTEKS LANGSUNG DARI PROJECT (JANGAN MINTA SAYA PASTE ULANG)
 1. Brief & Shot Sheet Lengkap: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-2-1/PRODUCTION-BRIEF.md
@@ -272,7 +272,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
   - Subtitle WebVTT: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/public/videos/l-2-1.vtt
 
 ### ARAHAN KHUSUS & GUARDRAIL LESSON 2.1
-- Fokus visual hero: peta Modul 2 (3 fondasi harian 2.1–2.3 → 1 kondisi kesehatan 2.4), donat lemak sehat 30–45% IDAI + kotak terpisah Kiat Kuliner Rumahan & messy play buah matang, bagan cepat 2 jalur diemut vs dilepeh, jendela emas naik tekstur < 9–10 bulan + skematik "Uji Penyet Dua Jari" (tanpa gambar tangan realistis), 3 manfaat mengunyah + kapsul penenang bila lewat 10 bulan, kit tumbuh gigi aman (dingin kulkas bukan beku) + skala pasta fluoride 1.000 ppm (sebutir beras vs kacang polong), layar khusus Alert Crimson larangan gel benzokain/lidokain/kalung amber & Tumbuh Gigi ≠ Demam Tinggi/Diare, serta 4 tanda rujukan dokter.
+- Fokus visual hero: peta Modul 2 (3 fondasi harian 2.1–2.3 → 1 kondisi kesehatan 2.4), donat lemak sehat 30–45% IDAI + kotak terpisah Kiat Kuliner Rumahan & messy play buah matang, bagan cepat 2 jalur diemut vs dilepeh, jendela emas naik tekstur < 9–10 bulan + skematik "Uji Penyet Dua Jari" (tanpa gambar tangan realistis), 3 manfaat mengunyah + kapsul penenang bila lewat 10 bulan, kit tumbuh gigi aman (dingin kulkas bukan beku) + tanda visual bercak putih kapur (karies dini/ECC — rutinitas sikat gigi harian diarahkan ke Lesson 4.5 & Dental Home ke 5.2), layar khusus Alert Crimson larangan gel benzokain/lidokain/kalung amber & Tumbuh Gigi ≠ Demam Tinggi/Diare, serta 4 tanda rujukan dokter.
 - Patuhi Bagian 5 PRODUCTION-BRIEF.md: pisahkan tegas anjuran IDAI (lemak 30–45% + variasi) dari kiat kuliner rempah rumahan, contoh messy play khusus buah matang, dilarang mengklaim makanan lunak pasti memicu gigi berjejal/overjet, dilarang menganjurkan benda beku keras / pasta non-fluoride / gel benzokain-lidokain, nol maskot/wajah/tangan/emoji/left-border stripe/merek komersial.
 - GAYA WAJIB (7 HUKUM): (1) BOLD KINETIK (tipografi raksasa berdaya hentak, variable-weight morph, slab pill miring, sinkron per ketukan VO); (2) TIDAK BOLEH KAYA WEBSITE (nol layout landing page, nol card-grid SaaS/UI web, nol kotak Tailwind statis); (3) TIDAK BOLEH KAYA SLIDE (nol PowerPoint, nol bullet list, nol fade-slide generik); (4) ANIMASI ALL OUT (multi-layer parallax, kamera morfik, fisika elastis/overshoot, secondary motion hidup setiap detik — 1 mekanik berbeda per scene dari Bank 11 Mekanik di Bagian 1); (5) PAKAI ASET YANG ADA di project (font, brand SVG, audio/SFX, custom aset relevan); (6) SANGAT DIREKOMENDASIKAN BIKIN ASET VEKTOR SVG BARU multi-part animatable (`assets/custom/illo-*.svg` / inline SVG presisi) untuk ilustrasi tambahan agar tiap bagian objek bergerak hidup; (7) GAYA EKSPLAINER INTERAKTIF YANG CIAMIK, SUPER DUPER NIAT & TERASA MAHAL (dial/gauge/scrubber/scanner/toggle yang bergerak responsif memicu reaksi satu panggung, Palette v1.1 "Teal Kalem" WCAG AA ≥ 4.5:1, selang-seling latar tiap scene, sitasi mikro tiap data, pelafalan IDAI = "i-de-a-i").
 
@@ -292,7 +292,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 ### TARGET LESSON
 - Lesson ID: l-2-2
 - Judul: Suasana Meja Makan, Screen Time & Pola Pengasuh
-- Spesifikasi Target: 10 scene (s01..s10) · 587 kata VO · Estimasi durasi ~4:30
+- Spesifikasi Target: 10 scene (s01..s10) · 583 kata VO · Estimasi durasi 4:30
 
 ### BACA KONTEKS LANGSUNG DARI PROJECT (JANGAN MINTA SAYA PASTE ULANG)
 1. Brief & Shot Sheet Lengkap: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-2-2/PRODUCTION-BRIEF.md
@@ -318,7 +318,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
   - Subtitle WebVTT: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/public/videos/l-2-2.vtt
 
 ### ARAHAN KHUSUS & GUARDRAIL LESSON 2.2
-- Fokus visual hero: mekanisme makan pasif (mindless eating) di depan layar, kurva sapih layar bertahap 7 hari & fase penyesuaian 3–5 hari, timbangan peralihan dari siklus tekanan ke pembagian peran tenang (sDOR), trio pemicu harian (ngantuk/lelah/transisi), penyelarasan 3 aturan sepakat serumah + naskah komunikasi hangat untuk pasangan/kakek-nenek/pengasuh, serta pratinjau Matriks 11 Pemicu.
+- Fokus visual hero: batas screen time WHO (2019) & bukti Avery (2017) TV menyala saat makan bersama, kurva sapih layar bertahap 7 hari & fase penyesuaian 3–5 hari, peralihan suasana penuh tekanan ke tenang tanpa paksaan (pembagian peran resmi sDOR disimpan untuk Lesson 4.2), trio pemicu harian (ngantuk/dorongan makan mandiri teknik dua sendok/small eater), penyelarasan 3 aturan sepakat serumah + naskah komunikasi hangat untuk pasangan/kakek-nenek/pengasuh, serta pratinjau Matriks 11 Pemicu.
 - Patuhi Bagian 5 PRODUCTION-BRIEF.md: DILARANG menyalahkan orang tua, kakek/nenek, atau pengasuh; nyatakan jujur layar bukan satu-satunya penyebab GTM melainkan pemicu besar yang saling menguatkan; jangan melabeli anak small eater aktif-sehat sebagai bermasalah; nol maskot/wajah/tangan/emoji/left-border stripe/merek komersial.
 - GAYA WAJIB (7 HUKUM): (1) BOLD KINETIK (tipografi raksasa berdaya hentak, variable-weight morph, slab pill miring, sinkron per ketukan VO); (2) TIDAK BOLEH KAYA WEBSITE (nol layout landing page, nol card-grid SaaS/UI web, nol kotak Tailwind statis); (3) TIDAK BOLEH KAYA SLIDE (nol PowerPoint, nol bullet list, nol fade-slide generik); (4) ANIMASI ALL OUT (multi-layer parallax, kamera morfik, fisika elastis/overshoot, secondary motion hidup setiap detik — 1 mekanik berbeda per scene dari Bank 11 Mekanik di Bagian 1); (5) PAKAI ASET YANG ADA di project (font, brand SVG, audio/SFX, custom aset relevan); (6) SANGAT DIREKOMENDASIKAN BIKIN ASET VEKTOR SVG BARU multi-part animatable (`assets/custom/illo-*.svg` / inline SVG presisi) untuk ilustrasi tambahan agar tiap bagian objek bergerak hidup; (7) GAYA EKSPLAINER INTERAKTIF YANG CIAMIK, SUPER DUPER NIAT & TERASA MAHAL (dial/gauge/scrubber/scanner/toggle yang bergerak responsif memicu reaksi satu panggung, Palette v1.1 "Teal Kalem" WCAG AA ≥ 4.5:1, selang-seling latar tiap scene, sitasi mikro tiap data, pelafalan IDAI = "i-de-a-i").
 
@@ -338,7 +338,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 ### TARGET LESSON
 - Lesson ID: l-2-3
 - Judul: Sinyal Lapar–Kenyang, Susu Berlebih & Pola Perilaku Anak
-- Spesifikasi Target: 10 scene (s01..s10) · 592 kata VO · Estimasi durasi ~4:30
+- Spesifikasi Target: 10 scene (s01..s10) · 590 kata VO · Estimasi durasi 4:30
 
 ### BACA KONTEKS LANGSUNG DARI PROJECT (JANGAN MINTA SAYA PASTE ULANG)
 1. Brief & Shot Sheet Lengkap: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-2-3/PRODUCTION-BRIEF.md
@@ -384,7 +384,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 ### TARGET LESSON
 - Lesson ID: l-3-1
 - Judul: Empat Pilar MPASI WHO & IDAI
-- Spesifikasi Target: 10 scene (s01..s10) · 570 kata VO · Estimasi durasi ~4:24
+- Spesifikasi Target: 10 scene (s01..s10) · 557 kata VO · Estimasi durasi 4:19
 
 ### BACA KONTEKS LANGSUNG DARI PROJECT (JANGAN MINTA SAYA PASTE ULANG)
 1. Brief & Shot Sheet Lengkap: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-3-1/PRODUCTION-BRIEF.md
@@ -430,7 +430,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 ### TARGET LESSON
 - Lesson ID: l-3-2
 - Judul: Tangga Tekstur, Frekuensi & Porsi per Usia
-- Spesifikasi Target: 10 scene (s01..s10) · 619 kata VO · Estimasi durasi ~4:47
+- Spesifikasi Target: 10 scene (s01..s10) · 600 kata VO · Estimasi durasi 4:39
 
 ### BACA KONTEKS LANGSUNG DARI PROJECT (JANGAN MINTA SAYA PASTE ULANG)
 1. Brief & Shot Sheet Lengkap: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-3-2/PRODUCTION-BRIEF.md
@@ -476,7 +476,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 ### TARGET LESSON
 - Lesson ID: l-4-1
 - Judul: Tiga Pilar Feeding Rules & Ergonomi Duduk
-- Spesifikasi Target: 10 scene (s01..s10) · 533 kata VO · Estimasi durasi ~4:06
+- Spesifikasi Target: 10 scene (s01..s10) · 520 kata VO · Estimasi durasi 4:00
 
 ### BACA KONTEKS LANGSUNG DARI PROJECT (JANGAN MINTA SAYA PASTE ULANG)
 1. Brief & Shot Sheet Lengkap: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-4-1/PRODUCTION-BRIEF.md
@@ -522,7 +522,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 ### TARGET LESSON
 - Lesson ID: l-4-2
 - Judul: Division of Responsibility + Protokol 7 Langkah
-- Spesifikasi Target: 11 scene (s01..s11) · 560 kata VO · Estimasi durasi ~4:18
+- Spesifikasi Target: 11 scene (s01..s11) · 548 kata VO · Estimasi durasi 4:13
 
 ### BACA KONTEKS LANGSUNG DARI PROJECT (JANGAN MINTA SAYA PASTE ULANG)
 1. Brief & Shot Sheet Lengkap: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-4-2/PRODUCTION-BRIEF.md
@@ -568,7 +568,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi KidoMido — Course A
 ### TARGET LESSON
 - Lesson ID: l-5-1
 - Judul: Red Flags Pertumbuhan & Klinis
-- Spesifikasi Target: 10 scene (s01..s10) · 607 kata VO · Estimasi durasi ~4:40
+- Spesifikasi Target: 10 scene (s01..s10) · 591 kata VO · Estimasi durasi 4:33
 
 ### BACA KONTEKS LANGSUNG DARI PROJECT (JANGAN MINTA SAYA PASTE ULANG)
 1. Brief & Shot Sheet Lengkap: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-5-1/PRODUCTION-BRIEF.md

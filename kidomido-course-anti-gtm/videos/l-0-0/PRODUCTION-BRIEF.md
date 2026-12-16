@@ -12,7 +12,7 @@
 | **ID Video & Lesson** | `l-0-0` · Modul 0 — Lesson `0.0`: **Trailer & Cara Belajar** |
 | **Sumber MDX & Evidence** | [00-00-trailer-cara-belajar.mdx](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/content/modul-00/00-00-trailer-cara-belajar.mdx) · [STORYBOARD.md](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-0-0/STORYBOARD.md) · [modul-01-evidence.md](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/research/modul-01-evidence.md) (untuk skala data jujur di `s03`) |
 | **Target Durasi** | **2:49** (`169 detik` · `5.070 frame` pada 30 fps) |
-| **Jumlah Kata VO** | **366 kata** (`videos/l-0-0/vo-script.txt`) · Ritme **~129,9 WPM** (hangat, tidak terburu-buru) |
+| **Jumlah Kata VO** | **372 kata** (`videos/l-0-0/vo-script.txt`) · Ritme **~132,1 WPM** (hangat, tidak terburu-buru) |
 | **Jumlah Scene** | **9 scene** (`s01`–`s09`) dalam 3 Act |
 | **Arc Emosi** | **Tarik Napas & Validasi Hangat** (`s01–s02`) → **Normalisasi Jujur pada Data** (`s03`) → **Kejelasan Peta 5 Modul & Batas Medis Aman** (`s04–s06`) → **Ringan & Mudah Dimulai** (`s07–s08`) → **Harapan Tenang & Ajakan Aksi** (`s09`) |
 | **Mesin & Tipografi** | HyperFrames (`1920×1080`, 30 fps, GSAP 3) · **Fredoka** (`600–700`, `public/fonts/Fredoka.woff2`, sentence-case, `font-variant-numeric: tabular-nums`) + **Poppins** (`400–600`, label instrumen & sitasi mikro `24–28px`) |
@@ -23,7 +23,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **Panggung Gelap & Teks Utama** | Navy | `#1A2744` | `#0F1A30` | `#E8EBF2` |
 | **Ketenangan, Solusi & CTA Primer** | Teal | `#12977A` | `#0E7C64` | `#D5F1E8` |
-| **Sorotan Masalah Terkontrol** | Kidomido Red | `#FF5757` | `#E5483F` | `#FFE4E0` |
+| **Sorotan Masalah Terkontrol** | KidoMido Red | `#FF5757` | `#E5483F` | `#FFE4E0` |
 | **Energi, Halo & Sorotan Positif** | Star Yellow | `#FCBF10` | `#C99300` | `#FFF2C7` |
 | **Data Ilmiah, Peta & Sitasi** | Slate | `#5B6B8F` | `#45557A` | `#E8EBF2` |
 | **Khusus Red Flags & Rujukan Sp.A** | Alert Crimson | `#D93B3B` | `#B82B2B` | `#FDECEC` |
@@ -129,19 +129,19 @@ Kalau akhir-akhir ini **mangkuk makan** si kecil sering kembali utuh, mulutnya t
 `[jernih, menenangkan, tempo stabil ~130 WPM]`  
 Masalah makan dialami banyak keluarga di seluruh dunia. Meta-analisis global memperkirakan sekitar **satu dari lima anak** hingga usia 30 bulan mengalami **picky eating**, dan pada **studi lokal Indonesia** angkanya bisa lebih tinggi. `[jeda 0.4s]` Jadi, Bunda dan Ayah **tidak sendirian**. Yang kita butuhkan adalah **peta langkah yang jernih**. `[jeda 0.5s]`
 
-### [s04 · 0:53–1:15] Peta Perjalanan (Bagian 1) — Modul 1 & Modul 2 *(47 kata)*
+### [s04 · 0:53–1:15] Peta Perjalanan (Bagian 1) — Modul 1 & Modul 2 *(50 kata)*
 `[terstruktur, bersemangat lembut, artikulasi rapi]`  
 Di kelas ini, kita melangkah berurutan lewat **lima modul**. Di **Modul 1**, kita membedah fenomena GTM, **tiga jebakan pengasuhan** tersering, dan **data ilmiahnya** secara jujur. `[jeda 0.3s]` Lalu di **Modul 2**, kita menelusuri **akar penyebabnya** dengan tenang, memetakan **sebelas pemicu non-medis** di rumah, sekaligus menyaring akar medis seperti anemia, alergi, atau sembelit. `[jeda 0.4s]`
 
 ### [s05 · 1:15–1:37] Peta Perjalanan (Bagian 2) — Modul 3 & Modul 4 *(47 kata)*
 `[mengalir ritmis, penuh optimisme]`  
-Lanjut ke **Modul 3**, kita menata fondasi **MPASI** sesuai pedoman **WHO** dan **IDAI**, mulai dari **tangga tekstur**, kepadatan energi, sampai pengenalan alergen. `[jeda 0.3s]` Setelah itu, di **Modul 4**, kita langsung praktik: menerapkan **Feeding Rules**, pembagian tanggung jawab makan, **Food Journal tujuh hari**, serta langkah bertahap mengenalkan makanan baru. `[jeda 0.4s]`
+Lanjut ke **Modul 3**, kita menata fondasi **MPASI** sesuai pedoman **WHO** dan **i-de-a-i**, mulai dari **tangga tekstur**, kepadatan energi, sampai pengenalan alergen. `[jeda 0.3s]` Setelah itu, di **Modul 4**, kita langsung praktik: menerapkan **Feeding Rules**, pembagian tanggung jawab makan, **Food Journal tujuh hari**, serta langkah bertahap mengenalkan makanan baru. `[jeda 0.4s]`
 
 ### [s06 · 1:37–2:00] Modul 5 & Batas Edukasi Medis — Kapan Harus ke Dokter *(46 kata)*
 `[mantap, bertanggung jawab, tenang — jangan menakutkan]`  
 Dan di **Modul 5**, kita belajar mengenali tanda bahaya atau **Red Flags**, kapan cukup ditata di rumah dan kapan harus segera rujuk ke **Dokter Spesialis Anak**. `[jeda 0.4s]` `[nada jujur & jelas]` Ingat ya, kelas ini bersifat **edukasi ilmiah**, **bukan pengganti** pemeriksaan dokter, melainkan **bekal data objektif** saat Bunda dan Ayah berkonsultasi. `[jeda 0.5s]`
 
-### [s07 · 2:00–2:19] Cara Belajar Ringan — Ritme 15 Menit per Lesson *(45 kata)*
+### [s07 · 2:00–2:19] Cara Belajar Ringan — Ritme 15 Menit per Lesson *(46 kata)*
 `[ringan, praktis, memotivasi]`  
 Supaya belajar tetap ringan di sela mengurus si kecil, cukup luangkan sekitar **lima belas menit per hari** untuk satu lesson. `[jeda 0.3s]` **Tonton** ringkasan video untuk topik inti, **baca** panduan sambil klik sitasi dan alat interaktifnya, **centang** satu praktik kecil di rumah, lalu **kunci** pemahaman lewat kuis singkat. `[jeda 0.4s]`
 
@@ -205,7 +205,7 @@ Ingat Bunda, ingat Ayah, memperbaiki pola makan si kecil itu **proses, bukan sul
 - **Komposisi Layar (`1920×1080`):** Layout data 2 kolom (`52%` kiri global, `44%` kanan lokal) dengan judul panggung di atas (`y: 96px`) dan sitasi mikro di pojok kiri bawah (`y: 1016px`).
 - **Visual Hero:**
   - **Kolom Kiri (Global · Cole et al., 2017):** Deretan 5 ikon mangkuk datar identik (`110×88px`, jarak `22px`) dalam satu baris horizontal. Empat mangkuk beroutline Slate `#5B6B8F` (`opacity 0.45`); mangkuk ke-1 menyala penuh Star Yellow `#FCBF10` dengan aura tipis. Di bawahnya angka besar `Fredoka 700 tabular-nums · 84px` Star Yellow: `~22%` + sub-label putih `(~1 dari 5 anak ≤ 30 bln)`.
-  - **Kolom Kanan (Studi Lokal Indonesia · Dewi et al., 2025):** Kartu instrumen Navy-Slate (`#0F1A30`, border `1.5px solid #45557A`, `rx: 24px`, tanpa left-border stripe) dengan chip ikon Lucide `bar-chart-3` tint-100 `#FFE4E0` dan grafik batang horizontal proporsional: batang Global (`22%` = lebar `132px` dari `600px` skala 100%) vs batang Studi Lokal Sumedang (`62,7%` = lebar `376px`, warna Kidomido Red `#FF5757`) berlabel jujur `Poppins 500 · 24px`: `"Cakupan lokal (Sumedang, n = 83) · Bukan fenomena langka"`.
+  - **Kolom Kanan (Studi Lokal Indonesia · Dewi et al., 2025):** Kartu instrumen Navy-Slate (`#0F1A30`, border `1.5px solid #45557A`, `rx: 24px`, tanpa left-border stripe) dengan chip ikon Lucide `bar-chart-3` tint-100 `#FFE4E0` dan grafik batang horizontal proporsional: batang Global (`22%` = lebar `132px` dari `600px` skala 100%) vs batang Studi Lokal Sumedang (`62,7%` = lebar `376px`, warna KidoMido Red `#FF5757`) berlabel jujur `Poppins 500 · 24px`: `"Cakupan lokal (Sumedang, n = 83) · Bukan fenomena langka"`.
 - **Teks On-Screen & Kinetic Word-Sync:**
   - `Saat VO: "satu dari lima anak hingga usia 30 bulan"` (`0:36.5`) → Mangkuk 1 menyala Star Yellow; angka `~22%` count-up cepat `0 → 22%`.
   - `Saat VO: "studi lokal Indonesia angkanya bisa lebih tinggi"` (`0:41.5`) → Kartu kanan terangkat dan batang `62,7%` memanjang halus dengan label jujur `"cakupan lokal"`.
@@ -240,7 +240,7 @@ Ingat Bunda, ingat Ayah, memperbaiki pola makan si kecil itu **proses, bukan sul
   3. Lapisan Kedalaman: Angka hantu `"03–04"` (`Fredoka 700 tabular-nums`, `340px`, Navy `opacity 0.05`, pusat bawah).
 - **Komposisi Layar (`1920×1080`):** Rel progres 5 node di atas (node `03` dan `04` menyala Coral/Teal). Kiri (`x: 130..890`): panggung Tangga MPASI Modul 03. Kanan (`x: 1030..1790`): kartu instrumen Praktik Harian Modul 04.
 - **Visual Hero:**
-  - **Kiri (`Modul 03`):** `mpasi-texture-ladder.svg` — 3 anak tangga menanjak proporsional (`tinggi 110px → 180px → 250px`) dalam kartu putih bersih: Anak tangga 1 `#FFF2C7` (`6–8 bln · Lumat`), Anak tangga 2 `#FFE4E0` (`9–11 bln · Cincang`), Anak tangga 3 `#D5F1E8` (`12–23 bln · Menu Keluarga`), disertai 2 chip kecil `Kepadatan Energi` & `Alergen` serta slab pill miring `-2.5deg` Kidomido Red `#FF5757` `"Modul 03 · Fondasi MPASI"`.
+  - **Kiri (`Modul 03`):** `mpasi-texture-ladder.svg` — 3 anak tangga menanjak proporsional (`tinggi 110px → 180px → 250px`) dalam kartu putih bersih: Anak tangga 1 `#FFF2C7` (`6–8 bln · Lumat`), Anak tangga 2 `#FFE4E0` (`9–11 bln · Cincang`), Anak tangga 3 `#D5F1E8` (`12–23 bln · Menu Keluarga`), disertai 2 chip kecil `Kepadatan Energi` & `Alergen` serta slab pill miring `-2.5deg` KidoMido Red `#FF5757` `"Modul 03 · Fondasi MPASI"`.
   - **Kanan (`Modul 04`):** Kartu putih 3D miring ringan memuat `public/brand/illo-journal.svg` (`220×220px`) dengan 3 lencana kapsul yang menyala berurutan: `Feeding Rules` (Teal), `sDOR · Bagi Peran` (Slate), `Food Journal 7 Hari` (Yellow), dan `Food Chaining` (Teal), di atasnya slab pill miring Star Yellow `#FCBF10` (teks Navy) `"Modul 04 · Praktik Harian"`.
 - **Teks On-Screen & Kinetic Word-Sync:**
   - `Saat VO: "Modul 3 ... WHO dan IDAI ... tangga tekstur, kepadatan energi, sampai pengenalan alergen"` (`1:16.5`) → Ketiga anak tangga MPASI tumbuh naik satu per satu (`scaleY: 0 → 1`, `power3.out`), diikuti 2 chip di puncak.
@@ -337,10 +337,10 @@ Ingat Bunda, ingat Ayah, memperbaiki pola makan si kecil itu **proses, bukan sul
 | Studi lokal Indonesia (`62,7%`, `52/83` di 2 desa Sumedang, `n = 83`) berlabel jelas **cakupan lokal** (`s03`) | 100% cocok dengan `modul-01-evidence.md` (`M1-C06`) | **Dewi et al. (2025)**, *Jurnal Penelitian Kesehatan Suara Forikes* (`observasional`, potong-lintang lokal — tidak diklaim nasional) |
 | Peta 5 Modul: Modul 1 (fenomena, 3 jebakan, data), Modul 2 (medis & 11 pemicu non-medis), Modul 3 (MPASI WHO & IDAI), Modul 4 (Feeding Rules, sDOR, Food Journal 7 hari, Food Chaining), Modul 5 (Red Flags & rujukan Sp.A) (`s04–s06`) | 100% cocok dengan `00-00-trailer-cara-belajar.mdx` | Kurikulum KidoMido berbasis **WHO (2023)**, **IDAI (2015)**, & **Ellyn Satter Institute (sDOR)** |
 | Materi bersifat edukasi ilmiah, bukan pengganti pemeriksaan/diagnosis/terapi langsung Dokter Spesialis Anak (`s06`) | 100% cocok dengan `<Callout type="disclaimer">` di `00-00-trailer-cara-belajar.mdx` | Standar Edukasi Klinis KidoMido (`STYLE-GUIDE.md`) |
-| Ritme belajar 15 menit/hari (video 2–6 mnt, baca & klik, praktik/catat, jurnal & kuis) + persiapan Buku KIA 3 bln terakhir & Pre-test 5 soal (`s07–s08`) | 100% cocok dengan `00-00-trailer-cara-belajar.mdx` | Desain Instruksional Platform KidoMido |
+| Ritme belajar 15 menit/hari (video ringkas 2–5 mnt di 11 topik inti / Panduan Interaktif di 10 unit, baca & klik, praktik/catat, jurnal & kuis) + persiapan Buku KIA 3 bln terakhir & Pre-test 5 soal (`s07–s08`) | 100% cocok dengan `00-00-trailer-cara-belajar.mdx` | Desain Instruksional Platform KidoMido |
 
 ### Daftar DO NOT SAY / DO NOT SHOW (Wajib Dipatuhi)
-- **DILARANG** menyebut angka sekunder `60,3%` (Indonesia) atau `41,9%` (Jawa Barat) sebagai prevalensi GTM nasional/provinsi resmi.
+- **DILARANG** menyebut angka prevalensi sekunder viral yang belum terverifikasi sebagai data GTM nasional atau provinsi resmi.
 - **DILARANG** mendaur ulang komposisi, teks, atau audio dari `KidoMido Intro` mentah-mentah.
 - **DILARANG** mengklaim kursus ini "menyembuhkan GTM dalam X hari", "dijamin nafsu makan naik instan", atau menggantikan konsultasi Dokter Spesialis Anak.
 - **DILARANG** menampilkan maskot, wajah/karakter manusia, emoji, merek susu/suplemen komersial, atau garis tepi kiri tebal (*left-border stripe*) pada kartu.
