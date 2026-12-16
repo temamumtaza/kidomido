@@ -14,7 +14,7 @@
 | **Target Durasi** | **3:29** (`209 detik` · `6.270 frame` pada 30 fps) |
 | **Jumlah Kata VO** | **450 kata** (`videos/l-1-1/vo-script.txt`) · Ritme **~129,2 WPM** |
 | **Jumlah Scene** | **9 scene** (`s01`–`s09`) dalam 3 Act |
-| **Arc Emosi** | **Relatable & Hentikan Panik** (`s01`) → **Kejelasan Definisi Ilmiah (Analogi Demam)** (`s02–s04`) → **Lega Memahami Fase Evolusioner *Food Neophobia*** (`s05–s06`) → **Berdaya di 60 Detik Pertama & Aksi Detektif 3 Hari** (`s07–s09`) |
+| **Arc Emosi** | **Relatable & Hentikan Panik** (`s01`) → **Kejelasan Definisi Ilmiah (Analogi Demam)** (`s02–s04`) → **Lega Memahami Fase Evolusioner *Food Neophobia*** (`s05–s06`) → **Berdaya di 60 Detik Pertama & Pengamatan 3 Hari** (`s07–s09`) |
 | **Mesin & Tipografi** | HyperFrames (`1920×1080`, 30 fps, GSAP 3) · **Fredoka** (`600–700`, `public/fonts/Fredoka.woff2`, sentence-case, `font-variant-numeric: tabular-nums`) + **Poppins** (`400–600`, label instrumen & sitasi mikro `24–28px`) |
 
 ### Palet Dominan — Palette v1.1 "Teal Kalem"
@@ -53,7 +53,7 @@
 | Tertulis | Cara Pelafalan Natural (Bahasa Indonesia / Gemini TTS) | Catatan |
 | :--- | :--- | :--- |
 | **GTM** | *"ge-te-em"* | Dieja lembut, bukan *"getem"* |
-| **IDAI** | *"i-da-i"* | Ikatan Dokter Anak Indonesia |
+| **IDAI** | *"i-de-a-i"* | Ikatan Dokter Anak Indonesia |
 | **RSA UGM** | *"er-es-a u-ge-em"* | Rumah Sakit Akademik UGM |
 | **pocketing** | *"po-ke-ting"* | Diucapkan santai setelah *"mengemut atau"* |
 | **oromotor** | *"o-ro-mo-tor"* | Jelas per suku kata |
@@ -86,11 +86,11 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
   --file videos/l-1-1/vo-script.txt \
   --out videos/l-1-1/assets/vo.wav \
   --voice Zephyr \
-  --instructions "Bacakan dalam Bahasa Indonesia yang hangat, jernih, menenangkan, dan bergaya detektif ilmiah yang empatik untuk orang tua Indonesia. Tempo nyaman sekitar 130 kata per menit, beri jeda mikro saat menyebut daftar lima perilaku dan saat membedakan food neophobia dengan GTM bermasalah. Eja akronim secara natural Indonesia: GTM (ge-te-em), IDAI (i-da-i), RSA UGM (er-es-a u-ge-em), KIA (ka-i-a). Lafalkan food neophobia (fud ne-o-fo-bi-a), pocketing (po-ke-ting), dan picky eating (pi-ki i-ting) secara jelas dan mengalir."
+  --instructions "Bacakan dalam Bahasa Indonesia yang hangat, jernih, menenangkan, dan terstruktur secara ilmiah serta empatik untuk orang tua Indonesia. Tempo nyaman sekitar 130 kata per menit, beri jeda mikro saat menyebut daftar lima perilaku dan saat membedakan food neophobia dengan GTM bermasalah. Eja akronim secara natural Indonesia: GTM (ge-te-em), IDAI (i-de-a-i), RSA UGM (er-es-a u-ge-em), KIA (ka-i-a). Lafalkan food neophobia (fud ne-o-fo-bi-a), pocketing (po-ke-ting), dan picky eating (pi-ki i-ting) secara jelas dan mengalir."
 ```
 
 ### Arahan Musik Bed (BGM) & Ducking
-- **Karakter Musik:** *Curious Calm Acoustic Explainer* — **96–100 BPM**, tangga nada mayor cerah lembut (mis. C mayor atau D mayor), memberi kesan penasaran yang terarah seperti "detektif tenang".
+- **Karakter Musik:** *Curious Calm Acoustic Explainer* — **96–100 BPM**, tangga nada mayor cerah lembut (mis. C mayor atau D mayor), memberi kesan rasa ingin tahu yang tenang dan terarah.
 - **Instrumen:** Pizzicato string/plucked acoustic guitar halus, felt piano hangat, marimba kayu lembut, dan *soft shaker* ringan mulai `s03`.
 - **Aturan Mixing & Ducking:**
   - **Saat VO aktif:** Ducking **`-16` s.d. `-18 dB`** di bawah VO (`data-volume="0.18"` s.d. `"0.21"`).
@@ -113,41 +113,41 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
 
 > **Sinkronisasi 100%:** Seluruh kata lisan (tanpa `[...]` dan `**`) identik dengan [vo-script.txt](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-1-1/vo-script.txt).
 
-### [s01 · 0:00–0:17] Pembuka — Sendok Mendekat, Mulut Tertutup *(38 kata)*
+### [s01 · 0:00–0:17] Pembuka — Sendok Mendekat, Mulut Tertutup *(47 kata)*
 `[akrab, ringan, empatik]`  
-Bunda, Ayah, pernah nggak baru selesai menata **mangkuk makan** penuh harapan, eh begitu **sendok mendekat**, si kecil langsung menutup mulut rapat? `[jeda 0.4s]` Sebelum panik memberi label, yuk samakan dulu: **apa sebenarnya GTM itu**, dan kapan penolakan makan masih **normal**? `[jeda 0.4s]`
+Bunda, Ayah, pernah nggak? **Mangkuk** sudah ditata rapi, lauk favoritnya juga ada. Eh, baru **sendok mendekat**, mulut si kecil malah **menutup rapat**. `[jeda 0.4s]` Sebelum buru-buru bilang si kecil susah makan, yuk kita pahami dulu: **GTM itu apa, sih**, dan kapan nolak makan masih **tergolong wajar**? `[jeda 0.4s]`
 
-### [s02 · 0:17–0:39] Analogi Demam — GTM Adalah Gejala, Bukan Nama Penyakit *(47 kata)*
+### [s02 · 0:17–0:39] Analogi Demam — GTM Itu Gejala, Bukan Penyakit *(55 kata)*
 `[jernih, menenangkan]`  
-Menurut **Ikatan Dokter Anak Indonesia**, GTM atau Gerakan Tutup Mulut bukanlah nama satu penyakit tunggal, dan sama sekali **bukan** tanda si kecil **anak nakal**. `[jeda 0.3s]` Bayangkan GTM seperti **demam**. Ia adalah **gejala perilaku** penolakan makan. Sama seperti demam, kita tidak berhenti di labelnya, melainkan menelusuri apa yang memicunya. `[jeda 0.4s]`
+Kata **Ikatan Dokter Anak Indonesia**, GTM atau Gerakan Tutup Mulut itu **bukan nama penyakit**, apalagi tanda **anak nakal**. `[jeda 0.3s]` Anggap saja seperti **demam**. Demam kan cuma tanda, bukan penyakitnya sendiri. GTM juga begitu: dia **tanda** ada sesuatu yang bikin si kecil menolak makan. Jadi jangan berhenti di sebutannya, ya. Kita **cari tahu apa pemicunya**. `[jeda 0.4s]`
 
-### [s03 · 0:39–1:04] Lima Perilaku IDAI + Satu Catatan Klinis Mengemut *(53 kata)*
+### [s03 · 0:39–1:04] Lima Perilaku IDAI + Catatan Klinis Mengemut *(63 kata)*
 `[terstruktur, ritmis, beri jeda mikro antar-butir]`  
-Dalam artikel edukasi resminya, **IDAI** merinci **lima bentuk perilaku** GTM pada batita: **mengatupkan mulut** rapat, **memalingkan kepala**, **menangis**, **menyemburkan** makanan, dan **melepehkan** makanan. `[jeda 0.4s]` `[nada tambahan jujur & teliti]` Di luar lima perilaku tertulis itu, para klinisi dan orang tua di rumah juga sering menjumpai kebiasaan **mengemut atau pocketing**, yang erat kaitannya dengan kemampuan oromotor, tekstur, atau rasa bosan. `[jeda 0.4s]`
+Di artikel edukasi resminya, **IDAI** menyebut **lima perilaku** GTM pada batita: **mulut mengatup rapat**, **kepala dipalingkan**, **menangis**, **menyemburkan makanan**, dan **melepeh makanan**. `[jeda 0.4s]` `[nada tambahan jujur & teliti]` Nah, di luar lima itu, ada satu lagi yang sering banget ditemui di rumah: **mengemut**, atau **pocketing**. Makanan cuma ditahan di mulut, nggak dikunyah, nggak ditelan. Biasanya ini soal **kemampuan otot mulut**, **tekstur** yang belum cocok, atau sekadar **bosan**. `[jeda 0.4s]`
 
-### [s04 · 1:04–1:29] Akar Tersering Menurut IDAI — Praktik Makan vs Fisik *(52 kata)*
+### [s04 · 1:04–1:29] Akar Tersering Menurut IDAI — Cara Menyuapi vs Kondisi Fisik *(58 kata)*
 `[melegakan, hangat]`  
-Kabar yang cukup melegakan: penelitian multisenter IDAI mencatat **penyebab tersering** GTM pada batita bukanlah penyakit langka, melainkan **praktik pemberian makan yang tidak tepat** atau belum sesuai usia, seperti jadwal acak, tekstur terlambat naik, atau suasana penuh tekanan. `[jeda 0.4s]` `[seimbang, waspada tenang]` Meski begitu, ketidaknyamanan **fisik** seperti tumbuh gigi, sariawan, sembelit, atau anemia tetap perlu kita saring. `[jeda 0.4s]`
+Ada kabar yang melegakan. Penelitian **IDAI di beberapa kota** menemukan, penyebab GTM **paling sering** pada batita bukan penyakit langka, melainkan **cara memberi makan yang belum pas dengan usianya**. Contohnya **jadwal makan yang berantakan**, **tekstur yang telat naik**, atau **suasana makan yang penuh tekanan**. `[jeda 0.4s]` `[seimbang, waspada tenang]` Meski begitu, **kondisi fisiknya** tetap perlu dicek: **tumbuh gigi**, **sariawan**, **sembelit**, atau **anemia**. `[jeda 0.4s]`
 
-### [s05 · 1:29–1:55] Food Neophobia — Sistem Keamanan Bawaan Otak Anak *(54 kata)*
+### [s05 · 1:29–1:55] Food Neophobia — Sistem Keamanan Bawaan Otak Anak *(62 kata)*
 `[penuh rasa ingin tahu, menghangatkan]`  
-Nah, tidak semua penolakan makan itu tanda bahaya, Bunda dan Ayah. Ada fase perkembangan normal bernama **food neophobia**, yaitu kehati-hatian alami terhadap **makanan baru** atau asing. `[jeda 0.3s]` Tinjauan sistematis atas **142 artikel ilmiah** menjelaskan ini adalah **mekanisme pelindung evolusioner** yang mulai menguat sejak usia **18 sampai 24 bulan**, tepat saat si kecil makin lancar berjalan. `[jeda 0.4s]`
+Nah, nggak semua penolakan makan itu tanda bahaya, Bunda, Ayah. Ada fase normal bernama **food neophobia**, yaitu sikap hati-hati anak terhadap **makanan baru**. `[jeda 0.3s]` Tinjauan **142 artikel ilmiah** menyebutnya sebagai **sistem keamanan bawaan otak**: warisan evolusi supaya anak nggak asal memasukkan sembarang hal ke mulut. Fase ini mulai menguat di usia **18 sampai 24 bulan**, pas si kecil makin lancar jalan dan makin berani menjelajah. `[jeda 0.4s]`
 
-### [s06 · 1:55–2:25] Peta Spektrum 3 Zona — Fluktuasi, Neophobia, atau Bermasalah? *(67 kata)*
+### [s06 · 1:55–2:25] Peta Spektrum 3 Zona — Fluktuasi, Neophobia, atau Bermasalah? *(74 kata)*
 `[jelas, kontras tenang antara normal vs bermasalah]`  
-Menurut edukasi klinis **RSA UGM** dan tinjauan **19 studi** internasional, fase food neophobia wajar terjadi di usia **2 sampai 6 tahun**, memuncak di usia **2 sampai 5 tahun**, lalu perlahan mereda. `[jeda 0.4s]` Kuncinya mudah: pada **food neophobia**, si kecil menolak makanan baru, tetapi **menu familier tetap masuk**. `[jeda 0.3s]` Sebaliknya, pada picky eating atau **GTM bermasalah**, menu **baru maupun familier** ikut ditolak hingga variasi gizi menyempit atau berat badan melambat. `[jeda 0.4s]`
+Menurut edukasi **RSA UGM** dan tinjauan **19 studi** internasional, **food neophobia** wajar terjadi di usia **2 sampai 6 tahun**, puncaknya di **2 sampai 5 tahun**, lalu pelan-pelan mereda. **Selera makan yang naik-turun sesekali** juga masih wajar. `[jeda 0.4s]` Bedanya gampang: pada **neophobia**, yang ditolak cuma **makanan baru**, menu yang sudah dia kenal tetap mau. `[jeda 0.3s]` Kalau **picky eating** atau **GTM bermasalah**, menu **baru dan menu lama** sama-sama ditolak, sampai pilihan makanannya menyempit dan berat badannya melambat. `[jeda 0.4s]`
 
-### [s07 · 2:25–2:47] 60 Detik Pertama — Mengapa Respons Kita Menentukan? *(47 kata)*
+### [s07 · 2:25–2:47] 60 Detik Pertama — Respons Kita Menentukan *(50 kata)*
 `[sigap namun lembut]`  
-Hati-hati, fase food neophobia yang awalnya normal bisa memanjang jika respons kita pada **60 detik pertama** keliru, misalnya **memaksa** sendok masuk atau **berhenti menyajikan sayur** selamanya. `[jeda 0.4s]` Sesuai arahan **IDAI**, saat si kecil memalingkan kepala, **tetap tenang**, biarkan makanan baru hadir di piring, lalu **tawarkan kembali tanpa memaksa**. `[jeda 0.4s]`
+Hati-hati, fase yang tadinya normal bisa memanjang kalau respons kita di **60 detik pertama** keliru. Misalnya **memaksa sendok masuk**, atau kapok lalu **berhenti menyuguhkan sayur** itu selamanya. `[jeda 0.4s]` Kata **IDAI**, saat si kecil memalingkan kepala, **tetap tenang**. Biarkan makanan baru tetap ada di piringnya, lalu **tawarkan lagi nanti, tanpa memaksa**. `[jeda 0.4s]`
 
-### [s08 · 2:47–3:11] Coba di Rumah — Latihan Detektif Tenang 3 Hari *(52 kata)*
+### [s08 · 2:47–3:11] Coba di Rumah — Latihan Pengamatan Tenang 3 Hari *(59 kata)*
 `[praktis, mengajak bertindak ringan]`  
-Minggu ini, coba latihan detektif tenang selama **3 hari**: **hentikan label** anak susah makan di depan si kecil, **amati** apakah ia menolak menu baru saja atau juga menu familier, lalu **cek tren timbangan Buku KIA**. `[jeda 0.4s]` `[mantap, peduli]` Bila penolakan menetap, anak tampak nyeri menelan, atau berat badan melandai, segera konsultasikan ke **Dokter Spesialis Anak**. `[jeda 0.4s]`
+Minggu ini, coba lakukan pengamatan tenang selama **tiga hari**. Satu, **stop bilang "anak susah makan"** di depan si kecil. Dua, **amati**: yang ditolak cuma menu baru, atau menu kesukaannya juga? Tiga, **cek grafik berat badan di Buku KIA**. `[jeda 0.4s]` `[mantap, peduli]` Kalau penolakannya menetap, dia tampak nyeri saat menelan, atau grafiknya mendatar, segera konsultasi ke **dokter spesialis anak**. `[jeda 0.4s]`
 
-### [s09 · 3:11–3:29] Penutup & Jembatan ke Lesson 1.2 *(40 kata)*
+### [s09 · 3:11–3:29] Penutup & Jembatan ke Lesson 1.2 *(45 kata)*
 `[hangat, memotivasi ke langkah berikutnya]`  
-Sekarang kacamata kita lebih jernih: **GTM adalah pesan komunikasi**, bukan pembangkangan. `[jeda 0.3s]` Di **Lesson satu titik dua** berikutnya, kita akan membedah **tiga jebakan pengasuhan** yang paling sering tanpa sadar memperpanjang GTM di rumah. Yuk lanjut ke simulasi dan kuis di bawah. `[musik swell & fade out 1.5s]`
+Sekarang kita jadi lebih paham: **GTM itu cara si kecil menyampaikan sesuatu**, bukan tanda dia membangkang. `[jeda 0.3s]` Di **Lesson satu titik dua** nanti, kita bongkar **tiga jebakan pengasuhan** yang tanpa sadar paling sering bikin GTM di rumah makin panjang. Yuk, lanjut ke simulasi dan kuis di bawah. `[musik swell & fade out 1.5s]`
 
 ---
 
@@ -289,13 +289,13 @@ Sekarang kacamata kita lebih jernih: **GTM adalah pesan komunikasi**, bukan pemb
 - **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift `scale: 1.00 → 1.02`. **Transisi keluar (`2:46.2–2:47.0`):** Lingkaran ikon centang Teal di kanan memanjang menjadi **pita horizontal penuh Deep Teal `#0E7C64`** (*ribbon pan*) yang menyapu seluruh layar ke `s08`.
 - **Cue Musik & SFX:** BGM `0.18`. `2:28.5` `sfx-tick-60s.wav`; `2:34.0` `sfx-pencil-strike.wav`; `2:40.0` `sfx-check-bell.wav`; `2:46.2` `sfx-soft-whoosh.wav`.
 
-### Scene `s08` — Coba di Rumah: Latihan Detektif Tenang 3 Hari
+### Scene `s08` — Coba di Rumah: Latihan Pengamatan Tenang 3 Hari
 - **Timing & Durasi + Act/Beat:** `2:47–3:11` (`24s` · frame `5010–5730`) · **Act 3** · Beat 2 (Aksi Praktis & Peringatan Rujukan Klinis).
 - **Stage & Layer Permukaan (3 lapis):**
   1. Dasar: Color-block Deep Teal `#0E7C64`.
   2. Tekstur: Dot-grid halus `#D5F1E8` (`opacity 0.14`, spacing `38px`).
   3. Lapisan Kedalaman: Teks hantu `"3 HARI"` (`Fredoka 700 tabular-nums`, `310px`, putih `opacity 0.06`).
-- **Komposisi Layar (`1920×1080`):** Puncak (`y: 96px`): slab pill miring `-2deg` Star Yellow `#FCBF10` (teks Navy) `"COBA DI RUMAH · LATIHAN DETEKTIF TENANG 3 HARI"`. Tengah (`y: 230..750`): 3 kartu ceklis putih lebar horizontal (`1560×140px`, `rx: 22px`, tanpa left-border stripe). Bawah (`y: 800..940`): strip tegas Alert Crimson `#B82B2B` sebagai pengingat rujukan dokter.
+- **Komposisi Layar (`1920×1080`):** Puncak (`y: 96px`): slab pill miring `-2deg` Star Yellow `#FCBF10` (teks Navy) `"COBA DI RUMAH · PENGAMATAN TENANG 3 HARI"`. Tengah (`y: 230..750`): 3 kartu ceklis putih lebar horizontal (`1560×140px`, `rx: 22px`, tanpa left-border stripe). Bawah (`y: 800..940`): strip tegas Alert Crimson `#B82B2B` sebagai pengingat rujukan dokter.
 - **Visual Hero:**
   - **Kartu 1:** Chip `#FFE4E0` (ikon `tag`) — **`1. Hentikan Label "Anak Susah Makan"`** *(Ganti komentar netral di depan si kecil)*.
   - **Kartu 2:** Chip `#E8EBF2` (ikon `eye`) — **`2. Amati Pola Penolakan`** *(Menu baru saja vs menu familier ikut ditolak?)*.
@@ -376,4 +376,4 @@ Sekarang kacamata kita lebih jernih: **GTM adalah pesan komunikasi**, bukan pemb
 | `<Timestamp t="1:29" label="Food neophobia: sistem keamanan bawaan" />` | Mekanisme evolusioner 18–24 bln | `## Mengenal Food Neophobia` |
 | `<Timestamp t="1:55" label="Peta spektrum 3 zona penolakan makan" />` | Zona 1, Zona 2, Zona 3 | `## Membedakan Spektrum: Adaptasi Normal, Food Neophobia, vs GTM Bermasalah` |
 | `<Timestamp t="2:25" label="Respons krusial pada 60 detik pertama" />` | Hindari paksa & tetap hadirkan di piring | `## Simulasi Singkat: Reaksi Pertama Sangat Menentukan` |
-| `<Timestamp t="2:47" label="Latihan detektif tenang 3 hari" />` | Ceklis aksi rumah & tanda ke Sp.A | `## Coba di Rumah: Latihan Pengamatan 3 Hari Tanpa Label` |
+| `<Timestamp t="2:47" label="Latihan pengamatan tenang 3 hari" />` | Ceklis aksi rumah & tanda ke Sp.A | `## Coba di Rumah: Latihan Pengamatan 3 Hari Tanpa Label` |

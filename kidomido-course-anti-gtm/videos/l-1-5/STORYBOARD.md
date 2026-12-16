@@ -76,18 +76,18 @@
 - description: Color-block Teal `#12977A` dengan kartu formulir interaktif putih menampilkan 7 ikon ceklis ringkas (`Jadwal`, `30 Menit`, `Layar`, `Aktivitas`, `Tekanan`, `Susu`, `Suasana`). Pill miring Star Yellow `#FCBF10` memantul di atas kartu: "Bukan Rapor · Pilih 1 Langkah Terkecil". Transisi keluar: satu kartu yang tercentang berputar 3D flip membuka peta jembatan Frame 8.
 - source_on_screen: — (alat refleksi edukatif non-diagnostik di halaman Lesson 1.5)
 
-## Frame 8: Jembatan ke Modul 2 — Siapkan Tiga Bekal Detektif (164–183s)
+## Frame 8: Jembatan ke Modul 2 — Siapkan Tiga Catatan Awal (164–183s)
 
 - still: boards/stills/frame-07.png
 - act: Act 3: Lepas Rasa Bersalah & Siap ke Modul 2
-- words: Setelah ini, kita melangkah ke Modul 2 menjadi detektif tenang—memetakan 11 pemicu non-medis di rumah terlebih dulu, lalu menyaring anemia, alergi, sembelit, refluks, atau infeksi saluran kemih. Cukup siapkan catatan ringkas pola BAB, volume susu harian, dan kurva berat badan 3 bulan terakhir.
-- description: Kanvas Off-white `#F6F7F4` dengan jalur progres besar: lencana selesai `Modul 1 ✓` (Slate-Teal) mengarah dengan panah menyala ke kartu besar `Modul 2 · Detektif Akar Non-Medis & Medis` (ikon kaca pembesar: 11 pemicu non-medis dulu, lalu saringan ADB, alergi, sembelit, GERD, ISK). Di baris bawah tampil 3 chip bekal Teal tint: "Pola BAB", "Volume Susu 24 Jam", dan "Kurva BB 3 Bulan". Transisi keluar: sapuan diagonal Navy `#1A2744` meluncur menutup layar menuju finale Frame 9.
+- words: Setelah ini, kita melangkah ke Modul 2 untuk menelusuri penyebab GTM dengan tenang—memetakan 11 pemicu non-medis di rumah terlebih dulu, lalu menyaring anemia, alergi, sembelit, refluks, atau infeksi saluran kemih. Cukup siapkan catatan ringkas pola BAB, volume susu harian, dan kurva berat badan 3 bulan terakhir.
+- description: Kanvas Off-white `#F6F7F4` dengan jalur progres besar: lencana selesai `Modul 1 ✓` (Slate-Teal) mengarah dengan panah menyala ke kartu besar `Modul 2 · Akar Penyebab GTM` (ikon kaca pembesar: 11 pemicu non-medis dulu, lalu saringan ADB, alergi, sembelit, GERD, ISK). Di baris bawah tampil 3 chip bekal Teal tint: "Pola BAB", "Volume Susu 24 Jam", dan "Kurva BB 3 Bulan". Transisi keluar: sapuan diagonal Navy `#1A2744` meluncur menutup layar menuju finale Frame 9.
 - source_on_screen: — (peta lanjutan kurikulum Modul 1 → Modul 2)
 
 ## Frame 9: Finale Modul 1 — Selamat, Bunda dan Ayah! (183–198s)
 
 - still: boards/stills/frame-08.png
 - act: Act 3: Lepas Rasa Bersalah & Siap ke Modul 2
-- words: Selamat, Bunda dan Ayah sudah menuntaskan seluruh Modul 1! Kini kita paham data, bebas rasa bersalah, dan siap jadi detektif tenang. Yuk isi audit singkat dan kuisnya, lalu sampai jumpa di Modul 2!
-- description: Panggung penutup Navy `#1A2744` berlapis glow Teal `#12977A` & confetti geometris datar (tanpa maskot). Lencana miring Star Yellow `#FCBF10` bertuliskan "MODUL 1 TUNTAS", disusul tipografi kinetik putih "Paham Data · Lepas Rasa Bersalah · Siap Jadi Detektif", dan tombol pill Teal "Isi Audit Meja Makan & Lanjut Modul 2 →".
+- words: Selamat, Bunda dan Ayah sudah menuntaskan seluruh Modul 1! Kini kita paham data, bebas rasa bersalah, dan siap menelusuri akar penyebabnya dengan tenang. Yuk isi audit singkat dan kuisnya, lalu sampai jumpa di Modul 2!
+- description: Panggung penutup Navy `#1A2744` berlapis glow Teal `#12977A` & confetti geometris datar (tanpa maskot). Lencana miring Star Yellow `#FCBF10` bertuliskan "MODUL 1 TUNTAS", disusul tipografi kinetik putih "Paham Data · Lepas Rasa Bersalah · Siap Telusuri Akarnya", dan tombol pill Teal "Isi Audit Meja Makan & Lanjut Modul 2 →".
 - source_on_screen: — (penutup Modul 1 & ajakan lanjut ke Modul 2)

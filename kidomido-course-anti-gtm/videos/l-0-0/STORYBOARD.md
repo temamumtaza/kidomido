@@ -8,7 +8,7 @@
 - **Aturan Visual Keras:** **Tanpa maskot, tanpa wajah/karakter manusia, tanpa emoji.** Kehangatan hadir dari objek flat-vector SVG (mangkuk hangat `illo-bowl`, jam meja, buku KIA, tangga MPASI, jurnal `illo-journal`, stetoskop datar), ikon bergaya Lucide (stroke `2px`) di dalam chip tint-100, serta confetti geometris datar.
 - **Tipografi:** **Fredoka** (`600`–`700`, display kinetik sentence-case + `font-variant-numeric: tabular-nums` untuk angka) + **Poppins** (`400`–`600`, label instrumen & sitasi mikro `24px–28px` di pojok bawah layar).
 - **Permukaan & Selang-Seling Panggung (≥ 2 lapis per adegan):** Dark Navy mesh → Off-white + Coral tint → Dark Navy Slate-grid → Color-block Slate → Off-white Yellow/Teal halo → Diagonal Split Off-white/Crimson → Dark Navy Teal-grid → Off-white Teal-tint → Luminous Teal Finale.
-- **Tanda Tangan Gerak & Transisi Morfik (zero fade-slide):** Slab pill miring (`-2deg` s.d. `-3deg`), teks/angka hantu raksasa di latar, kamera bernapas (`#world` drift), transisi bermotivasi: iris wipe mangkuk → garis Teal sumbu data → whip-pan 5 node → zoom-dive lensa detektif → diagonal slash Crimson → Navy curtain rise → 3D card flip → sapuan penuh Teal.
+- **Tanda Tangan Gerak & Transisi Morfik (zero fade-slide):** Slab pill miring (`-2deg` s.d. `-3deg`), teks/angka hantu raksasa di latar, kamera bernapas (`#world` drift), transisi bermotivasi: iris wipe mangkuk → garis Teal sumbu data → whip-pan 5 node → zoom-dive lensa pengamatan → diagonal slash Crimson → Navy curtain rise → 3D card flip → sapuan penuh Teal.
 - **Target Durasi & Ritme VO:** **~2:45** (165 detik), **360 kata**, ritme hangat ~131 kata/menit, sapaan **"Bunda/Ayah"** dan **"si kecil"**, audio di-generate via Gemini TTS (OpenRouter) setelah **Gate 3** disetujui.
 
 ---
@@ -41,8 +41,8 @@
 
 - still: boards/stills/frame-03.png
 - act: Act 2: Peta 5 Modul & Batas Edukasi
-- words: Di kelas ini, kita akan melangkah berurutan lewat lima modul. Di Modul 1, kita membedah fenomena GTM, tiga jebakan pengasuhan tersering, dan data ilmiahnya secara jujur. Lalu di Modul 2, kita jadi detektif tenang—memetakan sebelas pemicu non-medis di rumah, sekaligus menyaring akar medis seperti anemia, alergi, atau sembelit.
-- description: Panggung color-block Slate `#45557A` dengan angka hantu "01–02" di tepi bawah. Dua kartu putih bersudut membulat melayang bersudut 3D lembut dihubungkan garis orbit Teal: kiri bertajuk pill miring Slate "Modul 01 · Fenomena & Data Ilmiah" (ikon grafik batang mini + 3 ikon jebakan); kanan bertajuk pill miring Teal "Modul 02 · Detektif Akar Masalah" (ikon kaca pembesar dengan 4 titik orbit: medis, cerna, sensori, non-medis). Transisi keluar: kamera melakukan zoom-dive menembus lensa kaca pembesar Modul 02 menuju panggung terang Frame 5.
+- words: Di kelas ini, kita akan melangkah berurutan lewat lima modul. Di Modul 1, kita membedah fenomena GTM, tiga jebakan pengasuhan tersering, dan data ilmiahnya secara jujur. Lalu di Modul 2, kita menelusuri akar penyebabnya dengan tenang—memetakan sebelas pemicu non-medis di rumah, sekaligus menyaring akar medis seperti anemia, alergi, atau sembelit.
+- description: Panggung color-block Slate `#45557A` dengan angka hantu "01–02" di tepi bawah. Dua kartu putih bersudut membulat melayang bersudut 3D lembut dihubungkan garis orbit Teal: kiri bertajuk pill miring Slate "Modul 01 · Fenomena & Data Ilmiah" (ikon grafik batang mini + 3 ikon jebakan); kanan bertajuk pill miring Teal "Modul 02 · Akar Penyebab GTM" (ikon kaca pembesar dengan 4 titik orbit: medis, cerna, sensori, non-medis). Transisi keluar: kamera melakukan zoom-dive menembus lensa kaca pembesar Modul 02 menuju panggung terang Frame 5.
 - source_on_screen: Sumber: Kerangka Kurikulum Berbasis Pedoman WHO (2023) & IDAI (2015)
 
 ## Frame 5: Peta Perjalanan (Bagian 2) — Modul 3 & Modul 4 (74–96s)

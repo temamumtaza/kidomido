@@ -3,7 +3,7 @@
 ## Style Brief (HyperFrames Kinetic × Motion Graphic × Data Explainer — Palette v1.1 "Teal Kalem")
 
 - **Resolusi & Mesin:** `1920×1080`, 30 fps, HTML + CSS + GSAP 3 (`window.__timelines`), 100% orisinal dan tersinkronisasi penuh dengan `research/modul-01-evidence.md` dan `01-01-apa-itu-gtm.mdx`.
-- **Tema & Rasa:** Jernih, melegakan, detektif ilmiah — membantu Bunda/Ayah membedakan penolakan makan yang normal dari yang perlu dievaluasi.
+- **Tema & Rasa:** Jernih, melegakan, penuh rasa ingin tahu yang tenang — membantu Bunda/Ayah membedakan penolakan makan yang normal dari yang perlu dievaluasi.
 - **Palet Resmi v1.1 "Teal Kalem":** Navy `#1A2744` / `#0F1A30`, Teal `#12977A` / `#0E7C64` / `#D5F1E8`, Kidomido Red `#FF5757` / `#E5483F` / `#FFE4E0`, Star Yellow `#FCBF10` / `#FFF2C7`, Slate `#5B6B8F` / `#45557A` / `#E8EBF2`, Alert Crimson `#D93B3B` / `#B82B2B` / `#FDECEC`, Off-white `#F6F7F4` / `#FFFFFF`.
 - **Aturan Visual Keras:** **Tanpa maskot, tanpa wajah/karakter manusia, tanpa emoji.** Menggunakan objek flat-vector SVG (termometer, mangkuk, perisai otak, penggaris spektrum 3 zona, stopwatch 60 detik, buku KIA) dan ikon Lucide 2px di chip tint-100.
 - **Tipografi:** **Fredoka** (`600`–`700`, display kinetik + `tabular-nums`) + **Poppins** (`400`–`600`, label instrumen & sitasi mikro `24px–28px` di pojok bawah).
@@ -73,7 +73,7 @@
 - description: Kanvas terang Off-white `#F6F7F4` terbelah rapi dengan poros stopwatch flat-vector `tabular-nums` "00:60" di tengah. Sisi kiri beraksen Coral tint `#FFE4E0` (dicoret): dua pill "Paksa / Sembunyikan" dan "Berhenti Tawarkan Selamanya" → panah kecil "Memperpanjang Neophobia". Sisi kanan beraksen Teal tint `#D5F1E8` (tercentang): pill miring Teal "Tenang · Hadirkan di Piring · Tawarkan Ulang Tanpa Paksa". Transisi keluar: ikon centang Teal membesar menjadi pita horizontal (ribbon pan) menyapu ke Frame 8.
 - source_on_screen: Sumber: IDAI (2015) & RSA UGM (2025)
 
-## Frame 8: Coba di Rumah — Latihan Detektif Tenang 3 Hari (161–182s)
+## Frame 8: Coba di Rumah — Latihan Pengamatan Tenang 3 Hari (161–182s)
 
 - still: boards/stills/frame-07.png
 - act: Act 3: Respons Pertama & Aksi di Rumah

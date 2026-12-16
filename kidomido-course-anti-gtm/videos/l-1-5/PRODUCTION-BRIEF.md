@@ -47,7 +47,7 @@
    - `interlocking-3pillars.svg` — 3 pilar vertikal datar saling mengunci menopang atap Teal (`Modul 4 · Modul 2 · Modul 3`) (`s05`).
    - `bidirectional-orbit-idai.svg` — Orbit interaksi dua arah Wang (`n = 15.348`) + siklus 3 langkah Pérez-Escamilla dalam bingkai 3 pilar IDAI (`s06`).
    - `audit-7items-sheet.svg` — Kartu formulir refleksi 7 ikon ringkas (`Jadwal`, `30 Menit`, `Layar`, `Aktivitas`, `Tekanan`, `Susu`, `Suasana`) (`s07`).
-   - `bridge-m1-to-m2.svg` — Peta jalur selesai `Modul 1 ✓ → Modul 2 Detektif` + 3 chip bekal (`s08`).
+   - `bridge-m1-to-m2.svg` — Peta jalur selesai `Modul 1 ✓ → Modul 2 Akar Penyebab GTM` + 3 chip bekal (`s08`).
 3. **Ikon Lucide (`stroke-width: 2px`, dalam chip tint-100 `56×56px`):** `search`, `file-warning`, `award`, `trending-up`, `trending-down`, `scale`, `columns-3`, `refresh-cw`, `clipboard-check`, `clock`, `tv-2`, `footprints`, `alert-circle`, `milk`, `sparkles`, `check-circle-2`, `arrow-right`.
 
 ### Panduan Pelafalan Istilah Medis & Bahasa Inggris
@@ -143,13 +143,13 @@ Satu **pelukan ilmiah terakhir** sebelum Modul 1 usai: meta-analisis **14 kohort
 `[ringan, praktis, bebas tekanan]`  
 Di bawah video ini, luangkan **dua menit** mengisi **Audit Awal Kebiasaan Meja Makan** tujuh hari terakhir. Ini **bukan rapor gagal atau lulus**. `[jeda 0.3s]` Cukup pilih **satu kebiasaan paling mudah** untuk diselaraskan minggu ini bersama pasangan atau pengasuh. `[jeda 0.4s]`
 
-### [s08 · 2:50–3:09] Jembatan ke Modul 2 — Siapkan Tiga Bekal Detektif *(41 kata)*
+### [s08 · 2:50–3:09] Jembatan ke Modul 2 — Siapkan Tiga Catatan Awal *(43 kata)*
 `[bersemangat lembut, memandu ke babak baru]`  
-Setelah ini, kita melangkah ke **Modul 2** menjadi **detektif tenang**, memetakan **sebelas pemicu non-medis** di rumah terlebih dulu, lalu menyaring **anemia, alergi, sembelit, refluks**, atau **infeksi saluran kemih**. `[jeda 0.3s]` Cukup siapkan catatan ringkas **pola buang air besar**, **volume susu harian**, dan **kurva berat badan** tiga bulan terakhir. `[jeda 0.4s]`
+Setelah ini, kita melangkah ke **Modul 2** untuk menelusuri **penyebab GTM dengan tenang**, memetakan **sebelas pemicu non-medis** di rumah terlebih dulu, lalu menyaring **anemia, alergi, sembelit, refluks**, atau **infeksi saluran kemih**. `[jeda 0.3s]` Cukup siapkan catatan ringkas **pola buang air besar**, **volume susu harian**, dan **kurva berat badan** tiga bulan terakhir. `[jeda 0.4s]`
 
-### [s09 · 3:09–3:25] Finale Modul 1 — Selamat, Bunda dan Ayah! *(33 kata)*
+### [s09 · 3:09–3:25] Finale Modul 1 — Selamat, Bunda dan Ayah! *(35 kata)*
 `[penuh syukur, merayakan dengan hangat]`  
-**Selamat**, Bunda dan Ayah sudah menuntaskan seluruh **Modul 1**. Kini kita **paham data**, **bebas rasa bersalah**, dan siap menjadi **detektif tenang**. `[jeda 0.3s]` Yuk isi audit singkat dan kuisnya, lalu sampai jumpa di **Modul 2**. `[musik swell hangat & resolve 2s]`
+**Selamat**, Bunda dan Ayah sudah menuntaskan seluruh **Modul 1**. Kini kita **paham data**, **bebas rasa bersalah**, dan siap menelusuri **akar penyebabnya dengan tenang**. `[jeda 0.3s]` Yuk isi audit singkat dan kuisnya, lalu sampai jumpa di **Modul 2**. `[musik swell hangat & resolve 2s]`
 
 ---
 
@@ -295,21 +295,21 @@ Setelah ini, kita melangkah ke **Modul 2** menjadi **detektif tenang**, memetaka
 - **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift `scale: 1.00 → 1.02`. **Transisi keluar (`2:49.2–2:50.0`):** Kartu putih formulir berputar **3D card flip** (`rotateY: 0 → 180deg`) menyingkap peta jembatan Modul 2 pada kanvas terang `s08`.
 - **Cue Musik & SFX:** BGM `0.20`. `2:43.8` `sfx-check-bell.wav`; `2:49.2` `sfx-card-flip.wav`.
 
-### Scene `s08` — Jembatan ke Modul 2: Siapkan Tiga Bekal Detektif
+### Scene `s08` — Jembatan ke Modul 2: Siapkan Tiga Catatan Awal
 - **Timing & Durasi + Act/Beat:** `2:50–3:09` (`19s` · frame `5100–5670`) · **Act 3** · Beat 3 (Peta Modul 1 → Modul 2 & 3 Bekal Data).
 - **Stage & Layer Permukaan (3 lapis):**
   1. Dasar: Off-white `#F6F7F4`.
   2. Bloom: Halo lembut Teal `#D5F1E8` di sisi kanan (mengelilingi kartu Modul 2).
   3. Lapisan Kedalaman: Teks hantu `"MODUL 2"` (`Fredoka 700`, `280px`, Navy `opacity 0.05`).
-- **Komposisi Layar (`1920×1080`):** Atas (`y: 120..560`): jalur progres besar `bridge-m1-to-m2.svg` — Kiri lencana selesai `Modul 1 ✓` (Slate-Teal) → panah menyala Teal → Kanan kartu besar `Modul 2 · Detektif Akar Non-Medis & Medis`. Bawah (`y: 650..870`): 3 chip bekal putih sejajar (`520×170px`, gap `45px`, tanpa left-border stripe).
+- **Komposisi Layar (`1920×1080`):** Atas (`y: 120..560`): jalur progres besar `bridge-m1-to-m2.svg` — Kiri lencana selesai `Modul 1 ✓` (Slate-Teal) → panah menyala Teal → Kanan kartu besar `Modul 2 · Akar Penyebab GTM`. Bawah (`y: 650..870`): 3 chip bekal putih sejajar (`520×170px`, gap `45px`, tanpa left-border stripe).
 - **Visual Hero:**
   - **Kartu Besar `Modul 2`:** Ikon kaca pembesar datar + pill Star Yellow **`11 Pemicu Non-Medis (70%)`** di depan, diikuti chip tag saringan medis (`30%`): `ADB (Anemia)`, `Alergi`, `Sembelit`, `GERD (Refluks)`, `ISK`.
-  - **3 Chip Bekal Detektif (Bawah):**
+  - **3 Chip Catatan Awal (Bawah):**
     1. Chip `#D5F1E8` (`clipboard-check`) — **`1. Pola BAB`** *(Konsistensi & frekuensi)*
     2. Chip `#FFF2C7` (`milk`) — **`2. Volume Susu 24 Jam`** *(Total mililiter harian)*
     3. Chip `#E8EBF2` (`trending-up`) — **`3. Kurva BB 3 Bulan Terakhir`** *(Buku KIA / WHO)*
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `Saat VO: "Modul 2 menjadi detektif tenang, memetakan sebelas pemicu non-medis di rumah terlebih dulu, lalu menyaring anemia, alergi, sembelit, refluks, atau infeksi saluran kemih"` (`2:56.8`) → Jalur panah menyala penuh dari `Modul 1 ✓` ke Kartu `Modul 2`; pill `11 Pemicu Non-Medis` muncul lebih dulu, diikuti chip tag saringan medis beruntun.
+  - `Saat VO: "Modul 2 untuk menelusuri penyebab GTM dengan tenang, memetakan sebelas pemicu non-medis di rumah terlebih dulu, lalu menyaring anemia, alergi, sembelit, refluks, atau infeksi saluran kemih"` (`2:56.8`) → Jalur panah menyala penuh dari `Modul 1 ✓` ke Kartu `Modul 2`; pill `11 Pemicu Non-Medis` muncul lebih dulu, diikuti chip tag saringan medis beruntun.
   - `Saat VO: "pola buang air besar, volume susu harian, dan kurva berat badan tiga bulan terakhir"` (`3:06.5`) → 3 kartu bekal bawah memantul masuk satu per satu.
 - **Sitasi Mikro di Layar:** Tidak ada (peta lanjutan kurikulum Modul 1 → Modul 2).
 - **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift `x: +12px → -12px`. **Transisi keluar (`3:08.2–3:09.0`):** Sapuan **diagonal blok Navy `#1A2744` + tepian tipis Teal `#12977A`** meluncur cepat dari kanan-bawah menutup kanvas menuju panggung finale `s09`.
@@ -322,10 +322,10 @@ Setelah ini, kita melangkah ke **Modul 2** menjadi **detektif tenang**, memetaka
   2. Dual Bloom: Radial glow Luminous Teal `#12977A` (`opacity 0.28`, pusat) + Star Yellow `#FCBF10` (`opacity 0.16`, atas).
   3. Elemen Selebrasi Datar: 16 confetti geometris datar (lingkaran `#FCBF10`, kapsul `#D5F1E8`, `illo-star.svg` `#FFFFFF` — **nol maskot, nol emoji**) mengambang lembut.
 - **Komposisi Layar (`1920×1080`):** Simetris vertikal lega. Atas (`y: 120px`): `logo-mark.svg`. Tengah-atas (`y: 230px`): lencana miring Star Yellow `"MODUL 1 TUNTAS"`. Tengah (`y: 380..590`): tipografi kinetik 3 tonggak keberhasilan. Bawah (`y: 690..860`): tombol CTA pill Teal.
-- **Visual Hero:** Lencana miring `-2.5deg` Star Yellow `#FCBF10` (teks Navy `Fredoka 700 · 44px`, chip `award`): `"MODUL 1 TUNTAS"`. Di bawahnya 3 pilar tipografi putih besar `Fredoka 700 · 58px` dipisahkan titik Teal: **`Paham Data · Bebas Rasa Bersalah · Siap Jadi Detektif`**. Tombol CTA pill Teal `#12977A`: `"Isi Audit Meja Makan & Lanjut Modul 2 →"`.
+- **Visual Hero:** Lencana miring `-2.5deg` Star Yellow `#FCBF10` (teks Navy `Fredoka 700 · 44px`, chip `award`): `"MODUL 1 TUNTAS"`. Di bawahnya 3 pilar tipografi putih besar `Fredoka 700 · 58px` dipisahkan titik Teal: **`Paham Data · Bebas Rasa Bersalah · Siap Telusuri Akarnya`**. Tombol CTA pill Teal `#12977A`: `"Isi Audit Meja Makan & Lanjut Modul 2 →"`.
 - **Teks On-Screen & Kinetic Word-Sync:**
   - `Saat VO: "Selamat, Bunda dan Ayah sudah menuntaskan seluruh Modul 1"` (`3:16.0`) → Lencana `"MODUL 1 TUNTAS"` memantul masuk bersama semburan halus confetti geometris.
-  - `Saat VO: "paham data, bebas rasa bersalah, dan siap menjadi detektif tenang"` (`3:20.2`) → Ketiga frasa menyala berurutan dengan garis bawah swoosh Star Yellow.
+  - `Saat VO: "paham data, bebas rasa bersalah, dan siap menelusuri akar penyebabnya dengan tenang"` (`3:20.2`) → Ketiga frasa menyala berurutan dengan garis bawah swoosh Star Yellow.
   - `Saat VO: "isi audit singkat dan kuisnya, lalu sampai jumpa di Modul 2"` (`3:25.0`) → Tombol CTA Teal memantul masuk + hold elegan `2.5s`.
 - **Sitasi Mikro di Layar:** Tidak ada (penutup & selebrasi Modul 1).
 - **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift tenang `scale: 1.03 → 1.00`, berhenti mantap di *end card*.
@@ -376,4 +376,4 @@ Setelah ini, kita melangkah ke **Modul 2** menjadi **detektif tenang**, memetaka
 | `<Timestamp t="1:45" label="Sinergi 3 pilar: Modul 2, 3 & 4" />` | Mengapa butuh medis + kepadatan gizi | Tabel perbandingan 4 studi utama |
 | `<Timestamp t="2:08" label="Lepaskan mom-guilt: interaksi dua arah" />` | 14 kohort Wang & 3 pilar IDAI | `## Lepaskan Rasa Bersalah: Pola Makan Itu Interaksi Dua Arah` |
 | `<Timestamp t="2:33" label="Audit awal kebiasaan meja makan (2 mnt)" />` | Pengantar refleksi 7 butir | `## Refleksi Tanpa Menghakimi: Audit Awal Kebiasaan Meja Makan` |
-| `<Timestamp t="2:50" label="3 bekal masuk Modul 2 Detektif" />` | Pola BAB, susu 24 jam & kurva 3 bln | `## Jembatan Menuju Modul 2: Menjadi Detektif yang Tenang` |
+| `<Timestamp t="2:50" label="3 catatan awal masuk Modul 2" />` | Pola BAB, susu 24 jam & kurva 3 bln | `## Jembatan Menuju Modul 2: Menelusuri Penyebab GTM dengan Tenang` |
