@@ -57,7 +57,7 @@
 | **KidoMido** | *"ki-do-mi-do"* (tekanan ringan di *"ki"* dan *"mi"*) | Hangat, ramah |
 | **MPASI** | *"em-pe-a-si"* | Standar IDAI/parenting Indonesia |
 | **WHO** | *"we-ha-o"* | Ejaan Indonesia baku |
-| **IDAI** | *"i-da-i"* | Jangan dibaca *"ai-dai"* |
+| **IDAI** | *"i-de-a-i"* | Jangan dibaca *"ai-dai"* |
 | **Buku KIA** | *"bu-ku ka-i-a"* | Kesehatan Ibu dan Anak |
 | **picky eating** | *"pi-ki i-ting"* | Pelafalan Inggris ringan, natural |
 | **Feeding Rules** | *"fi-ding ruls"* | Mengalir santai dalam kalimat |
@@ -90,7 +90,7 @@ node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.m
   --file videos/l-0-0/vo-script.txt \
   --out videos/l-0-0/assets/vo.wav \
   --voice Zephyr \
-  --instructions "Bacakan dalam Bahasa Indonesia yang hangat, empatik, tenang, dan tidak menghakimi seperti mentor parenting terpercaya untuk orang tua Indonesia. Tempo santai sekitar 130 kata per menit, artikulasi jelas, beri jeda napas halus di akhir setiap paragraf. Eja akronim secara natural Indonesia: GTM dibaca ge-te-em, MPASI dibaca em-pe-a-si, WHO dibaca we-ha-o, IDAI dibaca i-da-i, KIA dibaca ka-i-a. Lafalkan istilah Inggris seperti picky eating, Feeding Rules, Food Journal, Red Flags, dan Pre-test dengan natural dan tidak kaku."
+  --instructions "Bacakan dalam Bahasa Indonesia yang hangat, empatik, tenang, dan tidak menghakimi seperti mentor parenting terpercaya untuk orang tua Indonesia. Tempo santai sekitar 130 kata per menit, artikulasi jelas, beri jeda napas halus di akhir setiap paragraf. Eja akronim secara natural Indonesia: GTM dibaca ge-te-em, MPASI dibaca em-pe-a-si, WHO dibaca we-ha-o, IDAI dibaca i-de-a-i, KIA dibaca ka-i-a. Lafalkan istilah Inggris seperti picky eating, Feeding Rules, Food Journal, Red Flags, dan Pre-test dengan natural dan tidak kaku."
 ```
 
 ### Arahan Musik Bed (BGM) & Ducking
@@ -131,7 +131,7 @@ Masalah makan dialami banyak keluarga di seluruh dunia. Meta-analisis global mem
 
 ### [s04 · 0:53–1:15] Peta Perjalanan (Bagian 1) — Modul 1 & Modul 2 *(47 kata)*
 `[terstruktur, bersemangat lembut, artikulasi rapi]`  
-Di kelas ini, kita melangkah berurutan lewat **lima modul**. Di **Modul 1**, kita membedah fenomena GTM, **tiga jebakan pengasuhan** tersering, dan **data ilmiahnya** secara jujur. `[jeda 0.3s]` Lalu di **Modul 2**, kita menjadi **detektif tenang**, menyaring akar medis seperti anemia, alergi, atau sembelit, sekaligus **sebelas pemicu non-medis** di rumah. `[jeda 0.4s]`
+Di kelas ini, kita melangkah berurutan lewat **lima modul**. Di **Modul 1**, kita membedah fenomena GTM, **tiga jebakan pengasuhan** tersering, dan **data ilmiahnya** secara jujur. `[jeda 0.3s]` Lalu di **Modul 2**, kita menjadi **detektif tenang**, memetakan **sebelas pemicu non-medis** di rumah, sekaligus menyaring akar medis seperti anemia, alergi, atau sembelit. `[jeda 0.4s]`
 
 ### [s05 · 1:15–1:37] Peta Perjalanan (Bagian 2) — Modul 3 & Modul 4 *(47 kata)*
 `[mengalir ritmis, penuh optimisme]`  
@@ -223,11 +223,11 @@ Ingat Bunda, ingat Ayah, memperbaiki pola makan si kecil itu **proses, bukan sul
 - **Komposisi Layar (`1920×1080`):** Rel progres 5 node di puncak (`y: 96px`, node `01` dan `02` menyala Teal/Yellow). Dua kartu putih besar (`740×580px`, `rx: 28px`, sudut perspektif 3D ringan `rotateY(±4deg)`, tanpa left-border stripe) berdampingan di kiri (`x: 130..870`) dan kanan (`x: 1050..1790`), dihubungkan panah lengkung Teal di pusat.
 - **Visual Hero:**
   - **Kartu Kiri (`Modul 01`):** Slab pill miring `-2.5deg` Slate `#5B6B8F` `"Modul 01 · Fenomena & Data Ilmiah"`, ikon Lucide `bar-chart-3` dalam chip `#E8EBF2`, disertai 3 miniatur chip jebakan (sendok, layar, botol susu) dan grafik batang 3 lapis mini proporsional.
-  - **Kartu Kanan (`Modul 02`):** Slab pill miring `-2.5deg` Teal `#12977A` `"Modul 02 · Detektif Akar Masalah"`, ilustrasi flat-vector `detective-lens-orbit.svg` (`200×200px`: kaca pembesar Navy-Teal di tengah dikelilingi 4 chip orbit: `Medis`, `Cerna`, `Sensori`, `11 Non-Medis`).
+  - **Kartu Kanan (`Modul 02`):** Slab pill miring `-2.5deg` Teal `#12977A` `"Modul 02 · Detektif Akar Masalah"`, ilustrasi flat-vector `detective-lens-orbit.svg` (`200×200px`: kaca pembesar Navy-Teal di tengah dikelilingi 4 chip orbit: `11 Non-Medis`, `Sensori`, `Cerna`, `Medis`).
 - **Teks On-Screen & Kinetic Word-Sync:**
   - `Saat VO: "lima modul"` (`0:55.5`) → Kelima node di rel puncak berdenyut urut `1–2–3–4–5`.
   - `Saat VO: "Modul 1 ... tiga jebakan pengasuhan ... data ilmiahnya"` (`0:57.5`) → Kartu Modul 01 naik masuk (`back.out(1.2)`), 3 chip jebakan muncul berurutan dengan jarak `0.25s`.
-  - `Saat VO: "Modul 2 ... detektif tenang ... anemia, alergi, atau sembelit ... sebelas pemicu non-medis"` (`1:04.8`) → Garis orbit Teal tergambar ke kanan, Kartu Modul 02 aktif, 4 node orbit berputar halus menampilkan label `Anemia · Alergi · Sembelit` & pill `11 Pemicu Non-Medis`.
+  - `Saat VO: "Modul 2 ... detektif tenang ... sebelas pemicu non-medis ... anemia, alergi, atau sembelit"` (`1:04.8`) → Garis orbit Teal tergambar ke kanan, Kartu Modul 02 aktif, 4 node orbit berputar halus menampilkan pill `11 Pemicu Non-Medis` dulu, lalu label `Anemia · Alergi · Sembelit`.
 - **Sitasi Mikro di Layar:** `Poppins 400 · 24px`, warna `#E8EBF2`, `left: 96px; bottom: 40px`: `"Sumber: Kerangka Kurikulum Berbasis Pedoman WHO (2023) & IDAI (2015)"` — muncul `0:57.0`.
 - **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift ke kanan mengikuti narasi `x: +12px → -16px`. **Transisi keluar (`1:14.2–1:15.0`):** Kamera melakukan **zoom-dive** cepat (`scale: 1 → 9`, berpusat pada lensa kaca pembesar Modul 02) menembus kaca bening ke kanvas terang `s05`.
 - **Cue Musik & SFX:** BGM `0.18`. `0:57.5` `sfx-wood-pop.wav`; `1:05.0` `sfx-wood-pop.wav`; `1:14.2` `sfx-lens-zoom.wav`.

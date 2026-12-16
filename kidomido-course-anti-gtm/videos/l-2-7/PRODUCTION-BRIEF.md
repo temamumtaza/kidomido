@@ -1,7 +1,6 @@
-# Production Brief — Lesson 2.7: Klasifikasi Klinis & Picky vs Problem Feeder
+# Production Brief — Lesson 2.7: Akar Medis Samar di Luar Pencernaan — ISK/Fimosis & Laringomalasia (`videos/l-2-7/`)
 
-> **Paket Produksi Siap Eksekusi (HyperFrames / Motion Graphics · Palette v1.1 "Teal Kalem")**
-> Dokumen ini adalah spesifikasi penyutradaraan, audio, koreografi visual, dan verifikasi medis lengkap untuk video Lesson `2.7` Kursus Anti-GTM KidoMido. Seluruh klaim, terminologi klinis, dan batas bukti telah disinkronkan 100% dengan `content/modul-02/02-07-klasifikasi-klinis-pfd.mdx` dan `research/modul-02-evidence.md` (`M2-C11`).
+Dokumen ini adalah panduan produksi menyeluruh (*all-out*) siap eksekusi untuk Motion Designer / HyperFrames Engineer dan Voice Director dalam memproduksi video **Lesson 2.7 — Akar Medis Samar di Luar Pencernaan: ISK/Fimosis & Laringomalasia** sebagai penutup **Modul 2** Kursus Anti-GTM KidoMido (jembatan menuju **Modul 3 — Lesson 3.1: Empat Pilar MPASI WHO & IDAI**).
 
 ---
 
@@ -9,456 +8,331 @@
 
 | Atribut | Spesifikasi |
 | :--- | :--- |
-| **ID Lesson / Folder** | `2.7` · `videos/l-2-7/` (HTML: `/videos/l-2-7/index.html`, MP4: `/videos/l-2-7.mp4`, Poster: `/videos/l-2-7.jpg`, Captions: `/videos/l-2-7.vtt`) |
-| **Judul & Subjudul** | **Klasifikasi Klinis & Picky vs Problem Feeder** — *Kerangka Chatoor, Kerzner, Goday (PFD), dan kuesioner reflektif SOS* |
-| **Sumber MDX & Evidence** | `content/modul-02/02-07-klasifikasi-klinis-pfd.mdx` · `research/modul-02-evidence.md` (`M2-C11`) · 5 sumber terverifikasi (`chatoor-2001-ptfd-observation`, `pergeline-2025-pfd-review`, `kerzner-2015-feeding-difficulties`, `goday-2019-pfd-consensus`, `sos-picky-vs-problem-feeder`) |
-| **Target Durasi & Frame** | **4:45** (`285 detik`, `8.550 frame` @ `30 fps`, resolusi `1920×1080`, HTML + CSS + GSAP 3 `window.__timelines`) |
-| **Jumlah Kata VO & Ritme** | **619 kata** (plain text di `videos/l-2-7/vo-script.txt`), ritme tenang **~130,3 WPM** (rentang target `128–132 WPM`) |
-| **Jumlah Scene** | **11 Scene** (`s01`–`s11`), 4 Act terstruktur |
-| **Arc Emosi** | Kelegaan ("istilah medis terdengar seram, tapi Bunda/Ayah tidak sendirian") → Kejernihan intelektual (evolusi Chatoor → Kerzner → 4 roda gigi Goday PFD) → Pembedaan praktis yang jujur (*Picky Eater* vs *Problem Feeder* SOS sebagai kerangka reflektif non-diagnostik) → Empati tanpa rasa bersalah (bukan salah pola asuh semata) → Kepastian rujukan multidisiplin (Alert Crimson) → Siap menutup Modul 2 di Lesson 2.8 |
-| **Palet Dominan (v1.1 "Teal Kalem")** | Navy `#1A2744` / `#0F1A30` · Teal `#12977A` / `#0E7C64` / `#D5F1E8` · Kidomido Red `#FF5757` / `#E5483F` / `#FFE4E0` · Star Yellow `#FCBF10` / `#FFF2C7` · Slate `#5B6B8F` / `#45557A` / `#E8EBF2` · Alert Crimson `#D93B3B` / `#B82B2B` / `#FDECEC` · Off-white `#F6F7F4` / `#FFFFFF` |
-| **Tipografi** | **Fredoka** (`600`–`700`, `font-variant-numeric: tabular-nums`) untuk angka klinis (`≥2 mgg`, `≥3 bln`, `≥30` vs `<20`), judul era, & slab pill · **Poppins** (`400`–`600`) untuk label matriks, perbandingan 7 dimensi, & sitasi mikro (`24–28px`) |
+| **ID Video & Folder** | `l-2-7` · `videos/l-2-7/` (Output: `public/videos/l-2-7.mp4`, `l-2-7.jpg`, `l-2-7.vtt`) |
+| **Judul & Subjudul** | **Akar Medis Samar di Luar Pencernaan: ISK/Fimosis & Laringomalasia** — *Tiga penyebab medis di luar lambung yang gejalanya kerap menyamar sebagai GTM biasa* |
+| **Sumber MDX & Evidence** | `content/modul-02/02-07-akar-medis-samar-isk-laringomalasia.mdx` · `research/modul-02-evidence.md` (`M2-C07`, `M2-C08`, rujukan silang BBD/konstipasi Lesson 2.6) |
+| **Resolusi & Mesin Render** | `1920×1080` (16:9), `30 fps`, HyperFrames (HTML + CSS + GSAP 3 `window.__timelines`, SVG inline murni) |
+| **Target Durasi** | **~4:24** (`264 detik` termasuk jeda transisi morfik ~0,6–0,9s/scene; kisaran bicara efektif `4:15–4:24`, tepat dalam target `4:15–4:30` & frontmatter `4:15`) |
+| **Jumlah Kata VO & Ritme** | **561 kata** (eksak di `vo-script.txt`), ritme bicara hangat **`~130 WPM`** (`~2,18 kata/detik` + jeda napas antar-scene) |
+| **Jumlah Scene** | **10 Scene** (`s01` s.d. `s10`, 4 Act) |
+| **Arc Emosi** | Kepekaan detektif terhadap sinyal di luar pencernaan (demam tanpa batuk-pilek & napas berbunyi halus) → Terbuka wawasan (ISK bayi `1 bln–1 thn` tanpa nyeri pipis khas) → Sangat menenangkan & anti-panik (fimosis bayi itu fisiologis! Jangan tarik paksa! Lini pertama salep steroid `> 80%`) → Rasional & proporsional membaca laringomalasia + *silent aspiration* (`35,9%` subkelompok tersier `142/395`) → Tegas & jelas (IGD vs Sp.A) → Lega & bangga menuntaskan seluruh Modul 2 (5 Non-Medis + 2 Medis) → Antusias melangkah ke Modul 3 (Lesson 3.1) |
 
-### Daftar Aset SVG & Brand Wajib
+### 1.1 Palet Resmi v1.1 "Teal Kalem" (Exact Hex)
+- **Navy (Panggung Gelap & Teks Utama):** `#1A2744` (`--navy`), `#0F1A30` (`--navy-900`)
+- **Teal (Solusi, Fisiologis/Aman, CTA Tunggal):** `#12977A` (`--teal`), `#0E7C64` (`--teal-700`), `#D5F1E8` (`--teal-100`)
+- **Kidomido Red / Coral (Sorotan Masalah Dosis Terkontrol):** `#FF5757` (`--coral`), `#E5483F` (`--coral-700`), `#FFE4E0` (`--coral-100`)
+- **Star Yellow (Sorotan Data, *Stridor*, Corong `35,9%`):** `#FCBF10` (`--yellow`), `#C99300` (`--yellow-700`), `#FFF2C7` (`--yellow-100`)
+- **Slate (Data Ilmiah, Sitasi, Sekunder):** `#5B6B8F` (`--slate`), `#45557A` (`--slate-700`), `#E8EBF2` (`--slate-100`)
+- **Alert Crimson (KHUSUS Scene `s09` Kapan Harus ke IGD / Dokter):** `#D93B3B` (`--danger`), `#B82B2B` (`--danger-700`), `#FDECEC` (`--danger-100`)
+- **Off-White & Netral:** `#F6F7F4` (`--bg`), `#FFFFFF` (`--surface`), `#F1F0EA` (`--surface-alt`), `#E7E5DD` (garis halus)
 
-> **ATURAN VISUAL KERAS (ZERO TOLERANCE):**
-> **TANPA maskot, TANPA wajah atau karakter manusia, TANPA emoji, dan TANPA garis tepi kiri (*left-border stripe* / bilah aksen vertikal di sisi kiri kartu).** Gunakan kartu penuh sudut membulat (`rx: 20–24px`), border keliling tipis (`1.5–2px`), chip tint-100, serta instrumen geometris (timeline, heksagon, matriks 3×4, 4 roda gigi saling mengunci, meteran durasi, dan roda tim multidisiplin).
+### 1.2 Tipografi & Aturan Visual Keras
+- **Display / Angka Statistik:** `Fredoka` (`600`–`700`, `/public/fonts/Fredoka.woff2`), wajib `font-variant-numeric: tabular-nums` pada seluruh persentase & angka klinis (`60–80%`, `1 bln–1 thn`, `~50%`, `~89%`, `> 80%`, `35,9%`, `142 / 395`, `90,1%`, `42,3%`, `98,3%`, `15–30 detik`).
+- **Body / Label Instrumen / Sitasi Mikro:** `Poppins` (`400`, `500`, `600`). Sitasi mikro (`source_on_screen`) berukuran `23px–26px` dengan rasio kontras ≥ 4.5:1 (WCAG AA).
+- **ATURAN VISUAL KERAS (TIDAK BOLEH DILANGGAR):**
+  1. **TANPA maskot**, **TANPA wajah atau karakter manusia**, **TANPA emoji** di teks maupun ikon.
+  2. **TANPA garis tepi kiri tebal (*left-border stripe*)** pada kartu — gunakan kartu membulat `18–28px`, chip ikon lingkaran tint-100 (`64×64px`), atau *slab pill* miring (`-2deg` s.d. `-3deg`).
+  3. **NOL anatomi genital realistis maupun laring/paru menyeramkan!** Untuk **fimosis** (`s04`–`s05`), gunakan **100% grafik kurva maturasi usia (`~50% → ~89%`), tangga keputusan klinis, dan ikon tangan berpalang larangan tarik paksa** — nol gambar organ genital! Untuk **laringomalasia** (`s06`–`s07`), gunakan **gelombang audio *stridor*, 3 roda gigi sinkron `Hisap–Telan–Napas`, serta corong populasi `395 → 142 (35,9%)` + 3 grafik batang data**.
 
-- **Aset Brand Eksisting (`/public/brand/`):**
-  - `logo-mark.svg` — watermark sudut kanan-atas penutup (`s11`) & thumbnail poster.
-  - `illo-puzzle.svg` — referensi modul keterkaitan lintas-domain (`s02`/`s05`).
-  - `illo-journal.svg` — referensi buku catatan untuk Kuesioner Refleksi (`s09`).
-- **Aset Flat-Vector SVG Kustom Wajib Dibangun (`stroke-linecap: round`, `stroke-linejoin: round`):**
-  1. `prevalence-pills-cloud.svg` — 4 kapsul istilah klinis (*Picky Eater*, *Selective Intake*, *PTFD*, *PFD*) + 3 bar prevalensi konsultasi Pergeline 2025 (`25–45%` umum · `40–70%` kronis · `hingga 80%` neuroperkembangan).
-  2. `evolution-3-eras-track.svg` — rel evolusi 3 stasiun (`Era 1: Chatoor 2001 / DC:0–3` → `Era 2: Kerzner 2015` → `Era 3: Goday PFD 2019`) yang mentransformasi kotak dikotomi terpisah `"Organik | Psikologis"` menjadi cincin terpadu.
-  3. `chatoor-6-hex-ptfd.svg` — klaster 6 heksagon Chatoor (3 tipe utama menyala: *Infantile Anorexia*, *Sensory Food Aversion*, *PTFD*) + grafik perbandingan 3 lengan studi `N = 90` (`PTFD` lonjakan resistensi menelan paling tinggi).
-  4. `kerzner-3x4-matrix.svg` — matriks bersih `3 Perilaku` (*Limited Appetite*, *Selective Intake*, *Fear of Feeding*) × `4 Gaya Pengasuh` (*Responsive*, *Controlling*, *Indulgent*, *Neglectful*) dengan sorotan khusus pada jalur *Indulgent* & *Controlling* + lencana `8 Red Flags`.
-  5. `pfd-4-gears-icf.svg` — 4 roda gigi vektor saling mengunci (Medis Crimson, Nutrisi Star Yellow, Keterampilan Makan Teal, Psikososial Slate) mengelilingi poros tengah Navy **`PFD · WHO ICF`**.
-  6. `pfd-threshold-gauges.svg` — tiga instrumen data `tabular-nums`: garis ambang waktu **`≥ 2 Minggu`** (terbelah `Akut < 3 bln` vs `Kronis ≥ 3 bln`), cincin persentase **`25–50%` Malnutrisi**, dan stopwatch **`> 30 Menit`**.
-  7. `sos-7-dimensions-split.svg` — dua halaman komparasi dua kolom (`Picky Eaters` Teal vs `Problem Feeders` Coral/Crimson) untuk 3 dimensi pertama (`s07`) dan 4 dimensi berikutnya (`s08`) lengkap dengan stempel `"Edukasi Reflektif Non-Diagnostik"`.
-  8. `reflection-3-bands-ui.svg` — miniatur antarmuka 3 pita skor refleksi (Teal Wajar / Kuning Waspada / Crimson Prioritas Evaluasi Klinis).
-  9. `multidisciplinary-hub.svg` — roda kolaborasi 5 disiplin klinis (`Sp.A`, `Ahli Gizi`, `Sp.KFR / Terapis Makan`, `Sp.KGA`, `Psikolog Anak`) mengelilingi ikon perisai anak.
-- **Ikon UI Standar:** **Lucide Icons** (`stroke-width: 2px`, dalam chip tint-100): `GitCommitHorizontal`, `Layers`, `Grid3x3`, `Cog`, `Clock`, `Scale`, `ClipboardList`, `Info`, `Users`, `Stethoscope`, `AlertTriangle`, `ArrowRight`.
+### 1.3 Daftar Aset Brand & Flat-Vector SVG Wajib
+- **Aset Brand Eksisting (`public/brand/`):**
+  - `public/brand/logo-mark.svg` (`s01`, `s10`)
+  - `public/brand/illo-journal.svg` (catatan observasi & Buku KIA di `s08`)
+  - `public/brand/illo-puzzle.svg` & `public/brand/illo-sprout.svg` (rekap tuntas Modul 2 & jembatan Modul 3 Empat Pilar MPASI di `s10`)
+- **Instrumen & Objek Flat-Vector SVG Custom (100% Geometris, `stroke-linecap: round`):**
+  1. `svg-radar-outside-gut`: Radar detektif 3 sektor menyala halus (`Saluran Kemih · ISK`, `Maturasi Alami · Fimosis`, `Jalan Napas · Laringomalasia`) mengelilingi ikon termometer & gelombang napas halus (`s01`).
+  2. `svg-medical-shield`: Perisai medis datar + 3 pill larangan/batas aman Coral-100 (`Jangan Tarik Paksa Kulup`, `Jangan Tunda Demam Tanpa Sebab`, `Jangan Antibiotik Tanpa Resep`) (`s02`).
+  3. `svg-uti-age-split`: Dua kartu kontras ISK — Kiri Coral (`Bayi 1 Bln–1 Thn · Gejala Samar Tanpa Nyeri Pipis`) vs Kanan Slate (`Anak Lebih Besar · Gejala Lokal Jelas`) + pita bawah Teal (`E. coli 60–80% · Urinalisis & Kultur Urine Steril · Cek Anatomi & Konstipasi/BBD ↔ Lesson 2.6`) (`s03`).
+  4. `svg-phimosis-maturation-curve`: Grafik kurva naik bertahap warna Teal menunjukkan retraksi alami kulup berdasarkan usia (`1 thn: ~50%` → `3 thn: ~89%`; sub-catatan `6–7 thn: 8% · 16–18 thn: 1%`) + kartu peringatan larangan tegas Coral `"JANGAN Ditarik Paksa → Robekan · Skar · Parafimosis"` — **100% diagram data, nol anatomi** (`s04`).
+  5. `svg-iaui-phimosis-ladder`: Tangga keputusan klinis IAUI 2022 — Langkah 1 Teal (`Salep Kortikosteroid Resep · > 80% Berhasil`, bukan langsung operasi) → Langkah 2 Yellow/Navy (`Sirkumsisi Kuat: ISK Berulang / Kelainan Saluran Kemih / Gagal Salep / Skar`) + strip Navy kontraindikasi (`Infeksi Lokal Akut · Hipospadia · Buried Penis`) (`s05`).
+  6. `svg-stridor-gears`: Gelombang suara *stridor* (kurva sinus lembut Star Yellow) di atas 3 roda gigi geometris bertaut (`HISAP` · `TELAN` · `NAPAS`) yang melambat pada kasus berat + kartu hijau lega `"Mayoritas Kasus Ringan → Cukup Observasi Berkala"` (`s06`).
+  7. `svg-irace-funnel-bars`: Diagram dua panel adaptasi crisp `<Diagram>` MDX `02-07` — Kiri corong populasi (`395 Pasien Laringomalasia` → sorotan `142 Pasien = 35,9%` rujukan tersier bergejala berulang + stempel tegas `"BUKAN Semua Laringomalasia Ringan!"`); Kanan kartu Navy 3 batang progres (`90,1% Disfungsi Menelan`, `42,3% Aspirasi`, `98,3% Silent Aspiration Tanpa Batuk`) + 3 chip faktor risiko (`Prematur`, `Kejang`, `Celah Laring`) (`s07`).
+  8. `svg-modul2-complete-bridge`: Lencana tuntas Modul 2 (`5 Non-Medis 2.1–2.5` + `2 Medis 2.6–2.7` = `7 Lesson Tuntas`) berpanah menuju kartu preview **Modul 3 · Lesson 3.1: Empat Pilar MPASI WHO & IDAI** (`Timely · Adequate · Safe · Properly Fed`) (`s10`).
+- **Ikon UI (Lucide 2px dalam chip tint-100):** `Radar`, `ShieldCheck`, `Thermometer`, `TrendingUp`, `Ban`, `FileCheck2`, `Wind`, `BarChart3`, `Video`, `Siren`, `Stethoscope`, `CheckCircle2`, `ArrowRight`.
 
-### Panduan Pelafalan Istilah Medis & Inggris
+### 1.4 Panduan Pelafalan Istilah Medis & Inggris (Voice Talent / TTS)
 
-| Istilah | Pelafalan Panduan (Bahasa Indonesia Ramah Telinga) | Catatan |
+| Istilah Tertulis | Pelafalan Ramah Telinga (Indonesia) | Catatan Penekanan |
 | :--- | :--- | :--- |
-| *Picky Eater* | **PI-ki I-ter** | Natural, akrab |
-| *Problem Feeder* | **PRO-blem FI-der** | Netral, jangan bernada stigma |
-| *Selective Intake* | **se-LEK-tif IN-teik** | Pisahkan jelas dari istilah SOS |
-| *Pediatric Feeding Disorder (PFD)* | **pe-di-A-trik FI-ding dis-OR-der · pe-ef-de** | Ucap penuh pertama kali, lalu *pe-ef-de* |
-| *Chatoor* | **sya-TUR** (Irene Chatoor: **ai-RIN sya-TUR**) | Lembut dan natural |
-| *Kerzner* | **KERZ-ner** | Jelas |
-| *Goday* | **GO-dei** | Jelas |
-| *Pergeline* | **PER-zhe-lin** | Lembut |
-| *Infantile Anorexia* | **in-FAN-tail a-no-REK-si-a** | Bedakan secara konteks dari anoreksia remaja |
-| *Sensory Food Aversion* | **SEN-so-ri fud a-VER-syen** | Tenang dan terartikulasi |
-| *Post-Traumatic Feeding Disorder (PTFD)* | **post trau-MA-tik FI-ding dis-OR-der · pe-te-ef-de** | Tenang, empatik |
-| *Limited Appetite / Fear of Feeding* | **LI-mi-ted A-pe-tait** / **fir of FI-ding** | Rapi |
-| *Responsive / Controlling / Indulgent / Neglectful* | **ri-SPON-sif** / **kon-TRO-ling** / **in-DAL-jen** / **ne-GLEKT-ful** | Penekanan lembut di *indulgent* |
-| *WHO ICF* | **we-ha-o i-se-ef** | Konsisten |
-| *SOS Approach* | **es-o-es a-PROUC** | Kay Toomey: **kei TU-mi** |
-| *food jag* | **fud jeg** | Jelas |
-| *disfagia* | **dis-FA-gi-a** | Di VO dipakai istilah ramah "sulit menelan" (on-screen tampil `Disfagia`) |
+| **ISK** | *i-es-ka* | Dieja tegas setelah "Infeksi Saluran Kemih" |
+| **Escherichia coli** | *e-sye-ri-ki-a ko-li* | Mengalir halus, tidak patah |
+| **Urinalisis** | *u-ri-na-li-sis* | Jelas, santai |
+| **IDAI / IAUI** | *i-de-a-i* / *i-a-u-i* | Singkatan baku nasional |
+| **Fimosis / Parafimosis** | *fi-mo-sis* / *pa-ra-fi-mo-sis* | Artikulasi jernih membedakan keduanya |
+| **Fisiologis** | *fi-si-o-lo-gis* | Nada sangat menenangkan ("fisiologis alias normal") |
+| **Kortikosteroid** | *kor-ti-ko-ste-ro-id* | Pelan dan rapi |
+| **Sirkumsisi** | *sir-kum-si-si* | Tenang, objektif |
+| **Hipospadia** | *hi-pos-pa-di-a* | Jelas |
+| **Buried penis** | *be-rid pe-nis* | Ringan, klinis |
+| **Laringomalasia** | *la-ri-ngo-ma-la-si-a* | Teratur tiap suku kata |
+| **Stridor** | *stri-dor* | Tegas lembut, diikuti "bunyi napas bernada tinggi" |
+| **StatPearls** | *stat-perls* | Ringan |
+| **Irace** | *i-ra-se* (konsisten) | Halus |
+| **Silent aspiration** | *sai-lent as-pi-rei-syen* | Sedikit penekanan, langsung diikuti "tanpa batuk" |
+| **THT / IGD / WHO / MPASI** | *te-ha-te* / *i-ge-de* / *we-ha-o* / *em-pe-a-si* | Baku Indonesia |
 
 ---
 
 ## 2. Arahan Suara (TTS / Voice Talent) & Desain Audio
 
-- **Karakter Suara:** Tenang, terstruktur, kredibel, dan sangat empatik — seperti dokter konsultan tumbuh kembang yang merapikan istilah-istilah klinis yang bikin orang tua pusing menjadi peta yang jernih dan memeluk ("ini bukan salah pola asuh semata"). Sapaan konsisten **"Bunda dan Ayah"** dan **"si kecil"**.
-- **Target Mixing & Loudness:** VO **`-14 LUFS`** integrated (`true peak ≤ -1,0 dBTP`); artikulasi konsonan bersih agar istilah Inggris/klinis tidak saling bertumpuk.
-- **Perintah CLI OpenRouter TTS (Siap Copy-Paste):**
+### 2.1 Karakter Suara & Delivery
+- **Persona:** Sangat tenang, hangat, detektif yang membawa kelegaan — terutama pada dua momen yang paling rawan memicu kepanikan orang tua: **fimosis bayi** (`s04`–`s05`, tegaskan penuh ketenangan "Tenang dulu, Bunda dan Ayah — ini fisiologis alias normal!") dan **angka `90,1% / 98,3%` laringomalasia** (`s07`, tekankan penuh empati bahwa angka itu khusus `35,9%` subkelompok rujukan tersier bergejala berulang).
+- **Sapaan Wajib:** **"Bunda dan Ayah"** di audio (`vo-script.txt`) dan **"Bunda/Ayah"** / **"Bunda dan Ayah"** di teks visual; menyebut anak sebagai **"si kecil"**. *(Dilarang keras memakai bentuk "Bun/Ayah", "Bun & Ayah", "Bun dan Ayah", atau "Bun, Ayah".)*
+- **Tempo & Intonasi:** Rata-rata **`~130 WPM`** (`~2,18 kata/detik`), melambat tipis pada `s07` (corong populasi `395 → 142 = 35,9%` sebelum `90,1% / 42,3% / 98,3%`) dan `s09` (pemisahan tegas IGD vs Dokter Spesialis Anak).
+
+### 2.2 Perintah CLI TTS (Siap Copy-Paste — OpenRouter Gemini TTS)
+Pastikan Homebrew PATH aktif sebelum menjalankan perintah di root repo `/Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm`:
 
 ```bash
-PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs --file videos/l-2-7/vo-script.txt --out videos/l-2-7/assets/vo.wav --instructions "Speak in calm, reassuring, authoritative yet warm Indonesian like a pediatric specialist explaining clinical frameworks to parents (Bunda dan Ayah) without triggering panic or guilt. Keep a measured rhythm around 130 words per minute with clear pauses between eras and comparisons. Pronounce medical and English names clearly: Chatoor (sya-TUR), Kerzner (KERZ-ner), Goday (GO-dei), Pergeline (PER-zhe-lin), infantile anorexia (in-FAN-tail a-no-REK-si-a), sensory food aversion, post-traumatic feeding disorder (PTFD), limited appetite, selective intake, fear of feeding, responsive, controlling, indulgent (in-DAL-jen), neglectful, Pediatric Feeding Disorder (PFD), WHO ICF, SOS Approach (es-o-es a-PROUC), picky eaters, problem feeders, food jag. Deliver the non-self-diagnosis disclaimer and SOS non-diagnostic note with gentle clarity, and keep the multidisciplinary doctor section protective and supportive."
+PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" \
+node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs \
+  --file videos/l-2-7/vo-script.txt \
+  --out videos/l-2-7/assets/vo.wav \
+  --instructions "Bahasa Indonesia natural, hangat, sangat menenangkan, dan berwibawa seperti dokter anak ramah berbicara kepada Bunda dan Ayah. Ritme sedang sekitar 130 kata per menit, melambat tipis saat menyebut angka statistik laringomalasia agar proporsional dan anti-panik. Artikulasi jernih pada istilah medis (ISK, Escherichia coli, urinalisis, IAUI, fimosis, fisiologis, parafimosis, kortikosteroid, sirkumsisi, hipospadia, buried penis, laringomalasia, stridor, StatPearls, Irace dibaca i-ra-se, silent aspiration dibaca sai-lent as-pi-rei-syen, THT, MPASI). Jeda halus antar paragraf; nada optimis hangat di penutup Modul 2 menuju Modul 3."
 ```
 
-- **Arahan Musik Bed:**
-  - **Tempo & Nuansa:** `86 BPM`, kunci **D Mayor** (*reflective-structured editorial*), instrumen *soft felt piano*, *warm wooden marimba*, *subtle cello pizzicato*, dan *airy synth pad* hangat.
-  - **Dinamika & Ducking:** Ducking **`-17 dB`** di bawah VO selama bicara; *swell* `+3,5 dB` di pergantian era (`s02`→`s03`, `s04`→`s05`, `s06`→`s07`).
-  - **Modulasi Babak:**
-    - `s01`–`s02`: felt piano lembut (mengurai kebingungan).
-    - `s03`–`s06`: masuk pizzicato halus + marimba presisi (menapaki 3 era evolusi ilmiah secara runtut).
-    - `s07`–`s09`: melodi lebih ringan-komparatif (membantu memindai 7 dimensi SOS dengan tenang).
-    - `s10` (Alert Crimson): pizzicato keluar; *warm cello sustain* yang menenangkan dan protektif.
-    - `s11`: *resolve* D Mayor hangat dan membangkitkan percaya diri.
-- **Katalog SFX Mikro Halus (`≤ -18 dB` relatif VO):**
-  - `sfx_timeline_step.wav` — klik elegan saat berpindah antar era (`s02`–`s05`).
-  - `sfx_gear_click.wav` — bunyi mekanik kayu/halus sangat tipis saat 4 roda gigi PFD mengunci (`s05`).
-  - `sfx_wood_tick.wav` — ketukan mikro saat tiap baris komparasi SOS muncul (`s07`–`s08`).
-  - `sfx_caution_pulse.wav` — denyut rendah protektif saat blok dokter (`s10`).
-  - `sfx_chime_clear.wav` — denting penutup hangat (`s11`).
+### 2.3 Desain Musik Bed (BGM) & SFX Mikro
+- **Musik Bed Utama (`assets/bgm.wav` / `.mp3`):** *Warm Acoustic Marimba, Felt Piano & Soft Ambient Strings* (`90 BPM`, `G Major`) — memberi rasa luas, melegakan, dan rasa pencapaian saat menutup seluruh Modul 2.
+- **Ducking & Dinamika:**
+  - `s01` (`0:00–0:03`): Intro `-11 dB` → *duck* ke **`-17` s.d. `-18 dB`** (`data-volume="0.18"`) selama VO.
+  - `s05→s06` (`2:13`): *Swell* hangat `+2,5 dB` menandai peralihan Bagian Urologi (ISK/Fimosis) ke Bagian Jalan Napas (Laringomalasia).
+  - `s09` (Alert Crimson IGD vs Sp.A): Turun ke *warm steady low piano pad* `-19 dB` (`data-volume="0.14"`) — tegas tanpa horor.
+  - `s10` (Penutup Modul 2 → Modul 3): Instrumen penuh kembali hangat bersemangat di `-15 dB`, lalu *swell* `-10 dB` dan *fade out* bersih pada `1,5` detik terakhir.
+- **Palet SFX Mikro Halus (`-20` s.d. `-24 dB`):** `sfx-radar-ping-soft` (`s01`), `sfx-wood-tick`, `sfx-glass-ping`, `sfx-curve-rise-chime` (kurva alami `50% → 89%` di `s04`), `sfx-gentle-breath-wave` (gelombang *stridor* sangat lembut di `s06`), `sfx-crimson-pulse` (`s09`), `sfx-warm-chime` (`s10`).
 
 ---
 
 ## 3. Naskah VO Lengkap — Director's Read (Beranotasi)
 
-> **Catatan Sinkronisasi:** Seluruh kata yang diucapkan di bawah ini identik 100% (619 kata) dengan plain text di `videos/l-2-7/vo-script.txt`.
+> **Sinkronisasi:** Teks narasi di bawah ini 100% identik kata-per-kata dengan `videos/l-2-7/vo-script.txt` (**561 kata**, `~4:24`; anotasi `[...]` dan bold `**...**` hanya untuk arahan sutradara & *kinetic word-sync*).
 
-### [s01 · 0:00–0:25] Hook Istilah Medis, Prevalensi & Disclaimer Non-Self-Diagnosis *(55 kata)*
-[hangat, akrab] Pernah bingung mendengar istilah **picky eater**, **selective intake**, sampai **PFD**? [jeda 0.3s] [menenangkan] Bunda dan Ayah tidak sendirian. Tinjauan **Pergeline** mencatat **dua puluh lima sampai empat puluh lima persen** anak pernah berkonsultasi dokter soal makan, bahkan lebih tinggi pada penyakit kronis dan gangguan perkembangan saraf. [jernih, tegas lembut] Ingat, materi ini **literasi kesehatan** untuk berdiskusi dengan dokter, **bukan alat mendiagnosis sendiri**.
+### [s01 · 0:00–0:26] Pembuka — Saat Masalahnya di Luar Pencernaan
+[hangat, mengajak menyimak dua potret nyata dengan tenang]
+Bunda dan Ayah, bayangkan bayi delapan bulan menolak makan dua minggu, rewel, dan **demam naik turun** tanpa batuk pilek. [jeda 0.35s] Ada pula bayi enam bulan hanya mau dua teguk lalu terengah dengan **napas berbunyi halus** tanpa batuk. [jeda 0.4s] Di **Lesson 2.7** sebagai penutup **Modul 2**, kita bedah tiga kondisi samar di luar pencernaan: **ISK**, **fimosis**, dan **laringomalasia**.
 
-### [s02 · 0:25–0:40] Peta Evolusi 3 Era — Bukan 3 Penyakit Berbeda *(32 kata)*
-[terstruktur, jernih] Kerangka **Chatoor**, **Kerzner**, dan **Goday** bukanlah tiga penyakit berbeda. Menurut tinjauan Pergeline, ketiganya adalah **evolusi** cara kedokteran memandang kesulitan makan anak, beranjak dari dikotomi lama **organik versus psikologis** menuju **pendekatan transdisipliner utuh**.
+### [s02 · 0:26–0:46] Catatan Medis Penting
+[tenang, jernih, penuh tanggung jawab]
+**Catatan medis penting** dulu. Materi ini **edukatif** agar Bunda dan Ayah peka pada petunjuk samar, **bukan pengganti** Dokter Spesialis Anak, urologi, maupun THT. [jeda 0.35s] [tegas lembut] Jangan **menarik paksa kulup** bayi, jangan menunda evaluasi **demam tanpa sebab jelas**, dan jangan memberi **antibiotik** tanpa resep dokter.
 
-### [s03 · 0:40–1:14] Era 1 — Chatoor (6 Tipe & Studi PTFD `N = 90`) *(74 kata)*
-[tenang, informatif] Era pertama dipelopori **Irene Chatoor** dengan **enam tipe** gangguan makan dini. Tiga tipe tersering adalah **infantile anorexia** saat anak minim sinyal lapar dan lebih asyik bermain; **sensory food aversion** akibat tekstur, bau, rasa, atau suhu; dan **post-traumatic feeding disorder** atau **PTFD** pascatrauma mulut atau tenggorokan seperti tersedak, selang makan, refluks nyeri, atau suap paksa ekstrem. [penekanan data] Studi terkontrol Chatoor pada **sembilan puluh anak** menemukan kelompok PTFD menampilkan resistensi interaksi tertinggi, khususnya **resistensi menelan paling kuat**.
+### [s03 · 0:46–1:21] Bagian 1: ISK Samar pada Bayi 1 Bulan–1 Tahun (IDAI 2015 & IAUI 2022)
+[informatif, teliti, jernih]
+Pertama, **Infeksi Saluran Kemih** atau **ISK**, dengan bakteri tersering **Escherichia coli** **60 sampai 80 persen** menurut **IDAI 2015**. [jeda 0.35s] Berbeda dari anak lebih besar yang mengeluh nyeri pipis, pada bayi **1 bulan sampai 1 tahun** gejalanya **samar**: demam tanpa batuk pilek, nafsu makan turun, cengeng, muntah, diare, kuning, hingga **gagal tumbuh**. [jeda 0.4s] Menurut **IAUI 2022**, diagnosis wajib lewat **urinalisis dan kultur urine steril**, bukan asal kantong tempel, sambil mengevaluasi anatomi saluran kemih dan **konstipasi** seperti di **Lesson 2.6**.
 
-### [s04 · 1:14–1:41] Era 2 — Kerzner (2015): 3 Perilaku × 4 Gaya Pengasuh *(59 kata)*
-[rapi, antusias lembut] Era kedua adalah panduan **Kerzner** di Pediatrics. Kerzner memetakan **tiga perilaku makan utama**: **limited appetite**, termasuk tipe small eater sehat; **selective intake**; dan **fear of feeding**. Ketiganya berinteraksi dengan **empat gaya pengasuh**: **responsive** yang hangat terstruktur, **controlling** yang memaksa, **indulgent** yang selalu menuruti atau membuatkan menu terpisah, dan **neglectful** yang mengabaikan. [penekanan "aha!"] Gaya **indulgent** ternyata sama-sama memperkuat selektivitas seperti **controlling**.
+### [s04 · 1:21–1:50] Bagian 2A: Fimosis Primer Itu Fisiologis — Larangan Keras Tarik Paksa! (IAUI 2022)
+[sangat menenangkan, meredakan kecemasan orang tua]
+Kedua, **fimosis** pada bayi laki-laki. **Tenang dulu**, Bunda dan Ayah. Menurut Panduan **IAUI 2022**, fimosis primer tanpa bekas luka pada bayi bersifat **fisiologis alias normal**: retraksi alami baru terjadi sekitar **50 persen** di usia **1 tahun** dan naik menjadi **89 persen** di usia **3 tahun**. [jeda 0.4s] [penekanan tegas namun lembut] **Jangan pernah menarik paksa kulup** tanpa keluhan, karena berisiko merobek jaringan, memicu bekas luka, hingga kegawatan **parafimosis**.
 
-### [s05 · 1:41–2:06] Era 3 — Konsensus Modern PFD (Goday 2019): 4 Roda Gigi Domain *(55 kata)*
-[mantap, menyatukan] Era ketiga adalah konsensus modern **Pediatric Feeding Disorder** atau **PFD** dari **Goday** berbasis WHO ICF. PFD memandang kesulitan makan sebagai **empat roda gigi saling terhubung**: domain **medis**, **nutrisi**, **keterampilan makan**, dan **psikososial**. Gangguan di satu roda menarik roda lain bila dibiarkan. Definisi ini juga tegas membedakan PFD dari gangguan citra tubuh remaja maupun variasi budaya.
+### [s05 · 1:50–2:14] Bagian 2B: Salep Steroid Lini Pertama (`> 80%`) & Kapan Sirkumsisi? (IAUI 2022)
+[terstruktur, objektif, menenangkan]
+Bila fimosis primer berkeluhan, lini pertama menurut **IAUI 2022** **bukan langsung operasi**, melainkan **salep kortikosteroid** resep dokter dengan keberhasilan **lebih dari 80 persen**. [jeda 0.35s] **Sirkumsisi direkomendasikan kuat** jika disertai **ISK berulang** atau kelainan saluran kemih, gagal salep, atau bekas luka, kecuali ada kontraindikasi seperti **infeksi lokal akut**, **hipospadia**, atau **buried penis**.
 
-### [s06 · 2:06–2:35] Ambang Waktu & Beban Klinis PFD (Goday 2019) *(62 kata)*
-[artikulasi presisi] Dokter menegakkan PFD bila gangguan asupan oral tidak sesuai usia terjadi **setiap hari minimal dua minggu** terkait minimal satu dari empat domain tadi. Di bawah **tiga bulan** disebut **akut**, **tiga bulan atau lebih** disebut **kronis**. Konsensus Goday mencatat **malnutrisi** mengenai **dua puluh lima sampai lima puluh persen** anak PFD, dan makan rutin **lebih dari tiga puluh menit** menandai asupan oral tidak efisien.
+### [s06 · 2:14–2:42] Bagian 3A: Laringomalasia & Koordinasi Hisap–Telan–Napas (StatPearls 2024)
+[hangat, menjelaskan mekanisme jalan napas secara tenang]
+Ketiga, **laringomalasia** di jalan napas atas, penyebab tersering **stridor** atau bunyi napas bernada tinggi pada bayi akibat jaringan di atas pita suara masih lunak. [jeda 0.35s] [melegakan] Menurut **StatPearls 2024**, **mayoritas kasus ringan terisolasi cukup observasi berkala**. [jeda 0.35s] Namun pada kasus berat, kerja napas naik tajam, kalori terkuras, dan koordinasi **hisap, telan, serta napas** terganggu sehingga bayi cepat lelah lalu memilih bernapas dibanding makan.
 
-### [s07 · 2:35–3:16] Pengantar SOS Approach (Non-Diagnostik!) & 3 Beda Awal *(89 kata)*
-[jelas, kalibrasi jujur] Di luar klasifikasi medis, ada panduan **SOS Approach** dari dokter Kay Toomey. **Dua hal wajib dijaga**: SOS adalah **kerangka edukasi reflektif non-diagnostik**, bukan diagnosis medis resmi; dan SOS membandingkan **picky eaters** dengan **problem feeders**, sedangkan selective intake istilah Kerzner. [jeda 0.4s] [komparatif rapi] Tiga beda awalnya: picky eaters umumnya menerima **tiga puluh jenis makanan atau lebih**, problem feeders **kurang dari dua puluh jenis**. Pascabosan atau **food jag**, picky eaters kembali setelah jeda **dua minggu**, daftar problem feeders terus menyusut. Bertemu makanan baru, picky eaters masih menoleransi di piring, problem feeders **menangis atau panik**.
+### [s07 · 2:42–3:17] Bagian 3B: Kalibrasi Proporsional Studi Irace 2019 (`35,9%` Subkelompok Tersier)
+[ritme sedikit melambat, sangat jernih dan anti-panik]
+Mari baca studi **Irace 2019** secara **proporsional** agar tidak panik. Di rumah sakit rujukan tersier, dari **395 pasien** laringomalasia, hanya **35,9 persen** atau **142 pasien** yang punya keluhan napas dan makan berulang hingga dirujuk uji menelan. [jeda 0.4s] **Khusus di subkelompok itulah** ditemukan **90,1 persen** disfungsi menelan, **42,3 persen** aspirasi, dan **98,3 persen** di antaranya **silent aspiration** tanpa batuk, dengan risiko lebih tinggi bila **prematur**, **kejang**, atau **celah laring**. [jeda 0.4s] [penekanan menenangkan] Ingat, itu **bukan angka semua bayi laringomalasia ringan**.
 
-### [s08 · 3:16–3:44] 4 Beda Lanjutan SOS Approach *(61 kata)*
-[tempo ajeg, mudah dipindai] Empat beda berikutnya: picky eaters makan minimal satu jenis di mayoritas kategori gizi dan tekstur, problem feeders **menolak seluruh satu kategori**. Picky eaters tetap semeja dengan keluarga, problem feeders sering **terpisah menu, waktu, atau ruang**. Picky eaters butuh **dua puluh sampai dua puluh lima** langkah belajar, problem feeders **lebih dari dua puluh lima** langkah, dengan keluhan persisten **di atas dua tahun**.
+### [s08 · 3:17–3:34] Observasi Tenang di Rumah & Bekal Kontrol
+[praktis, suportif, membumi]
+Di rumah, catat **demam tanpa batuk pilek** dan popok basah, bersihkan genital lembut dari luar **tanpa menarik kulup**, rekam **video 15 sampai 30 detik** stridor atau saat bayi cepat lelah makan, dan bawa **Buku KIA**.
 
-### [s09 · 3:44–3:57] Cara Pakai Kuesioner Refleksi Tanpa Rasa Bersalah *(28 kata)*
-[hangat, memeluk] Di bacaan di bawah, Bunda dan Ayah bisa mengisi **kuesioner refleksi tujuh indikator SOS** itu dengan tenang, bukan menyalahkan diri, karena kondisi berat **bukan salah pola asuh semata**.
+### [s09 · 3:34–4:04] Kapan Harus ke IGD / Dokter Spesialis Anak? (Alert Crimson)
+[waspada tegas namun anti-panik, bedakan jelas IGD vs jadwal Sp.A]
+**Segera ke IGD** jika kulup terjepit tak bisa kembali alias **parafimosis**, atau tampak **tarikan cekungan dada dan leher**, napas cepat berat, serta **bibir kebiruan**. [jeda 0.4s] Ke **Dokter Spesialis Anak** bila bayi di bawah 1 tahun demam tanpa sebab jelas disertai GTM, cengeng hebat, muntah, diare, atau berat badan turun; kulup menggelembung, bengkak merah, atau **ISK berulang**; maupun stridor disertai **cepat lelah makan** dan **napas basah**.
 
-### [s10 · 3:57–4:30] Kapan Harus ke Dokter & Tim Multidisiplin (Alert Crimson) *(72 kata)*
-[serius, protektif, mendukung] **Segera konsultasi dokter spesialis anak**, yang dapat menggandeng **ahli gizi, terapis makan, dokter gigi anak, atau psikolog**, bila gangguan asupan terjadi **setiap hari minimal dua minggu** apalagi **tiga bulan**; muncul satu dari **delapan tanda bahaya Kerzner** seperti sulit menelan, tersedak berulang, nyeri makan, telat tumbuh kembang, gagal tumbuh, fiksasi ekstrem, praktik membahayakan, atau muntah antisipatif; makan rutin **lebih dari tiga puluh menit**; atau ragam **kurang dari dua puluh jenis** dengan distres hebat.
-
-### [s11 · 4:30–4:45] Penutup & Jembatan ke Lesson 2.8 *(32 kata)*
-[tenang, optimis] Peta klinis ini membantu kita tahu kapan **menata di rumah** dan kapan **merangkul tim ahli**. Lanjutkan ke refleksi dan kuis di bawah, lalu kita tutup Modul dua di **Lesson dua titik delapan**.
+### [s10 · 4:04–4:24] Modul 2 Tuntas → Jembatan ke Modul 3 (Lesson 3.1)
+[hangat, bangga, menyemangati melangkah ke Modul 3]
+**Selamat, Bunda dan Ayah!** **Modul 2 telah tuntas**: lima akar non-medis ditambah dua skrining medis anti-panik. [jeda 0.35s] Kini kita siap membangun fondasi pencegahannya di **Modul 3, Lesson 3.1: Empat Pilar MPASI WHO dan IDAI**. Yuk lengkapi ceklis observasi dan kuis penutup di bawah!
 
 ---
 
-## 4. Shot Sheet & Koreografi Visual Scene-by-Scene (`s01`–`s11`)
+## 4. Shot Sheet & Koreografi Visual Scene-by-Scene (`s01`–`s10`)
 
-> **Kontrak Permukaan (Alternating Surface Rhythm):**
-> `s01` Dark Navy → `s02` Off-white → `s03` Dark Navy → `s04` Off-white → `s05` Color-block Deep Teal → `s06` Dark Navy → `s07` Off-white → `s08` Color-block Slate → `s09` Off-white → `s10` Alert Crimson → `s11` Dark Navy. *(0 permukaan berurutan sama, ≥2 lapis per scene, 0 left-border stripe, 0 fade-slide generik).*
-
----
-
-### Scene `s01` — Hook Istilah Medis, Prevalensi & Disclaimer Non-Self-Diagnosis
-- **Timing & Act:** `0:00–0:25` (`25s`) · Act 1: Menenangkan Kebingungan Istilah
-- **Stage & Layer Permukaan:**
-  - Lapis 1: **Deep Navy** `#0F1A30`.
-  - Lapis 2: Radial mesh **Teal** `#12977A` (`opacity 0.16`) di kanan + **Star Yellow** `#FCBF10` (`opacity 0.10`) di kiri + garis orbit halus `#1A2744`.
-- **Komposisi Layar (`1920×1080`, safe area `120px/80px`):**
-  - Teks hantu latar: `02.7 · PFD` (`Fredoka 700`, `240px`, `#FFFFFF`, `opacity 0.06`).
-  - Atas (`y: 120`): badge `MODUL 2 · LESSON 2.7` + 4 pill istilah miring lembut (`Picky Eater`, `Selective Intake`, `PTFD`, `PFD`) merapat rapi di bawah judul **`Klasifikasi Klinis & PFD`**.
-  - Tengah (`y: 440–760`): `prevalence-pills-cloud.svg` — 3 bar prevalensi konsultasi anak Pergeline 2025: **`25–45%`** (Anak umum · Teal), **`40–70%`** (Penyakit kronis · Star Yellow), **`Hingga 80%`** (Gangguan perkembangan saraf · Coral).
-  - Bawah (`y: 845`): strip disclaimer tegas `#1A2744` (border keliling `1.5px` `#5B6B8F`, `rx: 18px`, nol left-border stripe) + chip Lucide `Stethoscope`: **`Literasi kesehatan untuk diskusi dengan dokter — BUKAN alat self-diagnosis`**.
-- **Visual Hero:** 4 pill istilah yang awalnya sedikit tersebar miring langsung tersusun sejajar tenang saat bar `25–45%` muncul.
+### `s01` — Pembuka: Saat Masalahnya di Luar Pencernaan
+- **Timing & Durasi + Act/Beat:** `0:00–0:26` (`26s`) · Act 1: Memperluas Radar Detektif · Beat: Dua skenario samar di luar lambung → 3 topik penutup Modul 2 (`ISK`, `Fimosis`, `Laringomalasia`).
+- **Stage & Layer Permukaan:** Base **Navy-900 `#0F1A30`** + Lapis 2 lingkaran radar halus Teal `#12977A` (`opacity: 0.14`) & Star Yellow `#FCBF10` (`opacity: 0.12`) + Lapis 3 dot-grid `opacity: 0.06`.
+- **Komposisi Layar (`1920×1080`, safe area `120px/88px`):** Teks hantu `"02.7 · SAMAR"` (`Fredoka 700 250px`, `opacity: 0.06`). Logo mark KidoMido (`44×44px`) di pojok kanan-atas. Tengah: `svg-radar-outside-gut` — dua kartu skenario melayang di atas, lalu 3 chip sektor (`ISK`, `Fimosis`, `Laringomalasia`) terkunci di bawah *slab pill* miring `-2deg` Teal `"LESSON 2.7 · PENUTUP MODUL 2"`.
+- **Visual Hero:** Objek flat-vector termometer naik-turun (`Demam Tanpa Batuk/Pilek`) + gelombang suara lembut (`Napas Berbunyi Halus`) + radar menyapu 3 titik sektor. **Nol wajah manusia/maskot/emoji.**
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"picky eater, selective intake, sampai PFD"* → 4 pill istilah muncul berurutan (`stagger 0.25s`).
-  - Saat VO: *"dua puluh lima sampai empat puluh lima persen anak pernah berkonsultasi... penyakit kronis dan gangguan perkembangan saraf"* → 3 bar prevalensi memanjang halus (`25–45%`, `40–70%`, `80%`).
-  - Saat VO: *"literasi kesehatan... bukan alat mendiagnosis sendiri"* → Strip disclaimer bawah menyala dengan badge **`≠ Self-Diagnosis`**.
-- **Sitasi Mikro (`source_on_screen`):** `Sumber: Pergeline et al., Children (Basel) 2025 (PMC11941252; narrative review 36 artikel utama 1980–2025)` (`Poppins 24px`, `#D5F1E8`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Drift mikro `scale 1.00→1.03`. **Transisi keluar (`24.2s–25.0s`):** 4 pill istilah di atas menyatu menjadi satu garis rel horizontal yang membuka kanvas terang Off-white `s02`.
-- **Cue Musik & SFX:** Felt piano `86 BPM` lembut; `sfx_wood_tick` pada 3 bar prevalensi; `sfx_soft_whoosh` ke `s02`.
+  - `0:01` Saat VO: *"...bayi delapan bulan... demam naik turun tanpa batuk pilek."* → Kartu skenario 1 (chip Coral `Thermometer`) muncul kiri.
+  - `0:09` Saat VO: *"...bayi enam bulan... napas berbunyi halus tanpa batuk."* → Kartu skenario 2 (chip Yellow `Wind`) muncul kanan.
+  - `0:17` Saat VO: *"Di Lesson 2.7 sebagai penutup Modul 2... ISK, fimosis, dan laringomalasia."* → Garis radar memindai dan menyalakan 3 pill besar putih di bagian bawah.
+- **Sitasi Mikro di Layar (`source_on_screen`):** `—` (Pembuka Lesson 2.7 · Penutup Modul 2).
+- **Gerak Kamera & Transisi Morfik:** Drift halus `scale 1.0 → 1.03`. **Transisi keluar (`0:25.2`):** Lingkaran radar luar meluas cepat (*radial radar iris wipe*) menjadi panggung terang **Off-white `#F6F7F4`** untuk `s02`.
+- **Cue Musik & SFX:** BGM `-11 dB` → *duck* `-17 dB`; `sfx-radar-ping-soft` saat 3 sektor terkunci; `sfx-soft-whoosh` keluar.
 
----
-
-### Scene `s02` — Peta Evolusi 3 Era (Bukan 3 Penyakit Berbeda)
-- **Timing & Act:** `0:25–0:40` (`15s`) · Act 1: Kerangka Besar Sejarah Klinis
-- **Stage & Layer Permukaan:**
-  - Lapis 1: **Off-white** `#F6F7F4`.
-  - Lapis 2: Dot-grid halus **Slate Tint** `#E8EBF2` + rel garis horizontal Navy `#1A2744` (`stroke 4px`).
-- **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `EVOLUSI` (`Fredoka 700`, `250px`, `#1A2744`, `opacity 0.06`).
-  - Atas: slab pill miring `-2deg` Teal `#12977A` teks putih: **`BUKAN 3 PENYAKIT BERBEDA · GARIS EVOLUSI MEDIS`**.
-  - Tengah (`y: 350–740`): `evolution-3-eras-track.svg` — 3 kartu stasiun terhubung panah progresif (`480×310px`, `rx: 22px`, border keliling `2px`, nol left-border stripe):
-    - **1. Era Chatoor** (`2001 / DC:0–3`, aksen Slate) — *6 Tipe & Studi PTFD*
-    - **2. Era Kerzner** (`2015 · Pediatrics`, aksen Star Yellow) — *3 Perilaku × 4 Gaya*
-    - **3. Konsensus Goday** (`2019 · PFD`, aksen Teal) — *4 Domain Transdisipliner*
-  - Bawah: pill transisi kecil `"Dikotomi Lama (Organik vs Psikologis)"` dicoret lembut → panah ke `"Visi Transdisipliner Utuh"`.
-- **Visual Hero:** `evolution-3-eras-track.svg` dengan titik node menyala berurutan dari kiri ke kanan.
+### `s02` — Catatan Medis Penting
+- **Timing & Durasi + Act/Beat:** `0:26–0:46` (`20s`) · Act 1 · Beat: Disclaimer edukatif + 3 larangan/batas aman keras (jangan tarik paksa kulup, jangan tunda demam tanpa sebab, jangan antibiotik mandiri).
+- **Stage & Layer Permukaan:** Base **Off-white `#F6F7F4`** + Lapis 2 dot-grid Slate `#E8EBF2` + Lapis 3 halo Teal-100 `#D5F1E8`.
+- **Komposisi Layar:** Teks hantu `"AMAN"` (`Fredoka 700 320px`, `#1A2744`, `opacity: 0.05`). Kartu putih tunggal (`1480px`, `rx: 28px`, **TANPA left-border stripe**) berisi chip `ShieldCheck` Teal + 3 pill batas aman Coral-100 di baris bawah (`Jangan Tarik Paksa Kulup`, `Jangan Tunda Demam Tanpa Sebab`, `Jangan Antibiotik Tanpa Resep`).
+- **Visual Hero:** `svg-medical-shield` — perisai medis datar + 3 chip ikon `Ban` Coral rapi Lucide 2px.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"Chatoor, Kerzner, dan Goday bukanlah tiga penyakit berbeda"* → 3 stasiun menyala berurutan (`stagger 0.25s`).
-  - Saat VO: *"dikotomi lama organik versus psikologis menuju pendekatan transdisipliner utuh"* → Pill bawah menampilkan pergeseran dari terpisah menjadi menyatu.
-- **Sitasi Mikro (`source_on_screen`):** `Sumber: Pergeline et al., Children 2025 (PMC11941252)` (`Poppins 24px`, `#45557A`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Drift ke kartu kiri (`Era Chatoor`). **Transisi keluar (`39.2s–40.0s`):** kartu `1. Era Chatoor` membesar (*zoom-dive*) dan membelah jadi 6 ubin heksagonal di atas panggung gelap Navy `s03`.
-- **Cue Musik & SFX:** `sfx_timeline_step` pada 3 era; `sfx_soft_whoosh` ke `s03`.
+  - `0:26` Saat VO: *"Catatan medis penting dulu."* → *Slab pill* Navy miring `-2deg` `"CATATAN MEDIS PENTING"` + chip `"Sp.A · Urologi · THT-KL"`.
+  - `0:35` Saat VO: *"Jangan menarik paksa kulup bayi, jangan menunda evaluasi demam tanpa sebab jelas, dan jangan memberi antibiotik..."* → Ketiga pill Coral-100 masuk beruntun (`stagger 0.4s`).
+- **Sitasi Mikro di Layar (`source_on_screen`):** `Catatan Edukasi Klinis · Pemeriksaan langsung oleh Sp.A, Urologi, atau THT-KL` (`Poppins 500 24px`, `#5B6B8F`).
+- **Gerak Kamera & Transisi Morfik:** Drift vertikal halus `y: 0 → -12px`. **Transisi keluar (`0:45.2`):** Kartu terbelah vertikal membuka dua kolom perbandingan gelap (*split curtain morph*) **Navy `#1A2744`** untuk `s03`.
+- **Cue Musik & SFX:** BGM `-18 dB`; `sfx-glass-ping` perisai; `sfx-soft-whoosh` keluar.
 
----
-
-### Scene `s03` — Era 1: Chatoor (6 Tipe & Studi PTFD `N = 90`)
-- **Timing & Act:** `0:40–1:14` (`34s`) · Act 2: Evolusi Kerangka Klinis
-- **Stage & Layer Permukaan:**
-  - Lapis 1: **Navy** `#1A2744`.
-  - Lapis 2: Glow halus **Coral** `#FF5757` (`opacity 0.14`) di kanan + pola sarang lebah geometris sangat tipis `#5B6B8F` (`opacity 0.14`).
-- **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `CHATOOR` (`Fredoka 700`, `220px`, `#FFFFFF`, `opacity 0.06`).
-  - Header pill miring `-2deg` Star Yellow `#FCBF10` teks `#1A2744`: **`ERA 1 · IRENE CHATOOR (6 TIPE & STUDI PTFD 2001)`**.
-  - **Sisi Kiri (`840px`) — `chatoor-6-hex-ptfd.svg` (6 Heksagon):** 3 heksagon belakang warna Slate lembut (state regulation, caregiver reciprocity, concurrent medical) + **3 heksagon depan menyala terang**:
-    1. **`Infantile Anorexia`** (Teal) — *Minim sinyal lapar, lebih asyik bermain*.
-    2. **`Sensory Food Aversion`** (Star Yellow) — *Tolak konsisten karena tekstur/bau/rasa/suhu*.
-    3. **`PTFD (Post-Traumatic)`** (Coral `#FF5757`) — *Pascatrauma mulut/tenggorokan: tersedak, selang, refluks nyeri, suap paksa*.
-  - **Sisi Kanan (`740px`) — Panel Data Studi `Chatoor et al. (2001)` (`#0F1A30`, border keliling `1.8px` `#FF5757`, `rx: 22px`):**
-    - Metadata: **`N = 90` anak (`6–32 bln`)** · 30 PTFD / 30 IA / 30 Kontrol · Video makan 20 mnt.
-    - 3 batang perbandingan vertikal: `Kontrol` (rendah) · `Infantile Anorexia` (sedang) · **`PTFD`** (tertinggi, Coral menyala) dengan callout **`Resistensi Menelan Paling Kuat`**.
-- **Visual Hero:** `chatoor-6-hex-ptfd.svg` — heksagon `PTFD` terhubung garis sorot langsung ke batang tertinggi di grafik kanan.
+### `s03` — Bagian 1: ISK Samar pada Bayi 1 Bulan–1 Tahun (IDAI 2015 & IAUI 2022)
+- **Timing & Durasi + Act/Beat:** `0:46–1:21` (`35s`) · Act 2: Saluran Kemih & Fimosis · Beat: *E. coli* `60–80%`, beda gejala bayi `1 bln–1 thn` (samar) vs anak lebih besar, & konfirmasi urinalisis/kultur urine steril + cek anatomi & konstipasi/BBD (rujuk balik Lesson 2.6).
+- **Stage & Layer Permukaan:** Base **Navy `#1A2744`** + Lapis 2 split aura kiri Coral `#FF5757` (`opacity: 0.16`) & kanan Slate `#5B6B8F` (`opacity: 0.18`) + Lapis 3 dot-grid halus.
+- **Komposisi Layar:** Teks hantu `"ISK BAYI"` (`Fredoka 700 260px`, `opacity: 0.06`). Atas: badge pill `E. coli · 60–80% Kasus ISK Anak (IDAI 2015)`. Tengah 2 kolom (`790px` per kolom, `rx: 22px`, zero left-border stripe): Kiri (`Bayi 1 Bln–1 Thn · Gejala Samar`), Kanan (`Anak Lebih Besar · Gejala Lokal Jelas`). Bawah penuh: pita Teal-100/Putih `"Konfirmasi: Urinalisis & Kultur Urine Steril (Bukan Kantong Tempel) · Cek Anatomi & Konstipasi/BBD ↔ Lesson 2.6"`.
+- **Visual Hero:** `svg-uti-age-split` — di Kartu Kiri 6 pill gejala samar (`Demam Tanpa Batuk/Pilek`, `Nafsu Makan Turun / GTM`, `Cengeng`, `Muntah & Diare`, `Tampak Kuning`, `BB Turun / Gagal Tumbuh`) + label `"Tanpa Nyeri Pipis Khas"`; di Kartu Kanan chip redup `"Nyeri Pipis · Sering BAK · Nyeri Pinggang"`.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"infantile anorexia"* → Heksagon 1 menyala.
-  - Saat VO: *"sensory food aversion"* → Heksagon 2 menyala.
-  - Saat VO: *"post-traumatic feeding disorder atau PTFD pascatrauma..."* → Heksagon 3 menyala Coral + 4 chip pemicu trauma muncul singkat.
-  - Saat VO: *"sembilan puluh anak... resistensi interaksi tertinggi, khususnya resistensi menelan paling kuat"* → Panel kanan tergambar, batang `PTFD` melesat paling tinggi dengan badge **`Most Resistance to Swallowing`**.
-- **Sitasi Mikro (`source_on_screen`):** `Sumber: Chatoor et al., JAACAP 2001 (PMID 11349705; N = 90, 6–32 bln); Pergeline et al., 2025` (`Poppins 24px`, `#D5F1E8`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Pan perlahan dari heksagon kiri ke panel studi kanan. **Transisi keluar (`1:13.2–1:14.0`):** tiga heksagon utama merata menjadi 3 kolom kepala tabel matriks di atas kanvas terang Off-white `s04`.
-- **Cue Musik & SFX:** Pizzicato halus masuk; `sfx_wood_tick` pada 3 tipe utama; `sfx_timeline_step` ke `s04`.
+  - `0:48` Saat VO: *"...Escherichia coli 60 sampai 80 persen menurut IDAI 2015."* → Badge atas `60–80%` *pop* (`tabular-nums`).
+  - `0:55` Saat VO: *"...pada bayi 1 bulan sampai 1 tahun gejalanya samar..."* → Kartu Kiri menyala terang, 6 pill gejala muncul berurutan tepat saat disebut VO.
+  - `1:09` Saat VO: *"Menurut IAUI 2022, diagnosis wajib lewat urinalisis dan kultur urine steril, bukan asal kantong tempel... konstipasi seperti di Lesson 2.6."* → Pita bawah menyala Teal dengan tabung steril tercentang vs kantong tempel dicoret halus + badge `"↔ Lesson 2.6"`.
+- **Sitasi Mikro di Layar (`source_on_screen`):** `Sumber: IDAI — Pardede (2015) · Panduan Urologi Pediatrik IAUI Edisi 4 (2022, Bab 7)` (`Poppins 500 24px`, `#D5F1E8`).
+- **Gerak Kamera & Transisi Morfik:** Drift tenang ke pita bawah. **Transisi keluar (`1:20.0`):** Chip `"Cek Anatomi"` membesar menjadi halo terang Teal (*circle bloom wipe*) membuka **Off-white `#F6F7F4`** untuk `s04`.
+- **Cue Musik & SFX:** BGM `-17 dB`; `sfx-wood-tick` pada pill gejala; `sfx-glass-ping` pada pita kultur steril.
 
----
-
-### Scene `s04` — Era 2: Kerzner (2015) — 3 Perilaku × 4 Gaya Pengasuh
-- **Timing & Act:** `1:14–1:41` (`27s`) · Act 2: Interaksi Anak & Gaya Pengasuh
-- **Stage & Layer Permukaan:**
-  - Lapis 1: **Off-white** `#F6F7F4`.
-  - Lapis 2: Grid matriks presisi `#E8EBF2` + highlight lembut `#FFF2C7` di area interaksi.
-- **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `3 × 4` (`Fredoka 700 tabular-nums`, `290px`, `#1A2744`, `opacity 0.06`).
-  - Header pill miring `-2deg` Navy `#1A2744` teks `#FCBF10`: **`ERA 2 · KERZNER ET AL. (2015) — 3 PERILAKU × 4 GAYA`**.
-  - `kerzner-3x4-matrix.svg` memenuhi tengah layar (`1580×610px`, border keliling rapi, nol left-border stripe):
-    - **3 Kolom Atas (Perilaku Anak):** `1. Limited Appetite` *(+ small eater sehat)* · `2. Selective Intake` · `3. Fear of Feeding`.
-    - **4 Baris Kiri (Gaya Pengasuh):**
-      - **`Responsive`** (chip Teal `#12977A` — *Hangat & terstruktur ✓*)
-      - **`Controlling`** (chip Coral `#FF5757` — *Memaksa / mengancam*)
-      - **`Indulgent`** (chip Star Yellow `#FCBF10` — *Selalu buatkan menu terpisah/turuti*)
-      - **`Neglectful`** (chip Slate `#5B6B8F` — *Mengabaikan isyarat makan*)
-    - **Sorotan Kinetik Tengah:** tanda `≈` menyala menghubungkan baris **`Indulgent`** dan **`Controlling`** → label tegas: **`Sama-Sama Memperkuat Selektivitas!`**.
-    - Pojok kanan-bawah grid: badge Slate-Crimson **`+ 8 Red Flags Organik & Perilaku`**.
-- **Visual Hero:** `kerzner-3x4-matrix.svg` yang memperlihatkan bahwa meja makan adalah interaksi dua arah, bukan anak sendirian.
+### `s04` — Bagian 2A: Fimosis Primer Itu Fisiologis — Larangan Keras Tarik Paksa! (IAUI 2022)
+- **Timing & Durasi + Act/Beat:** `1:21–1:50` (`29s`) · Act 2 · Beat: Meredakan kepanikan orang tua lewat kurva retraksi alami (`~50% → ~89%`) & larangan keras menarik paksa kulup (risiko robekan, skar & parafimosis).
+- **Stage & Layer Permukaan:** Base **Off-white `#F6F7F4`** + Lapis 2 halo lembut Teal-100 `#D5F1E8` (`opacity: 0.6`, kiri) + Lapis 3 garis grafik bersih `#E7E5DD`.
+- **Komposisi Layar:** Teks hantu `"FISIOLOGIS"` (`Fredoka 700 220px`, `#1A2744`, `opacity: 0.05`). Kiri (`56%`): grafik kurva maturasi alami `svg-phimosis-maturation-curve` (**100% data geometris, nol gambar organ genital!**). Kanan (`40%`): kartu peringatan rapi putih-coral (zero left-border stripe) dengan chip `Ban` Coral.
+- **Visual Hero:**
+  - Kiri: *Slab pill* miring `-2deg` Teal `"FIMOSIS PRIMER = FISIOLOGIS (NORMAL)"` di atas grafik kurva mulus Teal naik: titik **`Usia 1 Thn ≈ 50%`** → titik **`Usia 3 Thn ≈ 89%`** dapat ditarik alami (catatan mikro: `6–7 thn: 8% · 16–18 thn: 1%`).
+  - Kanan: Kartu `"JANGAN DITARIK PAKSA!"` + 3 anak panah risiko bertingkat: `Robekan Jaringan` → `Bekas Luka (Fimosis Sekunder)` → `Kegawatan Parafimosis`.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"limited appetite... selective intake; dan fear of feeding"* → 3 kolom atas menyala berurutan.
-  - Saat VO: *"responsive... controlling... indulgent... neglectful"* → 4 baris kiri pop-in berurutan dengan warna kode masing-masing.
-  - Saat VO: *"Gaya indulgent ternyata sama-sama memperkuat selektivitas seperti controlling"* → Sorotan Star Yellow + Coral mengaitkan baris `Indulgent` & `Controlling` dengan tanda `≈`.
-- **Sitasi Mikro (`source_on_screen`):** `Sumber: Kerzner et al., Pediatrics 2015; 135(2):344–353 (PMID 25560449)` (`Poppins 24px`, `#45557A`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Drift vertikal halus mengikuti 4 baris gaya. **Transisi keluar (`1:40.2–1:41.0`):** empat chip baris gaya berputar mengelilingi titik tengah dan bermorfosis menjadi **4 roda gigi saling mengunci** di atas Color-block Deep Teal `s05`.
-- **Cue Musik & SFX:** `sfx_wood_tick` pada 4 gaya pengasuh; `sfx_gear_click` saat 4 roda gigi terkunci masuk `s05`.
+  - `1:23` Saat VO: *"Tenang dulu, Bunda dan Ayah. Menurut Panduan IAUI 2022, fimosis primer... bersifat fisiologis alias normal..."* → *Slab pill* Teal jatuh menenangkan.
+  - `1:31` Saat VO: *"...sekitar 50 persen di usia 1 tahun dan naik menjadi 89 persen di usia 3 tahun."* → Garis kurva SVG menggambar naik (`strokeDashoffset → 0`), angka `50%` lalu `89%` (`tabular-nums`) menyala.
+  - `1:39` Saat VO: *"Jangan pernah menarik paksa kulup tanpa keluhan... bekas luka, hingga kegawatan parafimosis."* → Kartu kanan masuk mantap dengan 3 risiko berurutan.
+- **Sitasi Mikro di Layar (`source_on_screen`):** `Sumber: Panduan Tatalaksana Urologi Pediatrik IAUI Edisi 4 (2022, Bab 16)` (`Poppins 500 24px`, `#45557A`).
+- **Gerak Kamera & Transisi Morfik:** Pan lembut mengikuti kurva naik lalu ke kartu kanan. **Transisi keluar (`1:49.0`):** Garis kurva datar memanjang menjadi anak tangga horizontal (*staircase wipe*) masuk ke panggung **Slate `#45557A`** untuk `s05`.
+- **Cue Musik & SFX:** BGM `-17 dB` hangat; `sfx-curve-rise-chime` saat kurva `50% → 89%` naik; `sfx-wood-tick` pada kartu peringatan.
 
----
-
-### Scene `s05` — Era 3: Konsensus Modern PFD (Goday 2019) — 4 Roda Gigi Domain
-- **Timing & Act:** `1:41–2:06` (`25s`) · Act 2: Standar Emas Transdisipliner
-- **Stage & Layer Permukaan:**
-  - Lapis 1: Color-block **Deep Teal** `#0E7C64`.
-  - Lapis 2: Cincin blueprint geometris putih (`opacity 0.12`) berputar sangat lambat di belakang mekanisme roda gigi.
-- **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `4 DOMAIN` (`Fredoka 700`, `220px`, `#FFFFFF`, `opacity 0.06`).
-  - Header pill miring `-2deg` Star Yellow `#FCBF10` teks `#1A2744`: **`ERA 3 · KONSENSUS PFD GODAY (2019 · WHO ICF)`**.
-  - `pfd-4-gears-icf.svg` di pusat layar (`1560×600px`):
-    - Poros pusat lingkaran Navy `#1A2744` (`r = 115px`, stroke putih `5px`): **`PFD`** (`Pediatric Feeding Disorder`).
-    - 4 kartu roda gigi terhubung di 4 penjuru (`530×220px`, `rx: 22px`, fill `#FFFFFF`, border keliling `2px`, nol left-border stripe):
-      - Kiri-atas: **`1. Domain Medis`** (chip `#FDECEC` — *napas, GERD, alergi, sembelit, nyeri*).
-      - Kanan-atas: **`2. Domain Nutrisi`** (chip `#FFF2C7` — *malnutrisi, defisiensi besi, energi tak seimbang*).
-      - Kiri-bawah: **`3. Keterampilan Makan`** (chip `#D5F1E8` — *kunyah/telan, gagal naik tekstur*).
-      - Kanan-bawah: **`4. Domain Psikososial`** (chip `#E8EBF2` — *trauma, konflik, grazing, stres*).
-  - Bawah (`y: 895`): strip jernih Navy `#1A2744` teks `#D5F1E8`: `"≠ Gangguan citra tubuh remaja · ≠ Variasi budaya sehat"`.
-- **Visual Hero:** 4 roda gigi kecil di dekat poros benar-benar berputar sinkron (gigi 1 memutar poros, poros memutar gigi 2–4) menunjukkan efek domino klinis.
+### `s05` — Bagian 2B: Salep Steroid Lini Pertama (`> 80%`) & Kapan Sirkumsisi? (IAUI 2022)
+- **Timing & Durasi + Act/Beat:** `1:50–2:14` (`24s`) · Act 2 · Beat: Urutan terapi resmi IAUI 2022 (lini pertama salep kortikosteroid `> 80%` → indikasi kuat sirkumsisi → kontraindikasi).
+- **Stage & Layer Permukaan:** Base **Color-block Slate `#45557A`** + Lapis 2 grid klinis putih tipis (`opacity: 0.07`) + Lapis 3 aura Teal di kiri.
+- **Komposisi Layar:** Teks hantu `"IAUI 2022"` (`Fredoka 700 250px`, putih, `opacity: 0.06`). Dua kartu langkah utama berdampingan di atas (`780px`, `rx: 22px`, putih `#FFFFFF`, zero left-border stripe) + 1 strip kontraindikasi Navy di bawah penuh.
+- **Visual Hero:** `svg-iaui-phimosis-ladder`:
+  - **Kartu Kiri (Chip Teal `LINI PERTAMA · BILA BERKELUHAN`):** `"Salep Kortikosteroid Resep Dokter"` + angka besar Teal **`> 80% Berhasil`** (`LE 1b · Kuat`, `4–8 minggu`). Tag kecil: `"Bukan Langsung Operasi"`.
+  - **Kartu Kanan (Chip Star Yellow `INDIKASI KUAT SIRKUMSISI`):** 4 pill rapi: `Komplikasi ISK Berulang`, `Kelainan Saluran Kemih`, `Gagal Salep Steroid`, `Bekas Luka (Fimosis Sekunder)` (`LE 2b · Kuat`).
+  - **Strip Bawah (Navy `#1A2744`, ikon `ShieldAlert` kuning):** `"Kontraindikasi Sirkumsisi: Infeksi Lokal Akut · Hipospadia · Buried Penis"`.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"Pediatric Feeding Disorder atau PFD dari Goday berbasis WHO ICF"* → Poros tengah `PFD` menyala.
-  - Saat VO: *"domain medis, nutrisi, keterampilan makan, dan psikososial"* → 4 kartu & roda gigi muncul berurutan (`stagger 0.25s`) lalu mulai berputar serentak.
-  - Saat VO: *"Gangguan di satu roda menarik roda lain"* → Roda 1 berkedip Coral lalu mengirimkan pulsa cahaya ke roda 2, 3, dan 4.
-  - Saat VO: *"membedakan PFD dari gangguan citra tubuh remaja maupun variasi budaya"* → Strip pengecualian bawah pop-in.
-- **Sitasi Mikro (`source_on_screen`):** `Sumber: Goday et al., JPGN 2019; 68(1):124–129 (PMC6314510 · Konsensus WHO ICF)` (`Poppins 24px`, `#D5F1E8`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Subtle push-in ke poros `PFD`. **Transisi keluar (`2:05.2–2:06.0`):** poros lingkaran `PFD` Navy `#0F1A30` membesar memenuhi layar dan terpecah menjadi 3 meteran presisi pada panggung gelap `s06`.
-- **Cue Musik & SFX:** `sfx_gear_click` saat 4 roda berputar sinkron; `sfx_soft_whoosh` ke `s06`.
+  - `1:51` Saat VO: *"...lini pertama menurut IAUI 2022 bukan langsung operasi, melainkan salep kortikosteroid... lebih dari 80 persen."* → Kartu Kiri menyala, bar `> 80%` terisi Teal penuh.
+  - `2:00` Saat VO: *"Sirkumsisi direkomendasikan kuat jika disertai ISK berulang atau kelainan saluran kemih..."* → Panah mengalir ke Kartu Kanan; 4 pill indikasi muncul beruntun.
+  - `2:08` Saat VO: *"...kecuali ada kontraindikasi seperti infeksi lokal akut, hipospadia, atau buried penis."* → Strip Navy bawah meluncur masuk rapi.
+- **Sitasi Mikro di Layar (`source_on_screen`):** `Sumber: Panduan Tatalaksana Urologi Pediatrik IAUI Edisi 4 (2022, Bab 16)` (`Poppins 500 24px`, `#E8EBF2`).
+- **Gerak Kamera & Transisi Morfik:** Pan kiri → kanan. **Transisi keluar (`2:13.0`):** Gelombang bunyi lembut menyapu dari tepi kanan (*soundwave curtain wipe*) membuka panggung gelap **Navy-900 `#0F1A30`** untuk Bagian 3 (`s06`).
+- **Cue Musik & SFX:** BGM *swell* tipis di `2:13` menandai pindah bab Urologi → Jalan Napas; `sfx-wood-tick` pada 4 pill indikasi.
 
----
-
-### Scene `s06` — Ambang Waktu & Beban Klinis PFD (Goday 2019)
-- **Timing & Act:** `2:06–2:35` (`29s`) · Act 2: Kriteria Durasi & Risiko
-- **Stage & Layer Permukaan:**
-  - Lapis 1: **Deep Navy** `#0F1A30`.
-  - Lapis 2: Grid presisi `#1A2744` + radial halo Star Yellow `#FCBF10` (`opacity 0.10`) dan Crimson `#D93B3B` (`opacity 0.12`).
-- **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `≥ 2 MGG` (`Fredoka 700 tabular-nums`, `250px`, `#FFFFFF`, `opacity 0.06`).
-  - Header pill miring `-2deg` Teal `#12977A` teks putih: **`AMBANG KLINIS PFD (GODAY ET AL., 2019)`**.
-  - `pfd-threshold-gauges.svg` — 3 kartu instrumen vertikal sejajar (`500×560px`, gap `36px`, fill `#1A2744`, border keliling `2px`, `rx: 24px`, nol left-border stripe):
-    1. **Kartu 1 — Durasi Harian (Border `#FCBF10`):** Angka raksasa **`≥ 2 Minggu`** (*setiap hari · min. 1 dari 4 domain*) + bar split di bawahnya: **`Akut < 3 Bulan`** (Star Yellow) vs **`Kronis ≥ 3 Bulan`** (Coral).
-    2. **Kartu 2 — Risiko Malnutrisi (Border `#D93B3B`):** Cincin donat animasi **`25–50%`** (*anak dengan PFD mengalami malnutrisi*).
-    3. **Kartu 3 — Efisiensi Makan (Border `#12977A`):** Dial stopwatch animasi **`> 30 Menit`** (*rutin setiap makan = sinyal inefficient oral feeding*).
-- **Visual Hero:** Ketiga instrumen beranimasi `tabular-nums` (garis durasi terbelah, cincin donat `25–50%` mengisi busur, jarum stopwatch melewati menit ke-30).
+### `s06` — Bagian 3A: Laringomalasia & Koordinasi Hisap–Telan–Napas (StatPearls 2024)
+- **Timing & Durasi + Act/Beat:** `2:14–2:42` (`28s`) · Act 3: Jalan Napas & Menelan · Beat: Definisi *stridor* & laringomalasia, penenangan kasus ringan (*watchful waiting*), dan mekanisme kelelahan makan pada kasus berat.
+- **Stage & Layer Permukaan:** Base **Navy-900 `#0F1A30`** + Lapis 2 gelombang konsentris Star Yellow `#FCBF10` (`opacity: 0.14`) & Teal `#12977A` (`opacity: 0.16`) + Lapis 3 dot-grid tipis.
+- **Komposisi Layar:** Teks hantu `"STRIDOR"` (`Fredoka 700 260px`, `opacity: 0.06`). Atas: pita gelombang audio *stridor* + *slab pill* miring `-2deg` Yellow `"LARINGOMALASIA · Penyebab Tersering Stridor Bayi"`. Bawah 2 kolom (zero left-border stripe): Kiri kartu hijau lega (`Mayoritas Ringan Terisolasi → Cukup Observasi Berkala`); Kanan diagram 3 roda gigi `svg-stridor-gears` (`HISAP` · `TELAN` · `NAPAS`).
+- **Visual Hero:** Gelombang sinus lembut Kuning berdenyut pelan mengikuti irama napas + Kartu Kiri Teal-100 (`Watchful Waiting`) + Kartu Kanan 3 roda gigi geometris di mana roda `NAPAS` membesar menyala Coral pada kasus berat (`Kerja Napas ↑ · Kalori Terkuras`) → pill `"Bayi Memilih Bernapas Dibanding Makan"`.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"setiap hari minimal dua minggu"* → Kartu 1 menyala, angka **`≥ 2 Minggu`** memantul.
-  - Saat VO: *"Di bawah tiga bulan disebut akut, tiga bulan atau lebih disebut kronis"* → Bar split bawah menyala kuning (`Akut < 3 bln`) lalu merah-coral (`Kronis ≥ 3 bln`).
-  - Saat VO: *"malnutrisi mengenai dua puluh lima sampai lima puluh persen anak PFD"* → Cincin Kartu 2 mengisi hingga `50%` dengan rentang sorot `25–50%`.
-  - Saat VO: *"makan rutin lebih dari tiga puluh menit menandai asupan oral tidak efisien"* → Stopwatch Kartu 3 berputar melewati angka `30`, chip `Inefficient Oral Feeding` menyala.
-- **Sitasi Mikro (`source_on_screen`):** `Sumber: Goday et al., JPGN 2019 (PMC6314510)` (`Poppins 24px`, `#D5F1E8`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Drift halus kiri ke kanan. **Transisi keluar (`2:34.2–2:35.0`):** garis pemisah antara `Akut` dan `Kronis` memanjang vertikal penuh membelah layar menjadi dua kolom komparasi terang Off-white `s07`.
-- **Cue Musik & SFX:** `sfx_wood_tick` pada 3 meteran; `sfx_soft_whoosh` membuka `s07`.
+  - `2:15` Saat VO: *"Ketiga, laringomalasia... penyebab tersering stridor..."* → Gelombang *stridor* & *slab pill* kuning masuk.
+  - `2:24` Saat VO: *"Menurut StatPearls 2024, mayoritas kasus ringan terisolasi cukup observasi berkala."* → Kartu Kiri Teal menyala terang & menenangkan.
+  - `2:30` Saat VO: *"Namun pada kasus berat, kerja napas naik tajam... koordinasi hisap, telan, serta napas terganggu..."* → Roda gigi kanan membesar pada `NAPAS` dan menampilkan pesan prioritas bernapas.
+- **Sitasi Mikro di Layar (`source_on_screen`):** `Sumber: Klinginsmith, Winters & Goldman — StatPearls (2024, NBK544266)` (`Poppins 500 24px`, `#D5F1E8`).
+- **Gerak Kamera & Transisi Morfik:** Drift melayang mengikuti roda gigi. **Transisi keluar (`2:41.0`):** Gelombang *stridor* memanjang dan melengkung ke bawah membentuk tepi corong populasi (*funnel morph*) di atas panggung terang **Off-white `#F6F7F4`** untuk `s07`.
+- **Cue Musik & SFX:** BGM `-17 dB`; `sfx-gentle-breath-wave` sangat halus di `2:16`; `sfx-glass-ping` pada kartu ringan lega.
 
----
-
-### Scene `s07` — Pengantar SOS Approach (Non-Diagnostik!) & 3 Beda Awal
-- **Timing & Act:** `2:35–3:16` (`41s`) · Act 3: Membedakan *Picky Eater* vs *Problem Feeder*
-- **Stage & Layer Permukaan:**
-  - Lapis 1: **Off-white** `#F6F7F4`.
-  - Lapis 2: Split latar halus — kiri tint **Teal** `#D5F1E8` (`opacity 0.35`) vs kanan tint **Coral** `#FFE4E0` (`opacity 0.35`).
-- **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `30 vs 20` (`Fredoka 700 tabular-nums`, `240px`, `#1A2744`, `opacity 0.06`).
-  - **Banner Kalibrasi Wajib di Puncak (`y: 95–210`, `1620px`, fill `#1A2744`, `rx: 18px`):**
-    - Kiri: chip Star Yellow **`KERANGKA EDUKASI REFLEKTIF NON-DIAGNOSTIK`** *(SOS Approach · Dr. Kay Toomey — BUKAN diagnosis medis resmi)*.
-    - Kanan: chip Slate **`Catatan Istilah: "Selective Intake" = Kerzner (2015)`**.
-  - **Header 2 Kolom (`y: 235`):** Kiri pill Teal **`PICKY EATERS`** vs Kanan pill Kidomido Red **`PROBLEM FEEDERS`**.
-  - **3 Baris Komparasi Awal (`sos-7-dimensions-split.svg`, setiap baris 2 kartu putih sejajar berborder keliling, nol left-border stripe):**
-    - **#1 Jumlah Makanan:** **`≥ 30 Jenis`** (Teal) vs **`< 20 Jenis`** (Crimson).
-    - **#2 Pola *Food Jag* (Bosan):** **Kembali setelah jeda `~2 Minggu`** vs **Jarang kembali → daftar terus menyusut**.
-    - **#3 Makanan Baru di Piring:** **Masih menoleransi di piring** vs **Menangis, panik, atau *"fall apart"*** *(kewalahan)*.
-- **Visual Hero:** Perbandingan grafis piring dengan `30+` ikon bahan kecil tersusun di kiri vs `< 20` menyusut di kanan, selalu berada di bawah naungan banner kalibrasi non-diagnostik.
+### `s07` — Bagian 3B: Kalibrasi Proporsional Studi Irace 2019 (`35,9%` Subkelompok Tersier)
+- **Timing & Durasi + Act/Beat:** `2:42–3:17` (`35s`) · Act 3 · Beat: Kalibrasi wajib proporsional — `35,9%` (`142 / 395`) subkelompok rujukan tersier bergejala berulang → `90,1%`, `42,3%`, `98,3%` *silent aspiration* (tanpa batuk) + faktor risiko.
+- **Stage & Layer Permukaan:** Base **Off-white `#F6F7F4`** + Lapis 2 halo Star Yellow `#FFF2C7` (kiri) + Lapis 3 dot-grid Slate halus.
+- **Komposisi Layar:** Teks hantu `"35,9% · n=142"` (`Fredoka 700 210px`, `tabular-nums`, `#1A2744`, `opacity: 0.05`). Dua panel adaptasi crisp `<Diagram>` MDX `02-07` (zero left-border stripe):
+  - **Panel Kiri (`42%`, Kartu Putih + Chip Kuning):** Corong Populasi `395 Pasien Laringomalasia (RS Rujukan Tersier)` → menyempit ke **`142 Pasien (35,9%)`** (`Keluhan Napas & Makan Berulang → Dirujuk MBS`) + stempel tegas Teal-Navy **`"BUKAN Semua Bayi Laringomalasia Ringan!"`**.
+  - **Panel Kanan (`54%`, Kartu Gelap Navy `#1A2744`):** 3 Grafik Batang Horizontal `tabular-nums` + 3 chip faktor risiko bawah (`Prematur`, `Kejang`, `Celah Laring`):
+    - Batang 1 (Star Yellow `#FCBF10`): **`90,1%`** — `Disfungsi Menelan (128 / 142)`
+    - Batang 2 (Coral `#FF5757`): **`42,3%`** — `Aspirasi Teridentifikasi (60 / 142)`
+    - Batang 3 (Alert Crimson `#D93B3B`): **`98,3%`** — `Silent Aspiration dari yg Aspirasi (59 / 60 · TANPA Batuk!)`
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"SOS adalah kerangka edukasi reflektif non-diagnostik, bukan diagnosis medis resmi"* → Banner kalibrasi Navy berkedip sorotan Star Yellow.
-  - Saat VO: *"picky eaters dengan problem feeders, sedangkan selective intake istilah Kerzner"* → Dua header kolom & chip catatan istilah menyala.
-  - Saat VO: *"tiga puluh jenis makanan atau lebih, problem feeders kurang dari dua puluh jenis"* → Baris `#1` pop-in, angka **`≥ 30`** vs **`< 20`** membesar.
-  - Saat VO: *"food jag... jeda dua minggu... terus menyusut"* → Baris `#2` pop-in.
-  - Saat VO: *"menoleransi di piring, problem feeders menangis atau panik"* → Baris `#3` pop-in.
-- **Sitasi Mikro (`source_on_screen`):** `Sumber: SOS Approach to Feeding (Dr. Kay Toomey, 2026) — edukasi reflektif non-diagnostik; istilah selective intake: Kerzner (2015)` (`Poppins 24px`, `#45557A`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Drift tenang ke bawah. **Transisi keluar (`3:15.2–3:16.0`):** ketiga baris komparasi bergulir mulus ke atas (*card stack scroll-morph*) membuka 4 baris lanjutan di atas Color-block Slate `s08`.
-- **Cue Musik & SFX:** Musik menjadi lebih ritmis-teratur; 3× `sfx_wood_tick` pada baris `#1–#3`; `sfx_soft_whoosh` ke `s08`.
+  - `2:44` Saat VO: *"dari 395 pasien laringomalasia, hanya 35,9 persen atau 142 pasien..."* → Panel Kiri terbuka penuh dulu; corong menyaring `395 → 142 (35,9%)` sebelum batang kanan menyala!
+  - `2:55` Saat VO: *"Khusus di subkelompok itulah ditemukan 90,1 persen... 42,3 persen... 98,3 persen... silent aspiration tanpa batuk..."* → Tiga batang grafik di Panel Kanan terisi berurutan (`stagger 0.45s`, `power3.out`), badge `"TANPA Batuk Tampak"` menyala.
+  - `3:07` Saat VO: *"...risiko lebih tinggi bila prematur, kejang, atau celah laring."* → 3 chip faktor risiko meluncur di dasar Panel Kanan.
+  - `3:12` Saat VO: *"Ingat, itu bukan angka semua bayi laringomalasia ringan."* → Stempel miring `-2deg` Teal `"≠ Semua Laringomalasia Ringan"` di Panel Kiri membesar tegas (`scale 1.0 → 1.06 → 1.0`).
+- **Sitasi Mikro di Layar (`source_on_screen`):** `Sumber: Irace et al., JAMA Otolaryngol Head Neck Surg (2019, n=142/395 rujukan tersier) · StatPearls (2024)` (`Poppins 500 23px`, `#45557A`).
+- **Gerak Kamera & Transisi Morfik:** Pan lembut kiri → kanan → kembali ke penegasan kiri. **Transisi keluar (`3:16.0`):** Panel Navy kanan terbelah ke tepi (*sideways curtain split*) membuka panggung **Deep Teal `#0E7C64`** untuk `s08`.
+- **Cue Musik & SFX:** BGM `-18 dB` jernih; `sfx-wood-tick` 3 kali pada 3 batang; `sfx-glass-ping` pada stempel anti-panik.
 
----
-
-### Scene `s08` — 4 Beda Lanjutan SOS Approach (Dimensi #4–#7)
-- **Timing & Act:** `3:16–3:44` (`28s`) · Act 3: Melengkapi 7 Dimensi Pembanding
-- **Stage & Layer Permukaan:**
-  - Lapis 1: Color-block **Deep Slate** `#45557A`.
-  - Lapis 2: Garis tengah pemisah vertikal halus `#E8EBF2` (`opacity 0.25`) + label kolom tetap di atas (`Picky Eaters` Teal vs `Problem Feeders` Coral).
-- **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `4 · 5 · 6 · 7` (`Fredoka 700 tabular-nums`, `220px`, `#FFFFFF`, `opacity 0.06`).
-  - **4 Baris Komparasi Lanjutan (`#FFFFFF` kartu bersih `rx: 18px`, tinggi `135px`, border keliling `1.5px`, nol left-border stripe):**
-    - **#4 Kategori Gizi & Tekstur:** Makan `≥ 1 jenis` dari mayoritas kategori vs **Menolak seluruh 1 kategori tekstur / gizi**.
-    - **#5 Suasana Makan Keluarga:** Tetap **semeja** bersama keluarga vs Sering **terpisah menu, waktu, atau ruang**.
-    - **#6 Langkah Belajar (*Steps to Eating*):** **`20–25 langkah`** paparan bertahap vs **`> 25 langkah`** paparan terstruktur.
-    - **#7 Durasi Keluhan Kontrol Rutin:** Sesekali (**`< 2 tahun`**) vs Berulang persisten (**`> 2 tahun`**).
-- **Visual Hero:** 4 baris kartu putih kontras tinggi di atas Slate sehingga angka `≥1`, `20–25`, `>25`, `<2 thn`, `>2 thn` terbaca seketika.
+### `s08` — Observasi Tenang di Rumah & Bekal Kontrol
+- **Timing & Durasi + Act/Beat:** `3:17–3:34` (`17s`) · Act 4: Observasi Aman, Rujukan & Penutup Modul 2 · Beat: 4 langkah praktis di rumah sebelum konsultasi.
+- **Stage & Layer Permukaan:** Base **Color-block Deep Teal `#0E7C64`** + Lapis 2 blueprint dot-grid putih (`opacity: 0.08`) + Lapis 3 halo `#12977A`.
+- **Komposisi Layar:** Teks hantu `"OBSERVASI"` (`Fredoka 700 230px`, putih, `opacity: 0.06`). Grid 2×2 kartu putih bersih (`rx: 20px`, zero left-border stripe) dengan chip lingkaran Teal-100 (`Thermometer`, `HeartHandshake`, `Video`, `BookOpen`) + `illo-journal.svg` mini di header.
+- **Visual Hero:** 4 kartu langkah konkret:
+  1. `"Catat Demam Tanpa Batuk/Pilek & Popok Basah"`
+  2. `"Bersihkan Genital Lembut dari Luar · Tanpa Tarik Kulup"`
+  3. `"Rekam Video 15–30 Detik Stridor / Cepat Lelah Makan"`
+  4. `"Bawa Buku KIA & Grafik Pertumbuhan Saat Kontrol"`
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"minimal satu jenis di mayoritas kategori... menolak seluruh satu kategori"* → Baris `#4` pop-in.
-  - Saat VO: *"semeja dengan keluarga... terpisah menu, waktu, atau ruang"* → Baris `#5` pop-in.
-  - Saat VO: *"dua puluh sampai dua puluh lima langkah... lebih dari dua puluh lima langkah"* → Baris `#6` pop-in.
-  - Saat VO: *"keluhan persisten di atas dua tahun"* → Baris `#7` pop-in dengan sorot **`> 2 thn`**.
-- **Sitasi Mikro (`source_on_screen`):** `Sumber: SOS Approach to Feeding — 7 indikator reflektif non-diagnostik (Dr. Kay Toomey, 2026)` (`Poppins 24px`, `#E8EBF2`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Drift vertikal halus mengikuti baris `#4`→`#7`. **Transisi keluar (`3:43.2–3:44.0`):** keempat baris melipat kompak menjadi 3 pita zona refleksi berwarna di atas kanvas terang Off-white `s09`.
-- **Cue Musik & SFX:** 4× `sfx_wood_tick` sinkron baris `#4–#7`; `sfx_soft_whoosh` ke `s09`.
+  - `3:17`–`3:33`: Keempat kartu menyala beruntun searah baca (`1 → 2 → 3 → 4`) tepat mengikuti ritme VO.
+- **Sitasi Mikro di Layar (`source_on_screen`):** `Adaptasi Edukasi Klinis IDAI (2015) · IAUI (2022) · StatPearls (2024)` (`Poppins 500 24px`, `#D5F1E8`).
+- **Gerak Kamera & Transisi Morfik:** Drift tenang `scale 1.0 → 1.02`. **Transisi keluar (`3:33.0`):** Tirai Alert Crimson `#B82B2B` menyapu naik dari dasar layar (*bottom-up curtain sweep*) ke `s09`.
+- **Cue Musik & SFX:** BGM `-17 dB` → *crossfade* ke *low pad* di `3:33`; `sfx-wood-tick` 4 kali.
 
----
-
-### Scene `s09` — Cara Pakai Kuesioner Refleksi Terpandu (Tanpa Rasa Bersalah)
-- **Timing & Act:** `3:44–3:57` (`13s`) · Act 3: Menggunakan Kompas Refleksi di Halaman Bacaan
-- **Stage & Layer Permukaan:**
-  - Lapis 1: **Off-white** `#F6F7F4`.
-  - Lapis 2: Halo lembut **Teal Tint** `#D5F1E8` (`opacity 0.45`) di tengah.
-- **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `REFLEKSI` (`Fredoka 700`, `220px`, `#1A2744`, `opacity 0.06`).
-  - Header pill miring `-2deg` Teal `#12977A` teks putih: **`KUESIONER REFLEKSI 7 INDIKATOR (DI HALAMAN BACAAN)`**.
-  - `reflection-3-bands-ui.svg` — 3 kartu zona sejajar (`490×380px`, `rx: 22px`, border keliling `2px`, nol left-border stripe):
-    - **Zona Teal (`#D5F1E8`):** `Picky Eater Wajar` → *Tata jadwal, sDOR & paparan berulang*.
-    - **Zona Star Yellow (`#FFF2C7`):** `Waspada Menyempit` → *Catat Food Journal 7 hari & cek ulang*.
-    - **Zona Crimson Tint (`#FDECEC`):** `Prioritas Evaluasi Klinis` → *Jadwalkan skrining PFD ke Sp.A*.
-  - Banner empatik bawah (`#1A2744`, teks `#FFFFFF`): **`Bukan salah pola asuh semata — ini kompas tenang, bukan vonis`**.
-- **Visual Hero:** `reflection-3-bands-ui.svg` yang merepresentasikan langsung komponen `<SelfAssessment id="picky-vs-problem" />` di halaman bacaan MDX.
+### `s09` — Kapan Harus ke IGD / Dokter Spesialis Anak? (Alert Crimson)
+- **Timing & Durasi + Act/Beat:** `3:34–4:04` (`30s`) · Act 4 · Beat: Pemisahan tegas **SEGERA KE IGD** (Parafimosis & Gawat Napas) vs **Jadwalkan Segera ke Sp.A** (3 klaster: ISK, Fimosis, Stridor).
+- **Stage & Layer Permukaan:** Base **Alert Crimson `#B82B2B`** + Lapis 2 vignette `#8E1F1F` + Lapis 3 dot-grid putih `opacity: 0.06`.
+- **Komposisi Layar:** Teks hantu `"CEK SEGERA"` (`Fredoka 700 230px`, putih, `opacity: 0.06`). Dua blok bertumpuk (zero left-border stripe):
+  - **Blok Atas (`38%`, Kartu Putih `#FFFFFF` berchip `Siren` Crimson):** **`"SEGERA KE IGD · GAWAT DARURAT"`** dengan 2 pilar besar (`Parafimosis · Kulup Terjepit Tak Bisa Kembali` & `Distres Napas · Tarikan Dada/Leher · Napas Cepat Berat · Bibir Kebiruan`).
+  - **Blok Bawah (`52%`, 3 Kartu `#FDECEC` sejajar berchip `Stethoscope` Crimson `"SEGERA KE DOKTER SPESIALIS ANAK"`):** `ISK Bayi < 1 Thn` (`Demam tanpa sebab jelas + GTM, cengeng, muntah/diare, BB turun`), `Keluhan Fimosis` (`Ballooning, bengkak merah, ISK berulang`), `Stridor + Makan` (`Cepat lelah makan, napas basah, BB seret`).
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"kuesioner refleksi tujuh indikator SOS itu dengan tenang"* → 3 kartu zona menyala berurutan.
-  - Saat VO: *"bukan menyalahkan diri, karena kondisi berat bukan salah pola asuh semata"* → Banner empatik Navy di bawah membesar lembut dengan chip hati/perisai Teal.
-- **Sitasi Mikro (`source_on_screen`):** `Adaptasi reflektif non-diagnostik dari 7 indikator SOS Approach; diagnosis resmi tetap wewenang Sp.A` (`Poppins 24px`, `#45557A`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Drift ke kartu kanan (Zona Crimson). **Transisi keluar (`3:56.2–3:57.0`):** kartu `Prioritas Evaluasi Klinis` meluas secara radial menyapu layar menjadi panggung Alert Crimson `s10`.
-- **Cue Musik & SFX:** Felt piano hangat; `sfx_caution_pulse` lembut masuk `s10`.
+  - `3:34` Saat VO: *"Segera ke IGD jika kulup terjepit tak bisa kembali alias parafimosis, atau tampak tarikan cekungan dada dan leher..."* → Blok Atas IGD terbuka tegas dengan dua pilar menyala.
+  - `3:45`–`4:03`: 3 kartu Sp.A bawah masuk berurutan (`stagger 0.45s`) tepat saat masing-masing kondisi (ISK, fimosis, stridor) disebut VO.
+- **Sitasi Mikro di Layar (`source_on_screen`):** `Sumber: IDAI (2015) · IAUI (2022) · StatPearls (2024) · Irace et al. (2019)` (`Poppins 500 24px`, `#FDECEC`).
+- **Gerak Kamera & Transisi Morfik:** Stabil berwibawa (`scale 1.0 → 1.015`). **Transisi keluar (`4:03.0`):** Kedua blok menyatu dan melakukan **3D flip (`rotateY 0 → 180deg`)** membuka panggung hangat **Navy `#1A2744`** untuk penutup Modul 2 `s10`.
+- **Cue Musik & SFX:** `sfx-crimson-pulse` saat masuk `3:34`; *warm low piano pad* `-19 dB`.
 
----
-
-### Scene `s10` — Kapan Harus ke Dokter & Tim Multidisiplin (Alert Crimson)
-- **Timing & Act:** `3:57–4:30` (`33s`) · Act 4: Keselamatan Klinis & Kolaborasi Tim Ahli
-- **Stage & Layer Permukaan:**
-  - Lapis 1: **Alert Crimson Deep** `#B82B2B`.
-  - Lapis 2: Grid geometris halus `#D93B3B` (`opacity 0.35`) + dua area bersih kontras tinggi di dalam safe area.
-- **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `TIM AHLI` (`Fredoka 700`, `220px`, `#FFFFFF`, `opacity 0.06`).
-  - Header pill miring `-2deg` `#FFFFFF` teks `#B82B2B` + chip `AlertTriangle`: **`KAPAN HARUS KE Sp.A & TIM MULTIDISIPLIN?`**.
-  - **Sisi Kiri (`980px`) — 4 Kartu Alarm Putih (`rx: 20px`, border keliling `2px` `#FDECEC`, tanpa left-border stripe):**
-    1. **`≥ 2 Minggu Setiap Hari`** *(apalagi `≥ 3 Bulan` / kronis — ambang PFD Goday 2019)*.
-    2. **`8 Red Flags Kerzner (2015)`** — chip mini rapi: `Disfagia (sulit menelan)`, `Tersedak/aspirasi`, `Nyeri makan`, `Telat tumbuh kembang`, `Gagal tumbuh`, `Fiksasi ekstrem`, `Praktik berbahaya`, `Muntah antisipatif`.
-    3. **`Durasi Makan > 30 Menit Rutin`** *(asupan tetap minim)*.
-    4. **`< 20 Jenis Makanan + Distres Emosional Hebat`**.
-  - **Sisi Kanan (`580px`) — `multidisciplinary-hub.svg` (`#FFFFFF` panel bulat-persegi `rx: 24px`):**
-    - Poros: **`Sp.A`** (Koordinator) terhubung ke 4 node warna lembut: **`Ahli Gizi`**, **`Sp.KFR & Terapis Makan`**, **`Sp.KGA (Gigi Anak)`**, **`Psikolog Anak`**.
-- **Visual Hero:** `multidisciplinary-hub.svg` yang memperlihatkan bahwa orang tua tidak berjuang sendirian — ada jejaring profesional yang siap merangkul.
+### `s10` — Modul 2 Tuntas → Jembatan ke Modul 3 (Lesson 3.1: Empat Pilar MPASI WHO & IDAI)
+- **Timing & Durasi + Act/Beat:** `4:04–4:24` (`20s`) · Act 4 · Beat: Selebrasi tenang menuntaskan seluruh 7 lesson Modul 2 (`5 Non-Medis 2.1–2.5` + `2 Medis 2.6–2.7`) → jembatan ke **Modul 3 (Lesson 3.1: Empat Pilar MPASI WHO & IDAI)** + CTA ceklis & kuis.
+- **Stage & Layer Permukaan:** Base **Navy `#1A2744`** + Lapis 2 glow hangat Teal `#12977A` (kiri) & Star Yellow `#FCBF10` (kanan) + Lapis 3 aksen 3 confetti geometris tipis bergaya KidoMido.
+- **Komposisi Layar:** Teks hantu `"MODUL 3"` (`Fredoka 700 280px`, `opacity: 0.05`). Atas: `logo-mark.svg` + `svg-modul2-complete-bridge` (2 lencana tercentang Teal: `"5 Non-Medis (2.1–2.5)"` + `"2 Medis Anti-Panik (2.6–2.7)"` + *slab pill* miring `-2deg` Yellow `"MODUL 2 TUNTAS!"` & `illo-puzzle.svg`). Bawah: kartu preview **`Berikutnya · Modul 3 · Lesson 3.1: Empat Pilar MPASI WHO & IDAI`** (`illo-sprout.svg` + 4 chip mini: `Timely`, `Adequate`, `Safe`, `Properly Fed`) + satu tombol CTA primer **Teal `#12977A`** `"Lengkapi Ceklis Observasi & Kuis Penutup →"`.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"dokter spesialis anak, yang dapat menggandeng ahli gizi, terapis makan, dokter gigi anak, atau psikolog"* → `multidisciplinary-hub.svg` menyala dari poros Sp.A ke 4 node pendamping.
-  - Saat VO: *"setiap hari minimal dua minggu apalagi tiga bulan"* → Kartu 1 pop-in.
-  - Saat VO: *"delapan tanda bahaya Kerzner seperti sulit menelan, tersedak berulang..."* → Kartu 2 pop-in, 8 chip mini menyala bergelombang cepat (`stagger 0.14s`).
-  - Saat VO: *"lebih dari tiga puluh menit; atau ragam kurang dari dua puluh jenis dengan distres hebat"* → Kartu 3 & 4 pop-in berurutan.
-- **Sitasi Mikro (`source_on_screen`):** `Rujukan klinis: Goday et al. (2019 · PMC6314510); Kerzner et al. (2015 · PMID 25560449)` (`Poppins 24px`, `#FDECEC`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Kamera tenang (`scale 1.00→1.015`). **Transisi keluar (`4:29.2–4:30.0`):** roda kolaborasi tim di kanan berputar **3D flip** (`rotateY 0→180deg`) membuka panggung penutup Dark Navy `s11`.
-- **Cue Musik & SFX:** *Warm cello sustain* protektif; 4 ketukan teredam sinkron kartu alarm; resolusi hangat menuju `s11`.
-
----
-
-### Scene `s11` — Penutup & Jembatan ke Lesson 2.8
-- **Timing & Act:** `4:30–4:45` (`15s`) · Act 4: Penutup & Langkah Lanjut
-- **Stage & Layer Permukaan:**
-  - Lapis 1: **Navy** `#1A2744`.
-  - Lapis 2: Dual glow lembut **Teal** `#12977A` (`opacity 0.22`) & **Star Yellow** `#FCBF10` (`opacity 0.14`).
-- **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `NEXT 2.8` (`Fredoka 700`, `240px`, `#FFFFFF`, `opacity 0.06`).
-  - Pojok kanan-atas: `logo-mark.svg` KidoMido (`56×56px`).
-  - Tengah-atas: Headline `Fredoka 700`, `64px`, `#FFFFFF`: **`Tahu Kapan Menata di Rumah, Kapan Merangkul Tim Ahli`**.
-  - Tengah-bawah: 2 kartu aksi sejajar (`rx: 22px`):
-    - Kiri (`#0E7C64`): **`Isi Refleksi Terpandu & Kuis 2.7`** (`kompas awal non-diagnostik di bacaan`).
-    - Kanan (`#0F1A30`, border `#12977A`): **`Penutup Modul 2: Lesson 2.8 →`** — *Oromotor, Tekstur & Kesehatan Gigi-Mulut*.
-- **Visual Hero:** 4 titik warna domain PFD meredup lembut jadi aksen dekoratif di atas judul.
-- **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"tahu kapan menata di rumah dan kapan merangkul tim ahli"* → Headline utama pop-in.
-  - Saat VO: *"refleksi dan kuis di bawah"* → Kartu kiri menyala.
-  - Saat VO: *"tutup Modul dua di Lesson dua titik delapan"* → Kartu kanan menyala.
-- **Sitasi Mikro (`source_on_screen`):** `—` *(ringkasan & jembatan ke Lesson 2.8)*
-- **Gerak Kamera & Transisi Morfik:** Hold bersih + *ambient glow breathing* hingga `4:45`.
-- **Cue Musik & SFX:** `sfx_chime_clear` di `4:40`; *resolve* D Mayor selesai rapi di `4:45`.
+  - `4:04` Saat VO: *"Selamat, Bunda dan Ayah! Modul 2 telah tuntas: lima akar non-medis ditambah dua skrining medis anti-panik."* → Kedua lencana centang menyala bersama pill `"MODUL 2 TUNTAS!"`.
+  - `4:12` Saat VO: *"Kini kita siap membangun fondasi pencegahannya di Modul 3, Lesson 3.1: Empat Pilar MPASI WHO dan IDAI."* → Kartu preview Modul 3 meluncur dari kanan dengan 4 chip pilar muncul beruntun.
+  - `4:19` Saat VO: *"Yuk lengkapi ceklis observasi dan kuis penutup di bawah!"* → Tombol CTA Teal berdenyut halus sekali (`scale 1.0 → 1.04 → 1.0`).
+- **Sitasi Mikro di Layar (`source_on_screen`):** `—` (Penutup Modul 2 & jembatan ke Modul 3 · Lesson 3.1).
+- **Gerak Kamera & Transisi Morfik:** Drift melayang tenang; tahan frame bersih `1,5` detik untuk *end-card* web player.
+- **Cue Musik & SFX:** BGM penuh hangat `-15 dB`; `sfx-warm-chime` di `4:05` & `4:13`; *swell* `-10 dB` dan *fade out* halus di `4:23`.
 
 ---
 
 ## 5. Guardrail Akurasi Medis & Tabel Verifikasi Angka
 
-### Tabel Verifikasi Angka & Klaim
+### 5.1 Tabel Verifikasi Angka & Klaim
 
-| Angka / Klaim di Video | Cocok dengan MDX? | Sumber Primer & Kekuatan Bukti | Catatan Kalibrasi |
-| :--- | :--- | :--- | :--- |
-| **25–45%** anak pernah konsultasi pediatrik masalah makan (**40–70%** penyakit kronis; hingga **80%** gangguan perkembangan saraf) | Ya | `pergeline-2025-pfd-review` (`PMC11941252`, `edukasi_klinis` — *narrative review* 36 artikel utama) | Membantu menormalkan pencarian bantuan klinis tanpa stigma |
-| Chatoor → Kerzner (2015) → Goday PFD (2019) adalah **evolusi pemahaman medis**, bukan 3 penyakit terpisah | Ya | `pergeline-2025-pfd-review` (`PMC11941252`, `edukasi_klinis`) | Tekankan pergeseran dari dikotomi kaku "organik vs psikologis" ke transdisipliner |
-| Chatoor: 6 tipe gangguan makan dini (3 utama: *Infantile Anorexia*, *Sensory Food Aversion*, *PTFD*); studi observasional **`N = 90` (`6–32 bln`)** → PTFD **resistensi menelan paling tinggi** | Ya | `chatoor-2001-ptfd-observation` (`PMID 11349705`, `observasional` kasus-kontrol) | Sebut 30 PTFD / 30 IA / 30 kontrol pada visual agar transparan |
-| Kerzner (2015): **3 perilaku** (*limited appetite*, *selective intake*, *fear of feeding*) × **4 gaya pengasuh** (*responsive*, *controlling*, *indulgent*, *neglectful*) + **8 *red flags*** | Ya | `kerzner-2015-feeding-difficulties` (`PMID 25560449`, `edukasi_klinis`) | Sorot gaya *indulgent* yang sama-sama memperkuat selektivitas |
-| Goday (2019): PFD = gangguan asupan oral tidak sesuai usia **setiap hari `≥ 2 minggu`** (**akut `< 3 bln`**, **kronis `≥ 3 bln`**) terkait min. 1 dari **4 domain** (medis, nutrisi, keterampilan makan, psikososial); malnutrisi **25–50%**; makan **`> 30 menit`** | Ya | `goday-2019-pfd-consensus` (`PMC6314510`, `pedoman` — konsensus WHO ICF) | Bedakan tegas dari gangguan citra tubuh remaja & variasi budaya sehat |
-| SOS Approach: ***Picky Eaters*** (`≥ 30` jenis, kembali pasca-*food jag* `~2 mgg`, toleransi di piring, `≥ 1` mayoritas kategori, semeja, `20–25` langkah, `< 2 thn`) vs ***Problem Feeders*** (`< 20` jenis, menyusut, panik/"*fall apart*", tolak 1 kategori penuh, terpisah, `> 25` langkah, `> 2 thn`) | Ya | `sos-picky-vs-problem-feeder` (`edukasi_klinis`, Dr. Kay Toomey, 2026) | **WAJIB TEGASKAN:** SOS = **kerangka edukasi reflektif non-diagnostik** (BUKAN diagnosis medis resmi), dan istilah *Selective Intake* milik Kerzner (2015) |
+| Angka / Klaim di Video | Cocok dengan MDX (`02-07`) | Sumber Primer & Kekuatan Bukti |
+| :--- | :--- | :--- |
+| Bakteri tersering ISK anak: *Escherichia coli* (**`60–80%`**); gejala samar bayi **`1 bulan–1 tahun`**: demam tanpa batuk-pilek, nafsu makan turun, cengeng, muntah, diare, kuning, BB turun/gagal tumbuh | 100% cocok | Pardede / **IDAI (2015)** — `edukasi_klinis`; **IAUI Edisi 4 (2022, Bab 7)** — `pedoman` |
+| Konfirmasi ISK wajib lewat **urinalisis & kultur urine steril** (bukan asal kantong urine tempel karena positif palsu tinggi) + evaluasi kelainan anatomi & konstipasi kronis/BBD (rujuk balik **Lesson 2.6**) | 100% cocok | **IDAI (2015)**; **IAUI Edisi 4 (2022, Bab 7)** — `pedoman` |
+| **Fimosis primer bayi bersifat fisiologis**: retraksi alami terjadi pada **`~50%`** usia 1 tahun → **`~89%`** usia 3 tahun (`8%` usia 6–7 thn; `1%` usia 16–18 thn); **DILARANG menarik paksa** kulup tanpa keluhan (risiko robekan, bekas luka/fimosis sekunder, & kegawatan **parafimosis**) | 100% cocok | **IAUI Edisi 4 (2022, Bab 16)** — `pedoman` |
+| Terapi lini pertama fimosis primer berkeluhan: **salep kortikosteroid resep dokter** (**`> 80%`** berhasil, LE 1b Kuat); **sirkumsisi direkomendasikan kuat** bila ISK berulang / kelainan saluran kemih, gagal salep, atau bekas luka; kontraindikasi: **infeksi lokal akut**, **hipospadia**, ***buried penis*** | 100% cocok | **IAUI Edisi 4 (2022, Bab 16)** — `pedoman` |
+| Laringomalasia = penyebab tersering *stridor* pada bayi; **mayoritas kasus ringan terisolasi cukup observasi berkala (*watchful waiting*)**; kasus berat naikkan kerja napas, kuras kalori, ganggu koordinasi hisap–telan–napas | 100% cocok | Klinginsmith, Winters & Goldman, **StatPearls (2024, `NBK544266`)** — `edukasi_klinis` |
+| **Irace et al. (2019)**: hanya **`35,9%` (`142 / 395`)** pasien laringomalasia di RS rujukan tersier dengan keluhan napas/makan berulang yang dirujuk uji menelan MBS → khusus di subkelompok inilah ditemukan **`90,1%`** disfungsi menelan (`128/142`), **`42,3%`** aspirasi (`60/142`), dan **`98,3%`** *silent aspiration* (`59/60`, tanpa batuk); faktor risiko tambahan: prematur, kejang, celah laring | 100% cocok | **Irace et al., *JAMA Otolaryngol Head Neck Surg* (2019, PMID `30589926`)** — `observasional` |
 
-### Daftar DO NOT SAY / DO NOT SHOW (Kepatuhan Wajib 100%)
-1. **JANGAN** menyajikan *Problem Feeder* atau kuesioner SOS Approach sebagai **diagnosis medis resmi** — wajib tegaskan secara eksplisit di VO dan banner layar sebagai **kerangka edukasi reflektif non-diagnostik**; diagnosis PFD hanya oleh Sp.A & tim profesional.
-2. **JANGAN** mencampur istilah seolah SOS Approach menggunakan istilah *"Selective Eater"* — pisahkan tegas: SOS membandingkan *Picky Eaters* vs *Problem Feeders*, sedangkan *Selective Intake* adalah terminologi Kerzner (2015).
-3. **JANGAN** menyebut Chatoor, Kerzner, dan Goday sebagai "tiga penyakit yang berbeda-beda" — jelaskan sebagai garis evolusi kerangka klinis.
-4. **JANGAN** mendorong *self-diagnosis* atau menyalahkan orang tua atas PFD/*Problem Feeder* — tegaskan literasi komunikasi dengan dokter dan kolaborasi tim multidisiplin.
-5. **JANGAN** menyebut merek komersial (susu medis khusus, suplemen, terapi komersial, atau klinik tertentu).
-6. **JANGAN** menampilkan maskot, wajah/karakter manusia (termasuk anak menangis), emoji, atau garis tepi kiri (*left-border stripe*).
+### 5.2 Daftar Keras DO NOT SAY / DO NOT SHOW (`l-2-7`)
+1. **DILARANG menggeneralisasi angka `90,1%` / `42,3%` / `98,3%` (Irace et al., 2019) ke semua bayi laringomalasia ringan:** Wajib selalu mendahulukan konteks **`35,9%` (`142 / 395`) subkelompok rujukan tersier dengan keluhan napas/makan berulang**, dan wajib menegaskan mayoritas laringomalasia ringan terisolasi cukup observasi berkala (StatPearls 2024).
+2. **DILARANG menyarankan menarik paksa kulup bayi atau memicu kepanikan sirkumsisi tanpa indikasi:** Wajib tegaskan fimosis primer bayi itu **fisiologis (`~50%` di 1 thn → `~89%` di 3 thn)**, terapi lini pertama bila berkeluhan adalah **salep kortikosteroid (`> 80%`)**, dan sirkumsisi hanya bila ada indikasi medis seperti **ISK berulang / kelainan saluran kemih** (IAUI 2022).
+3. **DILARANG menampilkan gambar anatomi genital realistis atau organ jalan napas menyeramkan/gore** — seluruh penjelasan fimosis dan laringomalasia wajib memakai kurva data usia, tangga keputusan, gelombang *stridor*, roda gigi geometris, dan corong populasi.
+4. **DILARANG menyarankan orang tua memberi antibiotik atau salep kortikosteroid bebas tanpa resep dokter**, serta jangan menunda evaluasi demam tanpa sebab jelas pada bayi `< 1 tahun`.
+5. **DILARANG menggunakan sapaan "Bun/Ayah", "Bun & Ayah", "Bun dan Ayah", atau "Bun, Ayah"** — wajib `"Bunda/Ayah"`, `"Bunda & Ayah"`, atau `"Bunda dan Ayah"`. **DILARANG menyebut merek komersial dan DILARANG menampilkan wajah manusia, maskot, emoji, atau *left-border stripe***.
 
 ---
 
 ## 6. Brief Thumbnail / Poster (`1920×1080`) & Peta Saran `<Timestamp>` MDX
 
-### Brief Thumbnail / Poster (`/videos/l-2-7.jpg` · `1920×1080`)
-- **Latar & Kontras:** Deep Navy `#0F1A30` dengan radial glow Teal `#12977A` di kiri-bawah dan Coral `#FF5757` di kanan-atas, plus angka hantu `PFD` (`opacity 0.07`).
-- **Zona Kiri (`x: 110–990`):**
-  - Pill atas: `MODUL 2 · LESSON 2.7` (Teal `#12977A` teks putih).
-  - Judul utama (`Fredoka 700`, `96px`, 3 baris):
-    - Baris 1: **`PICKY EATER`** (`#D5F1E8`)
-    - Baris 2: **`VS PROBLEM`** (`#FCBF10`)
-    - Baris 3: **`FEEDER & PFD`** (`#FFFFFF`)
-  - Sub-pill bawah miring `-2deg` (`#FFE4E0` fill, `#B82B2B` teks): `4 Domain PFD · 7 Indikator Reflektif SOS`.
-- **Zona Kanan (`x: 1020–1810`):** Visual hero gabungan `pfd-4-gears-icf.svg` (4 roda gigi warna v1.1 mengelilingi poros `PFD`) disertai dua chip kontras di bawahnya: `≥30 Jenis` (Teal) vs `<20 Jenis` (Coral).
-- **Branding:** `logo-mark.svg` KidoMido di pojok kanan-atas (`64×64px`). **Nol wajah manusia, nol maskot, nol emoji.**
+### 6.1 Brief Thumbnail / Poster (`public/videos/l-2-7.jpg`)
+- **Stage:** Navy `#0F1A30` dengan *radial glow* Teal `#12977A` (kanan) & Star Yellow `#FCBF10` (kiri) + dot-grid halus.
+- **Komposisi (Rule of Thirds, terbaca jelas pada ukuran kartu `320px`):**
+  - Kiri-Atas: Pill badge miring `-2deg` Teal `#12977A` `"MODUL 2 · LESSON 2.7"` + `logo-mark.svg` kecil di kanan-atas.
+  - Kiri-Tengah: Judul besar 2 baris (`Fredoka 700 76px`, putih): **"Akar Medis Samar"** / **"Di Luar Pencernaan"** (3 pill kecil di bawahnya: `"ISK Bayi"`, `"Fimosis"`, `"Laringomalasia"`).
+  - Kanan: Komposisi flat-vector bersih — radar detektif Teal melingkari 3 ikon Lucide (`Thermometer`, `TrendingUp`, `Wind`) + badge putih `"IDAI · IAUI 2022 · StatPearls"`.
+  - **Aturan Keras:** Nol wajah manusia, nol anatomi genital, nol maskot/emoji, nol *left-border stripe*.
 
-### Peta Saran `<Timestamp>` untuk `content/modul-02/02-07-klasifikasi-klinis-pfd.mdx`
+### 6.2 Peta Saran `<Timestamp>` untuk `content/modul-02/02-07-akar-medis-samar-isk-laringomalasia.mdx`
+*(Disarankan saat video selesai dirender — jangan edit file MDX pada tahap brief ini)*
 
-| Bagian / Heading MDX | Saran Tag `<Timestamp />` | Konteks Sinkronisasi |
+| Lokasi di `02-07-akar-medis-samar-isk-laringomalasia.mdx` | Kode `<Timestamp>` yang Disarankan | Momen di Video |
 | :--- | :--- | :--- |
-| `## Evolusi Pemahaman Medis: Chatoor → Kerzner → Goday (PFD)` | `<Timestamp t="0:25" label="Peta Evolusi 3 Era Klasifikasi Klinis" />` | Pengantar garis evolusi sebelum komponen `<Tabs>` |
-| Tab `1. Era Chatoor` / paragraf PTFD | `<Timestamp t="0:40" label="6 Tipe Chatoor & Studi PTFD (N = 90)" />` | Penjelasan *Infantile Anorexia*, *Sensory Food Aversion*, & resistensi menelan PTFD |
-| Tab `2. Era Kerzner` / paragraf gaya pengasuh | `<Timestamp t="1:14" label="Matriks Kerzner: 3 Perilaku × 4 Gaya Pengasuh" />` | Interaksi gaya *indulgent* & *controlling* |
-| `## Memahami 4 Domain Terpadu Pediatric Feeding Disorder (PFD)` | `<Timestamp t="1:41" label="4 Roda Gigi Domain & Ambang ≥2 Minggu PFD" />` | Konsensus Goday (2019), akut `<3 bln` vs kronis `≥3 bln`, malnutrisi `25–50%` |
-| `## Picky Eater vs Problem Feeder (Kerangka Edukasi SOS Approach)` | `<Timestamp t="2:35" label="7 Indikator SOS (Reflektif Non-Diagnostik)" />` | Kalibrasi non-diagnostik & perbandingan `≥30` vs `<20` jenis makanan |
-| `## Refleksi Terpandu: Picky Eater atau Perlu Evaluasi Problem Feeder?` | `<Timestamp t="3:44" label="Cara Pakai Kuesioner Refleksi dengan Tenang" />` | Sebelum komponen `<SelfAssessment id="picky-vs-problem" />` |
-| `Kapan Harus ke Dokter?` | `<Timestamp t="3:57" label="8 Red Flags Kerzner & Tim Multidisiplin" />` | Blok Alert Crimson & jejaring kolaborasi klinis |
+| Di bawah heading `## Bagian 1: Infeksi Saluran Kemih (ISK) Samar pada Bayi 1 Bulan–1 Tahun` | `<Timestamp t="0:46" label="Lihat beda gejala ISK samar bayi vs anak lebih besar" />` | `s03` — Komparasi gejala ISK & kultur urine steril |
+| Di bawah heading `## Bagian 2: Fimosis Primer — Fisiologis pada Bayi & Larangan Menarik Paksa` | `<Timestamp t="1:21" label="Lihat kurva retraksi alami 50%→89% & larangan tarik paksa" />` | `s04` — Kurva fisiologis IAUI 2022 & risiko parafimosis |
+| Di dekat poin 3 & 4 (Salep Kortikosteroid & Sirkumsisi) | `<Timestamp t="1:50" label="Alur lini pertama salep steroid (>80%) & indikasi sirkumsisi" />` | `s05` — Tangga keputusan IAUI 2022 + kontraindikasi |
+| Di bawah heading `## Bagian 3: Laringomalasia & Pembacaan Proporsional *Silent Aspiration*` | `<Timestamp t="2:14" label="Mekanisme stridor & koordinasi hisap–telan–napas" />` | `s06` — Roda gigi *hisap–telan–napas* & kasus ringan |
+| Di bawah heading `### Membaca Studi Irace et al. (2019) Secara Proporsional Tanpa Panik` | `<Timestamp t="2:42" label="Lihat corong populasi 35,9% (142/395) agar tidak panik" />` | `s07` — Corong populasi & 3 batang *silent aspiration* |
+| Di bawah heading `## Coba di Rumah: Catatan Observasi Tenang Sebelum Kontrol` | `<Timestamp t="3:17" label="4 langkah observasi tenang di rumah sebelum kontrol" />` | `s08` — 4 kartu persiapan kontrol Sp.A |
+| Di dalam / tepat sebelum `<Callout type="doctor" title="Kapan Harus ke Dokter?">` | `<Timestamp t="3:34" label="Beda tanda segera ke IGD vs evaluasi ke Sp.A" />` | `s09` — Layar Alert Crimson IGD vs Sp.A |

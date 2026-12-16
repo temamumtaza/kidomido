@@ -1,7 +1,6 @@
-# Production Brief — Lesson 2.6: Sinyal Lapar-Kenyang yang Rusak
+# Production Brief — Lesson 2.6: Akar Medis Tersering — Anemia Defisiensi Besi (ADB) & Saluran Cerna (APSS, Konstipasi, GERD) (`videos/l-2-6/`)
 
-> **Paket Produksi Siap Eksekusi (HyperFrames / Motion Graphics · Palette v1.1 "Teal Kalem")**
-> Dokumen ini adalah spesifikasi penyutradaraan, audio, koreografi visual, dan verifikasi medis lengkap untuk video Lesson `2.6` Kursus Anti-GTM KidoMido. Seluruh klaim, desain RCT, dan angka telah disinkronkan 100% dengan `content/modul-02/02-06-sinyal-lapar-kenyang.mdx` dan `research/modul-02-evidence.md` (`M2-C10` — Prioritas 4.3).
+Dokumen ini adalah panduan produksi menyeluruh (*all-out*) siap eksekusi untuk Motion Designer / HyperFrames Engineer dan Voice Director dalam memproduksi video **Lesson 2.6 — Akar Medis Tersering: Anemia Defisiensi Besi (ADB) & Saluran Cerna (APSS, Konstipasi, GERD)** untuk Kursus Anti-GTM KidoMido (babak skrining medis ringkas anti-panik Modul 2 setelah 5 lesson non-medis `2.1`–`2.5`).
 
 ---
 
@@ -9,417 +8,366 @@
 
 | Atribut | Spesifikasi |
 | :--- | :--- |
-| **ID Lesson / Folder** | `2.6` · `videos/l-2-6/` (HTML: `/videos/l-2-6/index.html`, MP4: `/videos/l-2-6.mp4`, Poster: `/videos/l-2-6.jpg`, Captions: `/videos/l-2-6.vtt`) |
-| **Judul & Subjudul** | **Sinyal Lapar-Kenyang yang Rusak** — *Grazing, kontrol berlebih, dan bukti bahwa self-regulation bisa dilatih ulang* |
-| **Sumber MDX & Evidence** | `content/modul-02/02-06-sinyal-lapar-kenyang.mdx` · `research/modul-02-evidence.md` (`M2-C10`) · 6 sumber terverifikasi (`goday-2019-pfd-consensus`, `perez-escamilla-2021-rf-guidelines`, `nix-2021-recipe-4-success`, `satter-sdor`, `idai-2015-gtm`, `kerzner-2015-feeding-difficulties`) |
-| **Target Durasi & Frame** | **4:17** (`257 detik`, `7.710 frame` @ `30 fps`, resolusi `1920×1080`, HTML + CSS + GSAP 3 `window.__timelines`) |
-| **Jumlah Kata VO & Ritme** | **556 kata** (plain text di `videos/l-2-6/vo-script.txt`), ritme hangat **~129,8 WPM** (rentang target `128–132 WPM`) |
-| **Jumlah Scene** | **10 Scene** (`s01`–`s10`), 4 Act terstruktur |
-| **Arc Emosi** | "Aha!" instan yang akrab (rekaman ulang 09.30–12.00) → Paham mekanisme tanpa rasa bersalah (*grazing* & *over-control* lahir dari niat baik) → Harapan ilmiah yang jujur (RCT *Recipe 4 Success* membuktikan plastisitas dengan 4 luaran transparan) → Aksi terstruktur (Detoks *Grazing* 5 Hari) → Kesiapsiagaan medis (Alert Crimson) → Lega & siap lanjut ke Lesson 2.7 |
-| **Palet Dominan (v1.1 "Teal Kalem")** | Navy `#1A2744` / `#0F1A30` · Teal `#12977A` / `#0E7C64` / `#D5F1E8` · Kidomido Red `#FF5757` / `#E5483F` / `#FFE4E0` · Star Yellow `#FCBF10` / `#FFF2C7` · Slate `#5B6B8F` / `#45557A` / `#E8EBF2` · Alert Crimson `#D93B3B` / `#B82B2B` / `#FDECEC` · Off-white `#F6F7F4` / `#FFFFFF` |
-| **Tipografi** | **Fredoka** (`600`–`700`, `font-variant-numeric: tabular-nums`) untuk angka Cohen's `d`, jam, judul, & slab pill · **Poppins** (`400`–`600`) untuk label grafik, daftar langkah, & sitasi mikro (`24–28px`) |
+| **ID Video & Folder** | `l-2-6` · `videos/l-2-6/` (Output: `public/videos/l-2-6.mp4`, `l-2-6.jpg`, `l-2-6.vtt`) |
+| **Judul & Subjudul** | **Akar Medis Tersering: Anemia Defisiensi Besi (ADB) & Saluran Cerna (APSS, Konstipasi, GERD)** — *Skrining tenang 4 kondisi medis tersering yang menyamar sebagai GTM: petunjuk di rumah dan kapan ke Sp.A* |
+| **Sumber MDX & Evidence** | `content/modul-02/02-06-akar-medis-adb-saluran-cerna.mdx` · `research/modul-02-evidence.md` (`M2-C01`–`M2-C05`, rujukan silang `M2-C06` / Lesson 2.3 & `M4-C03` mBSFS-C) |
+| **Resolusi & Mesin Render** | `1920×1080` (16:9), `30 fps`, HyperFrames (HTML + CSS + GSAP 3 `window.__timelines`, SVG inline murni) |
+| **Target Durasi** | **~4:54** (`294 detik` termasuk jeda transisi morfik ~0,6–0,9s/scene; kisaran bicara efektif `4:44–4:54`, sesuai target `4:40–4:55` & frontmatter `4:45`) |
+| **Jumlah Kata VO & Ritme** | **629 kata** (eksak di `vo-script.txt`), ritme bicara hangat **`~130 WPM`** (`~2,18 kata/detik` + jeda napas antar-scene) |
+| **Jumlah Scene** | **11 Scene** (`s01` s.d. `s11`, 4 Act) |
+| **Arc Emosi** | Hangat empatik menyambung 5 lesson non-medis (jadwal rapi tapi tetap lesu? Jangan panik!) → Skrining medis tenang & jujur membaca data (ADB 3 survei + *ghrelin* pediatrik) → Rem anti-overdiagnosis (APSS `48–72 jam` vs ESPGHAN 2024) → Momen "aha!" saluran cerna (Rome IV `≥ 1 bln`, *stool withholding*, mBSFS-C 5 tipe) → Melegakan (*happy spitter* vs GERD + rujuk balik Lesson 2.3) → Praktis & tegas anti-panik (Bekal 7 hari + Alert Crimson IGD/Sp.A) → Tenang lanjut ke Lesson 2.7 |
 
-### Daftar Aset SVG & Brand Wajib
+### 1.1 Palet Resmi v1.1 "Teal Kalem" (Exact Hex)
+- **Navy (Panggung Gelap & Teks Utama):** `#1A2744` (`--navy`), `#0F1A30` (`--navy-900`)
+- **Teal (Solusi, Besi Heme, Skrining Tenang, CTA Tunggal):** `#12977A` (`--teal`), `#0E7C64` (`--teal-700`), `#D5F1E8` (`--teal-100`)
+- **Kidomido Red / Coral (Sorotan Masalah Dosis Terkontrol):** `#FF5757` (`--coral`), `#E5483F` (`--coral-700`), `#FFE4E0` (`--coral-100`)
+- **Star Yellow (Sorotan Data, *Ghrelin*, Timeline `48–72 jam`, Catatan Kritis):** `#FCBF10` (`--yellow`), `#C99300` (`--yellow-700`), `#FFF2C7` (`--yellow-100`)
+- **Slate (Data Ilmiah, Sitasi, Sekunder):** `#5B6B8F` (`--slate`), `#45557A` (`--slate-700`), `#E8EBF2` (`--slate-100`)
+- **Alert Crimson (KHUSUS Scene `s10` Kapan Harus ke IGD / Dokter):** `#D93B3B` (`--danger`), `#B82B2B` (`--danger-700`), `#FDECEC` (`--danger-100`)
+- **Off-White & Netral:** `#F6F7F4` (`--bg`), `#FFFFFF` (`--surface`), `#F1F0EA` (`--surface-alt`), `#E7E5DD` (garis halus)
 
-> **ATURAN VISUAL KERAS (ZERO TOLERANCE):**
-> **TANPA maskot, TANPA wajah atau karakter manusia, TANPA emoji, dan TANPA garis tepi kiri (*left-border stripe* / bilah aksen vertikal di sisi kiri kartu).** Gunakan kontainer penuh sudut membulat (`rx: 20–24px`), garis keliling tipis (`1.5–2px`), chip tint-100, dan visual instrumen data geometris bersih.
+### 1.2 Tipografi & Aturan Visual Keras
+- **Display / Angka Statistik:** `Fredoka` (`600`–`700`, `/public/fonts/Fredoka.woff2`), wajib `font-variant-numeric: tabular-nums` pada seluruh persentase, kadar Hb, jam, durasi, tipe feses, dan `n` (`48,1%`, `64,8%`, `38,5%`, `23,8%`, `< 10,5`, `< 11,0 g/dL`, `n = 19`, `30 vs 28`, `48–72 jam`, `~25%`, `2–4 minggu`, `90–95%`, `≥ 1 bulan`, `≤ 2×/mgg`, `Tipe 1–5`, `< 6 tahun`, `15–30 detik`).
+- **Body / Label Instrumen / Sitasi Mikro:** `Poppins` (`400`, `500`, `600`). Sitasi mikro di pojok bawah (`source_on_screen`) berukuran `23px–26px` dengan rasio kontras ≥ 4.5:1 (WCAG AA).
+- **ATURAN VISUAL KERAS (TIDAK BOLEH DILANGGAR):**
+  1. **TANPA maskot**, **TANPA wajah atau karakter manusia** (termasuk siluet wajah bayi/anak/dokter — jangan menggambar wajah pucat, anak mengejan, atau bayi muntah!), **TANPA emoji** di teks maupun ikon.
+  2. **TANPA garis tepi kiri tebal (*left-border stripe*)** pada kartu atau kotak peringatan — gunakan kartu membulat `18–28px`, chip ikon lingkaran tint-100 (`64×64px`), atau *slab pill* miring (`-2deg` s.d. `-3deg`).
+  3. **NOL ilustrasi medis menyeramkan atau jorok** (tidak ada jarum suntik realistis, darah menetes, lambung terbakar gore, atau ilustrasi tinja realistis — gunakan tabung ukur geometris bersih, kapsul vektor hormon, bentuk geometris mBSFS-C persis `StoolScale.tsx`, dan ikon datar geometris!).
 
-- **Aset Brand Eksisting (`/public/brand/`):**
-  - `logo-mark.svg` — watermark sudut kanan-atas penutup (`s10`) & thumbnail poster.
-  - `illo-bowl.svg` — basis mangkuk makan siang pukul 12.00 (`s01`).
-  - `illo-journal.svg` — ikon pendukung untuk Checklist 5 Hari (`s08`).
-- **Aset Flat-Vector SVG Kustom Wajib Dibangun (`stroke-linecap: round`, `stroke-linejoin: round`):**
-  1. `rewind-timeline-noon.svg` — garis waktu mundur interaktif `12.00 ← 11.20 ← 10.30 ← 09.30` dengan 3 ikon kalori kecil geometris (kotak minuman polos tanpa merek, 2 keping biskuit bundar, gelas jus) menuju mangkuk makan siang yang didorong menjauh.
-  2. `biological-compass.svg` — kompas presisi Navy & Teal dengan kutub `LAPAR` (atas, Teal) dan `KENYANG` (bawah, Slate), jarum bergerak lembut, plus dua magnet pengganggu di kiri (`Grazing`) dan kanan (`Over-Control`).
-  3. `hunger-satiety-waves.svg` — grafik 3 zona datar (Zona Lapar Sehat `#D5F1E8`, Zona Kenyang Semu `#FFF2C7`, Zona Kenyang Puas `#E8EBF2`) dengan 2 kurva hidup yang digambar via `stroke-dashoffset`: kurva sinus sehat Teal (`07.00 · 09.30 · 12.00 · 15.00 · 18.00` + tetes air putih di sela) vs kurva zig-zag Coral putus-putus yang macet di tengah.
-  4. `override-signal-meter.svg` — visual sinyal gelombang internal Teal lembut yang tertimpa bar blok eksternal Coral berstempel `OVERRIDE · "2 Suap Lagi!"`.
-  5. `rct-study-badge.svg` — kartu desain ilmiah bersih (ikon pembagian acak 1:1, `n = 73 / 66`, `18–36 bln`, `10 minggu`, `Blinded Assessment`, 3–6 bahan dapur sederhana).
-  6. `cohen-d-bars-r4s.svg` — grafik batang horizontal 4 luaran primer Nix et al. (2021) dengan garis referensi vertikal `d = 0,50 (Sedang)` & `d = 0,80 (Besar)` + pop-out 3 sub-komponen komposit (`Snack Delay`, `Task Orientation`, `ITSEA`).
-  7. `proof-balance-card.svg` — neraca jujur metodologi (kiri Slate: keterbatasan studi; kanan Teal: makna *proof of principle*).
-  8. `detox-5-day-stepper.svg` — kalender pita horizontal `Hari 1 → Hari 5` dengan 5 titik makan harian, tetes air putih, dan mangkuk ramah.
-- **Ikon UI Standar:** **Lucide Icons** (`stroke-width: 2px`, dalam chip bulat/squircle tint-100): `Clock`, `Compass`, `Droplets`, `Waves`, `ShieldOff`, `FlaskConical`, `BarChart3`, `Scale`, `CalendarCheck`, `Stethoscope`, `AlertTriangle`, `ArrowRight`.
+### 1.3 Daftar Aset Brand & Flat-Vector SVG Wajib
+- **Aset Brand Eksisting (`public/brand/`):**
+  - `public/brand/logo-mark.svg` (watermark halus pojok kanan-atas `opacity: 0.85` di `s01` & `s11`)
+  - `public/brand/illo-bowl.svg` (ikon mangkuk MPASI di pusat kaca pembesar 4 pilar `s01`)
+  - `public/brand/illo-potty.svg` (ikon aksen *toilet training* lembut di `s06`)
+  - `public/brand/illo-journal.svg` (ikon catatan observasi 7 hari di `s09`)
+- **Instrumen & Objek Flat-Vector SVG Custom (100% Geometris, `stroke-linecap: round`):**
+  1. `svg-four-pillar-lens`: Mangkuk MPASI (`illo-bowl.svg`) di pusat dengan lensa detektif Teal `#12977A` memunculkan 4 sektor kondisi medis tersering (`1. ADB`, `2. APSS`, `3. Konstipasi`, `4. GERD`) (`s01`).
+  2. `svg-medical-shield`: Perisai kesehatan datar Teal & Navy + simbol stetoskop minimalis Lucide 2px + 3 pill larangan mandiri Coral-100 (`s02`).
+  3. `svg-adb-trend-and-stages`: Diagram dua panel adaptasi crisp dari `<Diagram>` MDX `02-06` — Panel Kiri grafik 3 survei nasional (`SKRT 2001 historis: 64,8% & 48,1%` → `Riskesdas 2018: 38,5%` → `SKI 2023: 23,8%` + pill batas Hb WHO 2024 + piktogram `≈ 1 dari 4 Balita`); Panel Kanan 3 tangki ringkas Stadium I–II–III (`Feritin` vs `Hb`) menunjukkan pucat baru muncul di Stadium III (`s03`).
+  4. `svg-ghrelin-and-heme`: Neraca hormon datar (kapsul Star Yellow *Ghrelin* ↑ vs Slate *Leptin* ↓) + 2 mini kartu studi anak (`Kucuk 2019 · n=19` & `Dogan 2013 · 30 vs 28`) + pita Navy kejujuran bukti + strip bawah besi heme hewani, `+ Vit C`, palang teh/susu, & badge `Skrining ~12 Bln` (`s04`).
+  5. `svg-apss-timeline-espghan`: Atas = garis waktu `0 Jam → 48–72 Jam (Lambat Non-IgE)` + chip gejala & `~16% GER`; Bawah = timbangan `OVERDIAGNOSIS > Underdiagnosis` (ESPGHAN 2024) + 3 kartu baku emas (`Lab ~25%` → `Eliminasi 2–4 Mgg` → `Wajib Provokasi Oral`) (`s05`).
+  6. `svg-rome4-withholding-cycle`: Kiri = kalender `≥ 1 BULAN` (`90–95% Fungsional` · Rome IV) & siklus 4 simpul *Nyeri BAB → Stool Withholding → Early Satiety → GTM*; Kanan = kartu bongkar salah paham postur `"Bukan Mengejan → Sedang MENAHAN BAB!"` + chip bawah `"Jebakan Soiling & Risiko ISK (IAUI 2022)"` (`s06`).
+  7. `svg-mbsfs-c-5types`: 5 kartu geometris bersih persis bahasa vektor `app/components/course/StoolScale.tsx` (`Tipe 1` s.d. `Tipe 5`, atribusi Lane et al., 2011) + banner putih tegas `"< 6 Tahun: Bunda/Ayah yang Mengamati & Mencatat (ICC = 0,85)"` (`s07`).
+  8. `svg-ger-vs-gerd-nonpharm`: Atas = 2 kartu komparasi `GER Fisiologis (Happy Spitter)` (Teal-100) vs `GERD Pediatrik` (Coral + *Sandifer syndrome*) + pita Star Yellow `"Iritabilitas Tunggal ≠ GERD"`; Bawah = 3 anak tangga prioritas NASPGHAN/ESPGHAN 2018 (`1. Cegah Overfeeding ↔ Lesson 2.3` → `2. Uji Eliminasi Susu 2–4 Mgg` → `3. Obat Asam Bukan Lini 1`) (`s08`).
+- **Ikon UI:** Lucide (`stroke-width: 2px`, bulat) di dalam chip lingkaran tint-100: `Search`, `ShieldCheck`, `BarChart3`, `Scale`, `Clock`, `CalendarDays`, `RotateCw`, `Eye`, `ClipboardList`, `SlidersHorizontal`, `Video`, `Siren`, `Stethoscope`, `ArrowRight`.
 
-### Panduan Pelafalan Istilah Medis & Inggris
+### 1.4 Panduan Pelafalan Istilah Medis & Inggris (Voice Talent / TTS)
 
-| Istilah | Pelafalan Panduan (Bahasa Indonesia Ramah Telinga) | Catatan |
+| Istilah Tertulis | Pelafalan Ramah Telinga (Indonesia) | Catatan Penekanan |
 | :--- | :--- | :--- |
-| *self-regulation* | **self re-gyu-LEI-syen** | Jernih, hangat |
-| *grazing* | **GREI-zing** | Konsisten di seluruh video |
-| *Pediatric Feeding Disorder* | **pe-di-A-trik FI-ding dis-OR-der** | Tenang dan terartikulasi |
-| *false sense of satiety* | **fols sens of sa-TAI-e-ti** | Jeda mikro sebelum terjemahan "rasa kenyang semu" |
-| *over-control* | **O-ver kon-TROL** | Tanpa nada menghakimi |
-| *override* | **o-ver-RAID** | Tegas dan jelas |
-| *Pérez-Escamilla* | **PE-res es-ka-MI-ya** | Pelafalan Spanyol lembut pada *ll* |
-| *Recipe 4 Success* | **RE-si-pi for sak-SES** | Di `vo-script.txt` ditulis *Recipe Four Success* agar TTS akurat |
-| *Early Head Start* | **ER-li hed start** | Rapi, informatif |
-| *responsive feeding* | **ri-SPON-sif FI-ding** | Hangat |
-| *sensitive scaffolding* | **SEN-si-tif SKA-fol-ding** | Jelas pada kata kedua |
-| *d = 0,95* | **nilai de nol koma sembilan lima** | Eja *d* sebagai "de" lembut |
-| *P < 0,001* | **pe kurang dari nol koma nol nol satu** | Tenang, tidak terburu-buru |
-| *Pediatrics* | **pe-di-A-triks** | Nama jurnal ilmiah |
+| **GTM / ADB / APSS** | *ge-te-em* / *a-de-be* / *a-pe-es-es* | Jelas tiap huruf, tidak terburu-buru |
+| **SKRT / Riskesdas / SKI** | *es-ka-er-te* / *ris-kes-das* / *es-ka-i* | Natural, akrab untuk telinga Indonesia |
+| **WHO / IDAI** | *we-ha-o* / *i-de-a-i* | Baku nasional |
+| **Hemoglobin / Feritin** | *he-mo-glo-bin* / *fe-ri-tin* | Lembut, artikulasi jernih |
+| **Ghrelin / Leptin** | *gre-lin* / *lep-tin* | Huruf *h* pada *ghrelin* tidak dibaca (*GRE-lin*) |
+| **Kucuk / Dogan** | *ku-cuk* / *do-gan* | Halus, tidak kaku |
+| **Heme** | *he-me* (konsisten sepanjang video) | Rekomendasi TTS Indonesia agar tidak tertukar kata "him" |
+| **ESPGHAN / NASPGHAN** | *es-pe-gan* / *nas-pe-gan* | Konsisten sepanjang seri Modul 2 |
+| **Overdiagnosis / Underdiagnosis** | *o-ver-di-ag-no-sis* / *an-der-di-ag-no-sis* | Artikulasi jelas di dua kata kontras |
+| **Rome Empat (Rome IV)** | *rom em-pat* | Di `vo-script.txt` ditulis "Rome Empat" agar TTS tidak membaca "I-V" |
+| **BAB** | *be-a-be* | Natural Indonesia |
+| **Stool withholding** | *stul wit-hol-ding* | Jelas lalu langsung diikuti "alias menahan tinja" |
+| **Soiling** | *soi-ling* | Jelas, disambung "mirip diare" |
+| **ISK** | *i-es-ka* | Singkat, tegas |
+| **mBSFS-C** | *em-be-es-ef-es-se* | Dieja tenang dan rata |
+| **Lane** | *lein* | Halus |
+| **GERD / Happy spitter** | *gerd* (bunyi *d* halus) / *he-pi spi-ter* | Hangat, terdengar melegakan pada *happy spitter* |
+| **Sandifer syndrome** | *san-di-fer sin-drom* | Tenang, jelas |
+| **Non-farmakologi** | *non-far-ma-ko-lo-gi* | Teratur tiap suku kata |
+| **Overfeeding** | *o-ver-fi-ding* | Jelas, konsisten dengan Lesson 2.3 |
+| **IGD** | *i-ge-de* | Tegas namun anti-panik |
 
 ---
 
 ## 2. Arahan Suara (TTS / Voice Talent) & Desain Audio
 
-- **Karakter Suara:** Hangat, berempati, dan melegakan — mengajak Bunda/Ayah menertawakan sedikit pola harian yang sering tidak disadari ("oh iya, ternyata jam 10.30 sempat makan biskuit!"), lalu membangun rasa percaya diri lewat sains RCT yang jujur dan mudah dicerna.
-- **Target Mixing & Loudness:** VO **`-14 LUFS`** integrated (`true peak ≤ -1,0 dBTP`); sibilance dikontrol lembut (*de-esser* ringan pada `6–8 kHz`).
-- **Perintah CLI OpenRouter TTS (Siap Copy-Paste):**
+### 2.1 Karakter Suara & Delivery
+- **Persona:** Narator edukasi kesehatan anak yang hangat, tenang, berwibawa namun sangat empatik — terasa seperti dokter anak yang mengajak Bunda dan Ayah melakukan skrining terarah tanpa membuat cemas.
+- **Sapaan Wajib:** **"Bunda dan Ayah"** di audio (`vo-script.txt`) dan **"Bunda/Ayah"** / **"Bunda dan Ayah"** di teks visual; menyebut anak sebagai **"si kecil"**. *(Dilarang keras memakai bentuk "Bun/Ayah", "Bun & Ayah", "Bun dan Ayah", atau "Bun, Ayah".)*
+- **Tempo & Intonasi:** Rata-rata **`~130 WPM`** (`~2,18 kata/detik`), jeda napas `0,35–0,45 detik` antar-kalimat kunci dan `0,6–0,85 detik` antar-scene agar perpindahan 4 pilar medis terasa lega dan tidak padat-terburu.
+- **Kunci Emosi Anti-Panik:** Saat menyebut `23,8%`, peringatan *overdiagnosis* ESPGHAN 2024, dan adegan Alert Crimson `s10`, turunkan pitch sedikit untuk ketegasan dan kejelasan, namun pertahankan warna suara hangat menenangkan.
+
+### 2.2 Perintah CLI TTS (Siap Copy-Paste — OpenRouter Gemini TTS)
+Pastikan Homebrew PATH aktif sebelum menjalankan perintah di root repo `/Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm`:
 
 ```bash
-PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs --file videos/l-2-6/vo-script.txt --out videos/l-2-6/assets/vo.wav --instructions "Speak in warm, reassuring, clear Indonesian like a friendly pediatrician guiding parents (Bunda dan Ayah) without blame. Keep a smooth conversational pace around 130 words per minute with clear breathing pauses between paragraphs. Pronounce English and scientific terms cleanly: self-regulation (self re-gyu-LEI-syen), grazing (GREI-zing), Pediatric Feeding Disorder, false sense of satiety (fols sens of sa-TAI-e-ti), over-control, override (o-ver-RAID), Perez-Escamilla (PE-res es-ka-MI-ya), Recipe Four Success (RE-si-pi for sak-SES), Early Head Start, responsive feeding, sensitive scaffolding. Slow down subtly when reading the four statistical outcomes (nilai d nol koma sembilan lima, delapan tujuh, lima delapan, lima tujuh) so parents can absorb the science easily."
+PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH" \
+node /Users/temamumtaza/Documents/Motion/kok-bisa-style/scripts/tts-openrouter.mjs \
+  --file videos/l-2-6/vo-script.txt \
+  --out videos/l-2-6/assets/vo.wav \
+  --instructions "Bahasa Indonesia natural, hangat, tenang, empatik, dan berwibawa seperti edukator kesehatan anak terpercaya berbicara kepada Bunda dan Ayah. Ritme sedang sekitar 130 kata per menit, artikulasi jernih pada istilah medis (hemoglobin, ghrelin diucapkan gre-lin, leptin, heme diucapkan he-me, APSS, ESPGHAN dibaca es-pe-gan, NASPGHAN dibaca nas-pe-gan, overdiagnosis, underdiagnosis, Rome Empat, stool withholding dibaca stul wit-hol-ding, soiling, mBSFS-C dibaca em-be-es-ef-es-se, GERD, happy spitter, Sandifer syndrome, non-farmakologi, overfeeding). Beri jeda halus antar paragraf; nada menenangkan dan anti-panik termasuk pada bagian IGD dan Dokter Spesialis Anak."
 ```
 
-- **Arahan Musik Bed:**
-  - **Tempo & Nuansa:** `90 BPM`, kunci **F Mayor** (*curious-warm editorial*), instrumen *soft marimba*, *warm Rhodes/felt piano*, petikan *acoustic guitar* ringan, dan *subtle shaker* pada babak solusi (`s08`).
-  - **Dinamika & Ducking:** Ducking **`-17 dB`** di bawah VO saat bicara; naik `+3,5 dB` saat transisi morfik.
-  - **Modulasi Babak:**
-    - `s01`: detak lembut ritmis (*soft muted pluck*) mengikuti gerak jam mundur.
-    - `s02`–`s04`: felt piano + pizzicato halus (analitis dan akrab).
-    - `s05`–`s06`: lapisan *warm strings/pad* masuk perlahan di latar (aura optimis dan ilmiah saat membentangkan hasil RCT).
-    - `s07`–`s08`: ritme segar teratur seperti jadwal harian yang rapi.
-    - `s09` (Alert Crimson): perkusi keluar, diganti *calm low pad* protektif.
-    - `s10`: resolusi hangat F Mayor penuh harapan.
-- **Katalog SFX Mikro Halus (`≤ -18 dB` relatif VO):**
-  - `sfx_clock_rewind.wav` — 3 klik lembut mundur jam (`s01`).
-  - `sfx_compass_settle.wav` — suara putaran logam halus saat jarum kompas berayun (`s02`).
-  - `sfx_water_drop.wav` — satu tetes air lembut saat pesan "air putih saja" muncul (`s03`, `s08`).
-  - `sfx_bar_rise.wav` — nada naik lembut bertingkat (C–D–E–G) untuk 4 bar Cohen's `d` (`s06`).
-  - `sfx_caution_pulse.wav` — denyut lembut untuk blok Alert Crimson (`s09`).
-  - `sfx_chime_clear.wav` — denting hangat penutup (`s10`).
+### 2.3 Desain Musik Bed (BGM) & SFX Mikro
+- **Musik Bed Utama (`assets/bgm.wav` / `.mp3`):**
+  - **Genre & Mood:** *Warm Acoustic Minimalist Explainer* — *felt piano* lembut, petikan *marimba* kayu hangat, *pizzicato strings* tipis, dan bass bulat lembut (nuansa "skrining medis tenang & terarah").
+  - **Tempo:** `92 BPM`, tangga nada mayor hangat (`C Major` / `G Major`), tanpa vokal, tanpa perkusi agresif.
+  - **Ducking & Dinamika:**
+    - `s01` (`0:00–0:03`): Intro di `-11 dB` lalu *duck* mulus ke **`-17 dB`** (`data-volume="0.19"`) saat VO masuk.
+    - `s02–s09`: Stabil di **`-17` s.d. `-18 dB`** (`data-volume="0.18"`), *swell* tipis `+2,5 dB` selama `0,7s` pada pergantian pilar (`s04→s05`, `s05→s06`, `s07→s08`) agar 4 pilar terasa jelas batasnya.
+    - `s10` (Alert Crimson — Kapan ke IGD / Sp.A): *Marimba* berhenti sejenak, menyisakan *warm low piano pad* & detak lembut stabil di `-19 dB` (`data-volume="0.14"`) — serius namun TIDAK horor.
+    - `s11` (Penutup): Instrumen lengkap kembali hangat di `-16 dB`, lalu *swell* ke `-10 dB` dan *fade out* bersih pada `1,5` detik terakhir.
+- **Palet SFX Mikro Halus (`-20` s.d. `-24 dB`, zero SFX kartun):**
+  - `sfx-soft-whoosh`: sapuan udara halus untuk transisi morfik.
+  - `sfx-wood-tick`: klik kayu marimba lembut setiap angka survei, kartu pilar, atau tipe mBSFS-C muncul.
+  - `sfx-glass-ping`: denting kaca lembut saat kaca pembesar, stempel `"MENAHAN BAB"`, atau badge rujuk balik `Lesson 2.3` terkunci.
+  - `sfx-scale-shift`: pergeseran lembut untuk neraca *ghrelin–leptin* (`s04`) dan timbangan *overdiagnosis* (`s05`).
+  - `sfx-crimson-pulse`: dua ketukan bass hangat rendah (*double low thump*, bukan sirene) saat masuk `s10`.
+  - `sfx-warm-chime`: akor lembut penutup `s11`.
 
 ---
 
 ## 3. Naskah VO Lengkap — Director's Read (Beranotasi)
 
-> **Catatan Sinkronisasi:** Seluruh kata yang diucapkan di bawah ini identik 100% (556 kata) dengan plain text di `videos/l-2-6/vo-script.txt`.
+> **Sinkronisasi:** Teks narasi di bawah ini 100% identik kata-per-kata dengan `videos/l-2-6/vo-script.txt` (**629 kata**, `~4:54`; anotasi `[...]` dan bold `**...**` hanya untuk arahan sutradara & *kinetic word-sync*).
 
-### [s01 · 0:00–0:29] Hook Cerita 12.00 Siang & Disclaimer Medis *(63 kata)*
-[hangat, bercerita akrab] Jam **dua belas siang** nasi tim hangat sudah tersaji, [jeda 0.3s] tapi baru **tiga sendok**, si kecil langsung mendorong mangkuknya. [penasaran lembut] Saat ditarik mundur, jam **sembilan tiga puluh** ia minum setengah kotak susu, jam **sepuluh tiga puluh** makan dua biskuit, lalu jam **sebelas dua puluh** menyeruput jus. [jeda 0.4s] [jernih, tenang] Sebelum kita bedah penyebabnya, ingat ya, materi ini adalah **edukasi orang tua** dan bukan pengganti pemeriksaan dokter spesialis anak.
+### [s01 · 0:00–0:22] Pembuka — Dari Meja Makan Rapi ke Skrining Medis Tenang
+[hangat, empatik, menyambung perjalanan 5 lesson non-medis]
+Bunda dan Ayah, di **Lesson 2.1 sampai 2.5** kita sudah menata jadwal, susu, suasana, tekstur, dan gigi. [jeda 0.35s] Bila semua rapi namun si kecil tetap **lesu** atau tak berselera, mari skrining tenang **empat kondisi medis tersering**: **Anemia Defisiensi Besi**, **Alergi Protein Susu Sapi**, **konstipasi fungsional**, dan **GERD**.
 
-### [s02 · 0:29–0:48] Kompas Biologis Self-Regulation *(42 kata)*
-[hangat, membuka wawasan] Setiap bayi sehat lahir membawa **kompas biologis** bernama **self-regulation**, yaitu kepekaan alami merasakan **lapar dan kenyang**. [jeda 0.3s] Namun kompas halus ini mudah terganggu oleh **dua kebiasaan harian** yang sering muncul justru dari niat baik kita: kebiasaan **grazing** dan **kontrol berlebihan** di meja makan.
+### [s02 · 0:22–0:39] Catatan Medis Penting (Anti-Self-Medication)
+[tenang, jernih, penuh tanggung jawab]
+**Catatan medis penting** dulu. Materi ini **edukatif** untuk observasi terarah, **bukan pengganti** Dokter Spesialis Anak. [jeda 0.35s] [tegas lembut] Jangan memberi **suplemen zat besi dosis terapi**, **pantang susu berkepanjangan**, atau memberi **obat pencahar** maupun **penekan asam lambung** tanpa resep dokter.
 
-### [s03 · 0:48–1:22] Jebakan #1 — Grazing & Rasa Kenyang Semu (Goday 2019) *(74 kata)*
-[informatif, jernih] Jebakan pertama, **grazing**. Dalam konsensus **Pediatric Feeding Disorder**, **Goday** dan kolega mendefinisikan grazing sebagai konsumsi makanan atau minuman berkalori sedikit-sedikit sepanjang hari. [jeda 0.3s] Sepotong biskuit atau beberapa teguk susu cukup menaikkan gula darah sesaat dan memicu **rasa kenyang semu**, atau **false sense of satiety**. Akibatnya, saat jam makan utama tiba, radar lapar tidak menyala dan total asupan harian justru merosot. [penekanan tenang] IDAI dan Ellyn Satter sepakat: di sela jadwal makan dan camilan, tawarkan **air putih saja**.
+### [s03 · 0:39–1:20] Pilar 1A: ADB — Tren Jujur Data Nasional & Gejala Samar Sebelum Pucat
+[informatif, jernih, teliti membaca angka survei]
+Pilar pertama, **Anemia Defisiensi Besi**. Angka **48,1 persen** balita dan **64,8 persen** bayi 6 sampai 12 bulan adalah **data historis SKRT 2001**. [jeda 0.35s] Survei Kemenkes terbaru mencatat **anemia semua penyebab** **38,5 persen** di **Riskesdas 2018** dan **23,8 persen**, **hampir satu dari empat balita**, di **SKI 2023** memakai batas hemoglobin **WHO 2024** di bawah **10,5 gram per desiliter** usia 6 sampai 23 bulan dan **11,0** usia 24 sampai 59 bulan. [jeda 0.4s] Menurut **IDAI 2016**, **pucat baru tampak di Stadium Tiga**; gejala awalnya samar: **rewel**, **lesu**, **cepat lelah**, dan **nafsu makan turun**.
 
-### [s04 · 1:22–1:41] Jebakan #2 — Kontrol Berlebih Menimpa Radar Tubuh (Pérez-Escamilla 2021) *(41 kata)*
-[empatik, tanpa menghakimi] Jebakan kedua, **kontrol berlebih** atau **over-control**, seperti memaksa si kecil menghabiskan **dua suap terakhir** demi piring bersih meski ia sudah menggeleng. [jeda 0.3s] Tinjauan **Perez-Escamilla** mengingatkan bahwa tekanan semacam ini berpotensi **menimpa, atau override**, sinyal lapar kenyang internal anak sekaligus menghambat kemandirian makannya.
+### [s04 · 1:20–1:55] Pilar 1B: Hormon Lapar *Ghrelin* Anak & Pencegahan Besi Heme
+[penasaran ilmiah ramah, lalu jujur transparan & praktis di dapur]
+Dua studi anak, **Kucuk 2019** pada **19 batita** dan **Dogan 2013** pada **30 anak anemia** versus **28 kontrol**, menemukan terapi besi oral tiga bulan berkaitan dengan naiknya hormon lapar **ghrelin**, plus **leptin** turun dan kalori naik pada Kucuk. [jeda 0.35s] [jujur, tenang] **Sampelnya kecil** dan bukan uji acak besar, namun menangani anemia bersama dokter membantu **memulihkan nafsu makan** dan **kejar tumbuh**. [jeda 0.35s] [praktis, hangat] Di dapur, rutinkan **besi heme hewani** plus **vitamin C**, hindari **teh**, pisahkan **susu**, dan diskusikan **skrining usia 12 bulan**.
 
-### [s05 · 1:41–2:11] Kabar Baik Sains — Desain RCT Recipe 4 Success (Nix 2021) *(64 kata)*
-[lembut bertanya, lalu segera melegakan] Apakah sinyal itu telanjur rusak permanen? [jeda 0.3s] **Tidak, Bunda dan Ayah.** Uji acak terkontrol **Recipe Four Success** oleh **Nix** dan kolega di jurnal **Pediatrics** melibatkan **tujuh puluh tiga** pasangan orang tua dan batita usia **delapan belas sampai tiga puluh enam bulan** peserta Early Head Start, dengan **enam puluh enam** pasangan menyelesaikan **sepuluh minggu** pendampingan memasak sederhana bersama, **responsive feeding**, dan arahan hangat dengan penilai tersamar.
+### [s05 · 1:55–2:31] Pilar 2: APSS Saluran Cerna (`48–72 Jam`) & Peringatan *Overdiagnosis* ESPGHAN 2024
+[runtut jelas pada jeda waktu, lalu mengerem kepanikan secara bijak]
+Pilar kedua, **Alergi Protein Susu Sapi** atau **APSS**. Menurut **IDAI 2013**, gejala saluran cernanya kerap **lambat 48 sampai 72 jam**: kolik berat, muntah, tinja berlendir darah, diare lebih dari **14 hari**, sembelit, atau mirip refluks. [jeda 0.35s] [bijak, menenangkan] Namun **ESPGHAN 2024** memperingatkan **overdiagnosis** jauh lebih sering daripada **underdiagnosis**. Rewel tunggal bukan bukti alergi, dan pantang mandiri merugikan gizi. [jeda 0.35s] Karena tes lab hanya positif sekitar **25 persen** kasus, baku emasnya adalah **eliminasi 2 sampai 4 minggu** diikuti **provokasi oral** bersama dokter.
 
-### [s06 · 2:11–2:55] Empat Luaran Primer RCT Recipe 4 Success (Presisi `d = 0,95`) *(95 kata)*
-[tempo tenang, artikulasi jernih pada setiap angka] Mari baca **keempat luaran utamanya** secara presisi. [jeda 0.3s] Pertama, **komposit regulasi diri perilaku batita** meningkat besar dengan **nilai d nol koma sembilan lima** dan **p kurang dari nol koma nol nol satu**. [penekanan jujur, sedikit melambat] Ingat, angka ini mengukur **regulasi diri perilaku komposit** dari uji menunggu camilan, fokus tugas, dan kontrol emosi perilaku, **bukan** pengukuran langsung hormon lambung. [jeda 0.4s] Kedua, praktik **responsive feeding** orang tua naik besar dengan **d nol koma delapan tujuh**. Ketiga, pendampingan bertahap atau **sensitive scaffolding** naik sedang dengan **d nol koma lima delapan**. Keempat, **kebiasaan makan sehat batita** naik sedang dengan **d nol koma lima tujuh**.
+### [s06 · 2:31–3:01] Pilar 3A: Konstipasi Fungsional (Rome IV `≥ 1 Bulan`) & Siklus *Stool Withholding*
+[segar terstruktur, lalu momen "aha!" yang hangat]
+Pilar ketiga, **konstipasi fungsional**, mencakup **90 sampai 95 persen** sembelit anak. Kriteria **Rome Empat** mengevaluasi mulai durasi **minimal satu bulan**, seperti **BAB dua kali seminggu atau kurang** dan tinja keras nyeri. [jeda 0.35s] [penekanan "aha!"] Hati-hati: saat batita **berjinjit**, **menyilangkan kaki**, atau **sembunyi di pojok**, ia **bukan mengejan**, melainkan **stool withholding** alias **menahan tinja** karena takut sakit. [jeda 0.35s] Akibatnya perut **cepat kenyang**, muncul rembesan **soiling** mirip diare, serta **risiko ISK**.
 
-### [s07 · 2:55–3:15] Transparansi Batas Studi & Proof of Principle *(43 kata)*
-[rendah hati, kredibel] Kita juga jujur membaca batas studinya: sampelnya relatif kecil, evaluasinya **jangka pendek sepuluh minggu**, dan dirancang untuk **pencegahan obesitas dini**, bukan uji klinis anak GTM gagal tumbuh. [jeda 0.3s] [penuh harapan] Namun sebagai **bukti prinsip**, hasilnya kuat: gaya pengasuhan dan regulasi diri batita **sangat bisa dilatih ulang**.
+### [s07 · 3:01–3:21] Pilar 3B: Skala mBSFS-C (5 Tipe Anak) & Pengamatan Orang Tua (`< 6 Tahun`)
+[praktis, membimbing dengan jelas]
+Catat konsistensi feses memakai skala **lima tipe** anak **mBSFS-C** dari **Lane 2011**: **Tipe Satu dan Dua** keras konstipasi, **Tipe Tiga** ideal, **Tipe Empat** sangat lunak, **Tipe Lima** cair. [jeda 0.35s] [penekanan lembut] Untuk anak **di bawah 6 tahun**, **Bunda dan Ayah** yang mengamati langsung lalu mencatat tipenya.
 
-### [s08 · 3:15–3:39] Aksi di Rumah — Detoks Grazing 5 Hari *(52 kata)*
-[praktis, menyemangati] Di rumah, coba **Detoks Grazing lima hari**. Tetapkan **lima titik makan** berjeda **dua sampai tiga jam**. Di sela jadwal, berikan **air putih saja**. Sajikan porsi ramah dan hentikan kalimat habiskan dua suap lagi. Untuk batita **delapan belas bulan ke atas**, libatkan **satu langkah sederhana di dapur**, lalu amati laparnya di hari kelima.
+### [s08 · 3:21–3:54] Pilar 4: Gumoh Normal (*Happy Spitter*) vs GERD & Rujuk Balik Lesson 2.3
+[melegakan, lalu terstruktur menghubungkan Lesson 2.3]
+Pilar keempat, bedakan **gumoh normal** dari **GERD** menurut **NASPGHAN dan ESPGHAN 2018**. Bayi gumoh yang ceria dengan berat badan baik adalah **happy spitter** fisiologis. [jeda 0.35s] **GERD** dicurigai bila ada penolakan makan, **Sandifer syndrome** atau melengkungkan punggung kaku akibat nyeri, nyeri menelan, anemia, atau gagal tumbuh; **rewel tunggal jarang berarti GERD**. [jeda 0.35s] Utamakan **non-farmakologi dulu** sebelum obat asam: cegah **overfeeding susu** sesuai **Lesson 2.3**, lalu pertimbangkan **eliminasi susu 2 sampai 4 minggu** bersama dokter.
 
-### [s09 · 3:39–4:03] Kapan Harus ke Dokter? (Blok Alert Crimson) *(52 kata)*
-[serius, tenang, protektif] **Segera konsultasi ke dokter spesialis anak** bila setelah **satu sampai dua minggu** bebas grazing si kecil tetap tidak pernah lapar atau selalu berhenti setelah **dua sampai tiga suap**; bila ia tampak **ketakutan ekstrem**, menangis panik, atau muntah melihat makanan dan kursi makan; atau bila **berat badan mendatar, turun**, maupun anak tampak **lesu**.
+### [s09 · 3:54–4:08] Bekal Observasi Tenang 7 Hari Sebelum Konsultasi
+[ringan, membumi, memberdayakan]
+Siapkan **bekal konsultasi 7 hari**: **lauk hewani**, **log susu 0 sampai 72 jam** tanpa pantang ekstrem sendiri, **skor mBSFS-C**, **video 15 sampai 30 detik** saat melengkung menelan, dan **Buku KIA**.
 
-### [s10 · 4:03–4:17] Penutup & Jembatan ke Lesson 2.7 *(30 kata)*
-[hangat, optimis] Kompas biologis si kecil hanya butuh **ritme dan rasa aman** untuk menyala kembali. Uji **kalkulator jarak makan** dan **checklist lima hari** di bawah, lalu lanjut ke **Lesson dua titik tujuh**.
+### [s10 · 4:08–4:35] Kapan Harus ke IGD / Dokter Spesialis Anak? (Alert Crimson)
+[waspada tegas namun anti-panik, bedakan jelas IGD vs jadwal Sp.A]
+**Segera ke IGD** bila muncul **alergi berat akut** seperti bengkak bibir, biduran menyeluruh, mengi, sesak, atau lemas mendadak, serta **muntah hijau empedu**, **muntah menyemprot kuat** di bawah dua bulan, atau **muntah darah**. [jeda 0.4s] Ke **Dokter Spesialis Anak** bila **lesu**, **berat badan turun**, **pucat**, diare lebih dari **14 hari** atau berdarah, sembelit **minimal satu bulan**, **soiling**, atau **Sandifer syndrome**.
+
+### [s11 · 4:35–4:54] Penutup & Jembatan ke Lesson 2.7
+[hangat, lega, menyemangati menuju penutup Modul 2]
+**Empat kondisi darah dan saluran cerna** sudah tuntas dipetakan. [jeda 0.35s] Jika pencernaan aman namun muncul **demam tanpa batuk pilek** atau **napas berbunyi halus**, mari lanjut ke **Lesson 2.7** membahas **ISK**, **fimosis**, dan **laringomalasia**. Yuk coba skala **mBSFS-C** dan kuis di bawah!
 
 ---
 
-## 4. Shot Sheet & Koreografi Visual Scene-by-Scene (`s01`–`s10`)
+## 4. Shot Sheet & Koreografi Visual Scene-by-Scene (`s01`–`s11`)
 
-> **Kontrak Permukaan (Alternating Surface Rhythm):**
-> `s01` Dark Navy → `s02` Off-white → `s03` Dark Navy → `s04` Color-block Slate → `s05` Off-white → `s06` Dark Navy → `s07` Off-white → `s08` Color-block Deep Teal → `s09` Alert Crimson → `s10` Dark Navy. *(0 pengulangan berurutan, ≥2 lapis per scene, 0 left-border stripe, 0 fade-slide generik).*
-
----
-
-### Scene `s01` — Hook Cerita 12.00 Siang & Disclaimer Medis
-- **Timing & Act:** `0:00–0:29` (`29s`) · Act 1: Misteri "Kenapa Tak Pernah Lapar?"
-- **Stage & Layer Permukaan:**
-  - Lapis 1: **Deep Navy** `#0F1A30`.
-  - Lapis 2: Radial glow **Coral** `#FF5757` (`opacity 0.14`) di kiri-atas + **Teal** `#12977A` (`opacity 0.15`) di kanan-bawah + rel garis waktu horizontal tipis `#5B6B8F` (`opacity 0.3`).
-- **Komposisi Layar (`1920×1080`, safe area `120px/80px`):**
-  - Teks hantu latar: `12:00` (`Fredoka 700 tabular-nums`, `280px`, `#FFFFFF`, `opacity 0.06`).
-  - Atas (`y: 130`): pill modul `MODUL 2 · LESSON 2.6` + slab judul miring `-2deg` Star Yellow `#FCBF10`: **`Sinyal Lapar-Kenyang`**.
-  - Tengah (`y: 350–700`): `rewind-timeline-noon.svg` — 4 titik waktu sejajar dengan mangkuk nasi tim di kanan (`12.00`) yang tergeser menjauh + 3 chip mundur Coral muncul ke kiri (`11.20 Jus` ← `10.30 2 Biskuit` ← `09.30 ½ Kotak Susu`).
-  - Bawah (`y: 855`): strip disclaimer horizontal `#1A2744` (border keliling `1.5px` `#5B6B8F`, `rx: 18px`, tanpa left-border stripe) + chip Lucide `Stethoscope`: `"Materi edukasi orang tua — bukan pengganti pemeriksaan langsung Sp.A"`.
-- **Visual Hero:** `rewind-timeline-noon.svg` (jam digital `12:00` memutar balik jarumnya `12:00 → 09:30` sambil menyalakan 3 ikon kalori polos tanpa merek).
+### `s01` — Pembuka: Dari Meja Makan Rapi ke Skrining Medis Tenang
+- **Timing & Durasi + Act/Beat:** `0:00–0:22` (`22s`) · Act 1: Kacamata Skrining Medis Tenang · Beat: Jembatan dari 5 lesson non-medis (`2.1`–`2.5`) ke 4 kondisi medis tersering.
+- **Stage & Layer Permukaan:** Base **Navy-900 `#0F1A30`** + Lapis 2 *radial mesh bloom* Teal `#12977A` (`opacity: 0.22`, kiri-atas) & Coral `#FF5757` (`opacity: 0.14`, kanan-bawah) + Lapis 3 dot-grid Slate `rgba(232,235,242,0.06)` (spacing `36px`).
+- **Komposisi Layar (`1920×1080`, safe area `120px/88px`):** Teks hantu `"02.6 · MEDIS"` (`Fredoka 700 250px`, `opacity: 0.06`, tengah-atas). Logo mark KidoMido (`44×44px`) di pojok kanan-atas. Kiri (`x: 160–820`): hero `svg-four-pillar-lens`. Kanan (`x: 900–1780`): *slab pill* miring `-2deg` Teal `"MODUL 2 · SKRINING MEDIS TENANG"` + 4 pill besar bernomor (`1. ADB`, `2. APSS`, `3. Konstipasi`, `4. GERD`).
+- **Visual Hero:** `svg-four-pillar-lens` — mangkuk MPASI datar (`illo-bowl.svg`) dikelilingi 5 centang kecil redup (`2.1–2.5 Rapi`), lalu lensa kaca pembesar berbingkai Teal `#12977A` meluncur mengunci dan memancarkan 4 sektor warna lembut (`Coral-100`, `Yellow-100`, `Slate-100`, `Teal-100`). **Nol wajah manusia/maskot/emoji.**
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"Jam dua belas siang... baru tiga sendok, si kecil langsung mendorong mangkuknya"* → Mangkuk di `12.00` bergeser `45px` menjauh dengan lencana `3 sendok · Stop`.
-  - Saat VO: *"jam sembilan tiga puluh... setengah kotak susu"* → Node `09.30` menyala Coral + ikon kotak minuman polos.
-  - Saat VO: *"jam sepuluh tiga puluh... dua biskuit"* → Node `10.30` menyala Coral + 2 bulatan biskuit.
-  - Saat VO: *"jam sebelas dua puluh menyeruput jus"* → Node `11.20` menyala Coral + gelas jus.
-  - Saat VO: *"edukasi orang tua dan bukan pengganti pemeriksaan..."* → Strip disclaimer bawah menyala tenang.
-- **Sitasi Mikro (`source_on_screen`):** `—` *(skenario ilustratif & disclaimer Lesson 2.6)*
-- **Gerak Kamera & Transisi Morfik:** Drift mengikuti garis waktu dari kanan ke kiri lalu kembali ke tengah. **Transisi keluar (`28.2s–29.0s`):** dial jam `12:00` meluas menjadi lingkaran kompas penuh yang menyapu kanvas menjadi Off-white `#F6F7F4` untuk `s02`.
-- **Cue Musik & SFX:** Muted pluck + felt piano `90 BPM`; 3× `sfx_clock_rewind` sinkron `09.30 / 10.30 / 11.20`; `sfx_soft_whoosh` ke `s02`.
+  - `0:00` Saat VO: *"...di Lesson 2.1 sampai 2.5 kita sudah menata jadwal, susu..."* → 5 chip centang `2.1–2.5` melingkar menyala lembut di sekitar mangkuk.
+  - `0:08` Saat VO: *"...namun si kecil tetap lesu atau tak berselera..."* → Kaca pembesar Teal meluncur mengunci di atas mangkuk (`back.out(1.4)`).
+  - `0:13` Saat VO: *"...empat kondisi medis tersering: Anemia Defisiensi Besi, Alergi Protein Susu Sapi, konstipasi fungsional, dan GERD."* → 4 kartu pilar di kanan muncul berurutan tepat per frasa (`stagger 0.45s`).
+- **Sitasi Mikro di Layar (`source_on_screen`):** `—` (Pembuka Lesson 2.6 · Babak Medis Modul 2).
+- **Gerak Kamera & Transisi Morfik:** `#world` perlahan *drift* `scale 1.0 → 1.03`. **Transisi keluar (`0:21.2`):** Lensa lingkaran kaca pembesar Teal membesar cepat (*iris zoom wipe*) mengisi seluruh frame menjadi panggung terang **Off-white `#F6F7F4`** untuk `s02`.
+- **Cue Musik & SFX:** BGM masuk `-11 dB` lalu *duck* `-17 dB` di `0:02`; `sfx-glass-ping` saat lensa mengunci; `sfx-wood-tick` pada 4 pilar; `sfx-soft-whoosh` keluar.
 
----
-
-### Scene `s02` — Kompas Biologis *Self-Regulation*
-- **Timing & Act:** `0:29–0:48` (`19s`) · Act 1: Konsep Inti Kompas Tubuh
-- **Stage & Layer Permukaan:**
-  - Lapis 1: **Off-white** `#F6F7F4`.
-  - Lapis 2: Lingkaran konsentris halus **Teal Tint** `#D5F1E8` (`stroke 1.5px`, 4 cincin memusat di `960, 520`) + dot-grid ringan `#E8EBF2`.
-- **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `KOMPAS` (`Fredoka 700`, `250px`, `#1A2744`, `opacity 0.06`).
-  - Tengah (`x: 960, y: 500`): `biological-compass.svg` diameter `380px` — bezel Navy `#1A2744`, tanda utara Teal **`LAPAR`**, tanda selatan Slate **`KENYANG`**, pill miring `-2.5deg` Teal di atasnya **`Self-Regulation`**.
-  - Sisi kiri (`x: 310`): magnet pengganggu #1 (`#FFE4E0` / stroke `#FF5757`) bertuliskan **`#1 Grazing`**.
-  - Sisi kanan (`x: 1610`): magnet pengganggu #2 (`#FFF2C7` / stroke `#FCBF10`) bertuliskan **`#2 Over-Control`**.
-- **Visual Hero:** Jarum kompas awalnya stabil lembut mengayun antara `LAPAR` dan `KENYANG`, lalu mulai bergetar tak tentu saat dua kartu magnet mendekat dari kiri dan kanan.
+### `s02` — Catatan Medis Penting (Anti-Self-Medication)
+- **Timing & Durasi + Act/Beat:** `0:22–0:39` (`17s`) · Act 1 · Beat: Disclaimer edukatif + 3 larangan pengobatan/pantang mandiri tanpa resep Sp.A.
+- **Stage & Layer Permukaan:** Base **Off-white `#F6F7F4`** + Lapis 2 dot-grid Slate `#E8EBF2` (`opacity: 0.65`) + Lapis 3 halo lingkaran Teal-100 `#D5F1E8` (`r=420px`, `opacity: 0.55`, sisi kiri).
+- **Komposisi Layar:** Teks hantu `"AMAN"` (`Fredoka 700 320px`, `#1A2744`, `opacity: 0.05`). Kartu utama putih `#FFFFFF` (`1480px`, `rx: 28px`, **TANPA left-border stripe**) berisi chip lingkaran Teal-100 (`ShieldCheck` Lucide 2px) + 3 kartu pill larangan Coral-100 sejajar di baris bawah.
+- **Visual Hero:** `svg-medical-shield` — perisai datar Teal & Navy + 3 pill rapi berikon `Ban` Coral: `"Jangan Suplemen Besi Dosis Terapi Mandiri"`, `"Jangan Pantang Susu Berkepanjangan"`, `"Jangan Obat Pencahar / Asam Lambung Tanpa Resep"`.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"kompas biologis bernama self-regulation"* → Kompas & pill `Self-Regulation` pop-in (`back.out`).
-  - Saat VO: *"merasakan lapar dan kenyang"* → Label utara `LAPAR` dan selatan `KENYANG` menyala bergantian.
-  - Saat VO: *"kebiasaan grazing dan kontrol berlebihan"* → Dua blok magnet mendekat `60px` ke arah kompas, jarum mulai oleng.
-- **Sitasi Mikro (`source_on_screen`):** `Konsep regulasi makan dini: Goday et al. (2019); Pérez-Escamilla et al. (2021)` (`Poppins 24px`, `#45557A`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Drift mikro `scale 1.00→1.03`. **Transisi keluar (`47.2s–48.0s`):** blok magnet `#1 Grazing` di kiri menarik garis horizontal kompas memanjang menjadi sumbu X grafik pada panggung gelap Navy `s03`.
-- **Cue Musik & SFX:** `sfx_compass_settle` saat jarum berayun; `sfx_soft_whoosh` ke `s03`.
+  - `0:22` Saat VO: *"Catatan medis penting dulu."* → Perisai menggambar garis (`strokeDashoffset → 0`), *slab pill* Navy miring `-2deg` `"CATATAN MEDIS PENTING"`.
+  - `0:28` Saat VO: *"Jangan memberi suplemen zat besi dosis terapi, pantang susu berkepanjangan, atau memberi obat pencahar..."* → 3 pill Coral-100 meluncur masuk beruntun (`stagger 0.45s`).
+- **Sitasi Mikro di Layar (`source_on_screen`):** `Catatan Edukasi Klinis · Evaluasi & peresepan langsung oleh Dokter Spesialis Anak (Sp.A)` (`Poppins 500 24px`, `#5B6B8F`).
+- **Gerak Kamera & Transisi Morfik:** Drift vertikal halus `y: 0 → -12px`. **Transisi keluar (`0:38.2`):** Garis dasar kartu menebal menjadi sumbu X grafik batang lalu menyapu naik (*vertical shutter wipe*) membuka panggung gelap **Navy `#1A2744`** untuk `s03`.
+- **Cue Musik & SFX:** BGM `-18 dB`; `sfx-glass-ping` perisai; `sfx-wood-tick` pada 3 pill; `sfx-soft-whoosh` keluar.
 
----
-
-### Scene `s03` — Jebakan #1: *Grazing* & Rasa Kenyang Semu (Goday 2019)
-- **Timing & Act:** `0:48–1:22` (`34s`) · Act 2: Dua Pengganggu Utama
-- **Stage & Layer Permukaan:**
-  - Lapis 1: **Navy** `#1A2744`.
-  - Lapis 2: Grid grafik presisi (`#5B6B8F`, `opacity 0.16`) + 3 pita horizontal tembus pandang di dalam area plot (`Zona Lapar Sehat` `#12977A` 15%, `Zona Kenyang Semu` `#FCBF10` 16%, `Zona Kenyang Puas` `#5B6B8F` 15%).
-- **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `GRAZING` (`Fredoka 700`, `230px`, `#FFFFFF`, `opacity 0.06`).
-  - Header pill miring `-2deg` Kidomido Red `#FF5757`: **`JEBAKAN #1 · GRAZING → KENYANG SEMU`**.
-  - Hero grafik tengah (`1560×540px`, `y: 230–770`): `hunger-satiety-waves.svg` menampakkan sumbu waktu `07.00 Sarapan · 09.30 Camilan · 12.00 Siang · 15.00 Camilan · 18.00 Malam`:
-    - **Kurva Teal solid (`#12977A`, `stroke 5px`):** naik tajam ke puncak Zona Lapar Sehat di jam makan, turun puas ke Zona Kenyang Puas pascamakan.
-    - **Kurva Coral putus-putus (`#FF5757`, `stroke 4px`):** bergerigi pendek-pendek terjebak di tengah **Zona Kenyang Semu (*False Sense of Satiety*)**.
-  - Bawah (`y: 820`): pill penutup Teal `#0E7C64` dengan chip Lucide `Droplets`: **`Di sela jadwal makan & camilan: AIR PUTIH SAJA`**.
-- **Visual Hero:** `hunger-satiety-waves.svg` dianimasikan `stroke-dashoffset` real-time sehingga penonton melihat persis perbedaan gelombang lapar yang sehat vs zig-zag *grazing* yang datar.
+### `s03` — Pilar 1A: ADB — Tren Jujur Data Nasional & Gejala Samar Sebelum Pucat
+- **Timing & Durasi + Act/Beat:** `0:39–1:20` (`41s`) · Act 2: Pilar 1 (Darah & Hormon Lapar) · Beat: Kalibrasi SKRT 2001 historis vs Riskesdas 2018 vs SKI 2023 + cutoff WHO 2024 + 3 Stadium ADB IDAI 2016.
+- **Stage & Layer Permukaan:** Base **Navy `#1A2744`** + Lapis 2 garis grid grafik horizontal (`rgba(232,235,242,0.08)`) + Lapis 3 glow radial Star Yellow `#FCBF10` (`opacity: 0.14`) di belakang angka `23,8%`.
+- **Komposisi Layar:** Angka hantu `"23,8%"` (`Fredoka 700 320px`, `tabular-nums`, `opacity: 0.06`, kanan-atas). Dua panel adaptasi crisp dari `<Diagram>` MDX `02-06` (zero left-border stripe):
+  - **Panel Kiri (`54%`):** Grafik 3 survei berundak (`SKRT 2001 Historis: 64,8% bayi 6–12 bln & 48,1% balita` → `Riskesdas 2018: 38,5%` → `SKI 2023: 23,8% · ≈ 1 dari 4 Balita`) + chip bawah `Hb WHO 2024: < 10,5 g/dL (6–23 bln) · < 11,0 g/dL (24–59 bln)`.
+  - **Panel Kanan (`42%`, Kartu Putih `#FFFFFF`):** 3 Stadium ADB (`svg-adb-trend-and-stages` — 3 baris tangki mini `Feritin` vs `Hb`): Stadium I (`Deplesi Feritin · Belum Pucat`), Stadium II (`Rewel · Lesu · Cepat Lelah · Nafsu Makan Turun`), Stadium III (`Hb Turun · Pucat Baru Jelas`).
+- **Visual Hero:** `svg-adb-trend-and-stages` — 100% grafik batang & tabung ukur geometris bersih, **nol gambar wajah pucat/jarum/darah**.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"konsumsi makanan atau minuman berkalori sedikit-sedikit sepanjang hari"* → Kurva zig-zag Coral mulai tergambar melintasi sumbu X.
-  - Saat VO: *"memicu rasa kenyang semu, atau false sense of satiety"* → Pita kuning tengah berkedip lembut + badge **`False Sense of Satiety`** menyala.
-  - Saat VO: *"radar lapar tidak menyala dan total asupan harian justru merosot"* → Panah turun Coral kecil di jam `12.00` & `18.00`.
-  - Saat VO: *"di sela jadwal makan dan camilan, tawarkan air putih saja"* → Kurva sehat Teal tergambar mantap melampaui puncak lapar + 4 ikon tetes air putih muncul di sela waktu + pill bawah pop-in.
-- **Sitasi Mikro (`source_on_screen`):** `Sumber: Goday et al., JPGN 2019 (PMC6314510, Konsensus PFD); IDAI (2015); Ellyn Satter Institute (2026)` (`Poppins 24px`, `#D5F1E8`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Pan lembut kiri-ke-kanan mengikuti tergambarnya kurva (`translateX +15px→-15px`). **Transisi keluar (`1:21.2–1:22.0`):** segmen kurva Coral berputar tegak lurus menjadi bar tekanan vertikal pada panggung Color-block Slate `s04`.
-- **Cue Musik & SFX:** `sfx_water_drop` saat tetes air putih menyala; `sfx_soft_whoosh` ke `s04`.
+  - `0:41` Saat VO: *"Angka 48,1 persen balita dan 64,8 persen bayi... data historis SKRT 2001."* → Batang historis naik diikuti stempel miring `-3deg` Slate `"HISTORIS 2001"`.
+  - `0:49` Saat VO: *"...anemia semua penyebab 38,5 persen di Riskesdas 2018 dan 23,8 persen, hampir satu dari empat balita, di SKI 2023..."* → Batang 2018 (kuning) dan 2023 (coral) tumbuh + piktogram 4 titik (`1 menyala Coral`).
+  - `0:59` Saat VO: *"...batas hemoglobin WHO 2024 di bawah 10,5 gram per desiliter... dan 11,0..."* → Chip biru-muda `#E8EBF2` berisi cutoff `tabular-nums` meluncur di dasar Panel Kiri.
+  - `1:09` Saat VO: *"Menurut IDAI 2016, pucat baru tampak di Stadium Tiga; gejala awalnya samar..."* → Panel Kanan menyala dari Stadium I → II (4 chip `Rewel`, `Lesu`, `Cepat Lelah`, `Nafsu Makan Turun`) → *slab pill* Coral `"Pucat = Stadium III"`.
+- **Sitasi Mikro di Layar (`source_on_screen`):** `Sumber: SKRT 2001 (via IDAI 2013/2016) · Riskesdas 2018 · SKI 2023 (cutoff WHO 2024) · IDAI (2016)` (`Poppins 500 23px`, `#D5F1E8`).
+- **Gerak Kamera & Transisi Morfik:** Pan lembut kiri → kanan. **Transisi keluar (`1:19.0`):** Chip `"Nafsu Makan Turun"` di Stadium II melesat ke tengah dan membesar (*radial card expand*) menjadi panggung **Slate `#45557A`** untuk `s04`.
+- **Cue Musik & SFX:** BGM `-17 dB`; `sfx-wood-tick` pada 3 batang survei & 3 stadium; `sfx-glass-ping` pada `≈ 1 dari 4`.
 
----
-
-### Scene `s04` — Jebakan #2: *Over-Control* Menimpa Radar Tubuh (Pérez-Escamilla 2021)
-- **Timing & Act:** `1:22–1:41` (`19s`) · Act 2: Tekanan dari Luar
-- **Stage & Layer Permukaan:**
-  - Lapis 1: Color-block **Deep Slate** `#45557A`.
-  - Lapis 2: Garis horizontal sinyal lembut `#5B6B8F` (`opacity 0.3`) + radial glow Coral `#FF5757` (`opacity 0.14`) di atas.
-- **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `OVERRIDE` (`Fredoka 700`, `230px`, `#FFFFFF`, `opacity 0.06`).
-  - Header pill miring `-2deg` Star Yellow `#FCBF10` teks `#1A2744`: **`JEBAKAN #2 · KONTROL BERLEBIH (OVER-CONTROL)`**.
-  - Tengah (`1460×520px`): `override-signal-meter.svg`:
-    - Lapis bawah: gelombang sinus lembut Teal `#D5F1E8` berlabel `Sinyal Internal Anak ("Aku sudah cukup")`.
-    - Lapis atas (turun menekan dari atas): blok Coral `#FF5757` miring `-2deg` berstempel **`OVERRIDE · "Habiskan 2 Suap Lagi!"`** yang meredam gelombang Teal menjadi garis datar.
-  - Dua chip konsekuensi di bawah (`#FFFFFF` fill, border keliling `#E8EBF2`, nol left-border stripe): `1. Sinyal lapar–kenyang internal tertimpa` · `2. Otonomi & kompetensi makan mandiri terhambat`.
-- **Visual Hero:** `override-signal-meter.svg` — metafora visual bersih antara sinyal biologis internal vs instruksi paksa eksternal (nol wajah/anak menangis).
+### `s04` — Pilar 1B: Hormon Lapar *Ghrelin* Anak & Pencegahan Besi Heme
+- **Timing & Durasi + Act/Beat:** `1:20–1:55` (`35s`) · Act 2 · Beat: Bukti studi *ghrelin* pediatrik (`Kucuk 2019` & `Dogan 2013`) dengan kejujuran ilmiah + aksi dapur besi heme & skrining 12 bulan.
+- **Stage & Layer Permukaan:** Base **Color-block Slate `#45557A`** + Lapis 2 lingkaran konsentris radar halus (`rgba(255,255,255,0.06)`) + Lapis 3 glow lembut Teal `#12977A` di kanan-bawah.
+- **Komposisi Layar:** Teks hantu `"GHRELIN"` (`Fredoka 700 250px`, putih, `opacity: 0.06`). Atas (`58%`): Kiri neraca *Ghrelin* ↑ vs *Leptin* ↓; Kanan dua kartu putih data pediatrik (`Kucuk 2019 · n=19, 12–24 bln: Ghrelin 936,7 → 1.284,7 pg/mL, Leptin 3,4 → 1,9 ng/mL, Kalori ↑` & `Dogan 2013 · n=30 vs 28, 6 bln–6 thn: Ghrelin ↑ p=0,019`) + pita Navy `"Sampel Kecil (Non-RCT) · Terapi Dokter Bantu Pulihkan Lapar & Kejar Tumbuh"`. Bawah (`30%`): strip putih dapur `"Besi Heme Hewani + Vit C · Nol Teh · Pisah Susu · Skrining ~12 Bln"`.
+- **Visual Hero:** `svg-ghrelin-and-heme` — neraca geometris + mini bar + ikon flat-vector daging/hati/ikan/telur, jeruk/tomat, cangkir teh disilang, & kalender `12 BLN` *(hanya merujuk 2 studi pediatrik terverifikasi)*.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"memaksa si kecil menghabiskan dua suap terakhir demi piring bersih"* → Blok Coral turun menutup gelombang Teal.
-  - Saat VO: *"berpotensi menimpa, atau override, sinyal lapar kenyang internal"* → Stempel **`OVERRIDE`** mengunci dengan getaran lembut `2px`, chip 1 menyala.
-  - Saat VO: *"menghambat kemandirian makannya"* → Chip 2 menyala.
-- **Sitasi Mikro (`source_on_screen`):** `Sumber: Pérez-Escamilla, Jimenez & Dewey, Curr Dev Nutr 2021 (PMC8178105; sintesis NASEM 2020)` (`Poppins 24px`, `#E8EBF2`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Drift mikro ke tengah. **Transisi keluar (`1:40.2–1:41.0`):** gelombang Teal yang sempat datar melenting balik menyala Star Yellow `#FCBF10` dan membuka panggung terang Off-white `s05` secara vertikal (*iris-split*).
-- **Cue Musik & SFX:** Felt piano melambat sesaat di `OVERRIDE`, lalu chord cerah masuk menuju `s05`.
+  - `1:20` Saat VO: *"Dua studi anak, Kucuk 2019 pada 19 batita dan Dogan 2013 pada 30 anak anemia versus 28 kontrol..."* → Kedua kartu studi masuk; neraca *ghrelin* Star Yellow terangkat naik saat terapi `3 bulan oral` menyala.
+  - `1:34` Saat VO: *"Sampelnya kecil dan bukan uji acak besar, namun menangani anemia bersama dokter..."* → Pita kejujuran bukti Navy meluncur masuk dengan sorotan Teal `"Pulihkan Nafsu Makan & Kejar Tumbuh"`.
+  - `1:44` Saat VO: *"Di dapur, rutinkan besi heme hewani plus vitamin C, hindari teh, pisahkan susu, dan diskusikan skrining usia 12 bulan."* → Strip dapur bawah terbuka dari kiri ke kanan dengan 4 chip aksi berurutan.
+- **Sitasi Mikro di Layar (`source_on_screen`):** `Sumber: Kucuk et al. (2019, n=19) · Dogan et al. (2013, n=30 vs 28) — kohort pediatrik · CDC (2026) · IDAI (2016)` (`Poppins 500 23px`, `#E8EBF2`).
+- **Gerak Kamera & Transisi Morfik:** Drift tenang ke strip bawah. **Transisi keluar (`1:54.0`):** Garis strip bawah memanjang menjadi sumbu timeline horizontal yang menyapu ke atas (*horizontal bar wipe*) membuka panggung terang **Off-white `#F6F7F4`** untuk Pilar 2 (`s05`).
+- **Cue Musik & SFX:** BGM *swell* tipis di `1:54` menandai pindah ke Pilar 2; `sfx-scale-shift` pada neraca; `sfx-wood-tick` pada strip dapur.
 
----
-
-### Scene `s05` — Kabar Baik Sains: Desain RCT *Recipe 4 Success* (Nix 2021)
-- **Timing & Act:** `1:41–2:11` (`30s`) · Act 3: Bukti Plastisitas dari Uji Acak Terkontrol
-- **Stage & Layer Permukaan:**
-  - Lapis 1: **Off-white** `#F6F7F4`.
-  - Lapis 2: Halo besar **Star Yellow Tint** `#FFF2C7` (`radius 540px`, tengah) + dot-grid halus `#E8EBF2`.
-- **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `RCT · 2021` (`Fredoka 700 tabular-nums`, `240px`, `#1A2744`, `opacity 0.06`).
-  - Atas (`y: 130`): slab pill miring `-2deg` Teal `#12977A` teks putih: **`TIDAK RUSAK PERMANEN! · UJI ACAK TERKONTROL (RCT)`**.
-  - Tengah (`1560×580px`): kartu spesifikasi studi `rct-study-badge.svg` (`#FFFFFF` fill, border keliling `2px` `#1A2744`, `rx: 24px`, nol left-border stripe):
-    - Judul kartu: **`Recipe 4 Success` · *Pediatrics* (Nix et al., 2021)**
-    - 4 modul angka `tabular-nums` sejajar dalam chip tint-100:
-      - `n = 73` *(66 selesai: 36 perlakuan vs 30 kontrol)* — chip `#D5F1E8`
-      - `18–36 bln` *(rerata 30,72 bln · Early Head Start)* — chip `#FFF2C7`
-      - `10 Minggu` *(kunjungan rumah · masak 3–6 bahan)* — chip `#E8EBF2`
-      - `Blinded` *(penilai wawancara & pengode video tersamar)* — chip `#FFE4E0`
-    - Bawah kartu: 3 pilar intervensi (`Responsive Feeding` + `Sensitive Scaffolding` + `Paparan 10–20×`).
-- **Visual Hero:** `rct-study-badge.svg` — ilustrasi desain 1:1 acak dengan simbol spatula + 4 bahan geometris sederhana (tomat, daun, telur, mangkuk).
+### `s05` — Pilar 2: APSS Saluran Cerna (`48–72 Jam`) & Peringatan *Overdiagnosis* ESPGHAN 2024
+- **Timing & Durasi + Act/Beat:** `1:55–2:31` (`36s`) · Act 3: Pilar 2–4 (Saluran Cerna) · Beat: Jeda lambat `48–72 jam` (IDAI/Hegar 2013), peringatan keras *overdiagnosis* ESPGHAN 2024, dan protokol baku emas `2–4 minggu` + provokasi oral.
+- **Stage & Layer Permukaan:** Base **Off-white `#F6F7F4`** + Lapis 2 halo Star Yellow `#FFF2C7` (`opacity: 0.65`, atas) + Lapis 3 dot-grid Slate halus `#E8EBF2`.
+- **Komposisi Layar:** Teks hantu `"48–72 JAM"` (`Fredoka 700 240px`, `tabular-nums`, `#1A2744`, `opacity: 0.05`). Bagian atas (`42%`): sumbu timeline horizontal `0 Jam → 48–72 Jam (Lambat · IDAI 2013)` + chip `5–7,5% Bayi Susu Sapi` + deret chip gejala (`Kolik Berat`, `Muntah`, `Lendir/Darah`, `Diare > 14 Hari`, `Sembelit`, `~16% Mirip GER`). Bagian bawah (`48%`): Kiri timbangan miring `"OVERDIAGNOSIS > Underdiagnosis (ESPGHAN 2024)"` + pill dicoret `"Rewel Tunggal ≠ APSS"`; Kanan 3 kartu langkah baku emas (`Lab ~25%` → `Eliminasi 2–4 Mgg` → `Wajib Provokasi Oral via Sp.A`, zero left-border stripe).
+- **Visual Hero:** `svg-apss-timeline-espghan` — timeline bercahaya kuning + timbangan datar Coral/Slate + 3 kartu langkah berpanah Teal.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"Tidak, Bunda dan Ayah."* → Slab pill Teal pop-in kuat dengan kilau Star Yellow.
-  - Saat VO: *"Recipe Four Success oleh Nix dan kolega di jurnal Pediatrics"* → Kartu desain studi terbentang.
-  - Saat VO: *"tujuh puluh tiga pasangan... delapan belas sampai tiga puluh enam bulan... enam puluh enam... sepuluh minggu"* → 4 modul angka menyala berurutan (`stagger 0.3s`).
-  - Saat VO: *"memasak sederhana bersama, responsive feeding, dan arahan hangat dengan penilai tersamar"* → 3 pilar bawah + badge `Blinded` berkilau.
-- **Sitasi Mikro (`source_on_screen`):** `Sumber: Nix et al., Pediatrics 2021; 147(1):e20193326 (PMC7780956; RCT NCT03976089)` (`Poppins 24px`, `#45557A`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Drift ringan ke kanan. **Transisi keluar (`2:10.2–2:11.0`):** modul `10 Minggu` memanjang ke seluruh lebar layar menjadi sumbu X putih di panggung data gelap Navy `s06`.
-- **Cue Musik & SFX:** Warm strings lembut masuk di latar menambah rasa optimisme; `sfx_wood_tick` pada 4 modul angka; `sfx_soft_whoosh` ke `s06`.
+  - `1:57` Saat VO: *"...gejala saluran cernanya kerap lambat 48 sampai 72 jam..."* → Garis timeline merambat mulus dan simpul `48–72 JAM` mekar Star Yellow; chip gejala muncul ritmis.
+  - `2:09` Saat VO: *"Namun ESPGHAN 2024 memperingatkan overdiagnosis jauh lebih sering daripada underdiagnosis."* → Timbangan berayun berat ke kiri, *slab pill* Coral miring `-2deg` `"OVERDIAGNOSIS > UNDERDIAGNOSIS"`.
+  - `2:16` Saat VO: *"Rewel tunggal bukan bukti alergi, dan pantang mandiri merugikan gizi."* → Pill `"Rewel Tunggal"` dicoret halus; peringatan `"Jangan Pantang Mandiri"` menyala.
+  - `2:21` Saat VO: *"Karena tes lab hanya positif sekitar 25 persen kasus, baku emasnya adalah eliminasi 2 sampai 4 minggu diikuti provokasi oral..."* → 3 kartu kanan menyala berurutan (`~25%` → `2–4 Minggu` → `WAJIB Provokasi Oral`).
+- **Sitasi Mikro di Layar (`source_on_screen`):** `Sumber: IDAI — Hegar (2013) · ESPGHAN Position Paper (Vandenplas et al., 2024)` (`Poppins 500 24px`, `#45557A`).
+- **Gerak Kamera & Transisi Morfik:** Drift vertikal atas → bawah. **Transisi keluar (`2:30.0`):** Kartu `Provokasi Oral` melipat secara vertikal (*card-fold wipe*) menyapu layar menjadi panggung gelap **Navy-900 `#0F1A30`** untuk Pilar 3 (`s06`).
+- **Cue Musik & SFX:** BGM *swell* tipis di `2:30` pindah ke Pilar 3; `sfx-scale-shift` pada timbangan; `sfx-wood-tick` pada 3 langkah.
 
----
-
-### Scene `s06` — Empat Luaran Primer RCT *Recipe 4 Success* (Akurasi Penuh `d = 0,95`)
-- **Timing & Act:** `2:11–2:55` (`44s`) · Act 3: Membaca 4 Angka Cohen's `d` Secara Presisi
-- **Stage & Layer Permukaan:**
-  - Lapis 1: **Deep Navy** `#0F1A30`.
-  - Lapis 2: Grid data vertikal halus (`#5B6B8F`, `opacity 0.2`) + dua garis batas putus-putus vertikal bercahaya: **`d = 0,50 (Sedang)`** (`#FCBF10`) & **`d = 0,80 (Besar)`** (`#12977A`).
-- **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `d = 0,95` (`Fredoka 700 tabular-nums`, `260px`, `#FFFFFF`, `opacity 0.06`).
-  - Header pill miring `-2deg` Star Yellow `#FCBF10` teks `#1A2744`: **`4 LUARAN PRIMER RCT RECIPE 4 SUCCESS (COHEN'S d)`**.
-  - `cohen-d-bars-r4s.svg` — 4 batang horizontal animasi (`rx: 14px`, tinggi `78px`, angka `tabular-nums` tegas di ujung kanan tiap bar):
-    1. **Bar 1 (Teal `#12977A`) — `Self-Regulation Perilaku Batita`:** **`d = 0,95`** (`P < 0,001 · IK 95%: 0,43–1,45 · EFEK BESAR`).
-       - **Panel Kalibrasi Pop-Out tepat di bawah Bar 1 (`#1A2744`, border keliling `1.5px` `#FCBF10`, `rx: 14px`):** 3 chip kecil (`Snack Delay 5–60 dtk`, `Task Orientation`, `ITSEA Emosi-Perilaku`) + stempel tegas **`Komposit Perilaku ≠ Hormon Lambung`**.
-    2. **Bar 2 (Star Yellow `#FCBF10`, teks gelap) — `Responsive Feeding Orang Tua`:** **`d = 0,87`** (`P < 0,002 · IK 95%: 0,34–1,40 · EFEK BESAR`).
-    3. **Bar 3 (Slate terang `#5B6B8F`) — `Sensitive Scaffolding Orang Tua`:** **`d = 0,58`** (`P < 0,04 · EFEK SEDANG`).
-    4. **Bar 4 (Teal tint `#D5F1E8`, teks gelap) — `Kebiasaan Makan Sehat Batita`:** **`d = 0,57`** (`P < 0,03 · EFEK SEDANG`).
-- **Visual Hero:** `cohen-d-bars-r4s.svg` — grafik data hero utama video ini, dengan bar memanjang mulus `scaleX 0→1` (`power3.out`) melewati garis `0,50` dan `0,80`.
+### `s06` — Pilar 3A: Konstipasi Fungsional (Rome IV `≥ 1 Bulan`) & Siklus *Stool Withholding*
+- **Timing & Durasi + Act/Beat:** `2:31–3:01` (`30s`) · Act 3 · Beat: `90–95%` fungsional, kriteria cepat Rome IV (`≥ 1 bulan`), bongkar salah paham *stool withholding* (bukan mengejan!), *early satiety*, *soiling*, & risiko ISK (IAUI 2022).
+- **Stage & Layer Permukaan:** Base **Navy-900 `#0F1A30`** + Lapis 2 glow Coral `#FF5757` (kiri) & Star Yellow `#FCBF10` (kanan) + Lapis 3 lingkaran orbit tipis.
+- **Komposisi Layar:** Teks hantu `"ROME IV"` (`Fredoka 700 270px`, `opacity: 0.06`). Kiri (`50%`): badge `90–95% Fungsional` + kalender **`≥ 1 BULAN`** (`BAB ≤ 2×/mgg · Tinja Keras/Nyeri`) + siklus 4 simpul *Stool Withholding → Cepat Kenyang (Early Satiety) → GTM* (`illo-potty.svg` mini di simpul 1). Kanan (`46%`): Kartu Bongkar Salah Paham putih (zero left-border stripe) + chip bawah `"Jebakan: Soiling (Mirip Diare) & Risiko ISK (IAUI 2022)"`.
+- **Visual Hero:** `svg-rome4-withholding-cycle` — tanpa gambar wajah anak! Postur ditampilkan sebagai 3 chip teks bersih (`Berjinjit`, `Silangkan Kaki`, `Sembunyi di Pojok`) → stempel Coral dicoret `"Bukan Mengejan"` → *slab pill* Star Yellow miring `-2.5deg` `"Sedang MENAHAN BAB (Takut Sakit)"`.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"komposit regulasi diri perilaku batita meningkat besar dengan nilai d nol koma sembilan lima dan p kurang dari nol koma nol nol satu"* → Bar 1 melesat melewati garis `0,80`, counter `0,00 → 0,95`.
-  - Saat VO: *"regulasi diri perilaku komposit dari uji menunggu camilan, fokus tugas, dan kontrol emosi perilaku, bukan pengukuran langsung hormon lambung"* → Panel kalibrasi pop-out membuka 3 chip komponen + stempel `≠ Hormon Lambung` menyala kuning.
-  - Saat VO: *"responsive feeding orang tua naik besar dengan d nol koma delapan tujuh"* → Bar 2 melesat melewati `0,80`, angka `0,87`.
-  - Saat VO: *"sensitive scaffolding naik sedang dengan d nol koma lima delapan"* → Bar 3 melesat melewati `0,50`, angka `0,58`.
-  - Saat VO: *"kebiasaan makan sehat batita naik sedang dengan d nol koma lima tujuh"* → Bar 4 melesat melewati `0,50`, angka `0,57`.
-- **Sitasi Mikro (`source_on_screen`):** `Sumber: Nix et al., Pediatrics 2021 (PMC7780956; n = 73 terdaftar / 66 selesai, 18–36 bln, 10 minggu)` (`Poppins 24px`, `#D5F1E8`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Subtle push-in saat panel kalibrasi Bar 1 terbuka, lalu pull-back lembut melihat keempat bar utuh. **Transisi keluar (`2:54.2–2:55.0`):** keempat batang data mengerucut bersama membentuk gagang kaca pembesar yang menyibak kanvas terang Off-white `s07`.
-- **Cue Musik & SFX:** `sfx_bar_rise` bertingkat 4 nada saat 4 bar naik; *strings pad* memberi rasa megah yang tetap tenang.
+  - `2:31` Saat VO: *"...90 sampai 95 persen sembelit anak. Kriteria Rome Empat mengevaluasi mulai durasi minimal satu bulan..."* → Counter `90–95%` & kalender `≥ 1 BULAN` menyala bersama chip `≤ 2×/mgg`.
+  - `2:42` Saat VO: *"Hati-hati: saat batita berjinjit, menyilangkan kaki, atau sembunyi di pojok, ia bukan mengejan, melainkan stool withholding..."* → Kartu kanan masuk; stempel `"Bukan Mengejan"` dicoret lalu `"MENAHAN TINJA"` menghantam mantap (`back.out(1.5)`).
+  - `2:53` Saat VO: *"Akibatnya perut cepat kenyang, muncul rembesan soiling mirip diare, serta risiko ISK."* → Simpul `Early Satiety` & strip bawah `Soiling + Risiko ISK (IAUI 2022)` menyala beruntun.
+- **Sitasi Mikro di Layar (`source_on_screen`):** `Sumber: Tran & Sintusek (2023, Rome IV) · Gibas-Dorna & Piątek (2014) · IAUI Edisi 4 (2022)` (`Poppins 500 23px`, `#D5F1E8`).
+- **Gerak Kamera & Transisi Morfik:** Drift tipis `scale 1.0 → 1.025`. **Transisi keluar (`3:00.0`):** Kartu kanan terbagi menjadi 5 strip horizontal (*horizontal blinds morph*) yang bertransformasi menjadi panggung **Deep Teal `#0E7C64`** untuk `s07`.
+- **Cue Musik & SFX:** BGM `-17 dB`; `sfx-glass-ping` saat stempel `"MENAHAN TINJA"` terkunci; `sfx-wood-tick` pada chip bawah.
 
----
-
-### Scene `s07` — Transparansi Batas Studi & *Proof of Principle*
-- **Timing & Act:** `2:55–3:15` (`20s`) · Act 3: Membaca Sains dengan Jujur
-- **Stage & Layer Permukaan:**
-  - Lapis 1: **Off-white** `#F6F7F4`.
-  - Lapis 2: Garis blueprint halus **Slate** `#E8EBF2` + halo **Teal Tint** `#D5F1E8` (`opacity 0.5`) di sisi kanan.
-- **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `JUJUR` (`Fredoka 700`, `260px`, `#1A2744`, `opacity 0.06`).
-  - Header pill miring `-2deg` Navy `#1A2744` teks putih: **`MEMBACA RCT SECARA JUJUR & PROPORSIONAL`**.
-  - `proof-balance-card.svg` — dua kartu sejajar (`770×560px`, `rx: 24px`, border keliling `2px`, nol left-border stripe) dihubungkan ikon timbangan `Scale`:
-    - **Kiri (Border `#5B6B8F`, fill `#FFFFFF`) — `Batas Studi yang Perlu Diketahui`:** 3 poin chip `#E8EBF2`: `Sampel relatif kecil (n = 73)`, `Evaluasi jangka pendek pasca-10 minggu`, `Konteks pencegahan obesitas Early Head Start (bukan uji GTM gagal tumbuh)`.
-    - **Kanan (Border `#12977A`, fill `#D5F1E8`) — `Makna Kuat: Proof of Principle`:** Badge besar Teal **`Plastis & Bisa Dilatih Ulang!`** — pola pengasuhan makan & regulasi diri batita berubah nyata dalam hitungan minggu.
-- **Visual Hero:** `proof-balance-card.svg` yang menjaga keseimbangan antara kejujuran ilmiah dan harapan bagi orang tua.
+### `s07` — Pilar 3B: Skala mBSFS-C (5 Tipe Anak) & Pengamatan Orang Tua (`< 6 Tahun`)
+- **Timing & Durasi + Act/Beat:** `3:01–3:21` (`20s`) · Act 3 · Beat: Mengenal 5 tipe mBSFS-C (bukan 7 tipe dewasa) + aturan wajib usia `< 6 tahun` diamati langsung Bunda/Ayah.
+- **Stage & Layer Permukaan:** Base **Color-block Deep Teal `#0E7C64`** + Lapis 2 blueprint dot-grid putih (`opacity: 0.08`) + Lapis 3 glow Teal `#12977A`.
+- **Komposisi Layar:** Teks hantu `"mBSFS-C"` (`Fredoka 700 260px`, putih, `opacity: 0.06`). Atas: *slab pill* miring `-2deg` putih `"Skala 5 Tipe Anak · mBSFS-C"` + chip silang `"Bukan 7 Tipe Dewasa"`. Tengah: 5 kartu kolom sejajar (`Tipe 1` s.d. `Tipe 5`, zero left-border stripe). Bawah: banner putih-kuning tegas `"Anak < 6 Tahun: Bunda/Ayah atau Pengasuh yang Mengamati & Mencatat (ICC = 0,85)"`.
+- **Visual Hero:** `svg-mbsfs-c-5types` — rekreasi geometris bersih persis `StoolScale.tsx`:
+  - `Tipe 1` (Crimson-100 `"Keras / Konstipasi"`): 6 lingkaran Slate terpisah.
+  - `Tipe 2` (Yellow-100 `"Konstipasi Ringan"`): 5 lingkaran menyatu berbenjol.
+  - `Tipe 3` (Teal-100 `"Ideal"`, disorot cincin Star Yellow): kurva halus lembut Teal.
+  - `Tipe 4` (Slate-100 `"Sangat Lunak"`): 3 elips lunak.
+  - `Tipe 5` (Crimson-100 `"Cair / Pantau"`): gelombang datar Crimson lembut.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"sampelnya relatif kecil, evaluasinya jangka pendek sepuluh minggu, dan dirancang untuk pencegahan obesitas dini"* → 3 poin kartu kiri muncul berurutan (`stagger 0.3s`).
-  - Saat VO: *"sebagai bukti prinsip, hasilnya kuat: gaya pengasuhan dan regulasi diri batita sangat bisa dilatih ulang"* → Kartu kanan menyala penuh dengan badge `Proof of Principle · Bisa Dilatih Ulang!`.
-- **Sitasi Mikro (`source_on_screen`):** `Keterbatasan eksplisit penulis: Nix et al., Pediatrics 2021 (PMC7780956)` (`Poppins 24px`, `#45557A`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Drift ke kartu kanan. **Transisi keluar (`3:14.2–3:15.0`):** kartu kanan `#D5F1E8` memanjang ke seluruh layar dan mengental warnanya menjadi Color-block Deep Teal `#0E7C64` untuk `s08`.
-- **Cue Musik & SFX:** `sfx_chime_clear` saat badge kanan menyala; `sfx_soft_whoosh` ke `s08`.
+  - `3:01` Saat VO: *"...skala lima tipe anak mBSFS-C dari Lane 2011..."* → Header & 5 kartu terbuka beruntun.
+  - `3:06`–`3:13`: Tiap kartu `Tipe 1–2`, `Tipe 3`, `Tipe 4`, `Tipe 5` membesar singkat (`scale 1.06`) tepat saat disebut VO.
+  - `3:14` Saat VO: *"Untuk anak di bawah 6 tahun, Bunda dan Ayah yang mengamati langsung..."* → Banner bawah dengan chip `Eye` + `ClipboardCheck` muncul mantap.
+- **Sitasi Mikro di Layar (`source_on_screen`):** `Sumber: Lane et al. (2011) & Chumpitazi et al. (2010, ICC = 0,85; self-report valid ≥ 6 thn)` (`Poppins 500 23px`, `#D5F1E8`).
+- **Gerak Kamera & Transisi Morfik:** Drift halus melintasi 5 tipe. **Transisi keluar (`3:20.0`):** Lima kartu mBSFS-C menyapu terbelah ke kiri-kanan (*horizontal split doors*) membuka panggung terang **Off-white `#F6F7F4`** untuk Pilar 4 (`s08`).
+- **Cue Musik & SFX:** BGM *swell* tipis di `3:20` menuju Pilar 4; 5 klik halus `sfx-wood-tick` pada Tipe 1–5; `sfx-glass-ping` pada banner `< 6 tahun`.
 
----
-
-### Scene `s08` — Aksi di Rumah: Detoks *Grazing* 5 Hari
-- **Timing & Act:** `3:15–3:39` (`24s`) · Act 3: Praktik Terstruktur di Rumah
-- **Stage & Layer Permukaan:**
-  - Lapis 1: Color-block **Deep Teal** `#0E7C64`.
-  - Lapis 2: Dot-grid halus `#12977A` (`opacity 0.35`) + garis lintasan horizontal putih tipis menghubungkan 5 kartu langkah.
-- **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `5 HARI` (`Fredoka 700 tabular-nums`, `260px`, `#FFFFFF`, `opacity 0.06`).
-  - Header pill miring `-2deg` Star Yellow `#FCBF10` teks `#1A2744`: **`COBA DI RUMAH · DETOKS GRAZING 5 HARI`**.
-  - `detox-5-day-stepper.svg` — 5 kartu putih vertikal bersih sejajar (`295×470px`, gap `28px`, `rx: 22px`, nol left-border stripe), masing-masing dengan chip angka `01`–`05` + ikon Lucide 2px:
-    1. **`01` (`Clock`)**: `5 Titik Makan` — *3 utama + 2 selingan, jeda 2–3 jam*.
-    2. **`02` (`Droplets`)**: `Air Putih Saja` — *Di sela jadwal, tanpa susu/jus/biskuit*.
-    3. **`03` (`Utensils`)**: `Porsi Ramah` — *Stop kalimat "habiskan 2 suap lagi"*.
-    4. **`04` (`Sparkles`)**: `1 Langkah Dapur` — *Batita ≥18 bln ikut bantu siapkan makan*.
-    5. **`05` (`CalendarCheck`)**: `Evaluasi Hari 5` — *Amati respons lapar alami di meja makan*.
-  - Kaki layar: pill Navy `#1A2744` teks `#D5F1E8`: `"Gunakan Simulasi Jarak Makan & Checklist interaktif di halaman bacaan"`.
-- **Visual Hero:** `detox-5-day-stepper.svg` dengan garis penghubung menyala satu per satu seperti progres check-in harian.
+### `s08` — Pilar 4: Gumoh Normal (*Happy Spitter*) vs GERD & Rujuk Balik Lesson 2.3
+- **Timing & Durasi + Act/Beat:** `3:21–3:54` (`33s`) · Act 3 · Beat: Pemisahan *happy spitter* vs GERD (NASPGHAN/ESPGHAN 2018), *Sandifer syndrome*, iritabilitas tunggal jarang GERD, dan prioritas non-farmakologi + rujuk balik **Lesson 2.3**.
+- **Stage & Layer Permukaan:** Base **Off-white `#F6F7F4`** + Lapis 2 split aura kiri Teal-100 `#D5F1E8` (`opacity: 0.45`) & kanan Coral-100 `#FFE4E0` (`opacity: 0.4`) + Lapis 3 dot-grid halus.
+- **Komposisi Layar:** Teks hantu `"GER ≠ GERD"` (`Fredoka 700 240px`, `#1A2744`, `opacity: 0.05`). Atas (`52%`): 2 kartu berdampingan (`GER Fisiologis · Happy Spitter` vs `GERD Pediatrik`) + pita Star Yellow `"Rewel / Iritabilitas Tunggal Jarang Berarti GERD"`. Bawah (`36%`): 3 anak tangga horizontal prioritas non-farmakologi (`1. Cegah Overfeeding Susu ↔ Lesson 2.3` → `2. Uji Eliminasi Susu 2–4 Mgg` → `3. Obat Penekan Asam Bukan Lini 1`, zero left-border stripe).
+- **Visual Hero:** `svg-ger-vs-gerd-nonpharm` — kurva pertumbuhan naik stabil di kartu *Happy Spitter*; chip `Penolakan Makan`, `Sandifer Syndrome`, `Nyeri Menelan`, `Anemia`, `Gagal Tumbuh` di kartu GERD (nol gambar bayi muntah!); badge Teal-Navy rujuk balik `"↔ Panduan Batas Susu di Lesson 2.3"` pada Langkah 1.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"lima titik makan berjeda dua sampai tiga jam"* → Kartu `01` memantul masuk.
-  - Saat VO: *"air putih saja"* → Kartu `02` memantul + ikon tetes air berkilau.
-  - Saat VO: *"porsi ramah dan hentikan kalimat habiskan dua suap lagi"* → Kartu `03` memantul.
-  - Saat VO: *"delapan belas bulan ke atas, libatkan satu langkah sederhana di dapur"* → Kartu `04` memantul.
-  - Saat VO: *"amati laparnya di hari kelima"* → Kartu `05` memantul + tanda centang Star Yellow menyala.
-- **Sitasi Mikro (`source_on_screen`):** `Adaptasi klinis praktis: IDAI (2015), Ellyn Satter Institute (2026), & prinsip RCT Nix et al. (2021)` (`Poppins 24px`, `#D5F1E8`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Pan perlahan dari kartu `01` ke `05` (`translateX +12px→-12px`). **Transisi keluar (`3:38.2–3:39.0`):** bingkai `Evaluasi Hari 5` melebar dan menyapu warna menjadi Alert Crimson `#B82B2B` untuk `s09`.
-- **Cue Musik & SFX:** Shaker lembut + marimba ceria; `sfx_water_drop` di kartu `02`; `sfx_wood_tick` di tiap kartu; `sfx_caution_pulse` masuk `s09`.
+  - `3:24` Saat VO: *"Bayi gumoh yang ceria dengan berat badan baik adalah happy spitter fisiologis."* → Kartu Kiri Teal menyala hangat.
+  - `3:30` Saat VO: *"GERD dicurigai bila ada penolakan makan, Sandifer syndrome... rewel tunggal jarang berarti GERD."* → Kartu Kanan terbuka dengan 5 chip, lalu pita kuning bawah *pop* (`back.out(1.5)`).
+  - `3:42` Saat VO: *"Utamakan non-farmakologi dulu sebelum obat asam: cegah overfeeding susu sesuai Lesson 2.3, lalu pertimbangkan eliminasi susu 2 sampai 4 minggu..."* → Tangga 1 menyala bersama badge `"↔ Lesson 2.3"`, mengalir ke Tangga 2 (`2–4 Minggu`), sementara Tangga 3 tetap berlabel `"Evaluasi Sp.A · Bukan Lini 1"`.
+- **Sitasi Mikro di Layar (`source_on_screen`):** `Sumber: NASPGHAN & ESPGHAN Pediatric GER Guidelines (Rosen et al., 2018) · Rujuk Lesson 2.3` (`Poppins 500 23px`, `#45557A`).
+- **Gerak Kamera & Transisi Morfik:** Drift vertikal atas → tangga bawah. **Transisi keluar (`3:53.0`):** Tangga bawah melipat menjadi halaman jurnal (*notebook fold wipe*) membuka panggung **Slate `#45557A`** untuk `s09`.
+- **Cue Musik & SFX:** BGM `-17 dB`; `sfx-glass-ping` pada pita kuning & badge `Lesson 2.3`; `sfx-wood-tick` pada 3 langkah.
 
----
-
-### Scene `s09` — Kapan Harus ke Dokter? (Blok Alert Crimson)
-- **Timing & Act:** `3:39–4:03` (`24s`) · Act 4: Keselamatan Klinis
-- **Stage & Layer Permukaan:**
-  - Lapis 1: **Alert Crimson Deep** `#B82B2B`.
-  - Lapis 2: Pola garis arsitektur halus `#D93B3B` (`opacity 0.35`) + permukaan 3 kartu putih kontras tinggi.
-- **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `CEK Sp.A` (`Fredoka 700`, `220px`, `#FFFFFF`, `opacity 0.06`).
-  - Header pill miring `-2deg` `#FFFFFF` teks `#B82B2B` + chip Lucide `AlertTriangle`: **`KAPAN HARUS KE DOKTER SPESIALIS ANAK (Sp.A)?`**.
-  - 3 kartu kolom vertikal lega (`510×490px`, gap `36px`, fill `#FFFFFF`, `rx: 24px`, border keliling `2px` `#FDECEC`, **tanpa left-border stripe** — memakai chip ikon bundar `#FDECEC` stroke `#D93B3B` di puncak tiap kartu):
-    - **Kartu 1 (`Clock`):** `1–2 Minggu Bebas Grazing Tetap Tak Lapar` — *"Atau selalu berhenti setelah 2–3 suap (early satiety persisten → saring ADB, konstipasi, GERD)"*.
-    - **Kartu 2 (`AlertTriangle`):** `Takut Ekstrem / Panik / Muntah` — *"Setiap kali melihat makanan atau kursi makan (indikasi trauma/gangguan klinis → Lesson 2.7)"*.
-    - **Kartu 3 (`TrendingDown`):** `Berat Badan Mendatar / Turun / Lesu` — *"Pada kurva Buku KIA/WHO, atau tipe small eater dengan energi tampak lemah (Kerzner 2015)"*.
-- **Visual Hero:** 3 pilar alarm klinis yang sangat mudah dipindai dalam sekali pandang.
+### `s09` — Bekal Observasi Tenang 7 Hari Sebelum Konsultasi
+- **Timing & Durasi + Act/Beat:** `3:54–4:08` (`14s`) · Act 4: Bekal Konsultasi, Rujukan Aman & Penutup · Beat: 5 catatan konkret siap bawa ke Sp.A.
+- **Stage & Layer Permukaan:** Base **Color-block Slate `#45557A`** + Lapis 2 grid buku catatan halus putih (`opacity: 0.07`) + Lapis 3 glow Teal `#12977A`.
+- **Komposisi Layar:** Teks hantu `"BEKAL 7H"` (`Fredoka 700 250px`, putih, `opacity: 0.06`). Kiri (`28%`): `illo-journal.svg` + *slab pill* miring `-2deg` Teal `"BEKAL KONSULTASI · 7 HARI"`. Kanan (`68%`): 5 chip kartu putih rapi (3 baris atas + 2 bawah, zero left-border stripe) dengan chip ikon lingkaran Teal-100 (`Utensils`, `Clock`, `ClipboardList`, `Video`, `BookOpen`).
+- **Visual Hero:** 5 kartu bekal konkret: `Lauk Hewani Harian`, `Log Susu 0–72 Jam (Tanpa Pantang Ekstrem)`, `Skor mBSFS-C + Postur Menahan`, `Video 15–30 Detik Melengkung Menelan`, `Grafik Pertumbuhan Buku KIA`.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"satu sampai dua minggu bebas grazing... selalu berhenti setelah dua sampai tiga suap"* → Kartu 1 pop-in, angka **`1–2 mgg`** & **`2–3 suap`** bold.
-  - Saat VO: *"ketakutan ekstrem, menangis panik, atau muntah"* → Kartu 2 pop-in.
-  - Saat VO: *"berat badan mendatar, turun, maupun anak tampak lesu"* → Kartu 3 pop-in.
-- **Sitasi Mikro (`source_on_screen`):** `Rujukan evaluasi klinis: Kerzner et al. (2015); Goday et al. (2019); konsultasi Sp.A` (`Poppins 24px`, `#FDECEC`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Kamera mantap (`scale 1.00→1.015`). **Transisi keluar (`4:02.2–4:03.0`):** tiga kartu alarm berputar **3D flip** (`rotateY 0→180deg`) membentuk kompas menyala di panggung penutup Dark Navy `s10`.
-- **Cue Musik & SFX:** Perkusi off; *calm low pad* protektif; 3 ketukan lembut; chord resolusi saat 3D flip ke `s10`.
+  - `3:54`–`4:07`: Kelima kartu masuk cepat berirama (`stagger 0.35s`) tepat mengikuti urutan kalimat VO.
+- **Sitasi Mikro di Layar (`source_on_screen`):** `Adaptasi Edukasi Klinis IDAI · ESPGHAN (2024) · Rome IV · NASPGHAN/ESPGHAN (2018)` (`Poppins 500 23px`, `#E8EBF2`).
+- **Gerak Kamera & Transisi Morfik:** Drift tenang `scale 1.0 → 1.02`. **Transisi keluar (`4:07.0`):** Tirai Alert Crimson `#B82B2B` menyapu naik cepat dari dasar layar (*bottom-up curtain sweep*) ke `s10`.
+- **Cue Musik & SFX:** BGM `-17 dB` → *crossfade* halus ke *low pad* di `4:07`; `sfx-wood-tick` 5 kali.
 
----
-
-### Scene `s10` — Penutup & Jembatan ke Lesson 2.7
-- **Timing & Act:** `4:03–4:17` (`14s`) · Act 4: Penutup & Langkah Berikutnya
-- **Stage & Layer Permukaan:**
-  - Lapis 1: **Navy** `#1A2744`.
-  - Lapis 2: Dual glow lembut **Teal** `#12977A` (`opacity 0.22`) & **Star Yellow** `#FCBF10` (`opacity 0.14`).
-- **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `NEXT 2.7` (`Fredoka 700`, `240px`, `#FFFFFF`, `opacity 0.06`).
-  - Pojok kanan-atas: `logo-mark.svg` KidoMido (`56×56px`).
-  - Tengah-atas: ikon kompas mini menyala Star Yellow + headline `Fredoka 700`, `64px`, `#FFFFFF`: **`Ritme + Rasa Aman Menyalakan Kompas Lapar`**.
-  - Tengah-bawah: 2 kartu aksi sejajar (`rx: 22px`):
-    - Kiri (`#0E7C64`): **`Coba Kalkulator Jarak Makan & Checklist 5 Hari`** (`di halaman bacaan + Kuis 2.6`).
-    - Kanan (`#0F1A30`, border `#12977A`): **`Lanjut: Lesson 2.7 →`** — *Klasifikasi Klinis & Picky vs Problem Feeder*.
-- **Visual Hero:** Jarum kompas biologis berhenti presisi di zona hijau-teal penuh cahaya.
+### `s10` — Kapan Harus ke IGD / Dokter Spesialis Anak? (Alert Crimson)
+- **Timing & Durasi + Act/Beat:** `4:08–4:35` (`27s`) · Act 4 · Beat: Pemisahan tegas **Segera ke IGD** vs **Evaluasi ke Dokter Spesialis Anak** lintas 4 pilar.
+- **Stage & Layer Permukaan:** Base **Alert Crimson `#B82B2B`** + Lapis 2 vignette lembut `#8E1F1F` + Lapis 3 dot-grid putih `opacity: 0.06`. *(Warna Crimson khusus adegan Red Flags sesuai kontrak Palette v1.1.)*
+- **Komposisi Layar:** Teks hantu `"CEK SEGERA"` (`Fredoka 700 230px`, putih, `opacity: 0.06`). Dua blok horizontal besar bertumpuk (zero left-border stripe):
+  - **Blok Atas (`SEGERA KE IGD · Gawat Darurat`):** Kartu putih `#FFFFFF` dengan chip lingkaran Crimson `#D93B3B` (`Siren` putih) + 2 baris pill: Baris 1 (`Alergi Berat Akut: Bengkak Bibir/Kelopak · Biduran Menyeluruh · Mengi · Sesak · Lemas Mendadak`); Baris 2 (`Muntah Hijau Empedu · Proyektil < 2 Bln · Muntah Darah`).
+  - **Blok Bawah (`EVALUASI KE DOKTER SPESIALIS ANAK`):** Kartu `#FDECEC` dengan chip lingkaran `#B82B2B` (`Stethoscope` putih) + 4 kolom mini 4 pilar: `ADB (Lesu · BB Turun · Pucat)`, `APSS (Diare > 14 Hr · Berdarah)`, `Konstipasi (≥ 1 Bln · Soiling)`, `GERD (Sandifer · Nyeri Telan)`.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"hanya butuh ritme dan rasa aman untuk menyala kembali"* → Kompas menyala + headline pop-in.
-  - Saat VO: *"Uji kalkulator jarak makan dan checklist lima hari"* → Kartu kiri menyala.
-  - Saat VO: *"lanjut ke Lesson dua titik tujuh"* → Kartu kanan menyala.
-- **Sitasi Mikro (`source_on_screen`):** `—` *(ringkasan & jembatan ke Lesson 2.7)*
-- **Gerak Kamera & Transisi Morfik:** Hold bersih dengan *ambient glow breathing* hingga `4:17`.
-- **Cue Musik & SFX:** `sfx_chime_clear` di `4:12`; resolusi F Mayor hangat berakhir di `4:17`.
+  - `4:08` Saat VO: *"Segera ke IGD bila muncul alergi berat akut... muntah hijau empedu, muntah menyemprot kuat di bawah dua bulan, atau muntah darah."* → Blok Atas masuk mantap; pill gawat darurat menyala beruntun.
+  - `4:22` Saat VO: *"Ke Dokter Spesialis Anak bila lesu, berat badan turun, pucat, diare lebih dari 14 hari..."* → Blok Bawah terbuka dengan 4 kolom mini menyala kiri → kanan.
+- **Sitasi Mikro di Layar (`source_on_screen`):** `Sumber: IDAI (2013, 2016) · ESPGHAN (2024) · Tran & Sintusek (2023) · NASPGHAN/ESPGHAN (2018)` (`Poppins 500 23px`, `#FDECEC`).
+- **Gerak Kamera & Transisi Morfik:** Stabil berwibawa (`scale 1.0 → 1.015`). **Transisi keluar (`4:34.0`):** Kedua blok menyatu dan melakukan **3D flip (`rotateY 0 → 180deg`)** membuka panggung hangat **Navy `#1A2744`** untuk `s11`.
+- **Cue Musik & SFX:** `sfx-crimson-pulse` (dua ketukan rendah lembut) saat masuk `4:08`; *warm low piano pad* `-19 dB`.
+
+### `s11` — Penutup & Jembatan ke Lesson 2.7
+- **Timing & Durasi + Act/Beat:** `4:35–4:54` (`19s`) · Act 4 · Beat: Rasa lega menuntaskan 4 pilar darah/pencernaan + preview **Lesson 2.7** + CTA mBSFS-C & kuis.
+- **Stage & Layer Permukaan:** Base **Navy `#1A2744`** + Lapis 2 glow hangat Teal `#12977A` (kiri) & Star Yellow `#FCBF10` (kanan) + Lapis 3 aksen 3 confetti geometris tipis bergaya KidoMido.
+- **Komposisi Layar:** Teks hantu `"2.7 NEXT"` (`Fredoka 700 280px`, `opacity: 0.05`). Tengah atas: `logo-mark.svg` + kalimat inti `"4 Pilar Darah & Saluran Cerna · Tuntas Dipetakan"`. Bawah: kartu preview **`Berikutnya · Lesson 2.7: Akar Medis Samar di Luar Pencernaan`** (3 chip: `ISK Bayi`, `Fimosis`, `Laringomalasia`) + satu tombol CTA primer **Teal `#12977A`** `"Coba Skala mBSFS-C, Bongkar Mitos & Kuis →"`.
+- **Teks On-Screen & Kinetic Word-Sync:**
+  - `4:35` Saat VO: *"Empat kondisi darah dan saluran cerna sudah tuntas dipetakan."* → Kalimat inti masuk kata-per-kata dengan 4 titik centang Teal.
+  - `4:40` Saat VO: *"Jika pencernaan aman namun muncul demam tanpa batuk pilek... Lesson 2.7..."* → Kartu preview `Lesson 2.7` meluncur dari kanan dengan 3 chip samar.
+  - `4:49` Saat VO: *"Yuk coba skala mBSFS-C dan kuis di bawah!"* → Tombol CTA Teal berdenyut halus sekali (`scale 1.0 → 1.04 → 1.0`).
+- **Sitasi Mikro di Layar (`source_on_screen`):** `—` (Penutup & jembatan ke Lesson 2.7).
+- **Gerak Kamera & Transisi Morfik:** Drift melayang tenang; tahan frame bersih `1,5` detik untuk *end-card* web player.
+- **Cue Musik & SFX:** BGM penuh hangat `-16 dB`; `sfx-warm-chime` di `4:36`; *swell* `-10 dB` dan *fade out* halus di `4:53`.
 
 ---
 
 ## 5. Guardrail Akurasi Medis & Tabel Verifikasi Angka
 
-### Tabel Verifikasi Angka & Klaim
+### 5.1 Tabel Verifikasi Angka & Klaim
 
-| Angka / Klaim di Video | Cocok dengan MDX? | Sumber Primer & Kekuatan Bukti | Catatan Kalibrasi |
-| :--- | :--- | :--- | :--- |
-| *Grazing* = konsumsi makanan/cairan berkalori sedikit-sedikit sepanjang hari → ***false sense of satiety*** (kenyang semu) & total asupan turun | Ya | `goday-2019-pfd-consensus` (`PMC6314510`, `pedoman`) | Berlaku untuk camilan padat maupun minuman berkalori (susu, jus) |
-| Di sela jadwal makan & camilan tawarkan **air putih saja** | Ya | `idai-2015-gtm` & `satter-sdor` (`edukasi_klinis`) | Lindungi puncak lapar sehat di 5 titik makan |
-| *Over-control* berpotensi **menimpa (*override*)** sinyal lapar–kenyang internal & menghambat otonomi/kompetensi makan | Ya | `perez-escamilla-2021-rf-guidelines` (`PMC8178105`, `edukasi_klinis` / sintesis NASEM 2020) | Tanpa menyalahkan orang tua; jelaskan lahir dari niat baik |
-| RCT *Recipe 4 Success*: **`n = 73`** terdaftar (**`n = 66`** selesai: 36 vs 30), usia **18–36 bulan** (*Early Head Start*), **10 minggu**, penilai tersamar (*blinded*) | Ya | `nix-2021-recipe-4-success` (`PMC7780956`, `rct` — *Pediatrics* 2021) | Sebut konteks populasi & durasi secara transparan |
-| Luaran 1: **Komposit *self-regulation* perilaku batita `d = 0,95; P < 0,001`** (`IK 95%: 0,43–1,45`) — efek besar | Ya | `nix-2021-recipe-4-success` (`PMC7780956`, `rct`) | **WAJIB KALIBRASI:** Diukur dari komposit 3 skala (*snack delay*, *task orientation*, *ITSEA*), **BUKAN** pengukuran langsung hormon lapar–kenyang di lambung! |
-| Luaran 2–4 utuh: ***responsive feeding* `d = 0,87; P < 0,002`**, ***sensitive scaffolding* `d = 0,58; P < 0,04`**, **kebiasaan makan sehat `d = 0,57; P < 0,03`** | Ya | `nix-2021-recipe-4-success` (`PMC7780956`, `rct`) | Tampilkan keempat luaran utuh agar tidak menyederhanakan studi hanya ke satu indikator makan |
-| Batas studi: sampel kecil (`n = 73`), evaluasi jangka pendek pasca-10 mgg, konteks pencegahan obesitas dini *Early Head Start* | Ya | `nix-2021-recipe-4-success` (`PMC7780956`, `rct`) | Posisikan sebagai ***proof of principle*** plastisitas regulasi diri & pola pengasuhan |
-| *Small eater* dengan energi lesu/lemah atau BB mendatar/turun → konsultasi Sp.A | Ya | `kerzner-2015-feeding-difficulties` (`PMID 25560449`, `edukasi_klinis`) | Tampil jelas pada blok Alert Crimson `s09` |
+| Angka / Klaim di Video | Cocok dengan MDX (`02-06`) | Sumber Primer & Kekuatan Bukti |
+| :--- | :--- | :--- |
+| SKRT **2001** (historis): `48,1%` balita & `64,8%` bayi 6–12 bln (`61,3%` 0–6 bln) | 100% cocok | Windiastuti (**IDAI, 2013**) & Purnamasari (**IDAI, 2016**) — `edukasi_klinis` |
+| Riskesdas **2018**: `38,5%` anemia semua penyebab balita `0–59 bln` | 100% cocok | Kemenkes RI, *Laporan Nasional Riskesdas 2018* (2019) — `observasional` |
+| SKI **2023**: `23,8%` anemia semua penyebab balita `0–4 thn` (≈ hampir 1 dari 4 balita) memakai batas Hb baru **WHO 2024**: `< 10,5 g/dL` (6–23 bln) & `< 11,0 g/dL` (24–59 bln) | 100% cocok | BKPK Kemenkes RI, *SKI 2023 dalam Angka* (2024) — `observasional` |
+| 3 Stadium ADB: pucat baru jelas di Stadium III; gejala awal samar (rewel, lesu, cepat lelah, sulit fokus, nafsu makan turun); defisiensi besi 0–3 thn berisiko ke perkembangan saraf & belajar | 100% cocok | **IDAI (2016)** — `edukasi_klinis`; **AAP (2010, PMID `20923825`)** — `pedoman`; **CDC (2026)** |
+| **Kucuk et al. (2019; `n = 19`, 12–24 bln)**: terapi besi oral 3 bln → *ghrelin* `936,7 → 1.284,7 pg/mL` (`p < 0,001`), *leptin* `3,4 → 1,9 ng/mL` (`p < 0,01`), kalori & protein ↑; **Dogan et al. (2013; `n = 30` ADB vs `28` kontrol, 6 bln–6 thn)**: *ghrelin* ↑ (`p = 0,019`); keduanya sampel kecil non-acak | 100% cocok | **Kucuk et al. (2019, PMID `30796846`)** & **Dogan et al. (2013, `PMC6807358`)** — `kohort` pediatrik |
+| Besi heme hewani (daging, hati, ikan, unggas, telur) lebih mudah diserap dibanding non-heme; padukan vitamin C, hindari teh, pisahkan susu; skrining anemia rutin ~12 bulan | 100% cocok | **CDC Iron (2026)** & **IDAI (2016)** — `edukasi_klinis` |
+| APSS mengenai `5–7,5%` bayi penerima susu sapi; gejala saluran cerna tipe lambat **`48–72 jam`** (kolik, muntah, lendir/darah, diare `> 14 hari`, sembelit, `~16%` mirip GER); tes lab hanya positif `~25%` kasus | 100% cocok | Hegar / **IDAI (2013)** — `edukasi_klinis` |
+| ***Overdiagnosis* APSS jauh lebih sering daripada *underdiagnosis***; gejala tunggal bukan bukti APSS; baku emas **uji eliminasi singkat `2–4 minggu` + uji provokasi oral** bersama Sp.A | 100% cocok | Vandenplas et al., **ESPGHAN Position Paper (2024, PMID `38374567`)** — `pedoman` |
+| `90–95%` sembelit anak fungsional (prevalensi Rome IV global `14,4%`, Asia `6,2%`); kriteria **Rome IV `≥ 1 bulan`** (`≥ 2` tanda `< 4 thn`: BAB `≤ 2×/mgg`, menahan BAB, keras/nyeri, dll.); *stool withholding* → *early satiety*, *soiling*, risiko ISK | 100% cocok | Gibas-Dorna & Piątek (2014); **Tran & Sintusek (2023, `PMC10011959`)**; StatPearls (2024); **IAUI (2022)** |
+| **mBSFS-C** = **5 tipe** anak; untuk anak **`< 6 tahun`**, orang tua/pengasuh yang mengamati langsung dan mencatat (`ICC = 0,85`; *self-report* anak baru reliabel `≥ 6 thn` dibacakan / `≥ 8 thn` mandiri) | 100% cocok | **Lane et al. (2011, `PMC3741451`)** & **Chumpitazi et al. (2010, `PMC2937014`)** — `observasional` |
+| Pemisahan GER fisiologis (*happy spitter*) vs GERD (*feeding refusal*, *Sandifer syndrome*, nyeri menelan, erosi gigi, anemia, gagal tumbuh; iritabilitas tunggal jarang GERD); **non-farmakologi dulu** (cegah *overfeeding* susu ↔ **Lesson 2.3** + pertimbangkan uji APSS `2–4 minggu`) sebelum obat penekan asam | 100% cocok | Rosen et al., **NASPGHAN & ESPGHAN (2018, `PMC5958910`)** — `pedoman` |
 
-### Daftar DO NOT SAY / DO NOT SHOW (Kepatuhan Wajib 100%)
-1. **JANGAN** menyebut `d = 0,95` dari *Recipe 4 Success* sebagai pengukuran langsung "hormon lapar–kenyang" atau "skor makan tunggal" — wajib sebut **komposit regulasi diri perilaku batita** (*snack delay*, *task orientation*, *ITSEA*) serta tampilkan ketiga luaran pendampingnya (`d = 0,87`, `d = 0,58`, `d = 0,57`).
-2. **JANGAN** menyajikan *Recipe 4 Success* sebagai uji klinis penyembuhan GTM dengan gagal tumbuh berat atau bukti jangka panjang bertahun-tahun — nyatakan jujur sebagai evaluasi 10 minggu pencegahan obesitas *Early Head Start* (*proof of principle*).
-3. **JANGAN** menyebut *grazing* hanya berlaku untuk makanan padat — tegaskan minuman berkalori (susu kotak, jus manis) di sela jadwal juga memicu kenyang semu.
-4. **JANGAN** menyalahkan orang tua ("salah Bunda sendiri bikin sinyal anak rusak") — bingkai *grazing* dan *over-control* sebagai kebiasaan yang sering lahir dari niat baik dan sangat bisa diperbaiki.
-5. **JANGAN** menyebut atau menampilkan merek komersial (merek biskuit, susu kotak, atau merek permen — di visual cukup sebut *snack delay* menunggu camilan, **jangan tampilkan merek makanan/minuman apa pun**!).
-6. **JANGAN** menampilkan maskot, wajah/karakter manusia, emoji, atau garis tepi kiri (*left-border stripe*).
+### 5.2 Daftar Keras DO NOT SAY / DO NOT SHOW (`l-2-6`)
+1. **DILARANG KERAS mengutip `PMC7272047` (Ghrayeb et al., 2020):** Itu adalah studi pada **orang dewasa (18–98 tahun)** dengan terapi **besi intravena** yang arah *acylated ghrelin*-nya berlawanan dan secara eksplisit melarang ekstrapolasi ke anak. **0 penyebutan di VO, visual layar, maupun sitasi!**
+2. **DILARANG menyajikan angka `48,1%` atau `64,8%` sebagai prevalensi terkini:** Wajib selalu dilabeli **SKRT 2001 (data historis)** dan disandingkan dengan **Riskesdas 2018 (`38,5%`)** serta **SKI 2023 (`23,8%` + batas Hb WHO 2024)** sebagai **anemia semua penyebab**.
+3. **DILARANG mengklaim studi *ghrelin* pediatrik sebagai RCT besar:** Wajib sampaikan jujur bahwa `Kucuk (2019; n = 19)` dan `Dogan (2013; n = 30 vs 28)` bersampel kecil dan non-acak.
+4. **DILARANG mendorong diagnosis mandiri atau pantang susu berkepanjangan tanpa Sp.A:** Wajib memuat peringatan *overdiagnosis* **ESPGHAN (2024)** dan keharusan **eliminasi `2–4 minggu` + provokasi oral**.
+5. **DILARANG menyiratkan anak `< 6 tahun` menilai skala mBSFS-C sendiri** atau menampilkan 7 tipe Bristol dewasa — wajib **5 tipe mBSFS-C** yang diamati dan dicatat orang tua/pengasuh.
+6. **DILARANG menyamakan semua gumoh atau rewel tunggal dengan GERD**, serta **DILARANG menganjurkan pemberian suplemen besi terapi, pencahar, atau obat asam lambung tanpa resep Sp.A**.
+7. **DILARANG menggunakan sapaan "Bun/Ayah", "Bun & Ayah", "Bun dan Ayah", atau "Bun, Ayah"** — wajib `"Bunda/Ayah"`, `"Bunda & Ayah"`, atau `"Bunda dan Ayah"`. **DILARANG menampilkan wajah manusia, maskot, emoji, merek komersial, visual medis gore/feses realistis, atau *left-border stripe***.
 
 ---
 
 ## 6. Brief Thumbnail / Poster (`1920×1080`) & Peta Saran `<Timestamp>` MDX
 
-### Brief Thumbnail / Poster (`/videos/l-2-6.jpg` · `1920×1080`)
-- **Latar & Kontras:** Deep Navy `#0F1A30` dengan gelombang aura Teal `#12977A` di kanan dan angka hantu `0,95` (`opacity 0.07`).
-- **Zona Kiri (`x: 110–980`):**
-  - Pill atas: `MODUL 2 · LESSON 2.6` (Teal `#12977A` teks putih).
-  - Judul utama (`Fredoka 700`, `98px`, 3 baris):
-    - Baris 1: **`SINYAL LAPAR`** (`#FFFFFF`)
-    - Baris 2: **`KENYANG`** (`#FCBF10`)
-    - Baris 3: **`BISA DILATIH!`** (`#D5F1E8`)
-  - Sub-pill bawah miring `-2deg` (`#FFE4E0` fill, `#B82B2B` teks): `Grazing · Over-Control · RCT Pediatrics`.
-- **Zona Kanan (`x: 1020–1810`):** Visual hero gabungan `hunger-satiety-waves.svg` (kurva gelombang sehat Teal menjulang melewati zig-zag Coral putus-putus) + badge `d = 0,95` Star Yellow di sudut kanan-bawah grafik.
-- **Branding:** `logo-mark.svg` KidoMido di pojok kanan-atas (`64×64px`). **Nol wajah manusia, nol maskot, nol emoji.**
+### 6.1 Brief Thumbnail / Poster (`public/videos/l-2-6.jpg`)
+- **Stage:** Navy `#0F1A30` dengan *radial glow* Teal `#12977A` di kanan dan Star Yellow `#FCBF10` tipis di kiri-bawah + dot-grid halus.
+- **Komposisi (Rule of Thirds, terbaca jelas pada ukuran kartu `320px`):**
+  - Kiri-Atas: Pill badge miring `-2deg` Teal `#12977A` `"MODUL 2 · LESSON 2.6"` + `logo-mark.svg` kecil di kanan-atas.
+  - Kiri-Tengah: Judul besar 2 baris (`Fredoka 700 76px`, putih): **"4 Akar Medis"** / **"Tersering GTM"** (sub-pill Star Yellow `#FCBF10` teks Navy `"ADB · APSS · Konstipasi · GERD"`).
+  - Kanan: Komposisi flat-vector bersih **4 kuadran kartu mikro** melingkari ikon kaca pembesar Teal (`23,8% SKI`, `48–72 Jam`, `Rome IV`, `Happy Spitter ≠ GERD`) + badge putih `"Skrining Tenang Anti-Panik"`.
+  - **Aturan Keras:** Nol wajah/karakter manusia, nol visual jorok/gore, nol maskot/emoji, nol *left-border stripe*.
 
-### Peta Saran `<Timestamp>` untuk `content/modul-02/02-06-sinyal-lapar-kenyang.mdx`
+### 6.2 Peta Saran `<Timestamp>` untuk `content/modul-02/02-06-akar-medis-adb-saluran-cerna.mdx`
+*(Disarankan saat video selesai dirender — jangan edit file MDX pada tahap brief ini)*
 
-| Bagian / Heading MDX | Saran Tag `<Timestamp />` | Konteks Sinkronisasi |
+| Lokasi di `02-06-akar-medis-adb-saluran-cerna.mdx` | Kode `<Timestamp>` yang Disarankan | Momen di Video |
 | :--- | :--- | :--- |
-| `## Jebakan #1: Grazing dan Rasa Kenyang Semu` | `<Timestamp t="0:48" label="Grafik Gelombang Lapar vs Grazing" />` | Mekanisme *false sense of satiety* (Goday 2019) & aturan air putih |
-| `## Jebakan #2: Kontrol Berlebih (Over-Control)` | `<Timestamp t="1:22" label="Bagaimana Over-Control Menimpa Sinyal Tubuh" />` | Mekanisme *override* (Pérez-Escamilla 2021) sebelum Kalkulator Jarak Makan |
-| `## Kabar Baik dari Sains: Self-Regulation Bisa Dilatih Ulang!` | `<Timestamp t="1:41" label="Desain & 4 Hasil RCT Recipe 4 Success" />` | Desain 10 minggu (`n = 73/66`) & 4 batang Cohen's `d` (`0,95 · 0,87 · 0,58 · 0,57`) |
-| `Catatan Jujur Membaca RCT Recipe 4 Success` | `<Timestamp t="2:55" label="Membaca Batas Studi Secara Jujur" />` | Transparansi sampel & konteks *proof of principle* |
-| `## Coba di Rumah: Detoks Grazing 5 Hari` | `<Timestamp t="3:15" label="5 Langkah Detoks Grazing" />` | Panduan 5 hari sebelum Checklist interaktif |
-| `Kapan Harus ke Dokter?` | `<Timestamp t="3:39" label="3 Tanda Harus ke Sp.A" />` | Blok Alert Crimson keselamatan klinis |
+| Di bawah heading `## Pilar 1: Anemia Defisiensi Besi (ADB) & Hormon Lapar` | `<Timestamp t="0:39" label="Lihat tren SKRT 2001 vs Riskesdas 2018 vs SKI 2023 & 3 stadium ADB" />` | `s03` — Grafik 3 survei + cutoff WHO 2024 + 3 stadium |
+| Di bawah heading `### Gejala Samar Sebelum Pucat & Kaitannya dengan *Ghrelin*` | `<Timestamp t="1:20" label="Penjelasan hormon ghrelin (Kucuk 2019 & Dogan 2013) & besi heme" />` | `s04` — Neraca *ghrelin–leptin*, kejujuran bukti & besi heme |
+| Di bawah heading `## Pilar 2: Alergi Protein Susu Sapi (APSS) & Peringatan *Overdiagnosis*` | `<Timestamp t="1:55" label="Lihat timeline APSS 48–72 jam & peringatan overdiagnosis ESPGHAN 2024" />` | `s05` — Timeline lambat + protokol eliminasi & provokasi |
+| Di bawah heading `## Pilar 3: Konstipasi Fungsional & Siklus *Stool Withholding*` | `<Timestamp t="2:31" label="Bongkar salah paham postur menahan BAB & kriteria Rome IV ≥ 1 bulan" />` | `s06` — Siklus *stool withholding*, *soiling* & risiko ISK |
+| Tepat di atas `<StoolScale selectable={true} />` | `<Timestamp t="3:01" label="Cara Bunda/Ayah mencatat 5 tipe mBSFS-C untuk anak < 6 tahun" />` | `s07` — 5 tipe mBSFS-C & aturan pengamatan orang tua |
+| Di bawah heading `## Pilar 4: Gumoh Normal (*Happy Spitter*) vs GERD` | `<Timestamp t="3:21" label="Bedakan happy spitter vs GERD & langkah non-farmakologi dulu" />` | `s08` — GER vs GERD, *Sandifer*, & rujuk balik Lesson 2.3 |
+| Di bawah heading `## Panduan Praktis: Bekal Konsultasi ke Sp.A per Kondisi` | `<Timestamp t="3:54" label="Ringkasan bekal observasi 7 hari sebelum ke Sp.A" />` | `s09` — 5 catatan praktis sebelum kontrol |
+| Di dalam / tepat sebelum `<Callout type="doctor" title="Kapan Harus ke Dokter?">` | `<Timestamp t="4:08" label="Beda tanda segera ke IGD vs evaluasi ke Sp.A" />` | `s10` — Layar Alert Crimson IGD vs Sp.A |
