@@ -131,10 +131,6 @@ sources:
     evidence_type: "edukasi_klinis"
 ---
 
-<Callout type="disclaimer" title="Catatan Medis Penting">
-Materi ini bersifat edukatif untuk membantu Bunda/Ayah menata ritme lapar, porsi susu harian, dan mengenali pola perilaku makan anak, **bukan pengganti pemeriksaan Dokter Spesialis Anak (Sp.A)**. Jika selera makan tetap minim meski jadwal dan susu sudah tertata atau berat badan si kecil melambat, evaluasi medis tetap dibutuhkan.
-</Callout>
-
 <Callout type="story" title="Makan siang cuma 2 suap, padahal rasanya sudah seharian tidak makan nasi?">
 Jam 12.00 siang mangkuk sup ayam hangat baru disajikan, tetapi si kecil sudah menggeleng di suapan kedua. Hati Bunda/Ayah langsung gelisah: *"Dari pagi belum masuk nasi, masa tidak lapar?"* Namun saat diingat-ingat pelan, sejak bangun tidur ia ternyata sudah menghabiskan 3–4 botol susu dan sempat ngemil biskuit sambil bermain di ruang tamu. Lambung mungilnya memang tidak pernah sempat kosong, sehingga alarm laparnya tidak pernah menyala.
 </Callout>
@@ -222,7 +218,7 @@ Jika jadwal di rumah sempat acak, susu telanjur banyak, atau Bunda/Ayah pernah r
 
 Tekanan atau kontrol berlebih memang bisa sementara "menimpa" radar lapar–kenyang alami anak <Cite id="perez-escamilla-2021-rf-guidelines" label="Pérez-Escamilla et al., 2021" />. Namun kabar baiknya, uji klinis program pendampingan ***Recipe 4 Success*** menunjukkan bahwa ketika orang tua pelan-pelan beralih ke <Glossary term="Responsive Feeding">*responsive feeding*</Glossary> (hangat, teratur, tanpa paksaan) dan mengajak batita ikut menyiapkan bahan makanan sederhana bersama — seperti mencuci buah atau mengaduk telur — **regulasi diri anak dan kebiasaan makan sehatnya dapat membaik nyata hanya dalam hitungan minggu** <Cite id="nix-2021-recipe-4-success" label="Nix et al., 2021" />.
 
-Kuncinya cukup tiga langkah konsisten selama 5–7 hari: rapikan jadwal 3× makan + 2× camilan, ganti minuman sela dengan air putih saja, dan turunkan volume susu berlebih secara bertahap (misalnya dikurangi 50–100 mL setiap beberapa hari) agar si kecil nyaman beradaptasi.
+Kuncinya cukup tiga langkah konsisten selama 5–7 hari: rapikan jadwal 3× makan + 2× camilan (aturan prosedur dan durasi sesi makan lengkapnya kita praktikkan di **Modul 4**), ganti minuman sela dengan air putih saja, dan turunkan volume susu berlebih secara bertahap (misalnya dikurangi 50–100 mL setiap beberapa hari) agar si kecil nyaman beradaptasi.
 
 ---
 
@@ -238,7 +234,7 @@ Secara klinis, gangguan makan anak (*<Glossary term="PFD">Pediatric Feeding Diso
   steps={[
     { title: "1. Medis", detail: "Alergi, refluks, sembelit, nyeri menelan, infeksi, atau gangguan napas.", tone: "crimson" },
     { title: "2. Nutrisi", detail: "Kurang zat besi/mikronutrien, kalori kurang, atau berat badan seret.", tone: "yellow" },
-    { title: "3. Keterampilan", detail: "Sulit mengunyah/menelan, belum naik tekstur, atau makan > 30 menit.", tone: "teal" },
+    { title: "3. Keterampilan", detail: "Sulit mengunyah/menelan, belum naik tekstur, atau makan sangat berlarut-larut.", tone: "teal" },
     { title: "4. Psikososial", detail: "Trauma/takut makan, konflik meja makan, jadwal acak, atau grazing.", tone: "blue" }
   ]}
 />
@@ -260,10 +256,10 @@ Gunakan lembar refleksi singkat berikut untuk memetakan kondisi si kecil dengan 
   title="Refleksi Awal: Pilih-Pilih Wajar atau Perlu Evaluasi Ahli?"
   disclaimer="PENTING: Lembar refleksi ini disusun sebagai alat edukasi awal (diadaptasi dari SOS Approach & konsensus PFD), BUKAN alat diagnosis medis. Penilaian klinis pasti hanya dapat ditegakkan oleh Dokter Spesialis Anak (Sp.A)."
   questions={[
-    { id: "q-count", text: "Jumlah total jenis makanan berbeda yang rutin mau dimakan si kecil kurang dari 20 jenis.", weight: 2 },
+    { id: "q-count", text: "Jumlah total jenis makanan berbeda yang rutin mau dimakan si kecil kurang dari 20 jenis.", weight: 3, redFlag: true },
     { id: "q-shrink", text: "Makanan favorit yang sempat ditinggalkan karena bosan hampir tidak pernah mau diterima lagi meski sudah dijeda lebih dari 2 minggu.", weight: 2 },
-    { id: "q-panic", text: "Si kecil menangis hebat, panik, atau mual hanya karena ada makanan baru di piringnya (tanpa diminta memakannya).", weight: 2 },
-    { id: "q-category", text: "Si kecil menolak SELURUH satu kelompok gizi atau satu jenis tekstur (misalnya menolak semua lauk hewani atau semua makanan lembek).", weight: 2 },
+    { id: "q-panic", text: "Si kecil menangis hebat, panik, atau mual hanya karena ada makanan baru di piringnya (tanpa diminta memakannya).", weight: 3, redFlag: true },
+    { id: "q-category", text: "Si kecil menolak SELURUH satu kelompok gizi atau satu jenis tekstur (misalnya menolak semua lauk hewani atau semua makanan lembek).", weight: 3, redFlag: true },
     { id: "q-separate", text: "Si kecil hampir selalu makan menu khusus terpisah di waktu atau ruangan terpisah dari keluarga.", weight: 1 },
     { id: "q-duration", text: "Kesulitan makan harian ini berlangsung konsisten setiap hari minimal 2 minggu (atau sudah berulang dikeluhkan saat kontrol dokter).", weight: 2 }
   ]}
@@ -311,7 +307,7 @@ Gunakan lembar refleksi singkat berikut untuk memetakan kondisi si kecil dengan 
 <Callout type="doctor" title="Kapan Harus ke Dokter?">
 Segera jadwalkan konsultasi ke **Dokter Spesialis Anak (Sp.A)** apabila:
 - Setelah **1–2 minggu** bebas *grazing* dan susu sesuai batas, si kecil tetap hampir tidak pernah merasa lapar atau selalu berhenti di 2–3 suap.
-- Kesulitan makan terjadi **setiap hari selama ≥ 2 minggu**, durasi makan rutin **> 30 menit**, atau variasi makanan menyusut di bawah **20 jenis** dengan tangis/panik hebat <Cite id="goday-2019-pfd-consensus" label="Goday et al., 2019" />.
+- Kesulitan makan terjadi **setiap hari selama ≥ 2 minggu**, sesi makan selalu berlarut-larut tanpa kemajuan, atau variasi makanan menyusut di bawah **20 jenis** dengan tangis/panik hebat <Cite id="goday-2019-pfd-consensus" label="Goday et al., 2019" />.
 - Muncul <Glossary term="Red Flags">tanda bahaya</Glossary> seperti sulit menelan (<Glossary term="Disfagia">disfagia</Glossary>), tersedak berulang, nyeri tampak saat makan, muntah antisipatif, atau berat badan mendatar/turun di Buku KIA <Cite id="kerzner-2015-feeding-difficulties" label="Kerzner et al., 2015" />.
 </Callout>
 
@@ -324,45 +320,45 @@ Segera jadwalkan konsultasi ke **Dokter Spesialis Anak (Sp.A)** apabila:
   title="Kuis Lesson 2.3: Sinyal Lapar, Batas Susu & Pola Perilaku"
   questions={[
     {
-      question: "Mengapa kebiasaan ngemil sedikit-sedikit atau minum susu di sela jadwal (grazing) sering membuat anak menolak makan utama?",
+      question: "Mengapa kebiasaan ngemil sedikit-sedikit atau minum minuman berkalori di sela jadwal (grazing) sering membuat batita menolak makan utama?",
       options: [
-        "Karena camilan kecil dan minuman berkalori menimbulkan rasa kenyang semu sehingga sinyal lapar tidak sempat naik saat jam makan tiba",
-        "Karena anak di bawah 3 tahun memang tidak membutuhkan jadwal makan",
-        "Karena air putih di sela jadwal membuat perut anak penuh berjam-jam",
-        "Hanya berpengaruh jika camilannya berasa asin, tidak berlaku untuk susu"
+        "Karena camilan ringan hanya memicu kenyang bila berbentuk makanan asin dan berlemak, sedangkan jus atau susu kotak tidak memengaruhi rasa lapar",
+        "Karena camilan kecil dan minuman berkalori menimbulkan rasa kenyang semu sehingga sinyal lapar tidak sempat naik saat jam makan utama tiba",
+        "Karena minum air putih di antara jam makan utama membuat lambung batita terasa penuh berjam-jam dan menghambat pengosongan perutnya",
+        "Karena anak usia di bawah tiga tahun belum memiliki ritme lapar–kenyang alami sehingga jam makan utama tidak perlu dijadwalkan teratur"
       ],
-      correctIndex: 0,
-      explanation: "Menurut konsensus PFD (Goday et al., 2019), grazing makanan maupun cairan berkalori memicu rasa kenyang semu (false sense of satiety) yang menurunkan selera makan di jam makan utama. Di sela jadwal, cukup berikan air putih saja."
+      correctIndex: 1,
+      explanation: "Menurut konsensus PFD (Goday et al., 2019), grazing makanan maupun cairan berkalori memicu rasa kenyang semu (early satiety) yang menurunkan selera makan di jam makan utama. Di sela jadwal, cukup berikan air putih saja."
     },
     {
-      question: "Manakah aturan konsumsi susu yang PALING tepat sesuai usia anak?",
+      question: "Manakah aturan konsumsi susu harian sesuai usia anak yang PALING tepat?",
       options: [
-        "Bayi usia 9 bulan sudah dianjurkan minum susu sapi utuh 500 mL setiap hari",
-        "Batita 18 bulan sebaiknya minum 1.000 mL susu/hari jika sedang malas makan nasi",
-        "Di bawah 12 bulan tanpa susu sapi utuh (CDC 2026); usia ≥ 12 bulan jaga susu sebagai pelengkap (IDAI 500–600 mL/hari; ESPGHAN < 500 mL/hari; RWJF-HER/AAP ~473–710 mL/hari) dan hindari susu berpemanis",
-        "WHO (2023) mewajibkan batas kaku tepat 200 mL/hari untuk semua balita"
+        "Bayi usia 9 bulan sudah dianjurkan minum susu sapi utuh sekitar 500 mL setiap hari sebagai pengganti ASI atau susu formula bayi",
+        "Batita usia 18 bulan yang sedang malas makan nasi sebaiknya diberi hingga 1.000 mL susu per hari agar kebutuhan gizinya tetap aman",
+        "Pedoman WHO (2023) menetapkan batas kaku tepat 200 mL susu per hari untuk seluruh balita dan memperbolehkan susu berperisa manis",
+        "Di bawah 12 bulan tanpa susu sapi utuh; usia ≥ 12 bulan susu hanya pelengkap (IDAI 500–600 mL/hari; ESPGHAN < 500 mL/hari) tanpa pemanis"
       ],
-      correctIndex: 2,
+      correctIndex: 3,
       explanation: "CDC (2026) melarang susu sapi utuh di bawah 12 bulan karena risiko perdarahan usus dan beban ginjal. Untuk batita ≥ 12 bulan, anjuran IDAI adalah 500–600 mL/hari (ESPGHAN < 500 mL/hari; RWJF-HER/AAP ~473–710 mL/hari), sementara WHO (2023) tidak menetapkan angka mL baku namun melarang susu berpemanis."
     },
     {
-      question: "Apa pesan utama yang paling tepat mengenai sinyal lapar yang sempat terganggu oleh kebiasaan makan pasif atau kontrol berlebih?",
+      question: "Jika jadwal makan sempat acak atau Bunda/Ayah pernah refleks mendesak anak menghabiskan piring, apa pesan utama yang paling tepat mengenai sinyal lapar si kecil?",
       options: [
-        "Kerusakannya bersifat permanen sehingga anak tidak bisa dilatih makan mandiri lagi",
-        "Sinyal lapar dan regulasi diri anak dapat dilatih ulang secara bertahap lewat jadwal teratur, responsive feeding tanpa paksaan, dan pelibatan anak secara hangat",
-        "Solusinya adalah memaksa anak menghabiskan piring agar lambungnya terbiasa",
-        "Orang tua cukup mengganti seluruh makan siang dengan susu rasa manis"
+        "Sinyal lapar dan regulasi diri anak tidak rusak permanen; keduanya dapat dilatih ulang bertahap lewat jadwal teratur, makan responsif, dan pelibatan anak",
+        "Sinyal lapar yang pernah terganggu akibat kebiasaan lama bersifat permanen sehingga anak tidak dapat lagi dilatih mengenali rasa kenyang alaminya",
+        "Cara tercepat memulihkan sinyal lapar adalah terus mendesak anak menghabiskan setiap mangkuk agar lambungnya terbiasa menerima porsi besar",
+        "Orang tua sebaiknya mengganti seluruh jadwal makan siang dengan minuman berkalori manis selama satu bulan agar anak kembali berselera makan"
       ],
-      correctIndex: 1,
+      correctIndex: 0,
       explanation: "Uji klinis Recipe 4 Success (Nix et al., 2021) menunjukkan bahwa beralih ke pola makan responsif yang hangat dan melibatkan batita menyiapkan makanan sederhana mampu memperbaiki regulasi diri serta kebiasaan makan sehat anak dalam hitungan minggu."
     },
     {
-      question: "Ciri manakah yang lebih mengarah pada pola yang perlu evaluasi ahli (Problem Feeder / skrining PFD) dibanding pilih-pilih wajar?",
+      question: "Ciri manakah yang PALING mengarah pada pola yang perlu evaluasi ahli (Problem Feeder / skrining PFD) dibanding pilih-pilih wajar?",
       options: [
-        "Masih mau makan lebih dari 30 jenis makanan dan tetap tenang duduk bersama keluarga",
-        "Sempat bosan makan telur, lalu mau makan telur lagi setelah jeda 2 minggu",
-        "Jenis makanan menyusut di bawah 20 jenis, menolak seluruh satu kategori gizi/tekstur, menangis panik saat ada makanan baru di piring, dan berlangsung konsisten ≥ 2 minggu",
-        "Menolak brokoli saat baru pertama kali melihatnya tetapi mau makan lauk hewani lain"
+        "Masih mau menerima lebih dari 30 jenis makanan berbeda, tetap tenang di meja keluarga, dan sesekali hanya menolak satu jenis lauk",
+        "Sempat bosan makan telur orak-arik selama beberapa hari, lalu kembali mau menerimanya dengan tenang setelah diberi jeda sekitar dua minggu",
+        "Pilihan makanan menyusut di bawah 20 jenis, menolak satu kategori gizi atau tekstur utuh, panik melihat makanan baru, dan berlangsung ≥ 2 minggu",
+        "Sempat mengernyit saat pertama kali melihat potongan brokoli baru di piringnya, tetapi masih tetap lahap memakan nasi dan lauk hewani lain"
       ],
       correctIndex: 2,
       explanation: "Rentang makanan sangat sempit (< 20 jenis), penolakan total satu kategori gizi/tekstur, reaksi emosional hebat terhadap makanan baru, serta keluhan konsisten ≥ 2 minggu adalah tanda kuat untuk menjadwalkan evaluasi bersama Sp.A."
