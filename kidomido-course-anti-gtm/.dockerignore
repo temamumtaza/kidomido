@@ -14,5 +14,5 @@ scripts
 .hyperframes
 .thumbnails
 .waveform-cache
-public/videos/l-0-0
-public/videos/l-1-2
+# Video di-hosting eksternal (signed URL), tidak di-self-host di VPS
+public/videos
