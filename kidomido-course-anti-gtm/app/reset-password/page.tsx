@@ -66,7 +66,7 @@ function ResetPasswordForm() {
           <span>Password Berhasil Diperbarui</span>
         </div>
         <p className="text-sm text-[#1A2744] leading-relaxed">
-          Password baru Bunda/Ayah sudah aktif. Silakan masuk kembali ke ruang belajar Kidomido.
+          Password baru Bunda dan Ayah sudah aktif. Silakan masuk kembali ke ruang belajar Kidomido.
         </p>
         <Link
           href="/login"

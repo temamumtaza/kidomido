@@ -76,7 +76,7 @@
     {
       "id": "aapd-2026-dental-home-policy",
       "title": "Policy on the Dental Home (Latest Revision 2023)",
-      "publisher": "American Academy of Pediatric Dentistry (AAPD) — The Reference Manual of Pediatric Dentistry 2026:43-45",
+      "publisher": "American Academy of Pediatric Dentistry (AAPD), The Reference Manual of Pediatric Dentistry 2026:43-45",
       "year": 2026,
       "url": "https://www.aapd.org/research/oral-health-policies--recommendations/dental-home-2/",
       "accessed": "2026-12-09",
@@ -86,7 +86,7 @@
     {
       "id": "aapd-2026-ecc-policy",
       "title": "Policy on Early Childhood Caries (ECC): Consequences and Preventive Strategies (Latest Revision 2025)",
-      "publisher": "American Academy of Pediatric Dentistry (AAPD) — The Reference Manual of Pediatric Dentistry 2026:101-105",
+      "publisher": "American Academy of Pediatric Dentistry (AAPD), The Reference Manual of Pediatric Dentistry 2026:101-105",
       "year": 2026,
       "url": "https://www.aapd.org/research/oral-health-policies--recommendations/early-childhood-caries-classifications-consequences-and-preventive-strategies/",
       "accessed": "2026-12-09",
@@ -96,7 +96,7 @@
     {
       "id": "aapd-2026-perinatal-infant",
       "title": "Perinatal and Infant Oral Health Care (Latest Revision 2025)",
-      "publisher": "American Academy of Pediatric Dentistry (AAPD) — The Reference Manual of Pediatric Dentistry 2026:361-365",
+      "publisher": "American Academy of Pediatric Dentistry (AAPD), The Reference Manual of Pediatric Dentistry 2026:361-365",
       "year": 2026,
       "url": "https://www.aapd.org/research/oral-health-policies--recommendations/perinatal-and-infant-oral-health-care/",
       "accessed": "2026-12-09",
@@ -106,7 +106,7 @@
     {
       "id": "aapd-2026-periodicity",
       "title": "Periodicity of Examination, Preventive Dental Services, Anticipatory Guidance/Counseling, and Oral Treatment for Infants, Children, and Adolescents (Latest Revision 2022)",
-      "publisher": "American Academy of Pediatric Dentistry (AAPD) — The Reference Manual of Pediatric Dentistry 2026:336-348",
+      "publisher": "American Academy of Pediatric Dentistry (AAPD), The Reference Manual of Pediatric Dentistry 2026:336-348",
       "year": 2026,
       "url": "https://www.aapd.org/research/oral-health-policies--recommendations/periodicity-of-examination-preventive-dental-services-anticipatory-guidance-counseling-and-oral-treatment-for-infants-children-and-adolescents/",
       "accessed": "2026-12-09",
@@ -185,7 +185,7 @@
     },
     {
       "id": "cdc-2026-cows-milk",
-      "title": "Cow's Milk and Milk Alternatives — Infant and Toddler Nutrition",
+      "title": "Cow's Milk and Milk Alternatives: Infant and Toddler Nutrition",
       "publisher": "Centers for Disease Control and Prevention (CDC / NCCDPHP)",
       "year": 2026,
       "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/cows-milk-and-milk-alternatives.html",
@@ -195,7 +195,7 @@
     },
     {
       "id": "cdc-2026-iron",
-      "title": "Iron — Infant and Toddler Nutrition",
+      "title": "Iron: Infant and Toddler Nutrition",
       "publisher": "Centers for Disease Control and Prevention (CDC / NCCDPHP)",
       "year": 2026,
       "url": "https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/iron.html",
@@ -346,7 +346,7 @@
     {
       "id": "elorriaga-2021-who-rf-srma",
       "title": "Safety and effectiveness of responsive feeding for infants and young children: A Systematic Review and Meta-Analysis",
-      "publisher": "Institute for Clinical Effectiveness and Health Policy (IECS) — WHO Complementary Feeding Guidelines Evidence Review",
+      "publisher": "Institute for Clinical Effectiveness and Health Policy (IECS), WHO Complementary Feeding Guidelines Evidence Review",
       "year": 2021,
       "url": "https://cdn.who.int/media/docs/default-source/nutrition-and-food-safety/complementary-feeding/cf-guidelines/systematic-review-responsive-feeding.pdf",
       "accessed": "2026-12-08",
@@ -496,7 +496,7 @@
     {
       "id": "idai-2013-adb",
       "title": "Anemia Defisiensi Besi pada Bayi dan Anak",
-      "publisher": "Ikatan Dokter Anak Indonesia (IDAI) — Endang Windiastuti",
+      "publisher": "Ikatan Dokter Anak Indonesia (IDAI), Endang Windiastuti",
       "year": 2013,
       "url": "https://www.idai.or.id/artikel/seputar-kesehatan-anak/anemia-defisiensi-besi-pada-bayi-dan-anak",
       "accessed": "2026-12-09",
@@ -506,7 +506,7 @@
     {
       "id": "idai-2013-apss-anak",
       "title": "Mengenali Alergi Susu Sapi pada Anak",
-      "publisher": "Ikatan Dokter Anak Indonesia (IDAI) — Dr. Badriul Hegar, PhD, SpA(K)",
+      "publisher": "Ikatan Dokter Anak Indonesia (IDAI), Dr. Badriul Hegar, PhD, SpA(K)",
       "year": 2013,
       "url": "https://www.idai.or.id/artikel/seputar-kesehatan-anak/mengenali-alergi-susu-sapi-pada-anak",
       "accessed": "2026-12-09",
@@ -516,7 +516,7 @@
     {
       "id": "idai-2013-apss-gi",
       "title": "Mengenal Gejala Saluran Cerna akibat Alergi Protein Susu Sapi",
-      "publisher": "Ikatan Dokter Anak Indonesia (IDAI) — Prof. Dr. dr. Badriul Hegar, Sp.A(K)",
+      "publisher": "Ikatan Dokter Anak Indonesia (IDAI), Prof. Dr. dr. Badriul Hegar, Sp.A(K)",
       "year": 2013,
       "url": "https://www.idai.or.id/artikel/seputar-kesehatan-anak/mengenal-gejala-saluran-cerna-akibat-alergi-protein-susu-sapi",
       "accessed": "2026-12-09",
@@ -526,7 +526,7 @@
     {
       "id": "idai-2013-apss-saluran-cerna",
       "title": "Mengenal Gejala Saluran Cerna akibat Alergi Protein Susu Sapi",
-      "publisher": "Ikatan Dokter Anak Indonesia (IDAI) — Badriul Hegar",
+      "publisher": "Ikatan Dokter Anak Indonesia (IDAI), Badriul Hegar",
       "year": 2013,
       "url": "https://www.idai.or.id/artikel/seputar-kesehatan-anak/mengenal-gejala-saluran-cerna-akibat-alergi-protein-susu-sapi",
       "accessed": "2026-12-09",
@@ -536,7 +536,7 @@
     {
       "id": "idai-2015-gtm",
       "title": "Gerakan Tutup Mulut (GTM) pada Batita",
-      "publisher": "Ikatan Dokter Anak Indonesia (IDAI) — Hanindita MH, Widjaja NA, Hidayati SN, Irawan R",
+      "publisher": "Ikatan Dokter Anak Indonesia (IDAI), Hanindita MH, Widjaja NA, Hidayati SN, Irawan R",
       "year": 2015,
       "url": "https://www.idai.or.id/artikel/klinik/asi/gerakan-tutup-mulut-gtm-pada-batita",
       "accessed": "2026-12-08",
@@ -546,7 +546,7 @@
     {
       "id": "idai-2015-isk",
       "title": "Infeksi Saluran Kemih pada Anak",
-      "publisher": "Ikatan Dokter Anak Indonesia (IDAI) — Sudung O. Pardede",
+      "publisher": "Ikatan Dokter Anak Indonesia (IDAI), Sudung O. Pardede",
       "year": 2015,
       "url": "https://www.idai.or.id/artikel/seputar-kesehatan-anak/infeksi-saluran-kemih-pada-anak-2",
       "accessed": "2026-12-09",
@@ -556,7 +556,7 @@
     {
       "id": "idai-2016-adb",
       "title": "Anemia Kekurangan Zat Besi",
-      "publisher": "Ikatan Dokter Anak Indonesia (IDAI) — Rini Purnamasari (Reviewer: Hikari Ambara Sjakti)",
+      "publisher": "Ikatan Dokter Anak Indonesia (IDAI), Rini Purnamasari (Reviewer: Hikari Ambara Sjakti)",
       "year": 2016,
       "url": "https://www.idai.or.id/artikel/seputar-kesehatan-anak/anemia-kekurangan-zat-besi",
       "accessed": "2026-12-09",
@@ -566,7 +566,7 @@
     {
       "id": "idai-2016-sulit-makan",
       "title": "Sulit Makan pada Bayi dan Anak",
-      "publisher": "Ikatan Dokter Anak Indonesia (IDAI) — Dr. Maria Galuh, Sp.A, M.Kes; Reviewer: Dr. Titis Prawitasari, Sp.A(K)",
+      "publisher": "Ikatan Dokter Anak Indonesia (IDAI), Dr. Maria Galuh, Sp.A, M.Kes; Reviewer: Dr. Titis Prawitasari, Sp.A(K)",
       "year": 2016,
       "url": "https://www.idai.or.id/artikel/klinik/pengasuhan-anak/sulit-makan-pada-bayi-dan-anak",
       "accessed": "2026-12-09",
@@ -576,7 +576,7 @@
     {
       "id": "idai-2018-leaflet-mpasi",
       "title": "Usia, Perkembangan Anak, dan Tahapan MPASI (Leaflet Resmi MPASI)",
-      "publisher": "UKK Nutrisi dan Penyakit Metabolik — Ikatan Dokter Anak Indonesia (IDAI)",
+      "publisher": "UKK Nutrisi dan Penyakit Metabolik, Ikatan Dokter Anak Indonesia (IDAI)",
       "year": 2018,
       "url": "https://www.idai.or.id/wp-content/uploads/2018/10/Leaflet-Fixed-A-10-oktober-2018.pdf",
       "accessed": "2026-12-09",
@@ -585,8 +585,8 @@
     },
     {
       "id": "idai-2018-mpasi-booklet",
-      "title": "Pemberian Makanan Pendamping Air Susu Ibu (MPASI) — Booklet & Leaflet Resmi",
-      "publisher": "Ikatan Dokter Anak Indonesia (IDAI) — UKK Nutrisi dan Penyakit Metabolik",
+      "title": "Pemberian Makanan Pendamping Air Susu Ibu (MPASI): Booklet & Leaflet Resmi",
+      "publisher": "Ikatan Dokter Anak Indonesia (IDAI), UKK Nutrisi dan Penyakit Metabolik",
       "year": 2018,
       "url": "https://www.idai.or.id/artikel/klinik/asi/pemberian-makanan-pendamping-air-susu-ibu-mpasi",
       "accessed": "2026-12-09",
@@ -596,7 +596,7 @@
     {
       "id": "idai-2020-nutrisi-batita",
       "title": "Nutrisi pada Bayi dan Batita di Era New Normal Pandemi Covid 19",
-      "publisher": "Ikatan Dokter Anak Indonesia (IDAI) — Maria Galuh Kamenyangan Sari, Sp.A, M.Kes.; Reviewer: Prof. Dr. dr. Rinawati Rohsiswatmo, Sp.A(K)",
+      "publisher": "Ikatan Dokter Anak Indonesia (IDAI), Maria Galuh Kamenyangan Sari, Sp.A, M.Kes.; Reviewer: Prof. Dr. dr. Rinawati Rohsiswatmo, Sp.A(K)",
       "year": 2020,
       "url": "https://www.idai.or.id/artikel/seputar-kesehatan-anak/nutrisi-pada-bayi-dan-batita-di-era-new-normal-pandemi-covid-19",
       "accessed": "2026-12-09",
@@ -606,7 +606,7 @@
     {
       "id": "idai-2020-nutrisi-bayi-batita",
       "title": "Nutrisi pada Bayi dan Batita di Era New Normal Pandemi Covid 19",
-      "publisher": "Ikatan Dokter Anak Indonesia (IDAI) — dr. Maria Galuh Kamenyangan Sari, Sp.A, M.Kes.; Reviewer: Prof. DR. Dr. Rinawati Rohsiswatmo, Sp.A(K)",
+      "publisher": "Ikatan Dokter Anak Indonesia (IDAI), dr. Maria Galuh Kamenyangan Sari, Sp.A, M.Kes.; Reviewer: Prof. DR. Dr. Rinawati Rohsiswatmo, Sp.A(K)",
       "year": 2020,
       "url": "https://www.idai.or.id/artikel/seputar-kesehatan-anak/nutrisi-pada-bayi-dan-batita-di-era-new-normal-pandemi-covid-19",
       "accessed": "2026-12-09",
@@ -735,7 +735,7 @@
     },
     {
       "id": "nasem-2020-feeding",
-      "title": "Feeding Infants and Children from Birth to 24 Months: Summarizing Existing Guidance — Appendix B: Abstracted Recommendations",
+      "title": "Feeding Infants and Children from Birth to 24 Months: Summarizing Existing Guidance: Appendix B: Abstracted Recommendations",
       "publisher": "National Academies of Sciences, Engineering, and Medicine (NASEM)",
       "year": 2020,
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK561318/",
@@ -826,7 +826,7 @@
     {
       "id": "rsa-ugm-2025-gtm",
       "title": "Gerakan Tutup Mulut (GTM) pada Anak",
-      "publisher": "Rumah Sakit Akademik Universitas Gadjah Mada (RSA UGM) — dr. Fita Wirastuti, MSc., SpA",
+      "publisher": "Rumah Sakit Akademik Universitas Gadjah Mada (RSA UGM), dr. Fita Wirastuti, MSc., SpA",
       "year": 2025,
       "url": "https://rsa.ugm.ac.id/gerakan-tutup-mulut-gtm-pada-anak/",
       "accessed": "2026-12-08",
@@ -905,7 +905,7 @@
     },
     {
       "id": "tham-2018-apapari",
-      "title": "Early introduction of allergenic foods for the prevention of food allergy from an Asian perspective—An Asia Pacific Association of Pediatric Allergy, Respirology & Immunology (APAPARI) consensus statement",
+      "title": "Early introduction of allergenic foods for the prevention of food allergy from an Asian perspective: An Asia Pacific Association of Pediatric Allergy, Respirology & Immunology (APAPARI) consensus statement",
       "publisher": "Pediatric Allergy and Immunology (Tham EH, Shek LP, Van Bever HP, Vichyanond P, Ebisawa M, Wong GW, Lee BW; 29(1):18-27 [Epub 2017 Nov 22]; PMID 29068090)",
       "year": 2018,
       "url": "https://pubmed.ncbi.nlm.nih.gov/29068090/",
@@ -986,7 +986,7 @@
     {
       "id": "who-2009-growth-velocity",
       "title": "WHO Child Growth Standards: Growth Velocity Based on Weight, Length and Head Circumference: Methods and Development",
-      "publisher": "World Health Organization (WHO) — ISBN 978-92-4-154763-5",
+      "publisher": "World Health Organization (WHO), ISBN 978-92-4-154763-5",
       "year": 2009,
       "url": "https://www.who.int/publications/i/item/9789241547635",
       "accessed": "2026-12-09",

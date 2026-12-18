@@ -42,14 +42,14 @@ export default function SyaratKetentuanPage() {
           <section className="space-y-2.5 text-sm text-[#4A546B] leading-relaxed">
             <h2 className="font-display text-lg font-bold text-[#1A2744]">1. Ruang Lingkup Layanan</h2>
             <p>
-              Kidomido menyediakan kelas edukasi parenting digital berbasis bukti ilmiah (termasuk Kursus Anti-GTM) yang dapat dibeli secara terpisah per kelas untuk akses pribadi melalui portal member di <code>learn.kidomido.id</code>.
+              Kidomido menyediakan kelas edukasi parenting digital sesuai pedoman ilmiah (termasuk Kursus Anti-GTM) yang dapat dibeli secara terpisah per kelas untuk akses pribadi melalui portal member di <code>learn.kidomido.id</code>.
             </p>
           </section>
 
           <section className="space-y-2.5 text-sm text-[#4A546B] leading-relaxed">
             <h2 className="font-display text-lg font-bold text-[#1A2744]">2. Disclaimer Medis Penting</h2>
             <p>
-              Seluruh bacaan, video, alat hitung, dan lembar kerja PDF di Kidomido bersifat <strong>edukatif bagi orang tua</strong> dan <strong>bukan pengganti pemeriksaan, diagnosis, maupun tatalaksana medis langsung oleh Dokter Spesialis Anak (Sp.A)</strong> atau tenaga kesehatan berwenang. Bila si kecil menunjukkan tanda bahaya (*Red Flags*) pertumbuhan atau klinis, segera bawa ke fasilitas kesehatan terdekat.
+              Seluruh bacaan, video, alat hitung, dan lembar kerja PDF di Kidomido bersifat <strong>edukatif bagi orang tua</strong> dan <strong>bukan pengganti pemeriksaan, diagnosis, maupun tatalaksana medis langsung oleh Dokter Spesialis Anak (Sp.A)</strong> atau tenaga kesehatan berwenang. Bila si kecil menunjukkan tanda bahaya (<em>Red Flags</em>) pertumbuhan atau klinis, segera bawa ke fasilitas kesehatan terdekat.
             </p>
           </section>
 

@@ -178,7 +178,7 @@ export async function createMidtransSnapTransaction(params: {
       },
     ],
     customer_details: {
-      first_name: params.customerName.slice(0, 60) || "Bunda/Ayah",
+      first_name: params.customerName.slice(0, 60) || "Bunda dan Ayah",
       email: params.customerEmail,
       ...(params.customerPhone ? { phone: params.customerPhone } : {}),
     },

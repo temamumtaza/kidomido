@@ -56,7 +56,7 @@ export function getServerConfig(): ServerConfig {
     explicitCookieDomain ||
     (isProd && marketingUrl.includes("kidomido.id") ? ".kidomido.id" : undefined);
 
-  // Midtrans env selection — supports both isolated MIDTRANS_PRODUCTION_* / MIDTRANS_SANDBOX_*
+  // Midtrans env selection: supports both isolated MIDTRANS_PRODUCTION_* / MIDTRANS_SANDBOX_*
   // (from kidomido-setup-mac) and direct MIDTRANS_SERVER_KEY overrides.
   const rawMidEnv = clean(process.env.MIDTRANS_ENV).toLowerCase();
   const midtransEnv: MidtransEnvMode =

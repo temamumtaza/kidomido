@@ -241,7 +241,7 @@ export function CheckoutModal({
       setError("Tautan pembayaran tidak tersedia. Silakan coba lagi.");
       setSubmitting(false);
     } catch {
-      setError("Koneksi terputus. Periksa jaringan internet Bunda/Ayah lalu coba lagi.");
+      setError("Koneksi terputus. Periksa jaringan internet Bunda dan Ayah lalu coba lagi.");
       setSubmitting(false);
     }
   }
@@ -325,7 +325,7 @@ export function CheckoutModal({
               >
                 <span className="inline-flex items-center gap-1 rounded-full bg-[#FFF2C7] px-2 py-0.5 font-display text-[10px] font-semibold text-[#8A5F00] mb-1">
                   <Sparkles className="h-2.5 w-2.5" aria-hidden="true" />
-                  Paling direkomendasikan
+                  Rekomendasi Kidomido
                 </span>
                 <div className="flex items-center justify-between gap-1">
                   <span className="font-display text-sm font-bold text-[#1A2744]">
@@ -352,7 +352,7 @@ export function CheckoutModal({
                 htmlFor="checkout-name"
                 className="block font-display text-xs font-semibold text-[#1A2744] mb-1.5"
               >
-                Nama Lengkap Bunda / Ayah
+                Nama Lengkap Bunda atau Ayah
               </label>
               <input
                 id="checkout-name"
@@ -445,7 +445,7 @@ export function CheckoutModal({
             <div className="flex items-start gap-2 text-[11px] text-[#5B6B8F] leading-relaxed">
               <ShieldCheck className="h-4 w-4 shrink-0 text-[#12977A] mt-0.5" aria-hidden="true" />
               <span>
-                <strong>Garansi Kepuasan 7 Hari</strong> · Pembayaran aman via <strong>Midtrans</strong> (QRIS, GoPay, VA BCA/BNI/BRI/Mandiri/BSI/CIMB/Permata). Begitu lunas, detail login &amp; password sementara otomatis terkirim ke email Bunda/Ayah.
+                <strong>Garansi Kepuasan 7 Hari</strong> · Pembayaran aman via <strong>Midtrans</strong> (QRIS, GoPay, VA BCA/BNI/BRI/Mandiri/BSI/CIMB/Permata). Begitu lunas, detail login &amp; password sementara otomatis terkirim ke email Bunda dan Ayah.
               </span>
             </div>
             <p className="text-[11px] text-[#5B6B8F] text-center">

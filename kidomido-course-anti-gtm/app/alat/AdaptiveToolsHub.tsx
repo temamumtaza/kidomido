@@ -83,10 +83,10 @@ export function AdaptiveToolsHub() {
             ALAT PRAKTIK HARIAN · KIDOMIDO
           </span>
           <h1 className="font-display text-2xl sm:text-4xl font-bold text-[#1A2744] mt-1">
-            Kotak alat yang menyesuaikan kelas Anda
+            Kotak alat yang menyesuaikan kelas Bunda dan Ayah
           </h1>
           <p className="text-sm sm:text-base text-[#4A546B] mt-1 max-w-2xl">
-            Alat praktik terbuka otomatis mengikuti kelas yang Anda miliki. Aktifkan atau sembunyikan alat sesuai fase usia si kecil agar tampilan harian tetap ringkas.
+            Alat praktik terbuka otomatis mengikuti kelas yang Bunda dan Ayah miliki. Aktifkan atau sembunyikan alat sesuai fase usia si kecil agar tampilan harian tetap ringkas.
           </p>
         </div>
         <img
@@ -167,7 +167,7 @@ export function AdaptiveToolsHub() {
                     Pilih alat yang ingin ditampilkan setiap hari
                   </h2>
                   <p className="text-xs text-[#4A546B]">
-                    Menyembunyikan alat tidak menghapus data Anda — Anda bisa mengaktifkannya kembali kapan saja.
+                    Menyembunyikan alat tidak menghapus data Bunda dan Ayah. Alat dapat diaktifkan kembali kapan saja.
                   </p>
                 </div>
                 {hiddenCount > 0 && (
@@ -268,7 +268,7 @@ export function AdaptiveToolsHub() {
                 Semua alat harian sedang disembunyikan
               </h2>
               <p className="text-sm text-[#4A546B] mb-4">
-                Aktifkan kembali alat yang ingin Anda gunakan sehari-hari lewat tombol di bawah.
+                Aktifkan kembali alat yang ingin Bunda dan Ayah gunakan sehari-hari lewat tombol di bawah.
               </p>
               <button
                 type="button"
@@ -309,7 +309,7 @@ export function AdaptiveToolsHub() {
                   href={getMarketingHref("/kelas/anti-gtm")}
                   className="inline-flex min-h-[46px] items-center gap-1.5 rounded-xl border border-white/25 bg-white/10 px-4 font-display text-xs sm:text-sm font-semibold text-white hover:bg-white/20 no-underline"
                 >
-                  <span>Detail Kelas</span>
+                  <span>Lihat Isi Kelas</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </a>
               </div>
@@ -322,7 +322,7 @@ export function AdaptiveToolsHub() {
       {activeTab === "other" && (
         <section aria-label="Alat praktik di kelas lain">
           <div className="mb-5 rounded-2xl border border-[#E7E5DD] bg-white p-4 text-xs sm:text-sm text-[#4A546B]">
-            Setiap alat praktik otomatis terbuka saat Anda membeli kelas terkait secara terpisah. Alat dari kelas yang belum dimiliki disimpan rapi di tab ini agar ruang harian Anda tetap fokus.
+            Setiap alat praktik otomatis terbuka saat Bunda dan Ayah membeli kelas terkait secara terpisah. Alat dari kelas yang belum dimiliki disimpan di tab ini agar tampilan harian tetap ringkas.
           </div>
 
           <div className="grid gap-4 md:grid-cols-2">
@@ -390,7 +390,7 @@ export function AdaptiveToolsHub() {
                           href={getMarketingHref("/kelas/anti-gtm")}
                           className="inline-flex min-h-[42px] items-center justify-center rounded-xl border border-[#E7E5DD] bg-[#F6F7F4] px-3.5 font-display text-xs font-semibold text-[#1A2744] no-underline"
                         >
-                          Detail
+                          Lihat Isi Kelas
                         </a>
                       </>
                     ) : (

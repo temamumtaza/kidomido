@@ -45,7 +45,7 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
     term: "Feeding Rules",
     aliases: ["aturan makan"],
     shortDef:
-      "Panduan tiga pilar IDAI — jadwal, lingkungan, dan prosedur — untuk membentuk kebiasaan makan teratur, netral, dan responsif.",
+      "Panduan tiga pilar IDAI (jadwal, lingkungan, dan prosedur) untuk membentuk kebiasaan makan teratur, netral, dan responsif.",
     category: "Terapi & Alat",
   },
   {
@@ -168,7 +168,7 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
     term: "Responsive Feeding",
     aliases: ["pemberian makan responsif"],
     shortDef:
-      "Pola pemberian makan di mana pengasuh peka membaca isyarat lapar–kenyang anak dan merespons secara hangat, konsisten, dan tanpa paksaan.",
+      "Pola pemberian makan ketika pengasuh peka membaca isyarat lapar–kenyang anak dan merespons secara hangat, konsisten, dan tanpa paksaan.",
     category: "Perilaku",
   },
   {
@@ -207,7 +207,7 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
     term: "Problem Feeder",
     aliases: ["selective eater"],
     shortDef:
-      "Anak dengan rentang makanan sangat sempit (<20 jenis), menolak seluruh kategori tekstur/gizi, atau menangis hebat saat ada makanan baru — perlu evaluasi klinis.",
+      "Anak dengan rentang makanan sangat sempit (<20 jenis), menolak seluruh kategori tekstur/gizi, atau menangis hebat saat ada makanan baru. Kondisi ini perlu evaluasi klinis.",
     category: "Medis",
   },
   {
@@ -324,7 +324,7 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
   {
     term: "CEBQ",
     shortDef:
-      "Children's Eating Behaviour Questionnaire — kuesioner penelitian tervalidasi untuk mengukur perilaku makan anak.",
+      "Children's Eating Behaviour Questionnaire, yaitu kuesioner penelitian tervalidasi untuk mengukur perilaku makan anak.",
     category: "Terapi & Alat",
   },
   {

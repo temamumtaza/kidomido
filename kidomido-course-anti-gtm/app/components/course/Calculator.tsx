@@ -56,7 +56,7 @@ export function Calculator({
               KALKULATOR TARGET MPASI (WHO & IDAI)
             </span>
             <h4 className="font-display text-lg font-bold text-[#1A2744]">
-              Target Energi, Frekuensi & Volume per Usia
+              Target energi, frekuensi, dan volume per usia
             </h4>
           </div>
         </div>
@@ -111,24 +111,24 @@ export function Calculator({
       hasCaloricDrinkBetween
         ? {
             tone: "bg-[#FDECEC] border-[#D93B3B]/35",
-            title: "Waspada Pola Grazing (Ngemil/Minum Berkalori Sela)",
+            title: "Waspada pola grazing (ngemil/minum berkalori di sela jadwal)",
             desc: "Camilan padat (biskuit, kue, potongan roti) maupun minuman berkalori (susu, jus, teh manis) di sela jam makan menciptakan rasa kenyang semu sebelum anak duduk di meja makan. Ganti sela jadwal dengan air putih saja.",
           }
         : gapHours < 2
           ? {
               tone: "bg-[#FFF2C7] border-[#FCBF10]/40",
-              title: "Jarak Terlalu Dekat (< 2 Jam)",
-              desc: "Lambung anak kemungkinan belum cukup kosong untuk memunculkan sinyal lapar optimal. Coba renggangkan jeda ke 2–3 jam (kecuali penyesuaian khusus small eater).",
+              title: "Jarak terlalu dekat (< 2 jam)",
+              desc: "Lambung anak kemungkinan belum cukup kosong untuk memunculkan sinyal lapar alami. Coba renggangkan jeda ke 2–3 jam (kecuali penyesuaian khusus small eater).",
             }
           : gapHours <= 3
             ? {
                 tone: "bg-[#D5F1E8] border-[#12977A]/30",
-                title: "Jarak Ideal (2–3 Jam)",
+                title: "Jarak ideal (2–3 jam)",
                 desc: "Rentang ini memberi kesempatan sinyal lapar alami muncul tanpa membuat anak terlalu lapar dan rewel.",
               }
             : {
                 tone: "bg-[#FFF2C7] border-[#FCBF10]/40",
-                title: "Jarak Cukup Panjang (> 3 Jam)",
+                title: "Jarak cukup panjang (> 3 jam)",
                 desc: "Jeda lebih dari 3 jam membuat sebagian batita berisiko telanjur terlalu lapar, lelah, atau mengantuk saat tiba di meja makan. Perhatikan sinyal lapar lebih dini agar jadwal makan utama dan selingan tetap nyaman.",
               };
 
@@ -143,7 +143,7 @@ export function Calculator({
               SIMULATOR JARAK MAKAN
             </span>
             <h4 className="font-display text-lg font-bold text-[#1A2744]">
-              Cek Kesiapan Sinyal Lapar si Kecil
+              Cek kesiapan sinyal lapar si kecil
             </h4>
           </div>
         </div>
@@ -203,7 +203,7 @@ export function Calculator({
             KALKULATOR BATAS SUSU HARIAN (BATITA ≥ 12 BULAN)
           </span>
           <h4 className="font-display text-lg font-bold text-[#1A2744]">
-            Apakah Susu Harian si Kecil Sudah Berlebih?
+            Apakah susu harian si kecil sudah berlebih?
           </h4>
         </div>
       </div>
@@ -244,18 +244,23 @@ export function Calculator({
       >
         <div className="font-display text-base font-bold text-[#1A2744] mb-1">
           {overIdai
-            ? "Melebihi Batas Anjuran IDAI (> 600 mL/hari)"
+            ? "Melebihi batas anjuran IDAI (> 600 mL/hari)"
             : nearLimit
-              ? "Mendekati Batas Atas IDAI (500–600 mL/hari)"
-              : "Dalam Rentang Aman untuk Batita ≥ 12 Bulan"}
+              ? "Mendekati batas atas IDAI (500–600 mL/hari)"
+              : "Dalam rentang aman untuk batita ≥ 12 bulan"}
         </div>
         <p className="text-sm text-[#1E2A45] leading-relaxed mb-0!">
           {overIdai
-            ? "Asupan susu melebihi 600 mL/hari pada batita berisiko membuat lambung penuh cairan, menekan rasa lapar untuk makanan padat, dan meningkatkan risiko Anemia Defisiensi Besi (ADB). Sebagai pembanding pedoman: IDAI (2015) menganjurkan 500–600 mL/hari, ESPGHAN (2014) lebih ketat di < 500 mL/hari, sedangkan RWJF-HER/AAP (2019) memberi rentang 473–710 mL/hari (16–24 oz) dengan 473 mL (16 oz, RWJF-HER 2017) sebagai batas bawah/konservatif dan 710 mL (24 oz) sebagai batas atas. Kurangi bertahap dan utamakan makanan padat lebih dulu."
+            ? "Asupan susu lebih dari 600 mL/hari pada batita berisiko membuat lambung penuh cairan, menekan rasa lapar untuk makanan padat, dan meningkatkan risiko Anemia Defisiensi Besi (ADB). Kurangi porsinya secara bertahap dan utamakan makanan padat lebih dulu."
             : nearLimit
-              ? "Masih dalam rentang IDAI (2015: 500–600 mL/hari), sedikit di atas batas konservatif ESPGHAN (2014: < 500 mL/hari), dan berada di dalam rentang RWJF-HER/AAP (2019: 473–710 mL/hari atau 16–24 oz, dengan 473 mL / 16 oz sebagai batas bawah konservatif dan 710 mL / 24 oz sebagai batas atas). Pastikan susu diberikan di luar jadwal makan utama (2–3×/hari). Untuk bayi < 12 bulan, susu sapi murni belum dianjurkan sebagai minuman utama. Catatan: WHO (2023) tidak menetapkan batas mL/hari baku (angka 200–500 mL sebelumnya berasal dari WHO 2005 khusus anak non-ASI)."
-              : "Bagus! Susu tetap berfungsi sebagai pelengkap sementara kebutuhan utama batita dipenuhi dari makanan padat bergizi seimbang (IDAI 2015: 500–600 mL/hari; ESPGHAN 2014: < 500 mL/hari; RWJF-HER/AAP 2019: rentang 473–710 mL/hari atau 16–24 oz, dengan 473 mL / 16 oz sebagai batas bawah konservatif)."}
+              ? "Jumlah ini masih berada di rentang IDAI (500–600 mL/hari), tetapi sudah sedikit di atas batas konservatif ESPGHAN (< 500 mL/hari). Berikan susu di luar jadwal makan utama (2–3×/hari) agar tidak menggeser nafsu makan padat."
+              : "Susu tetap berfungsi sebagai pelengkap, sementara kebutuhan energi utama batita dipenuhi dari makanan padat bergizi seimbang. Pastikan pemberian susu tetap di luar jam makan utama."}
         </p>
+      </div>
+
+      <div className="mt-3 rounded-2xl border border-[#E7E4DA] bg-[#F8F7F3] p-3.5 text-xs text-[#4A546B] leading-relaxed">
+        <strong className="text-[#1A2744]">Acuan pedoman batas susu batita (≥ 12 bulan):</strong>{" "}
+        IDAI (2015) menganjurkan 500–600 mL/hari; ESPGHAN (2014) menetapkan batas lebih konservatif di &lt; 500 mL/hari; RWJF-HER/AAP (2019) memberi rentang 473–710 mL/hari (16–24 oz), dengan 473 mL (16 oz, RWJF-HER 2017) sebagai batas bawah konservatif dan 710 mL (24 oz) sebagai batas atas. Untuk bayi &lt; 12 bulan, susu sapi murni belum dianjurkan sebagai minuman utama. Catatan: WHO (2023) tidak menetapkan batas mL/hari baku (angka 200–500 mL sebelumnya berasal dari WHO 2005 khusus anak non-ASI).
       </div>
     </section>
   );

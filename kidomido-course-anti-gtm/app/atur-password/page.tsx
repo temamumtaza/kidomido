@@ -19,7 +19,7 @@ export default function AturPasswordPage() {
     e.preventDefault();
     setError("");
     if (newPassword.trim().length < 8) {
-      setError("Password baru minimal 8 karakter ya, Bunda/Ayah.");
+      setError("Password baru minimal 8 karakter ya, Bunda dan Ayah.");
       return;
     }
     if (newPassword.trim() !== confirmPassword.trim()) {
@@ -72,7 +72,7 @@ export default function AturPasswordPage() {
           </div>
 
           <p className="text-sm text-[#4A546B] leading-relaxed mb-6">
-            Selamat datang{authUser?.email ? `, ${authUser.email}` : ""}! Sebelum mulai belajar, ganti password sementara dari email dengan password pribadi yang mudah diingat Bunda/Ayah.
+            Selamat datang{authUser?.email ? `, ${authUser.email}` : ""}. Sebelum mulai belajar, ganti password sementara dari email dengan password pribadi yang mudah diingat Bunda dan Ayah.
           </p>
 
           <form onSubmit={handleSubmit} className="space-y-4">

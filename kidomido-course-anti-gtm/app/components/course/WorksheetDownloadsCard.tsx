@@ -99,7 +99,7 @@ export function WorksheetDownloadsCard() {
                   className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full bg-[#12977A] hover:bg-[#0E7C64] px-5 font-display text-sm font-semibold text-white transition-colors no-underline"
                 >
                   <Download className="h-4 w-4" aria-hidden="true" />
-                  <span>Unduh PDF</span>
+                  <span>Unduh PDF A4</span>
                 </a>
               </div>
             </article>

@@ -8,7 +8,7 @@ const STAGES = [
     age: "6–8 Bulan",
     badge: "Tahap 1 · Lumat",
     color: "#E8935A",
-    texture: "Bubur kental / lumat (puree / mashed) — tidak encer menetes dari sendok",
+    texture: "Bubur kental / lumat (puree / mashed), tidak encer menetes dari sendok",
     freq: "2–3× makan utama + 1–2× selingan",
     energy: "200 kkal/hari",
     volume: "2–3 sdm bertahap hingga ~125 mL",
@@ -23,7 +23,7 @@ const STAGES = [
     freq: "3–4× makan utama + 1–2× selingan",
     energy: "300 kkal/hari",
     volume: "~125 mL (½ mangkuk 250 mL) per sesi (IDAI)",
-    goal: "Jendela kritis naik tekstur (sebelum 9–10 bulan) untuk melatih gerak lidah lateral dan mengunyah.",
+    goal: "Masa penting naik tekstur (sebelum 9–10 bulan) untuk melatih gerak lidah lateral dan mengunyah.",
   },
   {
     id: "12-23" as const,
@@ -53,7 +53,7 @@ export function TextureLadder({
           TANGGA TEKSTUR MPASI INTERAKTIF
         </span>
         <h4 className="font-display text-lg font-bold text-[#1A2744]">
-          Pilih Usia si Kecil untuk Melihat Tahap Tekstur & Porsi
+          Pilih usia si kecil untuk melihat tahap tekstur & porsi
         </h4>
       </div>
 

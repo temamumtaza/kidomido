@@ -94,7 +94,7 @@ export function usePromoCountdown(): CountdownParts {
 
 export function PromoAnnouncementBar({
   href = "#paket",
-  ctaLabel = "Dapatkan Promo",
+  ctaLabel = "Lihat Paket Anti-GTM",
   message = "Promo Harga Perdana Anti-GTM: Hemat s.d. 57% (Mulai Rp 109.000)",
   sticky = true,
 }: {

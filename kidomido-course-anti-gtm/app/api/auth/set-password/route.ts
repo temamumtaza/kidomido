@@ -6,7 +6,10 @@ export const dynamic = "force-dynamic";
 
 export async function POST(req: NextRequest) {
   if (!isDatabaseConfigured()) {
-    return NextResponse.json({ error: "Database belum terhubung." }, { status: 503 });
+    return NextResponse.json(
+      { error: "Layanan penyimpanan password sedang dalam pemeliharaan. Coba lagi beberapa saat lagi." },
+      { status: 503 }
+    );
   }
 
   const user = await getSessionUser();
@@ -18,7 +21,10 @@ export async function POST(req: NextRequest) {
   try {
     body = (await req.json()) as { newPassword?: string; confirmPassword?: string };
   } catch {
-    return NextResponse.json({ error: "Format permintaan tidak valid." }, { status: 400 });
+    return NextResponse.json(
+      { error: "Data formulir tidak terbaca. Muat ulang halaman lalu coba lagi." },
+      { status: 400 }
+    );
   }
 
   const newPassword = (body.newPassword || "").trim();
@@ -26,7 +32,7 @@ export async function POST(req: NextRequest) {
 
   if (newPassword.length < 8) {
     return NextResponse.json(
-      { error: "Password baru minimal 8 karakter agar akun Bunda/Ayah aman." },
+      { error: "Password baru minimal 8 karakter agar akun Bunda dan Ayah aman." },
       { status: 400 }
     );
   }

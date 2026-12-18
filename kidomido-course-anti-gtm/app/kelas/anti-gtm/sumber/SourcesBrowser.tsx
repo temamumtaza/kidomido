@@ -4,6 +4,24 @@ import React, { useMemo, useState } from "react";
 import { Search, ExternalLink, ShieldCheck } from "lucide-react";
 import type { MasterSourceEntry } from "@/lib/mdx";
 
+const EVIDENCE_TYPE_LABELS: Record<string, string> = {
+  pedoman: "Pedoman Resmi",
+  guideline: "Pedoman Resmi",
+  systematic_review: "Tinjauan Sistematis",
+  rct: "Uji Klinis (RCT)",
+  kohort: "Studi Kohort",
+  cohort: "Studi Kohort",
+  observasional: "Studi Observasional",
+  observational: "Studi Observasional",
+  edukasi_klinis: "Edukasi Klinis",
+  education: "Edukasi Resmi",
+  review: "Tinjauan Klinis",
+};
+
+function formatEvidenceType(type: string): string {
+  return EVIDENCE_TYPE_LABELS[type] ?? type.replace(/_/g, " ");
+}
+
 export function SourcesBrowser({ sources }: { sources: MasterSourceEntry[] }) {
   const [query, setQuery] = useState("");
   const [typeFilter, setTypeFilter] = useState<string>("all");
@@ -64,8 +82,8 @@ export function SourcesBrowser({ sources }: { sources: MasterSourceEntry[] }) {
           />
           <p className="font-display text-base font-bold text-[#1A2744] mb-1">
             {sources.length === 0
-              ? "Daftar pustaka terverifikasi akan terisi mulai Fase 1 (Riset & Verifikasi)"
-              : "Tidak ada sumber yang cocok dengan pencarian Anda"}
+              ? "Daftar pustaka belum tersedia saat ini"
+              : "Tidak ada sumber yang cocok dengan kata kunci tersebut"}
           </p>
           <p className="text-xs text-[#4A546B]">
             Setiap sumber yang muncul di halaman ini wajib melewati verifikasi langsung URL, angka, dan metodologi aslinya.
@@ -84,7 +102,7 @@ export function SourcesBrowser({ sources }: { sources: MasterSourceEntry[] }) {
                 )}
                 {s.evidence_type && (
                   <span className="rounded-full bg-[#E8EBF2] px-2.5 py-0.5 font-display text-[11px] font-semibold text-[#45557A]">
-                    {s.evidence_type}
+                    {formatEvidenceType(s.evidence_type)}
                   </span>
                 )}
                 {s.lessons.length > 0 && (

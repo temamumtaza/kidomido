@@ -24,7 +24,7 @@ export default function CheckoutGagalPage() {
           </div>
 
           <p className="text-sm text-[#4A546B] leading-relaxed mb-6">
-            Tenang, Bunda/Ayah — tidak ada tagihan yang dipotong jika pembayaran belum berhasil. Bunda/Ayah bisa mencoba mengulangi pendaftaran kapan saja atau menghubungi tim dukungan Kidomido bila mengalami kendala di metode pembayaran.
+            Tenang, Bunda dan Ayah. Tidak ada tagihan yang dipotong jika pembayaran belum berhasil. Pendaftaran bisa diulang kapan saja, atau hubungi Admin Kidomido bila mengalami kendala pada metode pembayaran.
           </p>
 
           <div className="flex flex-wrap gap-3">
@@ -40,7 +40,7 @@ export default function CheckoutGagalPage() {
               className="inline-flex min-h-[46px] items-center gap-2 rounded-xl border border-[#E7E5DD] bg-white px-5 font-display text-sm font-semibold text-[#1A2744] hover:bg-[#F6F7F4] no-underline"
             >
               <ArrowLeft className="h-4 w-4" aria-hidden="true" />
-              <span>Hubungi Bantuan</span>
+              <span>Hubungi Admin Kidomido</span>
             </Link>
           </div>
         </div>

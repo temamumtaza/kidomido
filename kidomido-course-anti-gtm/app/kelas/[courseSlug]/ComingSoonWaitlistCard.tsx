@@ -108,7 +108,7 @@ export function ComingSoonWaitlistCard({
             <CheckCircle2 className="h-5 w-5" aria-hidden="true" />
           </div>
           <div className="font-display text-sm font-bold text-[#0E7C64]">
-            Anda terdaftar di daftar tunggu!
+            Bunda dan Ayah terdaftar di daftar tunggu
           </div>
           <p className="text-xs text-[#1A2744] mt-1 leading-relaxed">
             Kelas <strong>{shortTitle}</strong> tersimpan di daftar tunggu perangkat ini

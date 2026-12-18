@@ -60,12 +60,12 @@ export default function DashboardPage() {
               KELASKU · KIDOMIDO
             </span>
             <h1 className="font-display text-2xl sm:text-3xl font-bold text-[#1A2744] mt-0.5">
-              Halo {authUser?.name ? authUser.name : "Bunda & Ayah"}, siap lanjut belajar pelan-pelan hari ini?
+              Halo {authUser?.name ? authUser.name : "Bunda dan Ayah"}, siap lanjut belajar pelan-pelan hari ini?
             </h1>
             <p className="text-xs sm:text-sm text-[#4A546B] mt-1">
               {authUser
-                ? `Terhubung sebagai ${authUser.email}. Progres belajar Anda tersimpan otomatis di akun Kidomido.`
-                : "Masuk menggunakan email pembelian untuk membuka kelas dan menyinkronkan progres belajar Anda."}
+                ? `Terhubung sebagai ${authUser.email}. Progres belajar Bunda dan Ayah tersimpan otomatis di akun Kidomido.`
+                : "Masuk menggunakan email pembelian untuk membuka kelas dan menyinkronkan progres belajar Bunda dan Ayah."}
             </p>
           </div>
 
@@ -203,7 +203,7 @@ export default function DashboardPage() {
               Kelasku masih kosong
             </h2>
             <p className="text-sm text-[#4A546B] max-w-md mx-auto mb-6 leading-relaxed">
-              Setiap kelas di Kidomido dibeli terpisah sesuai kebutuhan usia si kecil. Masuk dengan email pembelian Anda atau lihat detail Kursus Anti-GTM terlebih dulu.
+              Setiap kelas di Kidomido dibeli terpisah sesuai kebutuhan usia si kecil. Masuk dengan email pembelian Bunda dan Ayah atau lihat isi Kursus Anti-GTM terlebih dulu.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3">
               {!authUser && (
@@ -222,7 +222,7 @@ export default function DashboardPage() {
                 } inline-flex min-h-[48px] items-center gap-2 rounded-[14px] px-5 font-display text-sm font-semibold no-underline transition-colors`}
               >
                 <Compass className="h-4 w-4" aria-hidden="true" />
-                <span>Lihat Detail Kursus Anti-GTM</span>
+                <span>Lihat Isi Kursus Anti-GTM</span>
               </a>
             </div>
           </section>
@@ -242,7 +242,7 @@ export default function DashboardPage() {
             href={getMarketingHref("/#katalog")}
             className="inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-[#F6F7F4] border border-[#E7E5DD] px-5 font-display text-sm font-bold text-[#1A2744] hover:bg-[#D5F1E8] hover:text-[#0E7C64] transition-colors no-underline"
           >
-            <span>Lihat Katalog Kelas</span>
+            <span>Lihat Daftar Kelas</span>
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </a>
         </section>

@@ -34,20 +34,20 @@ const PLATFORM_PILLARS = [
     chip: "bg-[#D5F1E8] text-[#0E7C64]",
   },
   {
-    title: "Berbasis pedoman resmi",
+    title: "Merujuk pedoman resmi",
     body: "Setiap materi diverifikasi langsung ke pedoman WHO, IDAI, AAP, NASPGHAN/ESPGHAN, AAPD, IAUI, dan jurnal primer.",
     Icon: BookOpenCheck,
     chip: "bg-[#E8EBF2] text-[#45557A]",
   },
   {
     title: "Alat praktik & PDF cetak",
-    body: "Bukan sekadar teori. Setiap kelas dilengkapi alat interaktif di HP dan lembar kerja A4 yang bisa dibawa saat kontrol ke dokter.",
+    body: "Setiap kelas dilengkapi alat interaktif di HP dan lembar kerja A4 yang bisa dibawa saat kontrol ke dokter.",
     Icon: ClipboardList,
     chip: "bg-[#FFF2C7] text-[#8A5F00]",
   },
   {
     title: "Hangat tanpa menghakimi",
-    body: "Bahasa tenang untuk Bunda & Ayah: mengutamakan keselamatan medis, kejujuran bukti, dan langkah kecil yang realistis.",
+    body: "Bahasa tenang untuk Bunda dan Ayah: mengutamakan keselamatan medis, kejujuran bukti, dan langkah kecil yang realistis.",
     Icon: ShieldCheck,
     chip: "bg-[#FFE4E0] text-[#E5483F]",
   },
@@ -66,7 +66,7 @@ const GUIDELINES = [
 const PLATFORM_FAQS = [
   {
     q: "Apakah saya harus membeli semua kelas sekaligus atau berlangganan bulanan?",
-    a: "Tidak. Di Kidomido, setiap kelas dibeli terpisah satu per satu sesuai fase usia dan tantangan si kecil saat ini. Sekali membeli satu kelas, Bunda/Ayah mendapatkan akses selamanya untuk kelas tersebut.",
+    a: "Tidak. Di Kidomido, setiap kelas dibeli terpisah satu per satu sesuai fase usia dan tantangan si kecil saat ini. Sekali membeli satu kelas, Bunda dan Ayah mendapatkan akses selamanya untuk kelas tersebut.",
   },
   {
     q: "Kelas apa saja yang sudah bisa langsung diikuti hari ini?",
@@ -78,7 +78,7 @@ const PLATFORM_FAQS = [
   },
   {
     q: "Apakah kelas di Kidomido menggantikan konsultasi dokter anak?",
-    a: "Tidak. Seluruh kelas bersifat edukatif berbasis bukti ilmiah dan dilengkapi panduan Red Flags serta catatan terstruktur (seperti Food Journal) untuk membantu Bunda/Ayah berkolaborasi lebih efektif dengan Dokter Spesialis Anak.",
+    a: "Tidak. Seluruh kelas bersifat edukatif sesuai pedoman ilmiah dan dilengkapi panduan Red Flags serta catatan terstruktur (seperti Food Journal) untuk membantu Bunda dan Ayah berkolaborasi lebih efektif dengan Dokter Spesialis Anak.",
   },
 ];
 
@@ -92,7 +92,7 @@ export default function HomePage() {
     <div className="min-h-screen bg-[#F6F7F4]">
       <PromoAnnouncementBar
         href="/kelas/anti-gtm#paket"
-        ctaLabel="Dapatkan Promo"
+        ctaLabel="Lihat Paket Anti-GTM"
         message="Promo Rilis Perdana Kursus Anti-GTM: Hemat s.d. 57% (Mulai Rp 109.000) · Garansi 7 Hari"
       />
       <CourseHeader variant="landing-main" />
@@ -112,7 +112,7 @@ export default function HomePage() {
 
             <h1 className="font-display text-3xl sm:text-5xl font-bold tracking-tight text-[#1A2744] leading-[1.12] mb-5">
               Kelas parenting{" "}
-              <span className="text-[#5B6B8F]">berbasis sains</span>,{" "}
+              <span className="text-[#5B6B8F]">merujuk pedoman medis</span>,{" "}
               <span className="text-[#12977A]">beli terpisah</span> sesuai{" "}
               <span className="text-[#FF5757]">fase si kecil</span>.
             </h1>
@@ -126,7 +126,7 @@ export default function HomePage() {
                 href="#katalog"
                 className="km-btn-primary inline-flex min-h-[52px] items-center gap-2.5 rounded-[14px] px-7 text-base no-underline"
               >
-                <span>Jelajahi Katalog Kelas</span>
+                <span>Lihat Daftar Kelas</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </a>
               <a
@@ -234,7 +234,7 @@ export default function HomePage() {
                   className="km-btn-primary inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-xl px-5 text-sm no-underline"
                 >
                   <PlayCircle className="h-4 w-4" aria-hidden="true" />
-                  <span>Lihat Detail &amp; Dapatkan Promo Anti-GTM</span>
+                  <span>Lihat Isi &amp; Paket Anti-GTM</span>
                 </Link>
                 <div className="flex items-center justify-center gap-1.5 text-[11px] text-[#5B6B8F] pt-1">
                   <Lock className="h-3 w-3" aria-hidden="true" />
@@ -340,7 +340,7 @@ export default function HomePage() {
               href="/kelas/anti-gtm#paket"
               className="km-btn-primary inline-flex min-h-[52px] items-center gap-2 rounded-[14px] px-8 text-base no-underline"
             >
-              <span>Dapatkan Promo Kursus Anti-GTM</span>
+              <span>Lihat Paket Anti-GTM</span>
               <ArrowRight className="h-5 w-5" aria-hidden="true" />
             </Link>
             <WhatsAppHelpButton
@@ -354,7 +354,7 @@ export default function HomePage() {
 
       <footer className="border-t border-[#E7E5DD] bg-white py-8 text-center text-xs text-[#4A546B] px-4">
         <p className="font-display font-semibold text-[#1A2744] mb-1">
-          Kidomido · Kelas Parenting Berbasis Bukti Ilmiah (@kidomido.id)
+          Kidomido · Kelas Parenting Ilmiah (@kidomido.id)
         </p>
         <p className="mb-3">
           Konten ini disusun untuk tujuan edukasi orang tua dan bukan pengganti pemeriksaan medis langsung oleh dokter spesialis anak.

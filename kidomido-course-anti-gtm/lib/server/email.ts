@@ -24,7 +24,7 @@ function getTransporter() {
   });
 }
 
-function wrapEmailHtml(title: string, bodyHtml: string): string {
+function wrapEmailHtml(title: string, bodyHtml: string, footerNote: string): string {
   return `<!DOCTYPE html>
 <html lang="id">
 <head>
@@ -42,7 +42,7 @@ function wrapEmailHtml(title: string, bodyHtml: string): string {
       ${bodyHtml}
     </div>
     <div style="padding:18px 28px;background:#F6F7F4;border-top:1px solid #EFEEE8;font-size:12px;color:#5B6B8F;">
-      Email otomatis dari Kidomido Kelas Parenting. Jika Bunda atau Ayah tidak merasa melakukan permintaan ini, silakan abaikan email ini.
+      ${footerNote}
     </div>
   </div>
 </body>
@@ -59,11 +59,11 @@ export async function sendPurchaseWelcomeEmail(params: {
   lmsLoginUrl: string;
 }): Promise<boolean> {
   const cfg = getServerConfig();
-  const greetingName = params.name.trim() ? `Bunda / Ayah ${params.name.trim()}` : "Bunda dan Ayah";
+  const greetingName = params.name.trim() || "Bunda dan Ayah";
 
   const subject = params.isNewAccount
-    ? "Akses Kursus Anti-GTM Kidomido Aktif — Detail Login Member"
-    : "Akses Kelas Kidomido Diperbarui — Siap Lanjut Belajar";
+    ? "Akses Kursus Anti-GTM Kidomido Aktif: Detail Login Member"
+    : "Akses Kelas Kidomido Diperbarui: Siap Lanjut Belajar";
 
   const credentialsBlock =
     params.isNewAccount && params.tempPassword
@@ -75,11 +75,11 @@ export async function sendPurchaseWelcomeEmail(params: {
             <span style="display:inline-block;margin-top:4px;padding:4px 10px;background:#FFFFFF;border:1px solid #D5F1E8;border-radius:8px;font-family:monospace;font-size:16px;font-weight:700;color:#0E7C64;letter-spacing:0.06em;">${params.tempPassword}</span>
           </div>
           <p style="margin:12px 0 0;font-size:13px;color:#5B6B8F;">
-            Demi keamanan akun, pada login pertama sistem akan langsung meminta Bunda/Ayah membuat password pribadi yang baru.
+            Demi keamanan akun, pada login pertama sistem akan langsung meminta Bunda dan Ayah membuat password pribadi yang baru.
           </p>
         </div>`
       : `<div style="background:#D5F1E8;border-radius:14px;padding:16px 20px;margin:20px 0;font-size:14px;color:#0B6652;">
-          Akun email <strong>${params.to}</strong> sudah aktif sebelumnya. Silakan masuk menggunakan password akun Kidomido Bunda/Ayah yang sudah ada (atau pakai menu <em>Lupa password</em> bila lupa).
+          Akun email <strong>${params.to}</strong> sudah aktif sebelumnya. Silakan masuk menggunakan password akun Kidomido Bunda dan Ayah yang sudah ada (atau pakai menu <em>Lupa password</em> bila lupa).
         </div>`;
 
   const html = wrapEmailHtml(
@@ -98,14 +98,15 @@ export async function sendPurchaseWelcomeEmail(params: {
     <p style="margin:0;font-size:13px;color:#5B6B8F;">
       Atau salin tautan ini ke browser: <a href="${params.lmsLoginUrl}" style="color:#0E7C64;">${params.lmsLoginUrl}</a>
     </p>
-    `
+    `,
+    "Email otomatis dari Kidomido Kelas Parenting sebagai konfirmasi aktivasi akses kelas. Jika Bunda dan Ayah butuh bantuan masuk akun, hubungi Admin Kidomido melalui halaman Kontak."
   );
 
   const text = [
     `Halo ${greetingName},`,
-    `Pembayaran untuk ${params.planLabel} (Order: ${params.orderId}) telah diterima dan akses kelas sudah aktif.`,
+    `Pembayaran untuk ${params.planLabel} (No. Pesanan: ${params.orderId}) telah diterima dan akses kelas sudah aktif.`,
     params.isNewAccount && params.tempPassword
-      ? `\nEmail: ${params.to}\nPassword Sementara: ${params.tempPassword}\nSaat login pertama, Bunda/Ayah akan diminta membuat password baru.`
+      ? `\nEmail: ${params.to}\nPassword Sementara: ${params.tempPassword}\nSaat login pertama, Bunda dan Ayah akan diminta membuat password baru.`
       : `\nSilakan masuk menggunakan email ${params.to} dan password akun Kidomido yang sudah ada.`,
     `\nMasuk di: ${params.lmsLoginUrl}`,
   ].join("\n");
@@ -136,7 +137,7 @@ export async function sendPasswordResetEmail(params: {
   resetUrl: string;
 }): Promise<boolean> {
   const cfg = getServerConfig();
-  const greetingName = params.name.trim() ? `Bunda / Ayah ${params.name.trim()}` : "Bunda dan Ayah";
+  const greetingName = params.name.trim() || "Bunda dan Ayah";
   const subject = "Atur Ulang Password Akun Kidomido";
 
   const html = wrapEmailHtml(
@@ -157,14 +158,15 @@ export async function sendPasswordResetEmail(params: {
     <p style="margin:0;font-size:13px;color:#5B6B8F;">
       Atau salin tautan ini ke browser: <a href="${params.resetUrl}" style="color:#0E7C64;">${params.resetUrl}</a>
     </p>
-    `
+    `,
+    "Email otomatis dari Kidomido Kelas Parenting. Jika Bunda dan Ayah tidak meminta atur ulang password, silakan abaikan email ini."
   );
 
   const text = [
     `Halo ${greetingName},`,
     `Klik tautan berikut untuk mengatur ulang password akun Kidomido (berlaku 30 menit, 1 kali pakai):`,
     params.resetUrl,
-    `\nJika Bunda/Ayah tidak meminta atur ulang password, abaikan email ini.`,
+    `\nJika Bunda dan Ayah tidak meminta atur ulang password, abaikan email ini.`,
   ].join("\n");
 
   if (!isSmtpReady()) {

@@ -229,7 +229,7 @@ export function VideoPlayer({
             <iframe
               ref={iframeRef}
               src={`/hf-player?src=${encodeURIComponent(video.html)}`}
-              title={`Video Interaktif HyperFrames: ${title}`}
+              title={`Video Pembelajaran: ${title}`}
               className="h-full w-full border-0"
               allow="autoplay; fullscreen"
             />
@@ -256,11 +256,11 @@ export function VideoPlayer({
                 className="h-24 w-24 mb-3"
               />
               <p className="font-display text-lg font-bold mb-1">
-                Video lesson ini sedang dalam tahap produksi (Fase 3)
+                Video untuk topik ini sedang disiapkan
               </p>
               <p className="text-xs sm:text-sm text-[#D5F1E8] max-w-md">
                 {bothUnavailable
-                  ? "Komposisi HyperFrames dan render MP4 akan otomatis tampil di sini setelah selesai diproduksi."
+                  ? "Video akan otomatis tampil di sini begitu selesai disiapkan."
                   : `Target durasi video: ${fallbackDurationLabel ?? "3–5 menit"}.`}
               </p>
             </div>
@@ -285,7 +285,7 @@ export function VideoPlayer({
                 <Play className="h-8 w-8 fill-white ml-1" />
               </span>
               <span className="relative z-10 mt-3 rounded-full bg-[#1A2744]/90 px-4 py-1.5 font-display text-xs font-semibold text-[#FCBF10]">
-                Putar Video Generatif · {fallbackDurationLabel ?? fmtSec(duration)}
+                Putar Video · {fallbackDurationLabel ?? fmtSec(duration)}
               </span>
             </button>
           )}
@@ -382,7 +382,7 @@ export function VideoPlayer({
                   type="button"
                   onClick={() => setMode((m) => (m === "html" ? "mp4" : "html"))}
                   className="inline-flex h-10 items-center gap-1.5 rounded-xl bg-white/10 px-3 font-display text-xs font-semibold hover:bg-white/20"
-                  title="Ganti mode HTML Generatif atau MP4"
+                  title="Ganti mode pemutar interaktif atau MP4"
                 >
                   {mode === "html" ? (
                     <>

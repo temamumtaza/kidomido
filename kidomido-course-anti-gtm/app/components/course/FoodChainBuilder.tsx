@@ -130,7 +130,7 @@ export function FoodChainBuilder() {
             FOOD CHAINING BUILDER · TERSIMPAN DI PERANGKAT
           </span>
           <h4 className="font-display text-lg font-bold text-[#1A2744]">
-            Susun Jembatan dari Makanan Favorit ke Makanan Target
+            Susun jembatan dari makanan favorit ke makanan target
           </h4>
         </div>
       </div>
@@ -191,7 +191,7 @@ export function FoodChainBuilder() {
       </div>
 
       <p className="mt-4 text-xs text-[#4A546B] mb-0!">
-        Prinsip kunci: Ubah <strong>satu sifat saja</strong> per langkah (rasa, tekstur, bentuk, atau suhu) dan sajikan berulang 8–10 kali tanpa paksaan sebelum pindah ke jembatan berikutnya. Perubahan Bunda/Ayah tersimpan otomatis di perangkat ini.
+        Prinsip kunci: Ubah <strong>satu sifat saja</strong> per langkah (rasa, tekstur, bentuk, atau suhu) dan sajikan berulang 8–10 kali tanpa paksaan sebelum pindah ke jembatan berikutnya. Perubahan Bunda dan Ayah tersimpan otomatis di perangkat ini.
       </p>
     </section>
   );

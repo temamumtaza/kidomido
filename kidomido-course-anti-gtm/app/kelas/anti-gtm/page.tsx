@@ -27,7 +27,7 @@ export default async function AntiGtmSalesLandingPage() {
       <AntiGtmCourseDetailClient surface="marketing" livePricing={livePricing} />
       <footer className="border-t border-[#E7E5DD] bg-white pt-8 pb-24 sm:pb-20 text-center text-xs text-[#4A546B] px-4">
         <p className="font-display font-semibold text-[#1A2744] mb-1">
-          Kidomido · Kelas Parenting Berbasis Bukti Ilmiah (@kidomido.id)
+          Kidomido · Kelas Parenting Ilmiah (@kidomido.id)
         </p>
         <p className="mb-3 max-w-xl mx-auto">
           Konten ini disusun untuk tujuan edukasi orang tua dan bukan pengganti pemeriksaan medis langsung oleh dokter spesialis anak.

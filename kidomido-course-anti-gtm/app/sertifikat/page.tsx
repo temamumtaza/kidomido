@@ -11,7 +11,7 @@ export default function CertificatePage() {
   const posttest = state.quizScores["posttest-gtm"];
   const unlocked = isCourseOwned("anti-gtm") && Boolean(posttest?.passed);
 
-  const displayName = state.certificateName.trim() || "Bunda / Ayah Hebat";
+  const displayName = state.certificateName.trim() || "Bunda dan Ayah";
   const completedDate = posttest?.completedAt
     ? new Date(posttest.completedAt).toLocaleDateString("id-ID", {
         day: "numeric",
@@ -57,7 +57,7 @@ export default function CertificatePage() {
                   type="text"
                   value={state.certificateName}
                   onChange={(e) => setCertificateName(e.target.value)}
-                  placeholder="Tulis nama Bunda / Ayah..."
+                  placeholder="Tulis nama Bunda atau Ayah..."
                   className="mt-1.5 w-full min-h-[46px] rounded-xl border border-[#E7E5DD] bg-[#F6F7F4] px-3.5 text-base font-medium text-[#1A2744]"
                 />
               </label>
@@ -111,7 +111,7 @@ export default function CertificatePage() {
                 <p className="text-sm sm:text-base text-[#4A546B] max-w-xl mx-auto leading-relaxed mb-8">
                   Atas keberhasilan menyelesaikan seluruh rangkaian{" "}
                   <strong className="text-[#1A2744]">
-                    Kursus Online Anti-GTM Berbasis Bukti Ilmiah (5 Modul)
+                    Kursus Online Anti-GTM Kidomido (5 Modul)
                   </strong>{" "}
                   dengan skor Post-test{" "}
                   <strong className="tabular-nums text-[#0E7C64]">

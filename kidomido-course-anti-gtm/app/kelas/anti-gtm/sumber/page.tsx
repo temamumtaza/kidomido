@@ -6,7 +6,7 @@ import { getAllBibliographySources } from "@/lib/mdx";
 import { SourcesBrowser } from "./SourcesBrowser";
 
 export const metadata = {
-  title: "Daftar Pustaka Ilmiah — Kursus Anti-GTM Kidomido",
+  title: "Daftar Pustaka Ilmiah | Kursus Anti-GTM Kidomido",
   description:
     "Kumpulan seluruh pedoman resmi (WHO, IDAI, AAP, NASPGHAN/ESPGHAN, AAPD, IAUI, CDC) dan publikasi klinis terverifikasi yang dirujuk dalam Kursus Anti-GTM.",
 };
@@ -48,7 +48,7 @@ export default function SourcesPage() {
             Sumber Ilmiah & Pedoman Klinis
           </h1>
           <p className="text-sm sm:text-base text-[#4A546B] mt-1 max-w-2xl">
-            Transparansi adalah fondasi Kidomido. Telusuri seluruh pedoman resmi dan studi klinis yang mendasari setiap modul dan video kelas Anti-GTM.
+            Setiap angka dan rekomendasi di kelas Anti-GTM merujuk langsung pada pedoman resmi dan studi klinis berikut.
           </p>
         </header>
 

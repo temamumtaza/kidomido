@@ -41,8 +41,8 @@ export default function KebijakanPengembalianPage() {
               1. Garansi Kepuasan 7 Hari: 100% Uang Kembali
             </h2>
             <p>
-              Kidomido berkomitmen menghadirkan materi parenting yang praktis, tenang, dan berbasis bukti ilmiah. Jika dalam{" "}
-              <strong>7 hari kalender sejak tanggal pembayaran berhasil</strong> Bunda atau Ayah merasa kelas yang dibeli tidak sesuai atau belum membantu, Bunda/Ayah berhak mengajukan pengembalian dana <strong>100%</strong> dengan ketentuan wajar berikut:
+              Kidomido berkomitmen menghadirkan materi parenting yang praktis, tenang, dan sesuai pedoman ilmiah. Jika dalam{" "}
+              <strong>7 hari kalender sejak tanggal pembayaran berhasil</strong> Bunda dan Ayah merasa kelas yang dibeli tidak sesuai atau belum membantu, Bunda dan Ayah berhak mengajukan pengembalian dana <strong>100%</strong> dengan ketentuan wajar berikut:
             </p>
             <ul className="list-disc pl-5 space-y-1.5">
               <li>Pengajuan dilakukan maksimal <strong>7 hari kalender</strong> sejak transaksi lunas.</li>

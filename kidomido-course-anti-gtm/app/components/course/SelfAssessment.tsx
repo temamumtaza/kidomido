@@ -19,7 +19,7 @@ export interface AssessmentBand {
 
 export function SelfAssessment({
   title,
-  disclaimer = "Alat refleksi ini bersifat edukatif dan BUKAN alat diagnosis medis. Untuk evaluasi klinis pasti, selalu konsultasikan ke dokter spesialis anak (Sp.A).",
+  disclaimer = "Alat refleksi ini bersifat edukatif dan bukan alat diagnosis medis. Untuk evaluasi klinis pasti, selalu konsultasikan ke dokter spesialis anak (Sp.A).",
   questions,
   bands,
 }: {

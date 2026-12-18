@@ -76,7 +76,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
     title: "Trailer & Cara Belajar",
     shortTitle: "Orientasi",
     description:
-      "Kenali alur 5 modul Kidomido Anti-GTM, batas edukasi vs konsultasi medis, dan pemetaan awal kondisi makan si kecil.",
+      "Kenali alur 5 modul Anti-GTM, batas materi edukasi dan konsultasi dokter, serta cek awal pola makan si kecil.",
     color: "navy",
     lessons: [
       {
@@ -86,7 +86,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         slug: "trailer-cara-belajar",
         fileName: "00-00-trailer-cara-belajar.mdx",
         title: "Trailer & Cara Belajar",
-        subtitle: "Peta perjalanan belajar, disclaimer medis, dan pre-test singkat",
+        subtitle: "Alur 5 modul, batas edukasi vs konsultasi dokter, dan pre-test awal",
         durationRead: "5 menit",
         durationVideo: "3:03",
         video: {
@@ -102,10 +102,10 @@ export const COURSE_MODULES: ModuleMeta[] = [
     number: 1,
     slug: "modul-01",
     code: "01",
-    title: "Memahami GTM & Realitas di Rumah",
+    title: "Memahami GTM & Kebiasaan di Rumah",
     shortTitle: "Memahami GTM",
     description:
-      "Memahami apa itu GTM secara objektif, mengenali tiga jebakan pengasuhan tersering, dan alasan pentingnya menata pola makan sedini mungkin.",
+      "Kenali apa itu GTM, tiga jebakan pengasuhan tersering, dan alasan pola makan perlu ditata sejak awal.",
     color: "blue",
     lessons: [
       {
@@ -115,7 +115,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         slug: "apa-itu-gtm",
         fileName: "01-01-apa-itu-gtm.mdx",
         title: "Apa itu GTM? Normal vs Bermasalah",
-        subtitle: "Definisi operasional GTM dan bedanya dengan fase food neophobia",
+        subtitle: "Batasan GTM dan bedanya dengan fase wajar food neophobia",
         durationRead: "7 menit",
         durationVideo: "3:35",
         video: {
@@ -132,7 +132,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         slug: "tiga-jebakan-pengasuhan",
         fileName: "01-02-tiga-jebakan-pengasuhan.mdx",
         title: "Tiga Jebakan Pengasuhan",
-        subtitle: "Suap paksa, makan sambil distraksi, dan kompensasi susu berlebih",
+        subtitle: "Suap paksa, makan sambil distraksi, dan pemberian susu berlebih",
         durationRead: "8 menit",
         durationVideo: "3:19",
         video: {
@@ -149,7 +149,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         slug: "data-epidemiologi-gtm",
         fileName: "01-03-data-epidemiologi-gtm.mdx",
         title: "Kenapa GTM Perlu Ditangani Serius",
-        subtitle: "Prevalensi, jendela kritis 6–23 bulan, growth faltering & dampak jangka panjang",
+        subtitle: "Angka kejadian GTM, masa penting 6-23 bulan, dan risiko gagal tumbuh",
         durationRead: "8 menit",
       },
     ],
@@ -158,10 +158,10 @@ export const COURSE_MODULES: ModuleMeta[] = [
     number: 2,
     slug: "modul-02",
     code: "02",
-    title: "Membedah Akar Masalah",
+    title: "Mencari Akar Penyebab GTM",
     shortTitle: "Akar Penyebab GTM",
     description:
-      "Menelusuri akar penyebab GTM dengan tenang, mulai dari rasa, tekstur, layar, suasana pengasuh, sinyal lapar & susu, hingga kondisi kesehatan yang sering menyamar jadi GTM.",
+      "Pahami penyebab GTM satu per satu, dari rasa, tekstur, layar, suasana pengasuh, sinyal lapar dan susu, sampai kondisi medis yang sering menyamar jadi GTM.",
     color: "teal",
     lessons: [
       {
@@ -189,7 +189,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         slug: "suasana-screen-time-pengasuh",
         fileName: "02-02-suasana-screen-time-pengasuh.mdx",
         title: "Suasana Meja Makan, Screen Time & Pola Pengasuh",
-        subtitle: "Mengapa layar memicu makan pasif, dampak tekanan emosi, menyamakan aturan serumah, & Matriks 11 Pemicu",
+        subtitle: "Dampak layar dan tekanan emosi saat makan, serta menyamakan aturan serumah",
         durationRead: "8 menit",
         durationVideo: "4:36",
         isMedical: false,
@@ -206,8 +206,8 @@ export const COURSE_MODULES: ModuleMeta[] = [
         moduleSlug: "modul-02",
         slug: "sinyal-lapar-susu-perilaku",
         fileName: "02-03-sinyal-lapar-susu-perilaku.mdx",
-        title: "Sinyal Lapar–Kenyang, Susu Berlebih & Pola Perilaku Anak",
-        subtitle: "Cara ngemil sela dan susu berlebih mematikan lapar, batas aman susu harian, serta membedakan pilih-pilih wajar vs perlu bantuan ahli",
+        title: "Sinyal Lapar, Batas Susu & Pilih-Pilih Makan",
+        subtitle: "Efek ngemil sela dan susu berlebih pada lapar, batas susu harian, serta bedanya picky eater dan problem feeder",
         durationRead: "8 menit",
         durationVideo: "4:30",
         isMedical: false,
@@ -225,7 +225,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         slug: "kondisi-kesehatan-pemicu-gtm",
         fileName: "02-04-kondisi-kesehatan-pemicu-gtm.mdx",
         title: "Kondisi Kesehatan yang Sering Menyamar Jadi GTM",
-        subtitle: "Panduan skrining ringkas anti-panik untuk 6 kondisi medis yang kerap luput: ADB, alergi susu, sembelit, refluks, ISK/fimosis, & laringomalasia",
+        subtitle: "Skrining awal 6 kondisi medis yang sering luput: ADB, alergi susu, sembelit, refluks, ISK/fimosis, dan laringomalasia",
         durationRead: "9 menit",
         isMedical: true,
       },
@@ -238,7 +238,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
     title: "Fondasi MPASI & Pencegahan Sejak Dini",
     shortTitle: "Fondasi MPASI",
     description:
-      "Menyusun teknik MPASI sesuai standar emas WHO & IDAI: 4 pilar, tangga tekstur & porsi, kepadatan energi, dan pengenalan alergen dini.",
+      "Susun MPASI sesuai pedoman resmi WHO dan IDAI: 4 pilar, tangga tekstur dan porsi, kepadatan energi, serta pengenalan alergen dini.",
     color: "coral",
     lessons: [
       {
@@ -301,10 +301,10 @@ export const COURSE_MODULES: ModuleMeta[] = [
     number: 4,
     slug: "modul-04",
     code: "04",
-    title: "Tatalaksana Praktis di Rumah",
+    title: "Praktik Harian di Meja Makan",
     shortTitle: "Praktik Meja Makan",
     description:
-      "Panduan operasional harian: Feeding Rules, ergonomi duduk, sDOR + protokol 7 langkah, Food Journaling + mBSFS-C, Food Chaining, dan oromotor.",
+      "Langkah praktik di rumah: Feeding Rules, posisi duduk, sDOR dan 7 langkah saat menolak makan, Food Journaling, mBSFS-C, Food Chaining, serta latihan oromotor.",
     color: "yellow",
     lessons: [
       {
@@ -330,8 +330,8 @@ export const COURSE_MODULES: ModuleMeta[] = [
         moduleSlug: "modul-04",
         slug: "sdor-protokol-7-langkah",
         fileName: "04-02-sdor-protokol-7-langkah.mdx",
-        title: "Division of Responsibility + Protokol 7 Langkah",
-        subtitle: "Membagi peran tanpa konflik dan langkah tenang saat anak menolak makan",
+        title: "Pembagian Peran Makan (sDOR) & 7 Langkah Saat Anak Menolak",
+        subtitle: "Membagi peran orang tua dan anak tanpa konflik saat sesi makan",
         durationRead: "10 menit",
         durationVideo: "4:05",
         video: {
@@ -348,7 +348,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         slug: "food-journaling-mbsfs",
         fileName: "04-03-food-journaling-mbsfs.mdx",
         title: "Food Journaling & Skala BAB mBSFS-C",
-        subtitle: "Mencatat data emas harian untuk evaluasi mandiri dan konsultasi dokter",
+        subtitle: "Mencatat menu, durasi makan, dan konsistensi BAB untuk evaluasi harian dan bekal ke dokter",
         durationRead: "8 menit",
       },
       {
@@ -377,10 +377,10 @@ export const COURSE_MODULES: ModuleMeta[] = [
     number: 5,
     slug: "modul-05",
     code: "05",
-    title: "Red Flags, Evaluasi Pertumbuhan & Kapan Rujuk",
+    title: "Tanda Bahaya (Red Flags), Kurva Tumbuh & Kapan ke Dokter",
     shortTitle: "Red Flags & Rujukan",
     description:
-      "Menetapkan batas klinis yang jelas: membaca kurva WHO/KMS, Red Flags pertumbuhan & klinis, Dental Home, dan jalur kolaborasi multidisiplin.",
+      "Kenali batas aman penanganan di rumah: membaca kurva WHO/KMS, tanda bahaya pertumbuhan dan klinis, Dental Home, serta peran tiap tenaga kesehatan.",
     color: "crimson",
     lessons: [
       {
@@ -418,7 +418,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         moduleSlug: "modul-05",
         slug: "jalur-kolaborasi-multidisiplin",
         fileName: "05-03-jalur-kolaborasi-multidisiplin.mdx",
-        title: "Jalur Kolaborasi Tenaga Kesehatan",
+        title: "Memilih Tenaga Kesehatan & Bekal Konsultasi",
         subtitle: "Siapa ditemui untuk masalah apa dan cara menyiapkan bekal konsultasi",
         durationRead: "8 menit",
         isMedical: true,
@@ -429,10 +429,10 @@ export const COURSE_MODULES: ModuleMeta[] = [
     number: 6,
     slug: "penutup",
     code: "END",
-    title: "Penutup: Rencana Aksi 14 Hari, Post-Test & Sertifikat",
+    title: "Rencana Aksi 14 Hari, Post-Test & Sertifikat",
     shortTitle: "Aksi 14 Hari & Sertifikat",
     description:
-      "Menyusun rencana praktik bertahap 14 hari di rumah, mengerjakan Post-test kelulusan, dan mengunduh worksheet serta sertifikat Kidomido.",
+      "Susun rencana praktik bertahap 14 hari di rumah, kerjakan Post-test kelulusan, dan unduh lembar kerja serta sertifikat Kidomido.",
     color: "teal",
     lessons: [
       {
@@ -441,8 +441,8 @@ export const COURSE_MODULES: ModuleMeta[] = [
         moduleSlug: "penutup",
         slug: "rencana-aksi-14-hari-posttest",
         fileName: "06-00-rencana-aksi-14-hari-posttest.mdx",
-        title: "Rencana Aksi 14 Hari + Post-Test + Sertifikat",
-        subtitle: "Langkah terukur 2 minggu pertama dan evaluasi akhir pemahaman",
+        title: "Rencana Aksi 14 Hari, Post-Test & Sertifikat",
+        subtitle: "Panduan praktik 2 minggu di rumah dan kuis kelulusan kelas",
         durationRead: "8 menit",
       },
     ],

@@ -64,7 +64,7 @@ export async function POST(req: NextRequest) {
   );
 
   if (orderRes.rows.length === 0) {
-    // Unknown order (e.g. direct Payment Link outside Snap) — acknowledge cleanly so Midtrans doesn't retry forever
+    // Unknown order (e.g. direct Payment Link outside Snap): acknowledge cleanly so Midtrans doesn't retry forever
     console.warn(`[midtrans-webhook] Order tidak ditemukan di tabel orders: ${payload.order_id}`);
     return NextResponse.json({ ok: true, ignored: true });
   }

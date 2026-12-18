@@ -62,7 +62,7 @@ const TRIGGERS: TriggerRow[] = [
     trigger: "Trauma dipaksa makan & beda pola pengasuh",
     category: "Emosi & Lingkungan",
     solution:
-      "Hentikan suap paksa segera, netralkan emosi di meja makan, dan samakan 3 aturan sederhana bersama pasangan, kakek-nenek, serta pengasuh — termasuk membebaskan pengasuh dari rasa takut dimarahi bila mangkuk tidak habis (pembagian peran makan resminya kita latih di Lesson 4.2).",
+      "Hentikan suap paksa segera, netralkan emosi di meja makan, dan samakan 3 aturan sederhana bersama pasangan, kakek-nenek, serta pengasuh, termasuk membebaskan pengasuh dari rasa takut dimarahi bila mangkuk tidak habis (pembagian peran makan resminya kita latih di Lesson 4.2).",
     sourceLabel: "IDAI / Wang et al., 2022",
   },
   {
@@ -185,7 +185,7 @@ export function ProblemSolutionMatrix() {
             MATRIKS INTERAKTIF · 11 PEMICU HARIAN
           </span>
           <h4 className="font-display text-lg font-bold text-[#1A2744]">
-            Pilih 1–2 Situasi yang Paling Mirip dengan si Kecil
+            Pilih 1–2 situasi yang paling mirip dengan si kecil
           </h4>
         </div>
       </div>
@@ -235,7 +235,7 @@ export function ProblemSolutionMatrix() {
 
         {limitNotice && (
           <p className="mt-2.5 rounded-xl bg-[#FFF2C7] px-3 py-2 text-xs font-medium text-[#1A2744] mb-0!">
-            Agar tidak kewalahan, pilih maksimal 2 fokus minggu ini ya, Bunda/Ayah. Klik salah satu fokus terpilih untuk melepasnya lebih dulu.
+            Agar tidak kewalahan, pilih maksimal 2 fokus minggu ini ya, Bunda dan Ayah. Klik salah satu fokus terpilih untuk melepasnya lebih dulu.
           </p>
         )}
       </div>

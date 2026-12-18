@@ -215,7 +215,7 @@ function renderCover() {
         3 jebakan niat baik yang bikin GTM makin <span style="color:#FF5757;">awet</span>
       </div>
       <div style="font-size:37px; font-weight:400; color:rgba(255,255,255,0.74); line-height:1.48; margin-top:42px; max-width:740px;">
-        Sering terjadi tanpa sadar di meja makan — ini penjelasan sainsnya dan ganti tenangnya.
+        Sering terjadi tanpa sadar di meja makan. Ini penjelasan sainsnya dan ganti tenangnya.
       </div>
     </div>
 
@@ -369,7 +369,7 @@ function renderCtaSlide() {
         Tenang, Bunda dan Ayah.<br/>Kebiasaan bisa ditata<br/>ulang pelan-pelan.
       </div>
       <div style="font-size:32px; font-weight:400; color:rgba(255,255,255,0.92); line-height:1.52; margin:34px auto 0; max-width:910px;">
-        Pelajari langkah penggantinya — dari akar medis<br/>hingga aturan makan harian — di <strong style="font-weight:600; color:#FFFFFF; white-space:nowrap;">Kursus Anti-GTM</strong>.
+        Pelajari langkah penggantinya, dari akar medis<br/>hingga aturan makan harian, di <strong style="font-weight:600; color:#FFFFFF; white-space:nowrap;">Kursus Anti-GTM</strong>.
       </div>
     </div>
 

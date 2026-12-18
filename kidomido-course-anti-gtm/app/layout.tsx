@@ -12,9 +12,9 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Kidomido — Kursus Anti-GTM Berbasis Bukti Ilmiah",
+  title: "Kidomido | Kursus Anti-GTM Sesuai Pedoman WHO & IDAI",
   description:
-    "Panduan lengkap untuk Bunda dan Ayah membedah akar GTM, membangun fondasi MPASI WHO & IDAI, menerapkan Feeding Rules, dan mengenali Red Flags — hangat, terstruktur, tanpa drama.",
+    "Panduan lengkap untuk Bunda dan Ayah memahami akar GTM, menyusun MPASI sesuai pedoman WHO dan IDAI, menerapkan Feeding Rules, serta mengenali Red Flags secara tenang dan terstruktur.",
 };
 
 export default function RootLayout({

@@ -53,7 +53,7 @@ const SCENARIOS: Record<
   },
   drop: {
     label: "Turun memotong garis Z-score / persentil",
-    badge: "Red Flag — Segera ke Sp.A",
+    badge: "Red Flag · Segera ke Sp.A",
     badgeTone: "bg-[#FDECEC] text-[#B82B2B]",
     points: "80,150 160,145 240,158 320,178 400,198 480,214",
     dots: [
@@ -90,7 +90,7 @@ export function GrowthCurveDemo({
               DEMO EDUKATIF KURVA PERTUMBUHAN (DATA CONTOH)
             </span>
             <h4 className="font-display text-lg font-bold text-[#1A2744]">
-              Cara Membaca Arah Garis Berat Badan di KMS / WHO
+              Cara membaca arah garis berat badan di KMS / WHO
             </h4>
           </div>
         </div>

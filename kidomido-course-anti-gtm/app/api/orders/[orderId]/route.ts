@@ -40,11 +40,14 @@ export async function GET(
 ) {
   const { orderId } = await context.params;
   if (!orderId || orderId.length > 80) {
-    return NextResponse.json({ error: "Order ID tidak valid." }, { status: 400 });
+    return NextResponse.json({ error: "Nomor pesanan tidak valid." }, { status: 400 });
   }
 
   if (!isDatabaseConfigured()) {
-    return NextResponse.json({ error: "Database belum terhubung." }, { status: 503 });
+    return NextResponse.json(
+      { error: "Pengecekan status pesanan sedang dalam pemeliharaan. Coba lagi beberapa saat lagi." },
+      { status: 503 }
+    );
   }
 
   let row = await loadOrder(orderId);

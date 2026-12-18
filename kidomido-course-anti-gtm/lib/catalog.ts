@@ -34,9 +34,9 @@ export interface CatalogCourse {
 export const CATALOG_COURSES: CatalogCourse[] = [
   {
     slug: "anti-gtm",
-    title: "Kursus Anti-GTM: Peta Tenang Mengatasi Gerakan Tutup Mulut",
+    title: "Kursus Anti-GTM: Panduan Praktis Mengatasi Gerakan Tutup Mulut",
     shortTitle: "Kursus Anti-GTM",
-    subtitle: "Dari akar medis & non-medis hingga praktik meja makan tanpa paksaan",
+    subtitle: "Pahami akar medis dan non-medis hingga praktik meja makan tanpa paksaan",
     description:
       "Panduan lengkap yang disusun dari 106 sumber ilmiah WHO, IDAI, AAP, ESPGHAN, dan AAPD untuk membantu Bunda dan Ayah memahami penyebab GTM, menata jadwal dan tekstur, mempraktikkan sDOR, hingga mengenali Red Flags sejak dini.",
     category: "Makan & Gizi",
@@ -62,35 +62,35 @@ export const CATALOG_COURSES: CatalogCourse[] = [
     plannedModules: [
       {
         code: "01",
-        title: "Memahami GTM & Realitas di Rumah",
-        summary: "Definisi operasional GTM, 3 jebakan pengasuhan tersering, & alasan pentingnya jendela usia 6–23 bulan.",
+        title: "Memahami GTM & Kebiasaan di Rumah",
+        summary: "Batasan GTM, 3 jebakan pengasuhan tersering, dan pentingnya menata makan pada usia 6-23 bulan.",
       },
       {
         code: "02",
-        title: "Membedah Akar Masalah",
-        summary: "Rasa, tekstur & tumbuh gigi, suasana meja makan & screen time, sinyal lapar–susu & pola perilaku, hingga 6 kondisi kesehatan yang menyamar jadi GTM.",
+        title: "Mencari Akar Penyebab GTM",
+        summary: "Rasa, tekstur, tumbuh gigi, suasana makan, screen time, sinyal lapar dan susu, sampai 6 kondisi medis yang menyamar jadi GTM.",
       },
       {
         code: "03",
         title: "Fondasi MPASI & Pencegahan Sejak Dini",
-        summary: "4 Pilar MPASI WHO/IDAI, tangga tekstur & porsi, kepadatan energi, dan pengenalan alergen dini.",
+        summary: "4 Pilar MPASI WHO dan IDAI, tangga tekstur dan porsi, kepadatan energi, serta pengenalan alergen dini.",
       },
       {
         code: "04",
-        title: "Tatalaksana Praktis di Rumah",
-        summary: "3 Pilar Feeding Rules, ergonomi kursi, sDOR + 7 langkah, Food Journal, Food Chaining, & gigi-mulut.",
+        title: "Praktik Harian di Meja Makan",
+        summary: "3 Pilar Feeding Rules, posisi duduk, sDOR dan 7 langkah saat menolak makan, Food Journal, Food Chaining, serta latihan oromotor.",
       },
       {
         code: "05",
-        title: "Red Flags, Evaluasi Pertumbuhan & Kapan Rujuk",
-        summary: "Kurva WHO/KIA, 2 kelompok Red Flags Kerzner, Dental Home, dan jalur kolaborasi multidisiplin.",
+        title: "Tanda Bahaya (Red Flags), Kurva Tumbuh & Kapan ke Dokter",
+        summary: "Kurva WHO/KIA, 2 kelompok Red Flags Kerzner, Dental Home, dan peran tiap tenaga kesehatan.",
       },
     ],
     guidelines: ["WHO (2023)", "IDAI", "AAP", "NASPGHAN & ESPGHAN", "AAPD", "IAUI", "CDC"],
   },
   {
     slug: "mpasi-pertama",
-    title: "Fondasi MPASI Pertama: Siap Suapan ke-1 Tanpa Bingung",
+    title: "Panduan Memulai MPASI Pertama Usia 6–12 Bulan",
     shortTitle: "Fondasi MPASI Pertama",
     subtitle: "Persiapan kesiapan makan, tangga tekstur 6–12 bulan, dan menu padat zat besi",
     description:
@@ -118,7 +118,7 @@ export const CATALOG_COURSES: CatalogCourse[] = [
       {
         code: "01",
         title: "Tanda Kesiapan & Peralatan Inti MPASI",
-        summary: "Membedakan kesiapan fisik objektif vs sekadar 'bayi suka lihat orang makan' serta checklist perlengkapan esensial.",
+        summary: "Membedakan kesiapan fisik objektif vs sekadar 'bayi suka lihat orang makan' serta daftar perlengkapan yang benar-benar diperlukan.",
       },
       {
         code: "02",
@@ -128,7 +128,7 @@ export const CATALOG_COURSES: CatalogCourse[] = [
       {
         code: "03",
         title: "Naik Tekstur Tepat Waktu & Cegah Tersedak",
-        summary: "Membedakan gagging vs choking, ukuran potongan aman finger food, dan jendela kritis sebelum 10 bulan.",
+        summary: "Membedakan gagging vs choking, ukuran potongan aman finger food, dan batas waktu naik tekstur sebelum usia 10 bulan.",
       },
       {
         code: "04",
@@ -140,7 +140,7 @@ export const CATALOG_COURSES: CatalogCourse[] = [
   },
   {
     slug: "tidur-nyenyak",
-    title: "Tidur Nyenyak Tanpa Drama: Ritme Sirkadian & Rutinitas Malam",
+    title: "Menata Pola Tidur Bayi & Batita Sesuai Usia",
     shortTitle: "Tidur Nyenyak",
     subtitle: "Pahami biologi tidur bayi-batita, safe sleep, dan rutinitas tidur lembut",
     description:
@@ -159,7 +159,7 @@ export const CATALOG_COURSES: CatalogCourse[] = [
     detailHref: "/kelas/tidur-nyenyak",
     releaseNote: "Dalam tahap pengembangan kurikulum",
     highlights: [
-      "Panduan keamanan tidur (Safe Sleep) terbaru berbasis pedoman AAP",
+      "Panduan keamanan tidur (Safe Sleep) terbaru sesuai pedoman AAP",
       "Peta kebutuhan durasi tidur & wake window sesuai usia 0–24 bulan",
       "Strategi menghadapi regresi tidur & terbangun malam berulang",
       "Jurnal pola tidur 7 hari + panduan evaluasi medis (mendengkur/apnea)",
@@ -190,7 +190,7 @@ export const CATALOG_COURSES: CatalogCourse[] = [
   },
   {
     slug: "bicara-dini",
-    title: "Stimulasi Bicara & Bahasa Dini: Interaksi Harian & Deteksi Dini",
+    title: "Stimulasi Bicara & Bahasa Dini di Rumah",
     shortTitle: "Stimulasi Bicara Dini",
     subtitle: "Bangun fondasi komunikasi dua arah dan kenali red flags keterlambatan bicara",
     description:
@@ -217,7 +217,7 @@ export const CATALOG_COURSES: CatalogCourse[] = [
     plannedModules: [
       {
         code: "01",
-        title: "Fondasi Prabahasa: Sebelum Kata Pertama Terucap",
+        title: "Fondasi Prabahasa Sebelum Kata Pertama",
         summary: "Mengapa gestur, atensi bersama, dan pemahaman reseptif sama pentingnya dengan jumlah kata.",
       },
       {
@@ -227,8 +227,8 @@ export const CATALOG_COURSES: CatalogCourse[] = [
       },
       {
         code: "03",
-        title: "Mitos vs Fakta: Screen Time, Bilingual & Genetik",
-        summary: "Meluruskan mitos 'nanti juga lancar sendiri' berdasarkan bukti perkembangan bahasa modern.",
+        title: "Screen Time, Rumah Dwibahasa & Mitos Bicara",
+        summary: "Meluruskan anggapan 'nanti juga lancar sendiri' berdasarkan bukti perkembangan bahasa anak.",
       },
       {
         code: "04",
@@ -240,7 +240,7 @@ export const CATALOG_COURSES: CatalogCourse[] = [
   },
   {
     slug: "toilet-training",
-    title: "Toilet Training Tanpa Tekanan: Kesiapan Fisik & Rutinitas Tenang",
+    title: "Toilet Training Bertahap Sesuai Kesiapan Anak",
     shortTitle: "Toilet Training",
     subtitle: "Lepas popok bertahap tanpa memicu fobia toilet atau sembelit fungsional",
     description:
@@ -282,7 +282,7 @@ export const CATALOG_COURSES: CatalogCourse[] = [
       },
       {
         code: "04",
-        title: "Menghadapi Hambatan: Takut Toilet, Sembelit & Malam Hari",
+        title: "Menghadapi Takut Toilet, Sembelit & Mengompol Malam",
         summary: "Mengatasi penolakan BAB di toilet dan membedakan mengompol malam yang masih fisiologis.",
       },
     ],
@@ -290,7 +290,7 @@ export const CATALOG_COURSES: CatalogCourse[] = [
   },
   {
     slug: "emosi-disiplin-positif",
-    title: "Emosi Balita & Disiplin Positif: Hadapi Tantrum dengan Tenang",
+    title: "Menghadapi Tantrum & Disiplin Positif untuk Balita",
     shortTitle: "Emosi & Disiplin Positif",
     subtitle: "Pahami perkembangan otak emosi balita, co-regulation, dan batas tegas tanpa teriak",
     description:
@@ -317,17 +317,17 @@ export const CATALOG_COURSES: CatalogCourse[] = [
     plannedModules: [
       {
         code: "01",
-        title: "Di Balik Tantrum: Otak Balita yang Sedang Bertumbuh",
+        title: "Memahami Otak Balita di Balik Tantrum",
         summary: "Membedakan tantrum regulasi emosi normal vs tantrum yang perlu evaluasi perilaku lebih lanjut.",
       },
       {
         code: "02",
-        title: "Co-Regulation: Menjadi Jangkar Tenang Saat Badai Emosi",
+        title: "Co-Regulation Saat Emosi Anak Meluap",
         summary: "Teknik regulasi napas orang tua dan respons aman di 60 detik pertama saat anak menangis hebat.",
       },
       {
         code: "03",
-        title: "Hangat Sekaligus Tegas: Menetapkan Batas Konsisten",
+        title: "Menetapkan Batas yang Hangat dan Konsisten",
         summary: "Perbedaan permisif, otoriter, dan otoritatif serta contoh kalimat praktis sehari-hari.",
       },
       {

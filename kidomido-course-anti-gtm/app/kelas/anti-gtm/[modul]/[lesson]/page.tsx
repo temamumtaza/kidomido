@@ -18,9 +18,9 @@ export async function generateMetadata({
 }) {
   const { modul, lesson } = await params;
   const meta = getLessonMeta(modul, lesson);
-  if (!meta) return { title: "Lesson tidak ditemukan — Kidomido" };
+  if (!meta) return { title: "Materi tidak ditemukan | Kidomido" };
   return {
-    title: `${meta.id} ${meta.title} — Kursus Anti-GTM Kidomido`,
+    title: `${meta.id} ${meta.title} | Kursus Anti-GTM Kidomido`,
     description: meta.subtitle,
   };
 }

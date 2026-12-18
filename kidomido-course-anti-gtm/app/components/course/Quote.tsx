@@ -23,7 +23,7 @@ export function Quote({
         {children}
       </blockquote>
       <figcaption className="text-xs sm:text-sm font-medium text-[#D5F1E8]">
-        — {by}
+        <span className="font-semibold text-white">{by}</span>
         {source ? `, ${source}` : ""}
         {year ? ` (${year})` : ""}
       </figcaption>

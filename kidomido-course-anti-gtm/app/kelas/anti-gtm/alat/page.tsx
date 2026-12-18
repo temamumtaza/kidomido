@@ -10,7 +10,7 @@ import { FoodChainBuilder } from "@/app/components/course/FoodChainBuilder";
 import { WorksheetDownloadsCard } from "@/app/components/course/WorksheetDownloadsCard";
 
 export const metadata = {
-  title: "Alat Praktik Kursus Anti-GTM — Kidomido",
+  title: "Alat Praktik Kursus Anti-GTM | Kidomido",
   description:
     "Kumpulan alat praktik interaktif khusus Kursus Anti-GTM: Food Journal digital, Kalkulator Susu & Energi MPASI, Penyusun Jadwal Makan, Food Chaining, Red Flag Checker, dan 4 Worksheet PDF siap cetak.",
 };

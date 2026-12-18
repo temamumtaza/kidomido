@@ -20,7 +20,7 @@ export type CalloutType =
 
 /**
  * Follows Kidomido Master Design System v1.1 "Teal Kalem":
- * Rounded surface with soft navy shadow & 100-tint circular icon chip — NO left-border stripes.
+ * Rounded surface with soft navy shadow & 100-tint circular icon chip, without left-border stripes.
  */
 const STYLES: Record<
   CalloutType,

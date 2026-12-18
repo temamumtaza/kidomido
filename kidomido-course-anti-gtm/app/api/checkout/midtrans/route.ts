@@ -16,7 +16,7 @@ export const dynamic = "force-dynamic";
 export async function POST(req: NextRequest) {
   if (!isDatabaseConfigured()) {
     return NextResponse.json(
-      { error: "Layanan checkout sedang disiapkan (database belum terhubung)." },
+      { error: "Layanan pendaftaran sedang dalam pemeliharaan. Coba lagi beberapa saat lagi." },
       { status: 503 }
     );
   }
@@ -24,7 +24,7 @@ export async function POST(req: NextRequest) {
   const cfg = getServerConfig();
   if (!cfg.checkoutEnabled || !cfg.midtransServerKey) {
     return NextResponse.json(
-      { error: "Pembayaran online sedang dalam persiapan aktivasi Midtrans." },
+      { error: "Pembayaran online sedang dalam persiapan. Silakan hubungi Admin Kidomido melalui WhatsApp." },
       { status: 503 }
     );
   }
@@ -33,7 +33,7 @@ export async function POST(req: NextRequest) {
   const ipLimit = await checkRateLimit(`checkout:ip:${meta.ip || "local"}`, 15, 600);
   if (!ipLimit.allowed) {
     return NextResponse.json(
-      { error: "Terlalu banyak permintaan checkout. Tunggu sebentar lalu coba lagi ya." },
+      { error: "Terlalu banyak percobaan pendaftaran. Tunggu beberapa menit lalu coba lagi." },
       { status: 429 }
     );
   }
@@ -49,7 +49,10 @@ export async function POST(req: NextRequest) {
   try {
     body = (await req.json()) as typeof body;
   } catch {
-    return NextResponse.json({ error: "Data checkout tidak valid." }, { status: 400 });
+    return NextResponse.json(
+      { error: "Data formulir pendaftaran belum terbaca. Muat ulang halaman lalu coba lagi." },
+      { status: 400 }
+    );
   }
 
   const name = (body.name || "").trim();
@@ -159,7 +162,13 @@ export async function POST(req: NextRequest) {
       `UPDATE orders SET status = 'failed_init', updated_at = NOW() WHERE id = $1`,
       [orderId]
     );
-    const msg = err instanceof Error ? err.message : "Gagal membuat transaksi Midtrans.";
-    return NextResponse.json({ error: msg }, { status: 502 });
+    console.error("[checkout-midtrans] Gagal membuat transaksi:", err);
+    return NextResponse.json(
+      {
+        error:
+          "Sistem pembayaran sedang mengalami kendala sementara. Coba lagi sebentar atau hubungi Admin Kidomido melalui WhatsApp.",
+      },
+      { status: 502 }
+    );
   }
 }

@@ -29,7 +29,7 @@ export const COURSE_TOOLS: CourseToolItem[] = [
     title: "Food Journal 7 Hari & Skala BAB (mBSFS-C)",
     shortLabel: "Food Journal",
     description:
-      "Catat menu, tekstur, durasi sesi, volume susu, skor BAB anak, dan reaksi 48–72 jam — siap ekspor CSV atau cetak PDF ke dokter.",
+      "Catat menu, tekstur, durasi sesi, volume susu, skor BAB anak, dan reaksi 48–72 jam, lalu ekspor CSV atau cetak PDF untuk dokter.",
     courseSlug: "anti-gtm",
     courseTitle: "Kursus Anti-GTM",
     ageRange: "6–36 Bulan",
@@ -81,7 +81,7 @@ export const COURSE_TOOLS: CourseToolItem[] = [
     title: "Red Flag Checker (Pertumbuhan & Klinis)",
     shortLabel: "Red Flag Checker",
     description:
-      "Skrining tenang berbasis PMK No. 2/2020 (P5 WHO 2009), NICE NG75, dan 2 kelompok tanda bahaya Kerzner (2015).",
+      "Skrining mandiri mengacu pada PMK No. 2/2020 (P5 WHO 2009), NICE NG75, dan 2 kelompok tanda bahaya Kerzner (2015).",
     courseSlug: "anti-gtm",
     courseTitle: "Kursus Anti-GTM",
     ageRange: "0–36 Bulan",
@@ -148,7 +148,7 @@ export const COURSE_TOOLS: CourseToolItem[] = [
     title: "Pelacak Kosakata & Ceklis Milestone Bicara",
     shortLabel: "Pelacak Bicara",
     description:
-      "Pantau perkembangan prabahasa hingga kalimat 2–3 kata berbasis panduan CDC/IDAI dan skrining dini speech delay.",
+      "Pantau perkembangan prabahasa hingga kalimat 2–3 kata sesuai panduan CDC dan IDAI, lengkap dengan skrining dini speech delay.",
     courseSlug: "bicara-dini",
     courseTitle: "Stimulasi Bicara Dini",
     ageRange: "0–36 Bulan",

@@ -49,19 +49,25 @@ export async function GET() {
 
 export async function PUT(req: NextRequest) {
   if (!isDatabaseConfigured()) {
-    return NextResponse.json({ error: "Database belum terhubung." }, { status: 503 });
+    return NextResponse.json(
+      { error: "Penyimpanan progres sedang dalam pemeliharaan. Progres tetap aman di perangkat ini." },
+      { status: 503 }
+    );
   }
 
   const user = await getSessionUser();
   if (!user) {
-    return NextResponse.json({ error: "Sesi belum aktif." }, { status: 401 });
+    return NextResponse.json({ error: "Sesi belum aktif. Silakan masuk terlebih dahulu." }, { status: 401 });
   }
 
   let body: Partial<CourseState>;
   try {
     body = (await req.json()) as Partial<CourseState>;
   } catch {
-    return NextResponse.json({ error: "Payload tidak valid." }, { status: 400 });
+    return NextResponse.json(
+      { error: "Data progres tidak terbaca. Muat ulang halaman lalu coba lagi." },
+      { status: 400 }
+    );
   }
 
   // Strip server-owned fields so client can never self-grant courses

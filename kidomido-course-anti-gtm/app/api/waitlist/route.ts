@@ -24,7 +24,10 @@ export async function POST(req: NextRequest) {
   try {
     body = (await req.json()) as typeof body;
   } catch {
-    return NextResponse.json({ error: "Data tidak valid." }, { status: 400 });
+    return NextResponse.json(
+      { error: "Data formulir tidak terbaca. Muat ulang halaman lalu coba lagi." },
+      { status: 400 }
+    );
   }
 
   const courseSlug = (body.courseSlug || "").trim();
@@ -33,7 +36,7 @@ export async function POST(req: NextRequest) {
 
   if (!courseSlug || !contact || contact.length < 5) {
     return NextResponse.json(
-      { error: "Masukkan email atau nomor WhatsApp yang valid ya, Bunda/Ayah." },
+      { error: "Masukkan alamat email atau nomor WhatsApp yang valid ya, Bunda dan Ayah." },
       { status: 400 }
     );
   }

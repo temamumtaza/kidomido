@@ -6,7 +6,10 @@ export const dynamic = "force-dynamic";
 
 export async function POST(req: NextRequest) {
   if (!isDatabaseConfigured()) {
-    return NextResponse.json({ error: "Database belum terhubung." }, { status: 503 });
+    return NextResponse.json(
+      { error: "Layanan atur ulang password sedang dalam pemeliharaan. Coba lagi beberapa saat lagi." },
+      { status: 503 }
+    );
   }
 
   let body: { token?: string; newPassword?: string; confirmPassword?: string };
@@ -17,7 +20,10 @@ export async function POST(req: NextRequest) {
       confirmPassword?: string;
     };
   } catch {
-    return NextResponse.json({ error: "Format permintaan tidak valid." }, { status: 400 });
+    return NextResponse.json(
+      { error: "Data formulir tidak terbaca. Muat ulang halaman lalu coba lagi." },
+      { status: 400 }
+    );
   }
 
   const token = (body.token || "").trim();
@@ -25,7 +31,10 @@ export async function POST(req: NextRequest) {
   const confirmPassword = (body.confirmPassword || "").trim();
 
   if (!token) {
-    return NextResponse.json({ error: "Token atur ulang password tidak ditemukan." }, { status: 400 });
+    return NextResponse.json(
+      { error: "Tautan atur ulang password tidak lengkap. Silakan buka kembali tautan dari email." },
+      { status: 400 }
+    );
   }
   if (newPassword.length < 8) {
     return NextResponse.json(

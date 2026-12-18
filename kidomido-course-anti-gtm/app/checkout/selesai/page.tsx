@@ -100,7 +100,7 @@ function CheckoutSuccessContent() {
           </p>
           <h1 className="font-display text-2xl font-bold text-[#1A2744]">
             {isPaid
-              ? "Selamat datang di Kidomido!"
+              ? "Selamat datang di Kidomido"
               : "Menunggu konfirmasi Midtrans..."}
           </h1>
         </div>
@@ -140,14 +140,14 @@ function CheckoutSuccessContent() {
             </strong>
             <ol className="list-decimal pl-5 space-y-1 text-[#4A546B]">
               <li>
-                Buka kotak masuk (atau folder Spam/Promosi) email pembelian Bunda/Ayah untuk melihat{" "}
+                Buka kotak masuk (atau folder Spam/Promosi) email pembelian Bunda dan Ayah untuk melihat{" "}
                 <strong className="text-[#1A2744]">password sementara</strong>.
               </li>
               <li>
                 Klik tombol <strong>Masuk ke Ruang Belajar</strong> di bawah dan login menggunakan email &amp; password sementara tersebut.
               </li>
               <li>
-                Saat login pertama, sistem akan meminta Bunda/Ayah membuat password pribadi yang baru agar akun aman.
+                Saat login pertama, sistem akan meminta Bunda dan Ayah membuat password pribadi yang baru agar akun aman.
               </li>
             </ol>
           </div>
@@ -156,7 +156,7 @@ function CheckoutSuccessContent() {
 
       {!isPaid && polls > 0 && (
         <p className="text-xs text-[#5B6B8F] mb-5">
-          Jika Bunda/Ayah memilih Virtual Account dan belum menyelesaikan transfer, selesaikan pembayaran di aplikasi bank terlebih dahulu. Akses dan email password sementara akan langsung dikirim begitu pembayaran diterima Midtrans.
+          Jika Bunda dan Ayah memilih Virtual Account dan belum menyelesaikan transfer, selesaikan pembayaran di aplikasi bank terlebih dahulu. Akses dan email password sementara akan langsung dikirim begitu pembayaran diterima Midtrans.
         </p>
       )}
 
@@ -172,7 +172,7 @@ function CheckoutSuccessContent() {
           href={getMarketingHref("/kontak")}
           className="inline-flex min-h-[48px] items-center gap-2 rounded-xl border border-[#E7E5DD] bg-white px-5 font-display text-sm font-semibold text-[#1A2744] hover:bg-[#F6F7F4] no-underline"
         >
-          <span>Butuh Bantuan?</span>
+          <span>Hubungi Admin Kidomido</span>
         </a>
       </div>
 

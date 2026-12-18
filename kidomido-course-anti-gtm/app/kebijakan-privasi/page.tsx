@@ -42,7 +42,7 @@ export default function KebijakanPrivasiPage() {
           <section className="space-y-2.5 text-sm text-[#4A546B] leading-relaxed">
             <h2 className="font-display text-lg font-bold text-[#1A2744]">1. Data yang Kami Kumpulkan</h2>
             <p>
-              Saat Bunda/Ayah mendaftar kelas atau waitlist, kami mengumpulkan nama, alamat email, nomor WhatsApp (opsional), serta data progres belajar, catatan pribadi, dan entri Food Journal yang Bunda/Ayah simpan sendiri di ruang member. Kidomido <strong>tidak pernah menyimpan nomor kartu kredit atau kredensial rekening bank</strong>; seluruh pemrosesan pembayaran ditangani langsung oleh Midtrans berstandar PCI-DSS.
+              Saat Bunda dan Ayah mendaftar kelas atau waitlist, kami mengumpulkan nama, alamat email, nomor WhatsApp (opsional), serta data progres belajar, catatan pribadi, dan entri Food Journal yang Bunda dan Ayah simpan sendiri di ruang member. Kidomido <strong>tidak pernah menyimpan nomor kartu kredit atau kredensial rekening bank</strong>; seluruh pemrosesan pembayaran ditangani langsung oleh Midtrans berstandar PCI-DSS.
             </p>
           </section>
 
@@ -56,7 +56,7 @@ export default function KebijakanPrivasiPage() {
           <section className="space-y-2.5 text-sm text-[#4A546B] leading-relaxed">
             <h2 className="font-display text-lg font-bold text-[#1A2744]">3. Hak Penghapusan &amp; Keamanan</h2>
             <p>
-              Password akun disimpan dalam bentuk hash kriptografis satu arah (<code>scrypt</code>) dan sesi login dilindungi cookie <code>httpOnly</code> terenkripsi HTTPS. Bunda/Ayah dapat meminta pembaruan atau penghapusan data akun kapan saja melalui halaman{" "}
+              Password akun disimpan dalam bentuk hash kriptografis satu arah (<code>scrypt</code>) dan sesi login dilindungi cookie <code>httpOnly</code> terenkripsi HTTPS. Bunda dan Ayah dapat meminta pembaruan atau penghapusan data akun kapan saja melalui halaman{" "}
               <Link href="/kontak" className="text-[#0E7C64] font-semibold">
                 Kontak Kidomido
               </Link>

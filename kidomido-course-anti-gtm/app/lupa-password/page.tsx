@@ -90,7 +90,7 @@ export default function LupaPasswordPage() {
           ) : (
             <>
               <p className="text-sm text-[#4A546B] leading-relaxed mb-6">
-                Masukkan email yang Bunda/Ayah gunakan saat membeli kelas Kidomido. Kami akan mengirimkan tautan satu kali pakai (berlaku 30 menit) untuk membuat password baru.
+                Masukkan email yang Bunda dan Ayah gunakan saat membeli kelas Kidomido. Kami akan mengirimkan tautan satu kali pakai (berlaku 30 menit) untuk membuat password baru.
               </p>
 
               <form onSubmit={handleSubmit} className="space-y-4">

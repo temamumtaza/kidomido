@@ -44,7 +44,7 @@ export default function LoginPage() {
       };
 
       if (!res.ok || !data.ok) {
-        setError(data.error || "Gagal masuk. Periksa kembali email dan password Bunda/Ayah.");
+        setError(data.error || "Gagal masuk. Periksa kembali email dan password Bunda dan Ayah.");
         setSubmitting(false);
         return;
       }
@@ -57,7 +57,7 @@ export default function LoginPage() {
         router.replace("/dashboard");
       }
     } catch {
-      setError("Koneksi terputus. Coba lagi sebentar ya, Bunda/Ayah.");
+      setError("Koneksi terputus. Coba lagi sebentar ya, Bunda dan Ayah.");
       setSubmitting(false);
     }
   }
@@ -84,7 +84,7 @@ export default function LoginPage() {
 
           <p className="text-sm text-[#4A546B] leading-relaxed mb-6">
             Gunakan email yang dipakai saat pembelian kelas. Jika ini login pertama, masukkan{" "}
-            <strong className="text-[#1A2744]">password sementara</strong> yang dikirim ke email Bunda/Ayah setelah pembayaran berhasil.
+            <strong className="text-[#1A2744]">password sementara</strong> yang dikirim ke email Bunda dan Ayah setelah pembayaran berhasil.
           </p>
 
           <form onSubmit={handleSubmit} className="space-y-4">
@@ -183,7 +183,7 @@ export default function LoginPage() {
             <div className="flex items-start gap-2 text-xs text-[#5B6B8F] leading-relaxed">
               <ShieldCheck className="h-4 w-4 shrink-0 text-[#12977A] mt-0.5" aria-hidden="true" />
               <span>
-                Hanya email yang sudah memiliki kelas aktif yang dapat masuk. Progres belajar &amp; Food Journal tersimpan otomatis di akun Bunda/Ayah.
+                Hanya email yang sudah memiliki kelas aktif yang dapat masuk. Progres belajar &amp; Food Journal tersimpan otomatis di akun Bunda dan Ayah.
               </span>
             </div>
             <p className="text-xs text-[#4A546B] text-center">

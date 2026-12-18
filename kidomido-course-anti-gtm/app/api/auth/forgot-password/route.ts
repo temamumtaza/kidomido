@@ -12,12 +12,12 @@ import { extractRequestMeta } from "@/lib/server/request-meta";
 export const dynamic = "force-dynamic";
 
 const NEUTRAL_OK_MESSAGE =
-  "Jika email tersebut terdaftar sebagai member aktif Kidomido, tautan atur ulang password (berlaku 30 menit) telah kami kirim ke kotak masuk atau folder spam Bunda/Ayah.";
+  "Jika email tersebut terdaftar sebagai member aktif Kidomido, tautan atur ulang password (berlaku 30 menit) telah kami kirim ke kotak masuk atau folder spam Bunda dan Ayah.";
 
 export async function POST(req: NextRequest) {
   if (!isDatabaseConfigured()) {
     return NextResponse.json(
-      { error: "Layanan atur ulang password belum aktif (database belum terhubung)." },
+      { error: "Layanan atur ulang password sedang dalam pemeliharaan. Coba lagi beberapa saat lagi." },
       { status: 503 }
     );
   }
@@ -26,7 +26,7 @@ export async function POST(req: NextRequest) {
   const ipLimit = await checkRateLimit(`forgot:ip:${meta.ip || "local"}`, 10, 900);
   if (!ipLimit.allowed) {
     return NextResponse.json(
-      { error: "Terlalu banyak permintaan. Coba lagi dalam 15 menit ya, Bunda/Ayah." },
+      { error: "Terlalu banyak permintaan. Coba lagi dalam 15 menit ya, Bunda dan Ayah." },
       { status: 429 }
     );
   }
@@ -35,7 +35,10 @@ export async function POST(req: NextRequest) {
   try {
     body = (await req.json()) as { email?: string };
   } catch {
-    return NextResponse.json({ error: "Format permintaan tidak valid." }, { status: 400 });
+    return NextResponse.json(
+      { error: "Data formulir tidak terbaca. Muat ulang halaman lalu coba lagi." },
+      { status: 400 }
+    );
   }
 
   const email = normalizeEmail(body.email || "");

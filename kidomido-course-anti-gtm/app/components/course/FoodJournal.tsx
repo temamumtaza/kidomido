@@ -92,7 +92,7 @@ export function FoodJournal() {
               FOOD JOURNAL DIGITAL · TERSIMPAN DI PERANGKAT
             </span>
             <h4 className="font-display text-lg font-bold text-[#1A2744]">
-              Catatan Makan Harian & Bekal Konsultasi Dokter
+              Catatan makan harian & bekal konsultasi dokter
             </h4>
           </div>
         </div>
@@ -287,7 +287,7 @@ export function FoodJournal() {
             Belum ada catatan hari ini
           </p>
           <p className="text-xs text-[#4A546B] mb-0!">
-            Catat 1 menit saja setelah sesi makan, Bunda/Ayah — dalam 7 hari pola makan si kecil akan terlihat jauh lebih jernih.
+            Catat 1 menit saja setelah sesi makan, Bunda dan Ayah. Dalam 7 hari, pola makan si kecil akan terlihat jauh lebih jernih.
           </p>
         </div>
       ) : (

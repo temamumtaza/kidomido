@@ -1,4 +1,4 @@
-# Kidomido — Handover Prompt untuk Deployment Agent (Landing Page, LMS, Midtrans, Meta Ads & Coolify)
+# Kidomido: Handover Prompt untuk Deployment Agent (Landing Page, LMS, Midtrans, Meta Ads & Coolify)
 
 Dokumen ini adalah **prompt serah-terima siap copy-paste** untuk **Deployment / Backend / DevOps Agent** yang bertanggung jawab men-deploy ekosistem web **Kidomido Kelas Parenting** ke produksi pada:
 - **Landing Page Utama & Landing Page Produk:** `https://kidomido.id`
@@ -10,10 +10,10 @@ Dokumen ini adalah **prompt serah-terima siap copy-paste** untuk **Deployment / 
 
 ---
 
-## Bagian 1 — Prompt Serah-Terima Siap Copy-Paste (Paste Utuh ke Deployment Agent)
+## Bagian 1: Prompt Serah-Terima Siap Copy-Paste (Paste Utuh ke Deployment Agent)
 
 ```markdown
-# HANDOVER BRIEF — DEPLOYMENT PRODUKSI KIDOMIDO (LANDING PAGE + LMS + MIDTRANS + META ADS + COOLIFY)
+# HANDOVER BRIEF: DEPLOYMENT PRODUKSI KIDOMIDO (LANDING PAGE + LMS + MIDTRANS + META ADS + COOLIFY)
 
 ## 0. PERAN & MISI KAMU
 Kamu adalah **Deployment, Backend, Payment & Growth Tracking Engineer** untuk **Kidomido Kelas Parenting**.
@@ -23,7 +23,7 @@ Kamu memiliki akses ke **Midtrans**, **Meta Ads / Business Manager**, **DNS doma
 
 ---
 
-## 1. ATURAN PALING KERAS — NOL PERUBAHAN TAMPILAN (PIXEL-PERFECT UI LOCK)
+## 1. ATURAN PALING KERAS: NOL PERUBAHAN TAMPILAN (PIXEL-PERFECT UI LOCK)
 1. **TAMPILAN TIDAK BOLEH BERUBAH SAMA SEKALI** dari hasil yang sudah dibangun oleh Course & Design Agent di branch `main` (`kidomido-course-anti-gtm/`).
 2. **DILARANG KERAS** menulis ulang frontend ke template lain, mengganti warna, tipografi, border-radius, spasi, layout kartu, komponen MDX, maupun gaya visual. Wajib mempertahankan **100% kode Next.js 15 App Router + React 19 + Tailwind CSS v4** eksisting di `kidomido-course-anti-gtm/`.
 3. **Referensi Visual Resmi (jika perlu membuat halaman operasional baru seperti `/login`, `/checkout`, `/order/status`, atau halaman legal `/syarat-ketentuan`, `/kebijakan-privasi`, `/kebijakan-pengembalian`):**
@@ -50,16 +50,16 @@ Kamu memiliki akses ke **Midtrans**, **Meta Ads / Business Manager**, **DNS doma
 
 ## 3. ARSITEKTUR 2 DOMAIN & PEMISAHAN ROUTE (TANPA UBAH UI)
 
-Aplikasi tunggal Next.js (`kidomido-course-anti-gtm/`) bisa dijalankan sebagai satu deployment Next.js multi-host via `middleware.ts` (host-based routing) **atau** dua service Coolify dari kode yang sama — pilih yang paling bersih & andal di Coolify, dengan peta URL persis berikut:
+Aplikasi tunggal Next.js (`kidomido-course-anti-gtm/`) bisa dijalankan sebagai satu deployment Next.js multi-host via `middleware.ts` (host-based routing) **atau** dua service Coolify dari kode yang sama. Pilih yang paling bersih & andal di Coolify, dengan peta URL persis berikut:
 
-### A. Domain Marketing & Sales — `https://kidomido.id` (`www.kidomido.id` → 301 ke `kidomido.id`)
-1. **`https://kidomido.id/`** — **Landing Page Utama & Katalog Multi-Kelas**
+### A. Domain Marketing & Sales (`https://kidomido.id`, `www.kidomido.id` → 301 ke `kidomido.id`)
+1. **`https://kidomido.id/`:** **Landing Page Utama & Katalog Multi-Kelas**
    - Render persis UI `app/page.tsx` + `CourseCatalogSection.tsx` (`1` kelas aktif: Kursus Anti-GTM; `5` kelas mendatang: *Segera Hadir* + Waitlist).
 2. **Landing Page Spesifik Tiap Produk (Dedicated Product Landing Pages):**
    - **`https://kidomido.id/kelas/anti-gtm`** *(buat juga alias/redirect bersih dari `https://kidomido.id/anti-gtm` → `/kelas/anti-gtm` agar ramah iklan Meta Ads!)*
      - Render **PERSIS VIEW B ("Tampilan Belum Beli / Sales Page Kursus Anti-GTM")** dari `app/kelas/anti-gtm/AntiGtmAccessBox.tsx` (manfaat, silabus 5 modul, pratinjau gratis Lesson `0.0` & `1.1`, pedoman ilmiah WHO/IDAI/AAP, FAQ, harga `Rp 249.000` coret `Rp 399.000`, & CTA Beli → Midtrans Checkout).
      - **PENTING:** Di domain `kidomido.id`, halaman ini SELALU menampilkan VIEW B (sales page), bukan VIEW A (member curriculum).
-   - **`https://kidomido.id/kelas/[courseSlug]`** — Landing Page produk *Coming Soon* (masing-masing sudah punya halaman dedicated di `app/kelas/[courseSlug]/page.tsx` + `ComingSoonWaitlistCard.tsx`):
+   - **`https://kidomido.id/kelas/[courseSlug]`:** Landing Page produk *Coming Soon* (masing-masing sudah punya halaman dedicated di `app/kelas/[courseSlug]/page.tsx` + `ComingSoonWaitlistCard.tsx`):
      - `https://kidomido.id/kelas/mpasi-pertama`
      - `https://kidomido.id/kelas/tidur-nyenyak`
      - `https://kidomido.id/kelas/bicara-dini`
@@ -72,15 +72,15 @@ Aplikasi tunggal Next.js (`kidomido-course-anti-gtm/`) bisa dijalankan sebagai s
 4. **Halaman Legal & Transparansi Wajib Verifikasi Midtrans & Meta Business:**
    - `/syarat-ketentuan`, `/kebijakan-privasi`, `/kebijakan-pengembalian`, `/kontak` (tambahkan link rapi di footer tanpa mengubah struktur hero/section utama).
 
-### B. Domain Member Area / LMS — `https://learn.kidomido.id`
+### B. Domain Member Area / LMS (`https://learn.kidomido.id`)
 - **`https://learn.kidomido.id/`** → redirect ke `/dashboard` (jika sudah login) atau `/login` (jika belum login).
 - **`https://learn.kidomido.id/login`** → Halaman login member (rekomendasi: **Email OTP / Magic Link** via SMTP/Resend yang ramah ibu-ibu di HP tanpa hafal password; boleh tambah Google OAuth jika diinginkan).
 - **`https://learn.kidomido.id/dashboard`** → **Kelasku** (persis UI `app/dashboard/page.tsx`: hanya menampilkan kartu kelas yang ada di `ownedCourses` user dari DB; jika belum punya kelas, arahkan ke `https://kidomido.id/#katalog`).
 - **`https://learn.kidomido.id/kelas/anti-gtm`** → **VIEW A ("Owned Course Home / Kurikulum Kursus Anti-GTM")** dari `AntiGtmAccessBox.tsx` (daftar modul, progres per unit, tombol Lanjutkan Belajar, akses Alat Praktik, Daftar Pustaka, & Sertifikat). Jika user belum memiliki entitlement `anti-gtm`, redirect ke `https://kidomido.id/kelas/anti-gtm` atau tampilkan paywall beli.
 - **`https://learn.kidomido.id/kelas/anti-gtm/[modul]/[lesson]`** → **Ruang Belajar (`21 unit`: 11 video inti + 10 panduan interaktif)** (persis UI `LessonShell.tsx` + `VideoPlayer.tsx` + 28 komponen MDX).
-  - **PROTEKSI SERVER-SIDE WAJIB:** Lesson `0.0` & `1.1` (`freePreview: true`) boleh dibaca publik. Lesson **`1.2` s.d. `6.0` WAJIB dilindungi di level server** (Server Component / API gate — JANGAN mengirim isi MDX berbayar ke HTML/RSC payload bagi user yang tidak memiliki entitlement `anti-gtm`!).
+  - **PROTEKSI SERVER-SIDE WAJIB:** Lesson `0.0` & `1.1` (`freePreview: true`) boleh dibaca publik. Lesson **`1.2` s.d. `6.0` WAJIB dilindungi di level server** (Server Component / API gate: jangan mengirim isi MDX berbayar ke HTML/RSC payload bagi user yang tidak memiliki entitlement `anti-gtm`!).
 - **`https://learn.kidomido.id/alat`** & **`/kelas/anti-gtm/alat`** → **Alat Praktik Harian Adaptif** (`AdaptiveToolsHub.tsx`: aktif/nonaktif otomatis mengikuti `ownedCourses` user + preferensi `hiddenTools` tersimpan ke DB).
-  - **PROTEKSI UNDUHAN PDF:** 4 Worksheet PDF A4 (`public/downloads/{food-journal-7-hari,checklist-red-flags,jadwal-makan-per-usia,rencana-aksi-14-hari}.pdf`) WAJIB disajikan lewat endpoint terproteksi (mis. `/api/downloads/[filename]`) yang mengecek entitlement `anti-gtm` (pindahkan dari `public/downloads/` ke folder privat server agar tidak bisa diunduh lewat URL statis bebas, sambil memperbarui `href` di `WorksheetDownloadsCard.tsx` & `06-00-rencana-aksi-14-hari-posttest.mdx`—atau intercept via middleware!).
+  - **PROTEKSI UNDUHAN PDF:** 4 Worksheet PDF A4 (`public/downloads/{food-journal-7-hari,checklist-red-flags,jadwal-makan-per-usia,rencana-aksi-14-hari}.pdf`) WAJIB disajikan lewat endpoint terproteksi (mis. `/api/downloads/[filename]`) yang mengecek entitlement `anti-gtm` (pindahkan dari `public/downloads/` ke folder privat server agar tidak bisa diunduh lewat URL statis bebas, sambil memperbarui `href` di `WorksheetDownloadsCard.tsx` & `06-00-rencana-aksi-14-hari-posttest.mdx`, atau intercept via middleware!).
 - **`https://learn.kidomido.id/kelas/anti-gtm/sumber`** → Daftar Pustaka 106 sumber (`SourcesBrowser.tsx`, khusus member `anti-gtm`).
 - **`https://learn.kidomido.id/sertifikat`** → Sertifikat Kelulusan (`app/sertifikat/page.tsx`, verifikasi server-side bahwa skor `posttest-gtm` ≥ 75%, terbitkan ID sertifikat unik + endpoint publik opsional `/verifikasi/[certId]` untuk validasi keaslian).
 - **`https://learn.kidomido.id/hf-player`** → Player iframe untuk komposisi HTML HyperFrames (`app/hf-player/page.tsx`).
@@ -116,7 +116,7 @@ Aplikasi sudah memiliki boundary `CourseStorageAdapter` (`load()` / `save()`) de
 - `waitlistCourses: string[]` & `waitlistContact: string`
 - `hiddenTools: string[]`
 
-Implementasikan sinkronisasi API (mis. `GET /api/me/state`, `PATCH /api/me/state`, `POST /api/me/food-journal`, `POST /api/waitlist`) dengan debounce/optimistic update sehingga progress Bunda/Ayah tersinkron mulus antara HP dan laptop!
+Implementasikan sinkronisasi API (mis. `GET /api/me/state`, `PATCH /api/me/state`, `POST /api/me/food-journal`, `POST /api/waitlist`) dengan debounce/optimistic update sehingga progres Bunda dan Ayah tersinkron mulus antara HP dan laptop!
 
 ---
 
@@ -126,7 +126,7 @@ Implementasikan sinkronisasi API (mis. `GET /api/me/state`, `PATCH /api/me/state
    - Produk aktif pertama: `slug: "anti-gtm"`, harga normal `Rp 399.000`, harga jual aktif `Rp 249.000` (simpan tabel `products` di DB; **DILARANG** menerima nominal harga dari request client!).
    - Siapkan skema promo/kupon opsional yang divalidasi di server.
 2. **Checkout Flow (Midtrans Snap):**
-   - Input minimal yang ramah HP: Nama Lengkap, Email (wajib valid — jadi akun member & penerima akses), Nomor WhatsApp (opsional/wajib untuk pengingat & Meta CAPI `ph`).
+   - Input minimal yang ramah HP: Nama Lengkap, Email (wajib valid, jadi akun member & penerima akses), Nomor WhatsApp (opsional/wajib untuk pengingat & Meta CAPI `ph`).
    - Buat record `orders` (`status: pending`, simpan juga `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`, `utm_term`, `fbclid`, `fbp`, `fbc`, `client_ip`, `user_agent`).
    - Minta Snap Token dari Midtrans (`QRIS`, `Bank Transfer VA`, `GoPay`, `ShopeePay`, `Kartu Kredit/Debit` sesuai channel aktif akun Midtrans).
 3. **Webhook Settlement & Auto-Provisioning (Idempotent):**
@@ -151,7 +151,7 @@ Implementasikan sinkronisasi API (mis. `GET /api/me/state`, `PATCH /api/me/state
    - **`ViewContent`:** Landing produk `/kelas/anti-gtm` & `/kelas/[courseSlug]` (`content_ids: [slug]`, `content_type: "product"`, `value`, `currency: "IDR"`).
    - **`Lead`:** Submit Waitlist kelas *Coming Soon* atau klik masuk Free Preview (`0.0` / `1.1`).
    - **`InitiateCheckout`:** Klik tombol Beli / buka Midtrans Snap (`content_ids: ["anti-gtm"]`, `value: 249000`, `currency: "IDR"`, `event_id` unik).
-   - **`Purchase` (KRUSIAL UNTUK ROAS):**
+   - **`Purchase` (Sangat Penting untuk ROAS):**
      - Kirim **server-side via Meta Graph CAPI** langsung dari Midtrans settlement webhook (tahan ad-blocker & browser ditutup setelah bayar QRIS!) dengan `event_id = order_id`, `value`, `currency: "IDR"`, `content_ids: ["anti-gtm"]`, `action_source: "website"`.
      - Di halaman sukses `/order/[orderId]` (jika user kembali ke browser), tembak browser Pixel `Purchase` dengan **`event_id = order_id` yang sama persis** agar Meta melakukan deduplikasi bersih (nol double-counting!).
      - Kirim parameter match quality lengkap: `em` (lowercase + trim + SHA-256), `ph` (format `628...` + SHA-256), `fn` (SHA-256), `fbp`, `fbc`, `client_ip_address`, `client_user_agent`.
@@ -167,7 +167,7 @@ Implementasikan sinkronisasi API (mis. `GET /api/me/state`, `PATCH /api/me/state
      - `kidomido.id` (dan redirect 301 `www.kidomido.id` → `kidomido.id`)
      - `learn.kidomido.id`
    - Endpoint healthcheck `GET /api/health` (cek koneksi DB, return `200 OK`).
-   - Semua secret (`MIDTRANS_*`, `META_PIXEL_ID`, `META_CAPI_ACCESS_TOKEN`, `DATABASE_URL`, `AUTH_SECRET`, `SMTP_*`/`RESEND_API_KEY`) WAJIB disimpan di Coolify Environment Secrets — **0 secret di git**.
+   - Semua secret (`MIDTRANS_*`, `META_PIXEL_ID`, `META_CAPI_ACCESS_TOKEN`, `DATABASE_URL`, `AUTH_SECRET`, `SMTP_*`/`RESEND_API_KEY`) WAJIB disimpan di Coolify Environment Secrets (**0 secret di git**).
 2. **Security Headers & Kompatibilitas HyperFrames Player (WAJIB DIPERHATIKAN!):**
    - `app/components/course/VideoPlayer.tsx` merender player HTML generatif lewat `<iframe src="/hf-player?src=...">` dan `app/hf-player/page.tsx` memuat GSAP 3.15 dari `https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js`.
    - Maka WAJIB set:
@@ -182,7 +182,7 @@ Implementasikan sinkronisasi API (mis. `GET /api/me/state`, `PATCH /api/me/state
 ---
 
 ## 8. PROTOKOL KOLABORASI DENGAN COURSE & DESIGN AGENT
-Jika selama pengerjaan kamu menemukan kebutuhan di luar ranah infra/backend/payment/tracking, **JANGAN mengarang atau mengubah UI/konten sendiri** — kembalikan permintaan ringkas ke user untuk diteruskan ke **Course & Design Agent** dengan format:
+Jika selama pengerjaan kamu menemukan kebutuhan di luar ranah infra/backend/payment/tracking, **jangan mengarang atau mengubah UI/konten sendiri**; kembalikan permintaan ringkas ke user untuk diteruskan ke **Course & Design Agent** dengan format:
 - **Butuh apa:** (mis. komponen UI baru / aset SVG / teks halaman legal / revisi teks MDX / file video baru)
 - **Lokasi file/route target:**
 - **Alasan teknis / syarat Midtrans atau Meta:**
@@ -210,7 +210,7 @@ Jika selama pengerjaan kamu menemukan kebutuhan di luar ranah infra/backend/paym
 
 ---
 
-## Bagian 2 — Ringkasan Kontrak untuk Course & Design Agent (Kita)
+## Bagian 2: Ringkasan Kontrak untuk Course & Design Agent (Kita)
 
 Saat Deployment Agent mengirim permintaan balik lewat user, kita siap segera menyuplai:
 - Komponen UI operasional tambahan (mis. form login OTP, modal checkout, halaman status order, halaman legal) yang 100% mematuhi Master Design System v1.1 "Teal Kalem".

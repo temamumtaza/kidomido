@@ -233,7 +233,7 @@ function CourseCatalogCard({
               className="km-btn-primary inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-xl px-4 text-sm no-underline"
             >
               <BookOpen className="h-4 w-4" aria-hidden="true" />
-              <span>Lihat Detail &amp; Dapatkan Promo</span>
+              <span>Lihat Isi Kelas &amp; Harga</span>
             </Link>
           </div>
         ) : (
@@ -250,7 +250,7 @@ function CourseCatalogCard({
               {waitlisted ? (
                 <>
                   <BellRing className="h-4 w-4" aria-hidden="true" />
-                  <span>Terdaftar di Waitlist</span>
+                  <span>Terdaftar di Daftar Tunggu</span>
                 </>
               ) : (
                 <>
@@ -263,7 +263,7 @@ function CourseCatalogCard({
               href={course.detailHref}
               className="inline-flex min-h-[40px] w-full items-center justify-center gap-1.5 rounded-xl px-3 font-display text-xs font-semibold text-[#5B6B8F] hover:bg-[#F6F7F4] hover:text-[#1A2744] transition-colors no-underline"
             >
-              <span>Intip Rencana Kurikulum</span>
+              <span>Lihat Rencana Kurikulum</span>
               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
             </Link>
           </div>

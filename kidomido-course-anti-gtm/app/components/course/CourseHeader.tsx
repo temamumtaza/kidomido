@@ -103,7 +103,7 @@ export function CourseHeader({
           </a>
         )}
 
-        {/* Desktop Nav — ONLY rendered inside LMS */}
+        {/* Desktop Nav: only rendered inside LMS */}
         {isLms && (
           <nav aria-label="Navigasi ruang belajar" className="hidden md:flex items-center gap-1">
             {lmsNavLinks.map(({ href, label, Icon, match }) => {
@@ -179,7 +179,7 @@ export function CourseHeader({
         )}
       </div>
 
-      {/* Mobile Compact Nav Strip — ONLY rendered inside LMS */}
+      {/* Mobile Compact Nav Strip: only rendered inside LMS */}
       {isLms && (
         <nav
           aria-label="Navigasi cepat mobile"

@@ -62,7 +62,7 @@ const PAIN_SCENARIOS = [
   },
   {
     title: "Mingkem, melepeh, atau mengemut lama",
-    body: "Baru lihat sendok langsung bereaksi negatif. Akhirnya anak menangis dan Bunda merasa bersalah.",
+    body: "Baru lihat sendok langsung bereaksi negatif. Akhirnya anak menangis dan Bunda dan Ayah ikut merasa bersalah.",
   },
   {
     title: "Susu habis, tapi nasi dan lauk ditolak",
@@ -70,11 +70,11 @@ const PAIN_SCENARIOS = [
   },
   {
     title: "Cemas setiap menimbang berat badan di kurva KIA",
-    body: "Berat badan anak melandai atau naik tipis, sementara komentar orang sekitar membuat Bunda makin tertekan dan meragukan diri sendiri.",
+    body: "Berat badan anak melandai atau naik tipis, sementara komentar orang sekitar membuat Bunda dan Ayah makin tertekan.",
   },
   {
     title: "Banjir saran yang simpang siur di media sosial",
-    body: "Satu konten menyarankan menyuapi sambil main gadget, konten lain melarang total. Akhirnya Bunda bingung harus memperbaiki mulai dari mana.",
+    body: "Satu konten menyarankan menyuapi sambil main gadget, konten lain melarang total. Akhirnya Bunda dan Ayah bingung harus mulai membenahi dari mana.",
   },
   {
     title: "Waswas ada penyebab medis yang terlewat",
@@ -96,7 +96,7 @@ const FIT_FOR = [
   "Bunda dan Ayah yang memiliki anak usia 6 hingga 36 bulan dengan kondisi GTM, pilih-pilih makanan, atau susah naik tekstur.",
   "Orang tua yang ingin menyiapkan fondasi MPASI dengan tepat sejak awal agar tidak terjebak dalam pola paksaan dan distraksi layar.",
   "Orang tua sibuk yang butuh materi ringkas 5 hingga 10 menit per unit dan bisa langsung dibuka di HP kapan saja.",
-  "Bunda yang ingin tahu pasti kapan GTM bisa dibenahi di meja makan, atau kapan wajib segera dirujuk ke Dokter Spesialis Anak.",
+  "Bunda dan Ayah yang ingin tahu pasti kapan GTM bisa dibenahi di meja makan, atau kapan wajib segera dirujuk ke Dokter Spesialis Anak.",
   "Keluarga yang menginginkan panduan berdasarkan pedoman medis resmi (WHO dan IDAI), bukan mitos turun-temurun.",
 ];
 
@@ -120,7 +120,7 @@ const PAYMENT_METHODS = [
 const SALES_FAQS = [
   {
     q: "Setelah bayar lewat QRIS atau Virtual Account, apakah akses kelas langsung aktif atau harus menunggu admin manual?",
-    a: "Otomatis dan instan. Begitu pembayaran terkonfirmasi oleh sistem Midtrans, tautan ruang belajar beserta kata sandi sementara akan langsung terkirim ke email Bunda atau Ayah. Saat login pertama kali, Bunda akan langsung diminta membuat kata sandi pribadi.",
+    a: "Otomatis dan instan. Begitu pembayaran terkonfirmasi oleh sistem Midtrans, tautan ruang belajar beserta password sementara akan langsung terkirim ke email Bunda dan Ayah. Saat login pertama kali, Bunda dan Ayah akan langsung diminta membuat password pribadi.",
   },
   {
     q: "Apa bedanya Paket Belajar (Rp 109.000) dan Paket Lengkap + Ekstra Tools (Rp 129.000)?",
@@ -128,11 +128,11 @@ const SALES_FAQS = [
   },
   {
     q: "Apakah bisa dibuka di HP Android lama tanpa mengunduh aplikasi?",
-    a: "Bisa. Bunda cukup membuka ruang belajar Kidomido langsung dari browser HP (Chrome atau Safari) tanpa menginstal aplikasi tambahan. Tampilannya kami buat ringan agar tetap lancar dipakai di HP dengan RAM terbatas.",
+    a: "Bisa. Bunda dan Ayah cukup membuka ruang belajar Kidomido langsung dari browser HP (Chrome atau Safari) tanpa menginstal aplikasi tambahan. Tampilannya kami buat ringan agar tetap lancar dipakai di HP dengan RAM terbatas.",
   },
   {
     q: "Bagaimana cara kerja Garansi Kepuasan 7 Hari?",
-    a: "Jika dalam 7 hari kalender sejak pembayaran Bunda merasa materinya tidak membantu atau tidak sesuai harapan, cukup hubungi CS melalui WhatsApp atau email dengan menyertakan nomor pesanan. Selama progres selesai masih di bawah 25% dan paket PDF belum diunduh penuh, kami kembalikan dana Bunda 100%.",
+    a: "Jika dalam 7 hari kalender sejak pembayaran Bunda dan Ayah merasa materinya tidak membantu atau tidak sesuai harapan, cukup hubungi Admin Kidomido melalui WhatsApp atau email dengan menyertakan nomor pesanan. Selama progres selesai masih di bawah 25% dan paket PDF belum diunduh penuh, kami kembalikan dana 100%.",
   },
   {
     q: "Untuk anak usia berapa Kursus Anti-GTM ini paling relevan?",
@@ -144,7 +144,7 @@ const SALES_FAQS = [
   },
   {
     q: "Apakah kelas ini menggantikan konsultasi dokter spesialis anak?",
-    a: "Tidak. Seluruh materi bersifat edukatif untuk mendampingi orang tua di rumah dan tidak menggantikan pemeriksaan langsung dokter. Kelas ini justru membantu Bunda mengenali tanda bahaya sejak awal dan menyiapkan catatan Food Journal agar sesi konsultasi ke dokter anak lebih terarah.",
+    a: "Tidak. Seluruh materi bersifat edukatif untuk mendampingi orang tua di rumah dan tidak menggantikan pemeriksaan langsung dokter. Kelas ini justru membantu Bunda dan Ayah mengenali tanda bahaya sejak awal dan menyiapkan catatan Food Journal agar sesi konsultasi ke dokter anak lebih terarah.",
   },
 ];
 
@@ -284,7 +284,7 @@ export function AntiGtmCourseDetailClient({
               {course.title}
             </h1>
             <p className="text-sm text-[#D5F1E8] mb-5 max-w-xl">
-              Progres belajar Anda tersimpan otomatis di akun Kidomido. Lanjutkan tepat dari lesson terakhir atau pilih modul di bawah.
+              Progres belajar Bunda dan Ayah tersimpan otomatis di akun Kidomido. Lanjutkan dari materi terakhir atau pilih modul di bawah.
             </p>
 
             <div className="mb-5 max-w-md">
@@ -523,8 +523,8 @@ export function AntiGtmCourseDetailClient({
           </h1>
           <p className="text-sm text-[#4A546B] max-w-md mx-auto mb-6 leading-relaxed">
             {authUser
-              ? `Anda masuk sebagai ${authUser.email}. Jika sudah membeli dengan email berbeda, silakan keluar dan masuk memakai email pembelian.`
-              : "Gunakan email pembelian dan kata sandi akun Kidomido Anda untuk mengakses 21 unit belajar, alat praktik, dan progres tersinkronisasi."}
+              ? `Bunda dan Ayah masuk sebagai ${authUser.email}. Jika sudah membeli dengan email berbeda, silakan keluar lalu masuk memakai email pembelian.`
+              : "Gunakan email pembelian dan password akun Kidomido Bunda dan Ayah untuk mengakses 21 unit belajar, alat praktik, dan progres tersinkronisasi."}
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
             {!authUser && (
@@ -730,7 +730,7 @@ export function AntiGtmCourseDetailClient({
       <section className="mx-auto max-w-6xl px-4 sm:px-6 py-14">
         <div className="text-center max-w-2xl mx-auto mb-10">
           <h2 className="font-display text-2xl sm:text-4xl font-bold text-[#1A2744] leading-tight">
-            Sering Mengalami Hal Ini Saat Jam Makan?
+            Sering mengalami hal ini saat jam makan?
           </h2>
         </div>
 
@@ -758,7 +758,7 @@ export function AntiGtmCourseDetailClient({
               MENGAPA PERLU SEGERA DITANGANI?
             </span>
             <h3 className="font-display text-xl sm:text-2xl font-bold text-white leading-snug mb-2">
-              Usia 6 hingga 23 bulan adalah masa emas pertumbuhan nutrisi dan otak yang tidak akan terulang.
+              Usia 6 hingga 23 bulan adalah masa pertumbuhan otak dan gizi paling cepat yang tidak terulang.
             </h3>
             <p className="text-sm text-[#D5F1E8] leading-relaxed max-w-2xl">
               Menunggu sambil terus memaksa atau menyuapi lewat gadget justru membuat anak makin menolak makan. Kita juga bisa melewatkan tanda medis penting seperti Anemia Defisiensi Besi.
@@ -782,7 +782,7 @@ export function AntiGtmCourseDetailClient({
               LIHAT ISI RUANG BELAJAR KIDOMIDO
             </span>
             <h2 className="font-display text-2xl sm:text-4xl font-bold text-[#1A2744] mt-2">
-              Bukan sekadar kumpulan PDF atau tautan Google Drive, melainkan Ruang Belajar Interaktif di HP Bunda.
+              Ruang belajar interaktif langsung di browser HP, lengkap dengan video, kuis, dan alat catat harian.
             </h2>
             <p className="text-sm sm:text-base text-[#4A546B] mt-2">
               Dirancang khusus untuk orang tua sibuk. Materinya ringan dibuka di browser HP tanpa perlu instal aplikasi, dibagi menjadi unit 5 hingga 10 menit, dan dilengkapi alat praktik harian.
@@ -810,7 +810,7 @@ export function AntiGtmCourseDetailClient({
                         1.2 Tiga Jebakan Pengasuhan
                       </div>
                       <div className="text-[10px] text-[#D5F1E8]">
-                        Video Inti 3:45 · Kuis + Checklist
+                        Video Inti 3:19 · Kuis + Checklist
                       </div>
                     </div>
                   </div>
@@ -1092,7 +1092,7 @@ export function AntiGtmCourseDetailClient({
                   Materi Lengkap Kursus Anti-GTM
                 </h3>
                 <p className="text-xs text-[#4A546B] mt-1 mb-5">
-                  Cocok jika Bunda hanya membutuhkan akses materi belajar dan referensi ilmiah.
+                  Cocok jika Bunda dan Ayah hanya membutuhkan akses materi belajar dan referensi ilmiah.
                 </p>
 
                 <div className="rounded-2xl bg-white p-4 mb-5 border border-[#EFEEE8]">
@@ -1149,7 +1149,7 @@ export function AntiGtmCourseDetailClient({
                 <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-[#FCBF10] px-3 py-1 font-display text-[11px] font-bold text-[#1A2744]">
                     <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-                    PALING BANYAK DIPILIH · CUMA TAMBAH Rp {priceDiff.toLocaleString("id-ID")}
+                    PAKET LENGKAP · TAMBAH Rp {priceDiff.toLocaleString("id-ID")} DAPAT 6 ALAT &amp; 4 PDF
                   </span>
                   <span className="rounded-full bg-[#FF5757] px-2.5 py-1 font-display text-[11px] font-bold text-white">
                     Hemat {extraDiscPct}%
@@ -1160,7 +1160,7 @@ export function AntiGtmCourseDetailClient({
                   Paket Lengkap + Ekstra Tools &amp; 4 PDF
                 </h3>
                 <p className="text-xs text-[#D5F1E8] mt-1 mb-5">
-                  Rekomendasi terbaik agar Bunda langsung memiliki alat catat harian dan lembar cetak untuk kontrol ke dokter.
+                  Rekomendasi lengkap agar Bunda dan Ayah langsung memiliki alat catat harian dan lembar cetak untuk kontrol ke dokter.
                 </p>
 
                 <div className="rounded-2xl bg-white/10 p-4 mb-5 border border-white/15">
@@ -1216,13 +1216,13 @@ export function AntiGtmCourseDetailClient({
                   step: "2",
                   Icon: Mail,
                   title: "Akses Terkirim ke Email",
-                  desc: "Tautan masuk dan kata sandi sementara akan langsung terkirim otomatis setelah pembayaran berhasil.",
+                  desc: "Tautan masuk dan password sementara akan langsung terkirim otomatis setelah pembayaran berhasil.",
                 },
                 {
                   step: "3",
                   Icon: Smartphone,
                   title: "Langsung Belajar di HP",
-                  desc: "Buat kata sandi pribadi saat login pertama, lalu pelajari 21 unit kapan saja seumur hidup.",
+                  desc: "Buat password pribadi saat login pertama, lalu pelajari 21 unit kapan saja seumur hidup.",
                 },
               ].map(({ step, Icon, title, desc }) => (
                 <div key={step} className="flex items-start gap-3">
@@ -1266,7 +1266,7 @@ export function AntiGtmCourseDetailClient({
                 Garansi Kepuasan 7 Hari: 100% Uang Kembali
               </h3>
               <p className="text-xs sm:text-sm text-[#4A546B] mt-1 leading-relaxed">
-                Belajar tanpa rasa khawatir. Jika dalam 7 hari Bunda atau Ayah merasa materi Kursus Anti-GTM tidak membantu atau tidak sesuai harapan, ajukan pengembalian dana 100% sesuai syarat dan ketentuan di{" "}
+                Belajar tanpa rasa khawatir. Jika dalam 7 hari Bunda dan Ayah merasa materi Kursus Anti-GTM tidak membantu atau tidak sesuai harapan, ajukan pengembalian dana 100% sesuai syarat dan ketentuan di{" "}
                 <Link href="/kebijakan-pengembalian" className="font-semibold text-[#0E7C64] underline">
                   Kebijakan Pengembalian Dana
                 </Link>
@@ -1315,7 +1315,7 @@ export function AntiGtmCourseDetailClient({
         </div>
       </section>
 
-      {/* BLOCK 9: PERTANYAAN YANG SERING DIAJUKAN + SMALL CS LINK */}
+      {/* BLOCK 9: PERTANYAAN YANG SERING DIAJUKAN + TAUTAN ADMIN WHATSAPP */}
       <section className="mx-auto max-w-4xl px-4 sm:px-6 pb-16">
         <div className="text-center mb-8">
           <span className="font-display text-xs font-semibold uppercase tracking-[0.14em] text-[#0E7C64]">
@@ -1361,14 +1361,14 @@ export function AntiGtmCourseDetailClient({
           Masih ada kendala pembayaran atau pertanyaan singkat?{" "}
           <a
             href={getWhatsAppSupportUrl(
-              "Halo CS Kidomido, saya butuh bantuan mengenai pendaftaran Kursus Anti-GTM."
+              "Halo Admin Kidomido, saya butuh bantuan mengenai pendaftaran Kursus Anti-GTM."
             )}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1 font-display font-semibold text-[#0E7C64] hover:underline no-underline"
           >
             <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>Hubungi CS melalui WhatsApp ({formatWhatsAppDisplay()})</span>
+            <span>Hubungi Admin Kidomido melalui WhatsApp ({formatWhatsAppDisplay()})</span>
           </a>
         </p>
       </section>

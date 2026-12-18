@@ -131,7 +131,7 @@ export function Quiz({
                   }`}
                 >
                   <strong className="font-semibold">
-                    {isCorrect ? "Tepat sekali! " : "Pembahasan: "}
+                    {isCorrect ? "Jawaban tepat. " : "Pembahasan: "}
                   </strong>
                   {q.explanation}
                 </div>
@@ -155,12 +155,12 @@ export function Quiz({
           <div className="flex flex-wrap items-center justify-between gap-4 w-full rounded-2xl bg-[#1A2744] p-4 text-white">
             <div>
               <div className="font-display text-lg font-bold tabular-nums">
-                Skor Bunda/Ayah: {score} dari {questions.length} ({pct}%)
+                Skor Bunda dan Ayah: {score} dari {questions.length} ({pct}%)
               </div>
               <p className="text-xs text-[#D5F1E8] mb-0!">
                 {pct >= 75
-                  ? "Mantap! Pemahaman materi inti sudah sangat baik."
-                  : "Nggak apa-apa, Bunda/Ayah! Baca kembali pembahasannya lalu coba lagi ya."}
+                  ? "Pemahaman materi inti sudah baik."
+                  : "Belum lulus kali ini. Baca lagi pembahasannya, lalu coba ulang."}
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-2.5">

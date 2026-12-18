@@ -39,7 +39,7 @@ export function RedFlagChecker() {
             DAFTAR PERIKSA TANDA BAHAYA
           </span>
           <h4 className="font-display text-lg font-bold text-[#1A2744]">
-            Red Flag Checker: Pantau di Rumah atau Segera ke Dokter?
+            Red Flag Checker: Pantau di rumah atau segera ke dokter?
           </h4>
         </div>
       </div>
@@ -105,8 +105,8 @@ export function RedFlagChecker() {
             }`}
           >
             {hasRedFlag
-              ? `Terdeteksi ${checked.length} tanda bahaya — Segera konsultasi ke Dokter Spesialis Anak (Sp.A)`
-              : "Tidak ada Red Flag terpilih — Dapat dioptimalkan di rumah dengan evaluasi rutin"}
+              ? `Terdeteksi ${checked.length} tanda bahaya: segera konsultasi ke Dokter Spesialis Anak (Sp.A)`
+              : "Belum ada tanda bahaya terpilih. Bunda dan Ayah dapat memperbaiki pola makan di rumah sambil mengevaluasi secara berkala."}
           </div>
           <p className="text-sm text-[#1A2744] leading-relaxed mb-0!">
             {hasRedFlag

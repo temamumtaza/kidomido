@@ -6,7 +6,7 @@ import { AntiGtmCourseDetailClient } from "@/app/kelas/anti-gtm/AntiGtmAccessBox
 export const dynamic = "force-dynamic";
 
 export const metadata = {
-  title: "Ruang Kelas Anti-GTM — Kidomido LMS",
+  title: "Ruang Kelas Anti-GTM | Kidomido LMS",
   description:
     "Halaman utama Kursus Anti-GTM di ruang belajar member Kidomido: daftar modul & progres per unit, alat praktik, daftar pustaka, dan sertifikat.",
 };

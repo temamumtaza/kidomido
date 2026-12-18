@@ -1,6 +1,6 @@
 # ADR-001: Arsitektur Stack Platform Course Anti-GTM Kidomido
 
-- **Status:** Diterima (Fase 0 — Fondasi)
+- **Status:** Diterima (Fase 0: Fondasi)
 - **Tanggal:** 2026-12-08
 - **Keputusan oleh:** Lead Agent (Tim Produksi Kidomido Course)
 

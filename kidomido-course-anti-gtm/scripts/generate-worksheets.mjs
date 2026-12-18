@@ -284,7 +284,7 @@ html, body {
   height: 11px;
 }
 
-/* Cards (Strictly NO left-border stripe!) */
+/* Cards without left-border stripe */
 .card {
   background: #FFFFFF;
   border: 1px solid var(--border);
@@ -757,7 +757,7 @@ function buildFoodJournalHtml() {
       <div class="card-tinted-bg" style="padding:6px 10px;">
         <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;font-size:7.6px;color:var(--fg2);">
           <div><strong style="color:var(--teal-700);">1. Asupan &amp; Durasi (≤ 30 mnt):</strong> Durasi rutin &gt; 30 menit menandakan makan tidak efisien (Goday et al., 2019). Catat semua susu/camilan sela agar pola <em>grazing</em> terlihat.</div>
-          <div><strong style="color:var(--slate-700);">2. Reaksi 48–72 Jam &amp; BAB:</strong> Gejala saluran cerna APSS dapat muncul lambat 48–72 jam (Hegar/IDAI, 2013). Data ini bekal dokter — <strong>jangan pantang ketat sendiri tanpa Sp.A</strong> (ESPGHAN, 2024).</div>
+          <div><strong style="color:var(--slate-700);">2. Reaksi 48–72 Jam &amp; BAB:</strong> Gejala saluran cerna APSS dapat muncul lambat 48–72 jam (Hegar/IDAI, 2013). Data ini menjadi bekal ke dokter, jadi <strong>jangan pantang ketat sendiri tanpa Sp.A</strong> (ESPGHAN, 2024).</div>
           <div><strong style="color:var(--yellow-700);">3. Respons Anak &amp; Pengasuh:</strong> Catat mood (tenang, emut, tolak, distraksi layar) serta respons meja makan untuk memetakan pola (Kerzner et al., 2015).</div>
         </div>
       </div>
@@ -766,7 +766,7 @@ function buildFoodJournalHtml() {
         <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:4px;">
           <div style="display:flex;align-items:center;gap:6px;">
             <span class="icon-chip chip-slate" style="width:20px;height:20px;">${ICONS.info}</span>
-            <span class="font-display" style="font-size:10px;font-weight:700;color:var(--navy);">Skala Konsistensi BAB Anak — mBSFS-C (5 Tipe)</span>
+            <span class="font-display" style="font-size:10px;font-weight:700;color:var(--navy);">Skala Konsistensi BAB Anak: mBSFS-C (5 Tipe)</span>
           </div>
           <span style="font-size:7px;color:var(--fg3);">Untuk anak &lt; 6 thn, <strong>orang tua mengamati langsung</strong> &amp; mencatat skor (Chumpitazi 2010: ICC 0,85–0,87; Lane 2011: anak 3–5 thn belum reliabel).</span>
         </div>
@@ -810,7 +810,7 @@ function buildFoodJournalHtml() {
           <span class="icon-chip chip-teal" style="width:22px;height:22px;">${ICONS.stethoscope}</span>
           <div>
             <span class="card-kicker" style="color:var(--teal-700);">REKAPITULASI HARI KE-7</span>
-            <h2 class="card-title" style="font-size:10.5px;">Ringkasan Cepat untuk Dibaca Dokter Spesialis Anak (Sp.A)</h2>
+            <h2 class="card-title" style="font-size:10.5px;">Ringkasan cepat untuk dibaca Dokter Spesialis Anak (Sp.A)</h2>
           </div>
         </div>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:8px;">
@@ -830,7 +830,7 @@ function buildFoodJournalHtml() {
     ${renderFooter("Catatan reaksi fisik membantu dokter menilai dugaan ADB, konstipasi, atau uji eliminasi–provokasi APSS", 2, 2)}
   </section>`;
 
-  return wrapDocument("Food Journal 7 Hari — Kidomido Anti-GTM", extraCss, page1 + page2);
+  return wrapDocument("Food Journal 7 Hari | Kidomido Anti-GTM", extraCss, page1 + page2);
 }
 
 /* ============================================================================
@@ -971,7 +971,7 @@ function buildRedFlagsHtml() {
     {
       n: 5,
       title: "Gagal tumbuh (failure to thrive / FTT)",
-      desc: "Hambatan perilaku berat dapat menjatuhkan pertumbuhan — titik temu Kelompok Organik & Perilaku.",
+      desc: "Hambatan perilaku berat dapat menurunkan pertumbuhan. Poin ini menjadi titik temu Kelompok Organik dan Perilaku.",
     },
   ];
 
@@ -982,7 +982,7 @@ function buildRedFlagsHtml() {
         pillText: "SKRINING TANDA BAHAYA & TRIASE RUMAH",
         pillClass: "pill-danger",
         title: "Checklist Red Flags Pertumbuhan & Klinis Anak",
-        subtitle: "Kompas tenang Bunda/Ayah untuk mengenali tanda bahaya pertumbuhan (PMK No. 2/2020 & NICE NG75) dan 2 kelompok klinis Kerzner (2015).",
+        subtitle: "Panduan Bunda dan Ayah untuk mengenali tanda bahaya pertumbuhan (PMK No. 2/2020 dan NICE NG75) serta 2 kelompok klinis Kerzner (2015).",
       })}
 
       <div class="card-tinted-bg" style="padding:5.5px 10px;display:flex;align-items:center;justify-content:space-between;gap:10px;">
@@ -1108,8 +1108,8 @@ function buildRedFlagsHtml() {
               )
               .join("")}
             <div style="font-size:7.2px;color:var(--fg2);background:#FFFFFF;border:1px solid var(--border);border-radius:7px;padding:5px 7px;margin-top:auto;">
-              <strong style="color:var(--navy);">Mengapa 2 Kelompok Kerzner (2015), bukan hanya 8 poin datar?</strong><br/>
-              Ringkasan 8 poin Tabel 1 <strong>Pergeline et al. (2025)</strong> memangkas 3 butir bertanda (<strong>*</strong>) dari Kerzner (2015) — yaitu <em>muntah &amp; diare</em>, <em>gejala kardiorespirasi kronis</em>, serta <em>berhenti makan mendadak pasca-kejadian pemicu</em> — yang tetap krusial dideteksi dini.
+              <strong style="color:var(--navy);">Catatan untuk 3 poin bertanda (*)</strong><br/>
+              Daftar 12 butir ini merujuk pada <strong>Kerzner et al. (2015)</strong>. Tiga tanda bertanda (<strong>*</strong>), yaitu <em>muntah &amp; diare</em>, <em>gejala kardiorespirasi kronis</em>, dan <em>berhenti makan mendadak pasca-kejadian pemicu</em>, tetap kami sertakan di samping ringkasan <strong>Pergeline et al. (2025)</strong> agar tidak luput dipantau sejak awal.
             </div>
           </div>
         </div>
@@ -1129,7 +1129,7 @@ function buildRedFlagsHtml() {
           <span class="icon-chip chip-danger-solid" style="width:26px;height:26px;">${ICONS.shieldAlert}</span>
           <div>
             <span class="card-kicker" style="color:var(--danger-700);">TINDAKAN MENDESAK · KAPAN HARUS SEGERA KE DOKTER?</span>
-            <h2 class="card-title" style="font-size:12px;color:var(--danger-700);">Pembagian 2 Tingkat Urgensi (Tetap Tenang, Bertindak Tepat Waktu)</h2>
+            <h2 class="card-title" style="font-size:12px;color:var(--danger-700);">Pembagian 2 tingkat urgensi agar tidak terlambat bertindak</h2>
           </div>
         </div>
         <div class="two-col" style="gap:8px;">
@@ -1199,7 +1199,7 @@ function buildRedFlagsHtml() {
 
         <div class="check-item" style="background:var(--bg);border-radius:8px;padding:5px 8px;margin-bottom:8px;">
           <span class="chk chk-teal"></span>
-          <span style="font-size:8px;"><strong>Tips Praktis:</strong> Bila memungkinkan, hadir berdua (Bunda &amp; Ayah/pendamping) agar satu orang menenangkan si kecil sementara satu orang menyimak dan mencatat arahan dokter.</span>
+          <span style="font-size:8px;"><strong>Tips Praktis:</strong> Bila memungkinkan, hadir berdua (Bunda dan Ayah atau pendamping) agar satu orang menenangkan si kecil sementara satu orang menyimak dan mencatat arahan dokter.</span>
         </div>
 
         <!-- Ruang Tulis 4 Pertanyaan Prioritas -->
@@ -1257,7 +1257,7 @@ function buildRedFlagsHtml() {
     ${renderFooter("Sumber: Kerzner (2015), Goday et al. PFD Consensus (2019), Pergeline et al. (2025), AAPD (2026)", 2, 2)}
   </section>`;
 
-  return wrapDocument("Checklist Red Flags — Kidomido Anti-GTM", extraCss, page1 + page2);
+  return wrapDocument("Checklist Red Flags | Kidomido Anti-GTM", extraCss, page1 + page2);
 }
 
 /* ============================================================================
@@ -1346,7 +1346,7 @@ function buildJadwalMakanHtml() {
       kcal: "300 kkal/hari",
       portion: "~125 mL (½ mangkuk 250 mL) per sesi (IDAI 2018 & 2020)",
       freq: "3–4× makan utama + 1–2× selingan",
-      texture: "Cincang halus, cincang kasar & finger food lunak (jendela kritis ≤ 9 bln).",
+      texture: "Cincang halus, cincang kasar & finger food lunak (batas naik tekstur ≤ 9 bln).",
       ratioMilk: 50,
       ratioMpasi: 50,
       ratioLabel: "50% ASI : 50% MPASI",
@@ -1375,7 +1375,7 @@ function buildJadwalMakanHtml() {
         pillText: "PANDUAN DAPUR & MEJA MAKAN KELUARGA",
         pillClass: "pill-teal",
         title: "Jadwal Makan, Porsi & Tekstur per Usia (6–23 Bulan)",
-        subtitle: "Acuan terverifikasi WHO, IDAI (2015, 2016, 2018, 2020), dan ESPGHAN — lengkap dengan 3 Pilar Feeding Rules.",
+        subtitle: "Acuan terverifikasi WHO, IDAI (2015, 2016, 2018, 2020), dan ESPGHAN, dilengkapi 3 Pilar Feeding Rules.",
       })}
 
       <!-- 3 STAGE CARDS -->
@@ -1422,7 +1422,7 @@ function buildJadwalMakanHtml() {
       <div class="card-tinted-bg" style="padding:6px 10px;display:grid;grid-template-columns:1.15fr 1fr;gap:10px;align-items:center;">
         <div style="font-size:7.8px;color:var(--navy);line-height:1.36;">
           <strong style="color:var(--teal-700);">Proporsi Makronutrien MPASI (Tabel 2 IDAI, 2020):</strong><br/>
-          Karbohidrat <strong>35–60%</strong> (4 kkal/g) · Protein hewani <strong>10–15%</strong> (<em>ESPGHAN ≤ 15%</em>) · Lemak sehat <strong>30–45%</strong> (9 kkal/g: minyak, santan, mentega). Sayur &amp; buah cukup untuk pengenalan vitamin/rasa — jangan memenuhi mangkuk.
+          Karbohidrat <strong>35–60%</strong> (4 kkal/g) · Protein hewani <strong>10–15%</strong> (<em>ESPGHAN ≤ 15%</em>) · Lemak sehat <strong>30–45%</strong> (9 kkal/g: minyak, santan, mentega). Sayur &amp; buah cukup untuk pengenalan vitamin dan rasa, tidak perlu memenuhi mangkuk.
         </div>
         <div style="font-size:7.5px;color:var(--fg2);border-left:1px solid var(--border);padding-left:10px;line-height:1.32;">
           <strong style="color:var(--navy);">Catatan Akurasi Susu &amp; Porsi:</strong> WHO (2023) tidak menetapkan batas mL susu baku (angka 200–500 mL berasal dari WHO 2005 khusus anak non-ASI). Untuk batita ≥ 12 bln, jaga batas <strong>IDAI 500–600 mL/hari</strong> atau <strong>ESPGHAN &lt; 500 mL/hari</strong>.
@@ -1435,7 +1435,7 @@ function buildJadwalMakanHtml() {
           <div class="card-head" style="margin-bottom:5px;">
             <span class="icon-chip chip-teal">${ICONS.utensils}</span>
             <div style="flex:1;">
-              <span class="card-kicker" style="color:var(--teal-700);">PONDASI MEJA MAKAN · IDAI (2015 &amp; 2016)</span>
+              <span class="card-kicker" style="color:var(--teal-700);">FONDASI MEJA MAKAN · IDAI (2015 &amp; 2016)</span>
               <h2 class="card-title">3 Pilar Feeding Rules IDAI, Ergonomi Duduk &amp; Garis Waktu 30 Menit</h2>
             </div>
             <span class="eyebrow-pill pill-navy" style="margin:0;">Jadwal · Lingkungan · Prosedur</span>
@@ -1516,7 +1516,7 @@ function buildJadwalMakanHtml() {
   const page2 = `
   <section class="sheet">
     <div class="sheet-body" style="gap:7px;">
-      ${renderCompactHeader("TEMPLATE TEMPEL KULKAS", "Jadwal Rutinitas Harian Keluarga (Dapat Disesuaikan Jam Bangun)", "Halaman 2")}
+      ${renderCompactHeader("TEMPLATE TEMPEL KULKAS", "Jadwal rutinitas harian keluarga (dapat disesuaikan jam bangun)", "Halaman 2")}
 
       <div class="meta-strip" style="grid-template-columns:1.3fr 0.7fr 0.8fr 1.2fr;">
         <div class="meta-field"><strong>Nama Anak:</strong><span class="fill-line"></span></div>
@@ -1528,7 +1528,7 @@ function buildJadwalMakanHtml() {
       <!-- Sample reference strip -->
       <div class="card-tinted-bg" style="padding:6px 9px;">
         <div class="font-display" style="font-size:9px;font-weight:700;color:var(--navy);margin-bottom:3px;">
-          Contoh Acuan Cepat (Jika Bangun 06:00 — Geser Menyesuaikan Jam Bangun si Kecil):
+          Contoh acuan cepat (jika bangun 06:00, geser menyesuaikan jam bangun si kecil):
         </div>
         <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:7px;font-size:7.3px;color:var(--fg2);line-height:1.32;">
           <div><strong style="color:var(--yellow-700);">6–8 bln:</strong> 06:00 ASI → 07:30 MPASI Pagi → 10:30 Selingan/ASI → 12:30 MPASI Siang → 16:30 Selingan → 18:30 MPASI Sore (bertahap).</div>
@@ -1543,7 +1543,7 @@ function buildJadwalMakanHtml() {
           <span class="icon-chip chip-teal" style="width:22px;height:22px;">${ICONS.calendar}</span>
           <div style="flex:1;">
             <span class="card-kicker" style="color:var(--teal-700);">GRID RUTINITAS HARIAN KELUARGA</span>
-            <h2 class="card-title" style="font-size:10.8px;">Isi Jam, Menu Tekstur &amp; Pembagian Pengasuh di Rumah</h2>
+            <h2 class="card-title" style="font-size:10.8px;">Isi jam, menu tekstur, dan pembagian pengasuh di rumah</h2>
           </div>
           <span class="eyebrow-pill pill-yellow" style="margin:0;">Di sela jam = hanya air putih</span>
         </div>
@@ -1599,7 +1599,7 @@ function buildJadwalMakanHtml() {
     ${renderFooter("Tempel di kulkas atau area dapur agar seluruh pengasuh menjaga ritme yang sama", 2, 2)}
   </section>`;
 
-  return wrapDocument("Panduan Jadwal Makan per Usia — Kidomido Anti-GTM", extraCss, page1 + page2);
+  return wrapDocument("Panduan Jadwal Makan per Usia | Kidomido Anti-GTM", extraCss, page1 + page2);
 }
 
 /* ============================================================================
@@ -1704,7 +1704,7 @@ function buildRencanaAksiHtml() {
       icon: ICONS.sparkles,
       items: [
         "Susun <strong>1 jembatan Food Chaining</strong> kecil dari makanan yang sudah diterima ke 1 target baru (ubah 1 atribut saja: bentuk/tekstur/rasa/suhu).",
-        "Lakukan paparan berulang tenang tanpa paksaan (bukti USDA NESR / Spill et al. 2019: 21 studi, 14 RCT, <em>Grade: Moderate</em> — butuh <strong>8–10 hari</strong> paparan).",
+        "Lakukan paparan berulang tenang tanpa paksaan (bukti USDA NESR / Spill et al. 2019: 21 studi, 14 RCT, <em>Grade: Moderate</em>, butuh <strong>8–10 hari</strong> paparan).",
         "<strong>Hari ke-14:</strong> Timbang &amp; plot BB di Buku KIA, review Food Journal, lalu tentukan jalur pada <strong>Matriks Evaluasi Hari ke-14</strong> (Halaman 2).",
       ],
       noteLabel: "Target 1 makanan jembatan yang dicoba di Hari 12–14:",
@@ -1718,7 +1718,7 @@ function buildRencanaAksiHtml() {
         pillText: "PELACAK AKSI BERTAHAP 2 MINGGU",
         pillClass: "pill-teal",
         title: "Rencana Aksi 14 Hari Anti-GTM Kidomido",
-        subtitle: "Batas pengamatan gangguan makan harian minimal dalam konsensus PFD (Goday et al., 2019) adalah 2 minggu — cukup untuk berubah tenang tanpa kewalahan.",
+        subtitle: "Batas pengamatan gangguan makan harian minimal dalam konsensus PFD (Goday et al., 2019) adalah 2 minggu, cukup untuk menata kebiasaan secara bertahap.",
       })}
 
       <div class="meta-strip" style="grid-template-columns:1.2fr 0.9fr 0.9fr 0.8fr;">
@@ -1731,7 +1731,7 @@ function buildRencanaAksiHtml() {
       <div class="card-crimson" style="padding:6px 10px;display:flex;align-items:center;gap:8px;">
         <span class="icon-chip chip-danger-solid" style="width:22px;height:22px;">${ICONS.shieldAlert}</span>
         <div style="font-size:7.9px;color:var(--navy);line-height:1.35;">
-          <strong style="color:var(--danger-700);">Syarat Aman Sebelum Memulai (Cek Red Flag):</strong> Rencana ini untuk anak tanpa tanda bahaya. Jika kapan pun muncul Red Flag (kurva BB turun/datar, sulit menelan/tersedak, nyeri makan, muntah berulang, lemas/pucat, atau berhenti makan pasca-trauma), <strong>jangan tunggu Hari ke-14</strong> — segera ke Sp.A.
+          <strong style="color:var(--danger-700);">Syarat Aman Sebelum Memulai (Cek Red Flag):</strong> Rencana ini untuk anak tanpa tanda bahaya. Jika kapan pun muncul Red Flag (kurva BB turun/datar, sulit menelan/tersedak, nyeri makan, muntah berulang, lemas/pucat, atau berhenti makan pasca-trauma), <strong>jangan tunggu Hari ke-14</strong>, segera ke Sp.A.
         </div>
       </div>
 
@@ -1765,7 +1765,7 @@ function buildRencanaAksiHtml() {
               p.hasMacroBar
                 ? `
             <div style="margin-top:2px;">
-              <div style="font-size:7px;font-weight:600;color:var(--fg2);margin-bottom:2px;">Komposisi Kalori IDAI (2020) — contoh tengah rentang:</div>
+              <div style="font-size:7px;font-weight:600;color:var(--fg2);margin-bottom:2px;">Komposisi kalori IDAI (2020), contoh tengah rentang:</div>
               <div class="macro-bar" style="white-space:nowrap;">
                 <div style="width:50%;background:var(--navy);display:flex;align-items:center;justify-content:center;">Karbo 35–60%</div>
                 <div style="width:37%;background:var(--yellow);color:var(--navy);display:flex;align-items:center;justify-content:center;">Lemak 30–45%</div>
@@ -1786,7 +1786,7 @@ function buildRencanaAksiHtml() {
           .join("")}
       </div>
     </div>
-    ${renderFooter("Lakukan bertahap satu fase pada waktunya — konsistensi yang tenang mengalahkan kesempurnaan sesaat", 1, 2)}
+    ${renderFooter("Jalankan bertahap per fase. Kebiasaan yang konsisten jauh lebih membantu daripada hasil cepat.", 1, 2)}
   </section>`;
 
   const trackerRows = Array.from({ length: 14 }, (_, idx) => {
@@ -1839,7 +1839,7 @@ function buildRencanaAksiHtml() {
       <!-- FOOD CHAINING PLANNER -->
       <div class="card" style="padding:7px 9px;">
         <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:5px;">
-          <span class="font-display" style="font-size:10px;font-weight:700;color:var(--navy);">Perencana 1 Jembatan Food Chaining (Fase 4 · Ubah 1 Atribut Kecil Dulu)</span>
+          <span class="font-display" style="font-size:10px;font-weight:700;color:var(--navy);">Perencana 1 jembatan Food Chaining (Fase 4 · ubah 1 atribut kecil dulu)</span>
           <span style="font-size:7px;color:var(--fg3);">USDA NESR (Spill et al., 2019): butuh 8–10 kali paparan tenang tanpa paksaan</span>
         </div>
         <div class="chain-grid">
@@ -1878,7 +1878,7 @@ function buildRencanaAksiHtml() {
         <div class="card-teal" style="padding:7px 9px;">
           <div style="display:flex;align-items:center;gap:6px;margin-bottom:4px;">
             <span class="chk chk-teal"></span>
-            <span class="font-display" style="font-size:10px;font-weight:700;color:var(--teal-700);">KEPUTUSAN A · LANJUT OPTIMALISASI DI RUMAH</span>
+            <span class="font-display" style="font-size:10px;font-weight:700;color:var(--teal-700);">KEPUTUSAN A · LANJUT PRAKTIK DI RUMAH</span>
           </div>
           <div style="font-size:7.8px;color:var(--navy);line-height:1.38;">
             • Kurva BB di Buku KIA naik mengikuti jalurnya<br/>
@@ -1905,8 +1905,8 @@ function buildRencanaAksiHtml() {
       </div>
 
       <div class="card-tinted-bg" style="padding:6.5px 9px;flex:1;display:flex;flex-direction:column;justify-content:space-between;">
-        <div class="font-display" style="font-size:9.5px;font-weight:700;color:var(--navy);">Catatan Refleksi Bunda &amp; Ayah (Hari ke-14)</div>
-        <div style="display:flex;align-items:baseline;gap:6px;font-size:8px;"><strong>BB Hari ke-14 (kg) &amp; Kemenangan Kecil:</strong><div class="write-row" style="height:13px;"></div></div>
+        <div class="font-display" style="font-size:9.5px;font-weight:700;color:var(--navy);">Catatan refleksi Bunda dan Ayah (Hari ke-14)</div>
+        <div style="display:flex;align-items:baseline;gap:6px;font-size:8px;"><strong>BB Hari ke-14 (kg) &amp; Perubahan Positif:</strong><div class="write-row" style="height:13px;"></div></div>
         <div style="display:flex;align-items:baseline;gap:6px;font-size:8px;"><strong>Hal yang masih perlu bantuan/dukungan:</strong><div class="write-row" style="height:13px;"></div></div>
         <div style="display:flex;align-items:baseline;gap:6px;font-size:8px;"><strong>Komitmen keluarga 2 minggu ke depan:</strong><div class="write-row" style="height:13px;"></div></div>
       </div>
@@ -1914,7 +1914,7 @@ function buildRencanaAksiHtml() {
     ${renderFooter("Sumber: Goday et al. (2019), Ellyn Satter Institute (sDOR), IDAI (2015–2020), Spill et al. / USDA NESR (2019)", 2, 2)}
   </section>`;
 
-  return wrapDocument("Rencana Aksi 14 Hari — Kidomido Anti-GTM", extraCss, page1 + page2);
+  return wrapDocument("Rencana Aksi 14 Hari | Kidomido Anti-GTM", extraCss, page1 + page2);
 }
 
 /* ============================================================================

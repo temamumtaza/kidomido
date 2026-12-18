@@ -14,7 +14,7 @@ export const dynamic = "force-dynamic";
 export async function POST(req: NextRequest) {
   if (!isDatabaseConfigured()) {
     return NextResponse.json(
-      { error: "Layanan login sedang disiapkan (database belum terhubung)." },
+      { error: "Layanan masuk akun sedang dalam pemeliharaan. Coba lagi beberapa saat lagi." },
       { status: 503 }
     );
   }
@@ -23,7 +23,7 @@ export async function POST(req: NextRequest) {
   const ipLimit = await checkRateLimit(`login:ip:${meta.ip || "local"}`, 20, 900);
   if (!ipLimit.allowed) {
     return NextResponse.json(
-      { error: "Terlalu banyak percobaan masuk. Tunggu 15 menit lalu coba lagi ya, Bunda/Ayah." },
+      { error: "Terlalu banyak percobaan masuk. Tunggu 15 menit lalu coba lagi ya, Bunda dan Ayah." },
       { status: 429 }
     );
   }
@@ -32,7 +32,10 @@ export async function POST(req: NextRequest) {
   try {
     body = (await req.json()) as { email?: string; password?: string };
   } catch {
-    return NextResponse.json({ error: "Format permintaan tidak valid." }, { status: 400 });
+    return NextResponse.json(
+      { error: "Data formulir tidak terbaca. Muat ulang halaman lalu coba lagi." },
+      { status: 400 }
+    );
   }
 
   const email = normalizeEmail(body.email || "");

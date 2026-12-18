@@ -331,7 +331,7 @@ export function LessonShell({
                     : "Buka akses penuh Kursus Anti-GTM untuk membaca panduan interaktif lesson ini"}
                 </h2>
                 <p className="text-sm text-[#D5F1E8] max-w-2xl mb-5 leading-relaxed">
-                  Lesson <strong>{lesson.id} — {frontmatter?.title ?? lesson.title}</strong> adalah bagian dari {totalLessons} unit lengkap Kursus Anti-GTM. Di Kidomido, setiap kelas dibeli terpisah satu kali tanpa langganan bulanan.
+                  Lesson <strong>{lesson.id}: {frontmatter?.title ?? lesson.title}</strong> adalah bagian dari {totalLessons} unit lengkap Kursus Anti-GTM. Di Kidomido, setiap kelas dibeli terpisah satu kali tanpa langganan bulanan.
                 </p>
                 <div className="flex flex-wrap items-center gap-3">
                   <button
@@ -360,7 +360,7 @@ export function LessonShell({
                     <BookOpen className="h-4 w-4" />
                   </span>
                   <h2 className="font-display text-base font-bold text-[#1A2744]">
-                    Yang akan Bunda & Ayah kuasai di lesson ini
+                    Yang akan Bunda dan Ayah kuasai di lesson ini
                   </h2>
                 </div>
                 <ul className="space-y-2 text-sm text-[#1A2744]">
@@ -392,7 +392,7 @@ export function LessonShell({
                     Materi bacaan sedang disiapkan
                   </h2>
                   <p className="text-sm text-[#4A546B] mb-5">
-                    Lesson <strong>{lesson.id} — {lesson.title}</strong> akan diisi setelah tahap verifikasi riset ilmiah (Fase 1) dan penulisan terverifikasi (Fase 2).
+                    Materi untuk Lesson <strong>{lesson.id}: {lesson.title}</strong> sedang dalam tahap penyusunan dan peninjauan referensi ilmiah.
                   </p>
                   <Link
                     href="/kelas/anti-gtm/modul-00/trailer-cara-belajar"
@@ -503,7 +503,7 @@ export function LessonShell({
                   }`}
                 >
                   <CheckCircle2 className="h-4 w-4" />
-                  <span>{completed ? "Sudah selesai — Bunda hebat!" : "Tandai selesai"}</span>
+                  <span>{completed ? "Selesai dipelajari" : "Tandai selesai"}</span>
                 </button>
               ) : (
                 <>
@@ -594,7 +594,7 @@ export function LessonShell({
                   htmlFor="lesson-personal-note"
                   className="block font-display text-xs font-bold text-[#1A2744] mb-1.5"
                 >
-                  Catatan pribadi Bunda/Ayah
+                  Catatan pribadi Bunda dan Ayah
                 </label>
                 <textarea
                   id="lesson-personal-note"

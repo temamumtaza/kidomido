@@ -11,7 +11,7 @@ export interface CaseChoice {
 }
 
 export function CaseStudy({
-  title = "Studi Kasus: Apa yang Bunda/Ayah Lakukan?",
+  title = "Studi Kasus: Apa yang Bunda dan Ayah lakukan?",
   scenario,
   choices,
 }: {

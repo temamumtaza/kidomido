@@ -3,9 +3,9 @@ import { CourseHeader } from "@/app/components/course/CourseHeader";
 import { AdaptiveToolsHub } from "./AdaptiveToolsHub";
 
 export const metadata = {
-  title: "Alat Praktik Harian — Kidomido Kelas Parenting",
+  title: "Alat Praktik Harian | Kidomido Kelas Parenting",
   description:
-    "Kotak alat praktik harian lintas kelas Kidomido yang otomatis menyesuaikan kelas yang Anda miliki dan dapat diaktifkan atau disembunyikan sesuai fase usia si kecil.",
+    "Kotak alat praktik harian lintas kelas Kidomido yang otomatis menyesuaikan kelas yang Bunda dan Ayah miliki dan dapat diaktifkan atau disembunyikan sesuai fase usia si kecil.",
 };
 
 export default function GlobalToolsPage() {

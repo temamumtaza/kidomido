@@ -13,37 +13,37 @@ export interface StoolTypeItem {
 const MBSFS_TYPES: StoolTypeItem[] = [
   {
     type: 1,
-    title: "Tipe 1 — Butiran keras terpisah",
+    title: "Tipe 1: Butiran keras terpisah",
     desc: "Keras seperti kacang/kerikil dan sulit dikeluarkan.",
     status: "Cenderung konstipasi",
     tone: "bg-[#FDECEC] text-[#B82B2B]",
   },
   {
     type: 2,
-    title: "Tipe 2 — Lonjong berbenjol padat",
+    title: "Tipe 2: Lonjong berbenjol padat",
     desc: "Berbentuk sosis tetapi menggumpal keras dan kasar.",
     status: "Cenderung konstipasi ringan",
     tone: "bg-[#FFF2C7] text-[#C99300]",
   },
   {
     type: 3,
-    title: "Tipe 3 — Halus lembut seperti sosis",
+    title: "Tipe 3: Halus lembut seperti sosis",
     desc: "Lembut, mudah keluar tanpa mengejan menyakitkan.",
     status: "Konsistensi ideal",
     tone: "bg-[#D5F1E8] text-[#0E7C64]",
   },
   {
     type: 4,
-    title: "Tipe 4 — Potongan sangat lunak / lembek",
+    title: "Tipe 4: Potongan sangat lunak / lembek",
     desc: "Sangat lembut dengan tepi tidak tegas, masih mudah keluar.",
     status: "Lembek (pantau frekuensi)",
     tone: "bg-[#E8EBF2] text-[#45557A]",
   },
   {
     type: 5,
-    title: "Tipe 5 — Cair / berair",
+    title: "Tipe 5: Cair / berair",
     desc: "Sepenuhnya cair tanpa ampas padat.",
-    status: "Cenderung diare — pantau hidrasi",
+    status: "Cenderung diare · pantau hidrasi",
     tone: "bg-[#FDECEC] text-[#B82B2B]",
   },
 ];

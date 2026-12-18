@@ -1,4 +1,4 @@
-# Glosarium Istilah Medis, Gizi & Pengasuhan — Kursus Anti-GTM Kidomido
+# Glosarium Istilah Medis, Gizi & Pengasuhan: Kursus Anti-GTM Kidomido
 
 Glosarium ini menjadi sumber rujukan bersama untuk bacaan MDX (`<Glossary term="..." />`) dan halaman referensi pengguna. Setiap istilah dijelaskan dengan bahasa hangat, mudah dipahami orang tua, namun tetap akurat secara klinis.
 
@@ -7,7 +7,7 @@ Glosarium ini menjadi sumber rujukan bersama untuk bacaan MDX (`<Glossary term="
 ### A
 - **ADB (Anemia Defisiensi Besi):** Kondisi kekurangan kadar hemoglobin dan cadangan zat besi dalam tubuh. Pada bayi dan batita, gejala awal sering samar seperti cepat lelah, rewel, dan nafsu makan turun jauh sebelum anak terlihat pucat.
 - **Alergen Makanan:** Bahan pangan yang berpotensi memicu reaksi sistem kekebalan tubuh (seperti telur, kacang, ikan/seafood, susu sapi, gandum). Pengenalan dini secara tepat sejak sekitar usia 6 bulan justru membantu membangun toleransi oral.
-- **Anticipatory Gagging (Refleks Muntah Antisipatif):** Kondisi anak langsung mual atau hendak muntah baru dengan melihat sendok, piring, atau makanan mendekat — sering berkaitan dengan pengalaman makan yang traumatis atau hipersensitivitas sensori.
+- **Anticipatory Gagging (Refleks Muntah Antisipatif):** Kondisi anak langsung mual atau hendak muntah baru dengan melihat sendok, piring, atau makanan mendekat. Pola ini sering berkaitan dengan pengalaman makan yang traumatis atau hipersensitivitas sensori.
 - **APSS (Alergi Protein Susu Sapi):** Reaksi sistem imun terhadap protein dalam susu sapi. Gejala saluran cernanya bisa muncul lambat (48–72 jam) berupa kolik, gumoh/muntah, nyeri perut, sembelit, atau BAB berdarah.
 - **Aspirasi:** Masuknya makanan, cairan, atau air liur ke saluran napas (trakea/paru) alih-alih ke kerongkongan. Dapat ditandai batuk/tersedak saat makan atau infeksi paru berulang.
 
@@ -27,7 +27,7 @@ Glosarium ini menjadi sumber rujukan bersama untuk bacaan MDX (`<Glossary term="
 - **Eliminasi dan Provokasi (Uji):** Prosedur medis di bawah pengawasan dokter untuk memastikan diagnosis alergi makanan dengan menghentikan bahan pemicu sementara lalu mengujinya kembali secara terkontrol.
 
 ### F
-- **Feeding Rules (Aturan Makan):** Panduan terstruktur dari IDAI mencakup tiga pilar — **jadwal**, **lingkungan**, dan **prosedur** — untuk membangun kebiasaan makan yang teratur, netral, dan responsif.
+- **Feeding Rules (Aturan Makan):** Panduan terstruktur dari IDAI mencakup tiga pilar (**jadwal**, **lingkungan**, dan **prosedur**) untuk membangun kebiasaan makan yang teratur, netral, dan responsif.
 - **Fimosis:** Kondisi kulup penis anak laki-laki yang tidak dapat ditarik ke belakang. Sebagian besar fisiologis pada bayi, tetapi bila menimbulkan infeksi saluran kemih (ISK) berulang atau sumbatan berkemih perlu evaluasi dokter.
 - **Finger Food:** Makanan lunak yang dipotong seukuran jari atau mudah digenggam bayi (mulai sekitar 8–9 bulan) untuk melatih makan mandiri (*self-feeding*) dan keterampilan oromotor.
 - **Food Chaining:** Metode terapi makan bertahap yang menjembatani makanan yang sudah disukai anak (*accepted food*) ke makanan baru (*target food*) melalui kemiripan rasa, tekstur, warna, atau suhu.
@@ -40,7 +40,7 @@ Glosarium ini menjadi sumber rujukan bersama untuk bacaan MDX (`<Glossary term="
 - **Ghrelin:** Hormon yang merangsang rasa lapar dan nafsu makan. Pada anak dengan Anemia Defisiensi Besi, regulasi hormon ghrelin dapat terganggu sehingga nafsu makan menurun.
 - **Grazing:** Kebiasaan ngemil atau minum minuman berkalori sedikit demi sedikit sepanjang hari di luar jadwal makan, sehingga anak tidak pernah benar-benar merasakan lapar saat jam makan utama.
 - **Growth Faltering (Weight Faltering):** Perlambatan pertumbuhan atau kenaikan berat badan anak yang tidak adekuat sesuai standar kurva pertumbuhan WHO.
-- **GTM (Gerakan Tutup Mulut):** Istilah populer di Indonesia untuk perilaku penolakan makan pada bayi/batita (mengatupkan mulut, memalingkan wajah, menyembur, mengemut, atau melepeh makanan). GTM adalah **gejala**, bukan diagnosis tunggal.
+- **GTM (Gerakan Tutup Mulut):** Istilah populer di Indonesia untuk perilaku penolakan makan pada bayi dan batita. Dalam artikel resmi IDAI (2015), lima perilaku tertulisnya adalah mengatupkan mulut, memalingkan kepala, menyembur, melepeh, dan menangis; di luar lima butir teks tersebut, klinisi dan orang tua juga sering menjumpai kebiasaan mengemut (*pocketing*). GTM adalah **gejala**, bukan diagnosis tunggal.
 
 ### H
 - **Heme Iron (Zat Besi Heme):** Jenis zat besi yang berasal dari bahan pangan hewani (daging merah, hati, unggas, ikan) dengan tingkat penyerapan tubuh jauh lebih tinggi dibanding zat besi nabati (*non-heme*).
@@ -87,7 +87,7 @@ Glosarium ini menjadi sumber rujukan bersama untuk bacaan MDX (`<Glossary term="
 - **Self-Feeding:** Kemampuan anak makan secara mandiri menggunakan tangan (*finger food*) atau alat makan sesuai tahapan usianya.
 - **Self-Regulation (Regulasi Diri Makan):** Kemampuan alami tubuh anak merasakan kapan ia lapar dan kapan sudah cukup kenyang.
 - **Sensory Food Aversion:** Penolakan konsisten terhadap makanan berdasarkan sifat sensorinya (tekstur tertentu, bau, suhu, atau tampilan).
-- **Silent Aspiration:** Masuknya makanan/cairan ke saluran napas **tanpa** disertai refleks batuk yang terlihat dari luar — hanya bisa dipastikan lewat pemeriksaan klinis/instrumental menelan.
+- **Silent Aspiration:** Masuknya makanan/cairan ke saluran napas **tanpa** disertai refleks batuk yang terlihat dari luar. Kondisi ini hanya bisa dipastikan lewat pemeriksaan klinis atau instrumental menelan.
 - **Small Eater:** Anak dengan kapasitas porsi per sesi makan yang relatif kecil tetapi tetap aktif dan bertumbuh baik bila diberi menu padat energi dengan jadwal teratur.
 - **Stool Withholding:** Perilaku anak secara sadar atau tidak sadar menahan BAB (misalnya menyilangkan kaki, bersembunyi, mengejan kaku) karena takut sakit saat buang air besar.
 - **Stridor:** Suara napas bernada tinggi/berderit yang terdengar saat anak menarik napas akibat penyempitan atau kelunakan jalan napas atas.
