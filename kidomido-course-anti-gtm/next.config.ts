@@ -49,6 +49,13 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        source: "/bayar/(.*)",
+        headers: [
+          { key: "Referrer-Policy", value: "no-referrer" },
+          { key: "Cache-Control", value: "private, no-store" },
+        ],
+      },
+      {
         source: "/fonts/(.*)",
         headers: [
           { key: "Cache-Control", value: "public, max-age=31536000, immutable" },

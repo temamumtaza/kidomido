@@ -34,7 +34,7 @@ import { COURSE_MODULES, getAllLessons, lessonHref } from "@/lib/curriculum";
 import { getCourseBySlug } from "@/lib/catalog";
 import { getMarketingHref } from "@/lib/domains";
 import { useCourse } from "@/app/components/course/CourseContext";
-import { CheckoutModal, type LivePricingData } from "@/app/components/course/CheckoutModal";
+import type { LivePricingData } from "@/app/components/course/CheckoutModal";
 import {
   InlinePromoTimer,
   StickyOfferBar,
@@ -165,8 +165,6 @@ export function AntiGtmCourseDetailClient({
     isLessonCompleted,
   } = useCourse();
 
-  const [checkoutOpen, setCheckoutOpen] = useState(false);
-  const [checkoutPlan, setCheckoutPlan] = useState<"basic" | "extra">("extra");
   const [openModules, setOpenModules] = useState<Record<string, boolean>>({
     "modul-00": true,
     "modul-01": true,
@@ -200,8 +198,7 @@ export function AntiGtmCourseDetailClient({
   }, [owned, extraAmount, course.shortTitle]);
 
   const openCheckout = (plan: "basic" | "extra") => {
-    setCheckoutPlan(plan);
-    setCheckoutOpen(true);
+    window.location.href = getMarketingHref(`/checkout/anti-gtm?paket=${plan}`);
   };
 
   const toggleModule = (slug: string) => {
@@ -251,21 +248,18 @@ export function AntiGtmCourseDetailClient({
           </nav>
 
           {!ownsExtraTools && (
-            <button
-              type="button"
-              onClick={() => openCheckout("extra")}
-              className="rounded-full border border-[#12977A]/30 bg-[#D5F1E8] px-3.5 py-1.5 font-display text-xs font-semibold text-[#0E7C64] hover:bg-[#12977A] hover:text-white transition-colors cursor-pointer"
+            <a
+              href={getWhatsAppSupportUrl(
+                "Halo Admin Kidomido, saya sudah memiliki Paket Belajar Anti-GTM dan ingin upgrade ke Ekstra Tools."
+              )}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full border border-[#12977A]/30 bg-[#D5F1E8] px-3.5 py-1.5 font-display text-xs font-semibold text-[#0E7C64] hover:bg-[#12977A] hover:text-white transition-colors no-underline"
             >
-              Upgrade + Ekstra Tools (Rp {extraAmount.toLocaleString("id-ID")})
-            </button>
+              Upgrade + Ekstra Tools via Admin
+            </a>
           )}
         </div>
-        <CheckoutModal
-          open={checkoutOpen}
-          onClose={() => setCheckoutOpen(false)}
-          initialPlan={checkoutPlan}
-          pricing={livePricing}
-        />
 
         {/* Course Home Hero & Continue Learning */}
         <section className="rounded-[24px] bg-[#1A2744] p-6 sm:p-8 text-white shadow-[0_18px_48px_rgba(26,39,68,0.16)] mb-8 grid gap-6 md:grid-cols-[1fr_auto] items-center">
@@ -554,13 +548,6 @@ export function AntiGtmCourseDetailClient({
    * ========================================================================= */
   return (
     <>
-      <CheckoutModal
-        open={checkoutOpen}
-        onClose={() => setCheckoutOpen(false)}
-        initialPlan={checkoutPlan}
-        pricing={livePricing}
-      />
-
       {/* BLOCK 1: ABOVE-THE-FOLD HERO */}
       <section className="relative overflow-hidden border-b border-[#E7E5DD] bg-white">
         <div

@@ -33,7 +33,6 @@ import { useCourse } from "./CourseContext";
 import { LessonProvider } from "./LessonContext";
 import { VideoPlayer } from "./VideoPlayer";
 import { CourseHeader } from "./CourseHeader";
-import { CheckoutModal } from "./CheckoutModal";
 import { getLmsHref, getMarketingHref } from "@/lib/domains";
 
 export function LessonShell({
@@ -67,7 +66,6 @@ export function LessonShell({
 
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [rightTab, setRightTab] = useState<"toc" | "notes">("toc");
-  const [checkoutOpen, setCheckoutOpen] = useState(false);
 
   const antiGtmOwned =
     serverUnlocked !== undefined
@@ -334,14 +332,13 @@ export function LessonShell({
                   Lesson <strong>{lesson.id}: {frontmatter?.title ?? lesson.title}</strong> adalah bagian dari {totalLessons} unit lengkap Kursus Anti-GTM. Di Kidomido, setiap kelas dibeli terpisah satu kali tanpa langganan bulanan.
                 </p>
                 <div className="flex flex-wrap items-center gap-3">
-                  <button
-                    type="button"
-                    onClick={() => setCheckoutOpen(true)}
-                    className="km-btn-primary inline-flex min-h-[48px] items-center gap-2 rounded-[14px] px-6 text-sm cursor-pointer"
+                  <a
+                    href={getMarketingHref("/checkout/anti-gtm?paket=extra")}
+                    className="km-btn-primary inline-flex min-h-[48px] items-center gap-2 rounded-[14px] px-6 text-sm no-underline"
                   >
                     <Unlock className="h-4 w-4" aria-hidden="true" />
                     <span>Beli Kursus Anti-GTM</span>
-                  </button>
+                  </a>
                   <a
                     href={getLmsHref("/login")}
                     className="inline-flex min-h-[48px] items-center gap-2 rounded-[14px] border border-white/25 bg-white/10 px-5 font-display text-sm font-semibold text-white hover:bg-white/20 no-underline transition-colors"
@@ -458,14 +455,13 @@ export function LessonShell({
                   Aktifkan akses penuh Kursus Anti-GTM untuk membuka seluruh {totalLessons} unit materi & panduan interaktif, 6 alat praktik, kuis, dan sertifikat kelulusan.
                 </p>
                 <div className="flex flex-wrap items-center justify-center gap-3">
-                  <button
-                    type="button"
-                    onClick={() => setCheckoutOpen(true)}
-                    className="km-btn-primary inline-flex min-h-[46px] items-center gap-2 rounded-xl px-5 text-sm cursor-pointer"
+                  <a
+                    href={getMarketingHref("/checkout/anti-gtm?paket=extra")}
+                    className="km-btn-primary inline-flex min-h-[46px] items-center gap-2 rounded-xl px-5 text-sm no-underline"
                   >
                     <Unlock className="h-4 w-4" aria-hidden="true" />
                     <span>Beli Kursus Anti-GTM</span>
-                  </button>
+                  </a>
                   <a
                     href={getMarketingHref("/kelas/anti-gtm")}
                     className="inline-flex min-h-[46px] items-center rounded-xl border border-[#E7E5DD] bg-[#F6F7F4] px-5 font-display text-sm font-semibold text-[#1A2744] hover:bg-[#E8EBF2] no-underline"
@@ -506,21 +502,13 @@ export function LessonShell({
                   <span>{completed ? "Selesai dipelajari" : "Tandai selesai"}</span>
                 </button>
               ) : (
-                <>
-                  <button
-                    type="button"
-                    onClick={() => setCheckoutOpen(true)}
-                    className="km-btn-primary inline-flex min-h-[48px] items-center gap-2 rounded-xl px-5 font-display text-sm font-bold cursor-pointer"
-                  >
-                    <Unlock className="h-4 w-4" />
-                    <span>Beli Kursus Anti-GTM</span>
-                  </button>
-                  <CheckoutModal
-                    open={checkoutOpen}
-                    onClose={() => setCheckoutOpen(false)}
-                    initialPlan="extra"
-                  />
-                </>
+                <a
+                  href={getMarketingHref("/checkout/anti-gtm?paket=extra")}
+                  className="km-btn-primary inline-flex min-h-[48px] items-center gap-2 rounded-xl px-5 font-display text-sm font-bold no-underline"
+                >
+                  <Unlock className="h-4 w-4" />
+                  <span>Beli Kursus Anti-GTM</span>
+                </a>
               )}
 
               <div>

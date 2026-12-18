@@ -22,7 +22,6 @@ import { ScheduleBuilder } from "@/app/components/course/ScheduleBuilder";
 import { RedFlagChecker } from "@/app/components/course/RedFlagChecker";
 import { FoodChainBuilder } from "@/app/components/course/FoodChainBuilder";
 import { WorksheetDownloadsCard } from "@/app/components/course/WorksheetDownloadsCard";
-import { CheckoutModal } from "@/app/components/course/CheckoutModal";
 import { getMarketingHref } from "@/lib/domains";
 
 function renderToolWidget(key: ToolWidgetKey) {
@@ -57,7 +56,6 @@ export function AdaptiveToolsHub() {
 
   const [activeTab, setActiveTab] = useState<"active" | "other">("active");
   const [manageOpen, setManageOpen] = useState(false);
-  const [checkoutOpen, setCheckoutOpen] = useState(false);
 
   const isToolUnlocked = (tool: CourseToolItem) => {
     if (tool.status !== "available") return false;
@@ -297,14 +295,13 @@ export function AdaptiveToolsHub() {
                 </p>
               </div>
               <div className="flex flex-wrap items-center gap-2.5">
-                <button
-                  type="button"
-                  onClick={() => setCheckoutOpen(true)}
-                  className="km-btn-primary inline-flex min-h-[46px] items-center gap-2 rounded-xl px-5 text-sm cursor-pointer"
+                <a
+                  href={getMarketingHref("/checkout/anti-gtm?paket=extra")}
+                  className="km-btn-primary inline-flex min-h-[46px] items-center gap-2 rounded-xl px-5 text-sm no-underline"
                 >
                   <Unlock className="h-4 w-4" aria-hidden="true" />
                   <span>Buka Paket + Ekstra Tools</span>
-                </button>
+                </a>
                 <a
                   href={getMarketingHref("/kelas/anti-gtm")}
                   className="inline-flex min-h-[46px] items-center gap-1.5 rounded-xl border border-white/25 bg-white/10 px-4 font-display text-xs sm:text-sm font-semibold text-white hover:bg-white/20 no-underline"
@@ -378,14 +375,13 @@ export function AdaptiveToolsHub() {
                   <div className="pt-3 border-t border-[#EFEEE8] flex flex-wrap items-center gap-2">
                     {isAntiGtmTool ? (
                       <>
-                        <button
-                          type="button"
-                          onClick={() => setCheckoutOpen(true)}
-                          className="km-btn-primary inline-flex min-h-[42px] flex-1 items-center justify-center gap-1.5 rounded-xl px-4 text-xs sm:text-sm cursor-pointer"
+                        <a
+                          href={getMarketingHref("/checkout/anti-gtm?paket=extra")}
+                          className="km-btn-primary inline-flex min-h-[42px] flex-1 items-center justify-center gap-1.5 rounded-xl px-4 text-xs sm:text-sm no-underline"
                         >
                           <Unlock className="h-4 w-4" aria-hidden="true" />
                           <span>Buka + Ekstra Tools</span>
-                        </button>
+                        </a>
                         <a
                           href={getMarketingHref("/kelas/anti-gtm")}
                           className="inline-flex min-h-[42px] items-center justify-center rounded-xl border border-[#E7E5DD] bg-[#F6F7F4] px-3.5 font-display text-xs font-semibold text-[#1A2744] no-underline"
@@ -431,11 +427,6 @@ export function AdaptiveToolsHub() {
           </div>
         </section>
       )}
-      <CheckoutModal
-        open={checkoutOpen}
-        onClose={() => setCheckoutOpen(false)}
-        initialPlan="extra"
-      />
     </main>
   );
 }

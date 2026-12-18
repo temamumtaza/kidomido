@@ -140,14 +140,18 @@ export function formatRupiah(amount: number): string {
   return "Rp " + amount.toLocaleString("id-ID");
 }
 
+export const ORDER_EXPIRY_HOURS = 24;
+
 export async function createMidtransSnapTransaction(params: {
   orderId: string;
+  accessToken: string;
   amount: number;
   itemId: string;
   itemName: string;
   customerName: string;
   customerEmail: string;
   customerPhone: string;
+  expiryHours?: number;
   paymentMethod?: "all" | "qris" | "gopay" | "va";
 }): Promise<{ token: string; redirectUrl: string }> {
   const cfg = getServerConfig();
@@ -156,13 +160,19 @@ export async function createMidtransSnapTransaction(params: {
   }
 
   const enabledPaymentsMap: Record<string, string[] | undefined> = {
-    // Omitting enabled_payments lets Midtrans Snap display every active production method on G363883267
+    // Omitting enabled_payments lets Midtrans Snap display every active method on G363883267
     // (QRIS, GoPay, BCA/BNI/BRI/Mandiri echannel/BSI/CIMB/Permata VA) without invalid-channel 400 errors.
     all: undefined,
     qris: ["other_qris", "gopay"],
     gopay: ["gopay"],
     va: ["bca_va", "bni_va", "bri_va", "echannel", "permata_va", "cimb_va", "bsi_va"],
   };
+
+  const persistentInvoiceUrl = `${cfg.marketingUrl}/bayar/${encodeURIComponent(
+    params.orderId
+  )}?t=${encodeURIComponent(params.accessToken)}&from=midtrans`;
+
+  const expiryDuration = params.expiryHours ?? ORDER_EXPIRY_HOURS;
 
   const payload: Record<string, unknown> = {
     transaction_details: {
@@ -182,10 +192,14 @@ export async function createMidtransSnapTransaction(params: {
       email: params.customerEmail,
       ...(params.customerPhone ? { phone: params.customerPhone } : {}),
     },
+    expiry: {
+      unit: "hours",
+      duration: expiryDuration,
+    },
     callbacks: {
-      finish: `${cfg.marketingUrl}/checkout/selesai?order_id=${encodeURIComponent(params.orderId)}`,
-      error: `${cfg.marketingUrl}/checkout/gagal?order_id=${encodeURIComponent(params.orderId)}`,
-      pending: `${cfg.marketingUrl}/checkout/selesai?order_id=${encodeURIComponent(params.orderId)}`,
+      finish: persistentInvoiceUrl,
+      error: persistentInvoiceUrl,
+      pending: persistentInvoiceUrl,
     },
   };
 
@@ -267,6 +281,46 @@ export async function fetchMidtransTransactionStatus(
     return json;
   } catch {
     return null;
+  }
+}
+
+/**
+ * Cancel an unpaid Midtrans transaction cleanly.
+ * Returns:
+ * - "cancelled": Midtrans confirmed cancellation
+ * - "not_found": buyer had not selected a payment channel on Midtrans yet (safe to cancel locally)
+ * - "already_settled": Midtrans rejected cancel (HTTP 412) because transaction may already be paid
+ * - "error": network or unexpected API error
+ */
+export async function cancelMidtransTransaction(
+  orderId: string
+): Promise<"cancelled" | "not_found" | "already_settled" | "error"> {
+  const cfg = getServerConfig();
+  if (!cfg.midtransServerKey || !orderId) return "error";
+  try {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 8_000);
+    const res = await fetch(
+      `${cfg.midtransApiBase}/v2/${encodeURIComponent(orderId)}/cancel`,
+      {
+        method: "POST",
+        headers: {
+          Authorization: authHeader(cfg.midtransServerKey),
+          Accept: "application/json",
+        },
+        signal: controller.signal,
+        cache: "no-store",
+      }
+    );
+    clearTimeout(timer);
+    const json = (await res.json().catch(() => ({}))) as { status_code?: string };
+    const code = json.status_code || String(res.status);
+    if (code === "200") return "cancelled";
+    if (code === "404") return "not_found";
+    if (code === "412") return "already_settled";
+    return "error";
+  } catch {
+    return "error";
   }
 }
 

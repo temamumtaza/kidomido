@@ -22,6 +22,7 @@ const LMS_ONLY_PATHS = [
 
 const MARKETING_ONLY_PATHS = [
   "/checkout",
+  "/bayar",
   "/syarat-ketentuan",
   "/kebijakan-privasi",
   "/kebijakan-pengembalian",
@@ -75,12 +76,20 @@ export function middleware(req: NextRequest) {
     }
 
     const res = NextResponse.next({ request: { headers: requestHeaders } });
-    // Public marketing pages are safe for short Cloudflare edge caching
+    // Checkout and persistent invoice pages must never be cached at the CDN edge
     if (
+      pathname === "/checkout" ||
+      pathname.startsWith("/checkout/") ||
+      pathname === "/bayar" ||
+      pathname.startsWith("/bayar/")
+    ) {
+      res.headers.set("Cache-Control", "private, no-store");
+    } else if (
       pathname === "/" ||
       pathname === "/kelas/anti-gtm" ||
       pathname.startsWith("/kelas/")
     ) {
+      // Public marketing pages are safe for short Cloudflare edge caching
       res.headers.set("Cache-Control", "public, s-maxage=120, stale-while-revalidate=600");
     }
     return res;

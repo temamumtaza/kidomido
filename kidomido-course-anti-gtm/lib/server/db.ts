@@ -101,6 +101,64 @@ CREATE TABLE IF NOT EXISTS orders (
 CREATE INDEX IF NOT EXISTS idx_orders_email ON orders(email);
 CREATE INDEX IF NOT EXISTS idx_orders_status ON orders(status);
 
+ALTER TABLE users ADD COLUMN IF NOT EXISTS phone_normalized TEXT NOT NULL DEFAULT '';
+CREATE INDEX IF NOT EXISTS idx_users_phone_normalized
+  ON users(phone_normalized) WHERE phone_normalized <> '';
+
+ALTER TABLE orders ADD COLUMN IF NOT EXISTS phone_normalized TEXT NOT NULL DEFAULT '';
+ALTER TABLE orders ADD COLUMN IF NOT EXISTS access_token TEXT NOT NULL DEFAULT '';
+ALTER TABLE orders ADD COLUMN IF NOT EXISTS expires_at TIMESTAMPTZ;
+ALTER TABLE orders ADD COLUMN IF NOT EXISTS invoice_email_sent BOOLEAN NOT NULL DEFAULT FALSE;
+ALTER TABLE orders ADD COLUMN IF NOT EXISTS invoice_email_sent_at TIMESTAMPTZ;
+ALTER TABLE orders ADD COLUMN IF NOT EXISTS midtrans_env TEXT NOT NULL DEFAULT 'production';
+
+-- Expire any legacy pending orders older than 24h before adding partial unique indexes
+UPDATE orders
+SET status = 'expire', updated_at = NOW()
+WHERE status = 'pending'
+  AND (
+    (expires_at IS NOT NULL AND expires_at < NOW())
+    OR (expires_at IS NULL AND created_at < NOW() - INTERVAL '24 hours')
+  );
+
+-- Deduplicate any legacy concurrent pending rows per email/course/env (keep latest only)
+WITH ranked AS (
+  SELECT id,
+         ROW_NUMBER() OVER (
+           PARTITION BY email, course_slug, midtrans_env
+           ORDER BY created_at DESC, id DESC
+         ) AS rn
+  FROM orders
+  WHERE status = 'pending'
+)
+UPDATE orders
+SET status = 'cancel', updated_at = NOW()
+WHERE id IN (SELECT id FROM ranked WHERE rn > 1);
+
+WITH ranked_phone AS (
+  SELECT id,
+         ROW_NUMBER() OVER (
+           PARTITION BY phone_normalized, course_slug, midtrans_env
+           ORDER BY created_at DESC, id DESC
+         ) AS rn
+  FROM orders
+  WHERE status = 'pending' AND phone_normalized <> ''
+)
+UPDATE orders
+SET status = 'cancel', updated_at = NOW()
+WHERE id IN (SELECT id FROM ranked_phone WHERE rn > 1);
+
+CREATE INDEX IF NOT EXISTS idx_orders_phone_normalized
+  ON orders(phone_normalized) WHERE phone_normalized <> '';
+
+CREATE UNIQUE INDEX IF NOT EXISTS idx_orders_one_pending_email_course
+  ON orders (email, course_slug, midtrans_env)
+  WHERE status = 'pending';
+
+CREATE UNIQUE INDEX IF NOT EXISTS idx_orders_one_pending_phone_course
+  ON orders (phone_normalized, course_slug, midtrans_env)
+  WHERE status = 'pending' AND phone_normalized <> '';
+
 CREATE TABLE IF NOT EXISTS user_course_state (
   user_id INTEGER PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
   state JSONB NOT NULL DEFAULT '{}'::jsonb,

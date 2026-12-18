@@ -1,6 +1,7 @@
 import "server-only";
 import { withTransaction } from "./db";
 import { generateTempPassword, hashPassword, normalizeEmail } from "./auth";
+import { normalizeWhatsApp } from "./identity";
 import { getServerConfig } from "./env";
 import { sendPurchaseWelcomeEmail } from "./email";
 import { sendMetaCapiEvent } from "./meta-capi";
@@ -92,8 +93,13 @@ export async function settlePaidOrder(params: {
     );
 
     // Find or create user account
-    const userRes = await client.query<{ id: number; name: string }>(
-      `SELECT id, name FROM users WHERE email = $1 LIMIT 1`,
+    const phoneNorm = normalizeWhatsApp(order.phone || "");
+    const userRes = await client.query<{
+      id: number;
+      name: string;
+      phone_normalized: string;
+    }>(
+      `SELECT id, name, phone_normalized FROM users WHERE email = $1 LIMIT 1`,
       [email]
     );
 
@@ -106,18 +112,25 @@ export async function settlePaidOrder(params: {
       tempPassword = generateTempPassword();
       const pwHash = await hashPassword(tempPassword);
       const inserted = await client.query<{ id: number }>(
-        `INSERT INTO users (email, name, phone, password_hash, must_set_password)
-         VALUES ($1, $2, $3, $4, TRUE)
+        `INSERT INTO users (email, name, phone, phone_normalized, password_hash, must_set_password)
+         VALUES ($1, $2, $3, $4, $5, TRUE)
          RETURNING id`,
-        [email, order.name.trim(), order.phone.trim(), pwHash]
+        [email, order.name.trim(), order.phone.trim(), phoneNorm, pwHash]
       );
       userId = inserted.rows[0].id;
     } else {
       userId = userRes.rows[0].id;
-      if (order.name.trim() && !userRes.rows[0].name) {
+      const shouldUpdateName = Boolean(order.name.trim() && !userRes.rows[0].name);
+      const shouldUpdatePhone = Boolean(phoneNorm && !userRes.rows[0].phone_normalized);
+      if (shouldUpdateName || shouldUpdatePhone) {
         await client.query(
-          `UPDATE users SET name = $2, updated_at = NOW() WHERE id = $1`,
-          [userId, order.name.trim()]
+          `UPDATE users
+           SET name = CASE WHEN $2 <> '' AND name = '' THEN $2 ELSE name END,
+               phone = CASE WHEN $3 <> '' AND phone = '' THEN $3 ELSE phone END,
+               phone_normalized = CASE WHEN $4 <> '' AND phone_normalized = '' THEN $4 ELSE phone_normalized END,
+               updated_at = NOW()
+           WHERE id = $1`,
+          [userId, order.name.trim(), order.phone.trim(), phoneNorm]
         );
       }
     }

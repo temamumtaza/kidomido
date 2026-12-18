@@ -1,41 +1,22 @@
 import { NextRequest, NextResponse } from "next/server";
-import { isDatabaseConfigured, query } from "@/lib/server/db";
+import { isDatabaseConfigured } from "@/lib/server/db";
 import { getServerConfig } from "@/lib/server/env";
-import { fetchMidtransTransactionStatus } from "@/lib/server/midtrans";
-import { settlePaidOrder } from "@/lib/server/entitlements";
+import {
+  attachOrderAuthCookie,
+  maskEmailAddress,
+  maskPhoneNumber,
+  resolveOrderAccessToken,
+  verifyOrderAccessToken,
+} from "@/lib/server/identity";
+import {
+  getPlanDisplayLabel,
+  reconcilePendingOrder,
+} from "@/lib/server/order-reconcile";
 
 export const dynamic = "force-dynamic";
 
-function maskEmail(email: string): string {
-  const [local, domain] = email.split("@");
-  if (!local || !domain) return "***";
-  const prefix = local.slice(0, Math.min(2, local.length));
-  return `${prefix}***@${domain}`;
-}
-
-async function loadOrder(orderId: string) {
-  const res = await query<{
-    id: string;
-    email: string;
-    course_slug: string;
-    plan_tier: string;
-    extra_tools: boolean;
-    amount: number;
-    status: string;
-    welcome_email_sent: boolean;
-    paid_at: string | null;
-  }>(
-    `SELECT id, email, course_slug, plan_tier, extra_tools, amount, status, welcome_email_sent, paid_at
-     FROM orders
-     WHERE id = $1
-     LIMIT 1`,
-    [orderId]
-  );
-  return res.rows[0] ?? null;
-}
-
 export async function GET(
-  _req: NextRequest,
+  req: NextRequest,
   context: { params: Promise<{ orderId: string }> }
 ) {
   const { orderId } = await context.params;
@@ -50,58 +31,74 @@ export async function GET(
     );
   }
 
-  let row = await loadOrder(orderId);
+  const row = await reconcilePendingOrder(orderId);
   if (!row) {
     return NextResponse.json({ error: "Pesanan tidak ditemukan." }, { status: 404 });
   }
 
-  // If still pending, reconcile directly with Midtrans Status API so settlement
-  // succeeds instantaneously even if the asynchronous Midtrans webhook lags.
-  if (row.status === "pending") {
-    const cfg = getServerConfig();
-    const mt = await fetchMidtransTransactionStatus(row.id);
-    if (mt && mt.order_id === row.id) {
-      const merchantOk =
-        !mt.merchant_id || !cfg.midtransMerchantId || mt.merchant_id === cfg.midtransMerchantId;
-      const currencyOk = !mt.currency || mt.currency === "IDR";
-      const grossNum = mt.gross_amount ? Math.round(Number.parseFloat(mt.gross_amount)) : NaN;
-      const amountOk = Number.isFinite(grossNum) && grossNum === row.amount;
+  const queryToken = req.nextUrl.searchParams.get("t");
+  const resolvedToken = resolveOrderAccessToken(req, row.id, queryToken);
+  const hasStoredToken = Boolean(row.access_token);
+  const authorized = hasStoredToken
+    ? verifyOrderAccessToken(row.access_token, resolvedToken)
+    : true; // Legacy orders before capability token still return basic masked status only
 
-      if (merchantOk && currencyOk && amountOk) {
-        const st = mt.transaction_status || "";
-        const fraud = mt.fraud_status || "";
-        const isSettled =
-          st === "settlement" || (st === "capture" && (fraud === "" || fraud === "accept"));
-
-        if (isSettled) {
-          await settlePaidOrder({
-            orderId: row.id,
-            midtransTransactionId: mt.transaction_id || "",
-            midtransPaymentType: mt.payment_type || "",
-          });
-          const refreshed = await loadOrder(row.id);
-          if (refreshed) row = refreshed;
-        } else if (st === "expire" || st === "cancel" || st === "deny") {
-          await query(
-            `UPDATE orders SET status = $2, updated_at = NOW() WHERE id = $1 AND status <> 'paid'`,
-            [row.id, st]
-          );
-          const refreshed = await loadOrder(row.id);
-          if (refreshed) row = refreshed;
-        }
-      }
-    }
+  if (!authorized) {
+    return NextResponse.json(
+      {
+        error:
+          "Tautan tagihan tidak valid atau belum lengkap. Buka tautan lengkap dari email tagihan Kidomido.",
+      },
+      { status: 403 }
+    );
   }
 
-  return NextResponse.json({
-    orderId: row.id,
-    maskedEmail: maskEmail(row.email),
-    courseSlug: row.course_slug,
-    planTier: row.plan_tier,
-    extraTools: row.extra_tools,
-    amount: row.amount,
-    status: row.status,
-    welcomeEmailSent: row.welcome_email_sent,
-    paidAt: row.paid_at,
-  });
+  const cfg = getServerConfig();
+  const canExposeSnap =
+    hasStoredToken &&
+    authorized &&
+    row.status === "pending" &&
+    row.midtrans_env === cfg.midtransEnv &&
+    Boolean(row.snap_token);
+
+  const res = NextResponse.json(
+    {
+      orderId: row.id,
+      customerName: row.name,
+      maskedEmail: maskEmailAddress(row.email),
+      maskedPhone: row.phone_normalized ? maskPhoneNumber(row.phone_normalized) : "",
+      courseSlug: row.course_slug,
+      planTier: row.plan_tier,
+      planLabel: getPlanDisplayLabel(row.course_slug, row.extra_tools),
+      extraTools: row.extra_tools,
+      amount: row.amount,
+      status: row.status,
+      midtransEnv: row.midtrans_env,
+      midtransPaymentType: row.midtrans_payment_type,
+      welcomeEmailSent: row.welcome_email_sent,
+      invoiceEmailSent: row.invoice_email_sent,
+      invoiceEmailSentAt: row.invoice_email_sent_at,
+      expiresAt: row.expires_at,
+      createdAt: row.created_at,
+      paidAt: row.paid_at,
+      snapToken: canExposeSnap ? row.snap_token : "",
+      snapRedirectUrl: canExposeSnap ? row.snap_redirect_url : "",
+      snapScriptUrl: `${cfg.midtransSnapBase}/snap/snap.js`,
+      clientKey: cfg.midtransClientKey,
+      lmsLoginUrl: `${cfg.lmsUrl}/login`,
+      environmentMismatch: row.midtrans_env !== cfg.midtransEnv && row.status === "pending",
+    },
+    {
+      headers: {
+        "Cache-Control": "private, no-store",
+      },
+    }
+  );
+
+  // Persist ownership cookie when opened via valid ?t= link (e.g. from email on a new device)
+  if (hasStoredToken && authorized) {
+    attachOrderAuthCookie(req, res, row.id, row.access_token);
+  }
+
+  return res;
 }
