@@ -17,6 +17,8 @@ services:
         NEXT_PUBLIC_MARKETING_URL: ${NEXT_PUBLIC_MARKETING_URL:-https://kidomido.id}
         NEXT_PUBLIC_LMS_URL: ${NEXT_PUBLIC_LMS_URL:-https://learn.kidomido.id}
         NEXT_PUBLIC_META_PIXEL_ID: ${META_PIXEL_ID:-}
+        NEXT_PUBLIC_WHATSAPP_NUMBER: ${NEXT_PUBLIC_WHATSAPP_NUMBER:-6281236440576}
+        NEXT_PUBLIC_PROMO_END_ISO: ${NEXT_PUBLIC_PROMO_END_ISO:-}
     restart: unless-stopped
     mem_limit: 512m
     cpus: 1.0

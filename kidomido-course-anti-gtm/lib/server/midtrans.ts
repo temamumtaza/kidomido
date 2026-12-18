@@ -156,7 +156,9 @@ export async function createMidtransSnapTransaction(params: {
   }
 
   const enabledPaymentsMap: Record<string, string[] | undefined> = {
-    all: ["other_qris", "gopay", "shopeepay", "bca_va", "bni_va", "bri_va", "mandiri_va", "echannel", "permata_va", "cimb_va", "bsi_va"],
+    // Omitting enabled_payments lets Midtrans Snap display every active production method on G363883267
+    // (QRIS, GoPay, BCA/BNI/BRI/Mandiri echannel/BSI/CIMB/Permata VA) without invalid-channel 400 errors.
+    all: undefined,
     qris: ["other_qris", "gopay"],
     gopay: ["gopay"],
     va: ["bca_va", "bni_va", "bri_va", "echannel", "permata_va", "cimb_va", "bsi_va"],
@@ -220,6 +222,52 @@ export async function createMidtransSnapTransaction(params: {
   }
 
   return { token: json.token, redirectUrl: json.redirect_url };
+}
+
+export interface MidtransTransactionStatus {
+  status_code?: string;
+  order_id?: string;
+  merchant_id?: string;
+  gross_amount?: string;
+  currency?: string;
+  transaction_status?: string;
+  transaction_id?: string;
+  payment_type?: string;
+  fraud_status?: string;
+}
+
+/**
+ * Query Midtrans Core API v2 status endpoint directly as an authoritative
+ * fallback/reconciler alongside the webhook so buyers never wait if a webhook lags.
+ */
+export async function fetchMidtransTransactionStatus(
+  orderId: string
+): Promise<MidtransTransactionStatus | null> {
+  const cfg = getServerConfig();
+  if (!cfg.midtransServerKey || !orderId) return null;
+  try {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 6_000);
+    const res = await fetch(
+      `${cfg.midtransApiBase}/v2/${encodeURIComponent(orderId)}/status`,
+      {
+        method: "GET",
+        headers: {
+          Authorization: authHeader(cfg.midtransServerKey),
+          Accept: "application/json",
+        },
+        signal: controller.signal,
+        cache: "no-store",
+      }
+    );
+    clearTimeout(timer);
+    if (!res.ok) return null;
+    const json = (await res.json()) as MidtransTransactionStatus;
+    if (json.status_code === "404") return null;
+    return json;
+  } catch {
+    return null;
+  }
 }
 
 export interface MidtransNotificationPayload {

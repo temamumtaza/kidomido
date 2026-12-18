@@ -48,7 +48,6 @@ export const COURSE_TOOLS: CourseToolItem[] = [
     ageRange: "6–36 Bulan",
     category: "Makan & Gizi",
     status: "available",
-    freePreview: true,
     widgetKey: "kalkulator-susu",
   },
   {

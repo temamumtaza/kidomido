@@ -89,7 +89,6 @@ export const COURSE_MODULES: ModuleMeta[] = [
         subtitle: "Peta perjalanan belajar, disclaimer medis, dan pre-test singkat",
         durationRead: "5 menit",
         durationVideo: "3:03",
-        freePreview: true,
         video: {
           html: "/videos/l-0-0/index.html",
           mp4: "/videos/l-0-0.mp4",
@@ -119,7 +118,6 @@ export const COURSE_MODULES: ModuleMeta[] = [
         subtitle: "Definisi operasional GTM dan bedanya dengan fase food neophobia",
         durationRead: "7 menit",
         durationVideo: "3:35",
-        freePreview: true,
         video: {
           html: "/videos/l-1-1/index.html",
           mp4: "/videos/l-1-1.mp4",
@@ -163,7 +161,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
     title: "Membedah Akar Masalah",
     shortTitle: "Akar Penyebab GTM",
     description:
-      "Menelusuri akar penyebab GTM dengan tenang dan ringkas — dari rasa, tekstur, layar, suasana pengasuh, sinyal lapar & susu, hingga kondisi kesehatan yang sering menyamar jadi GTM.",
+      "Menelusuri akar penyebab GTM dengan tenang, mulai dari rasa, tekstur, layar, suasana pengasuh, sinyal lapar & susu, hingga kondisi kesehatan yang sering menyamar jadi GTM.",
     color: "teal",
     lessons: [
       {

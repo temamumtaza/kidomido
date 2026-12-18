@@ -11,6 +11,10 @@ import {
   X,
 } from "lucide-react";
 import { trackMetaPixel } from "./MetaPixel";
+import {
+  formatWhatsAppDisplay,
+  getWhatsAppSupportUrl,
+} from "@/lib/support";
 
 declare global {
   interface Window {
@@ -120,6 +124,15 @@ export function CheckoutModal({
   useEffect(() => {
     setPlan(initialPlan);
   }, [initialPlan]);
+
+  useEffect(() => {
+    if (!open) return;
+    const onKeyDown = (ev: KeyboardEvent) => {
+      if (ev.key === "Escape") onClose();
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [open, onClose]);
 
   useEffect(() => {
     if (!open) return;
@@ -428,11 +441,26 @@ export function CheckoutModal({
             </button>
           </div>
 
-          <div className="flex items-start gap-2 text-[11px] text-[#5B6B8F] leading-relaxed">
-            <ShieldCheck className="h-4 w-4 shrink-0 text-[#12977A] mt-0.5" aria-hidden="true" />
-            <span>
-              Pembayaran aman via <strong>Midtrans</strong> (QRIS, GoPay, VA BCA/BNI/BRI/Mandiri/BSI/CIMB/Permata). Begitu lunas, detail login &amp; password sementara otomatis terkirim ke email Bunda/Ayah.
-            </span>
+          <div className="space-y-2">
+            <div className="flex items-start gap-2 text-[11px] text-[#5B6B8F] leading-relaxed">
+              <ShieldCheck className="h-4 w-4 shrink-0 text-[#12977A] mt-0.5" aria-hidden="true" />
+              <span>
+                <strong>Garansi Kepuasan 7 Hari</strong> · Pembayaran aman via <strong>Midtrans</strong> (QRIS, GoPay, VA BCA/BNI/BRI/Mandiri/BSI/CIMB/Permata). Begitu lunas, detail login &amp; password sementara otomatis terkirim ke email Bunda/Ayah.
+              </span>
+            </div>
+            <p className="text-[11px] text-[#5B6B8F] text-center">
+              Butuh bantuan saat bayar?{" "}
+              <a
+                href={getWhatsAppSupportUrl(
+                  "Halo Admin Kidomido, saya butuh bantuan saat checkout Kursus Anti-GTM."
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-display font-bold text-[#0E7C64] hover:underline"
+              >
+                Chat WhatsApp Admin ({formatWhatsAppDisplay()})
+              </a>
+            </p>
           </div>
         </form>
       </div>

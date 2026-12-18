@@ -9,23 +9,16 @@ import {
   BookOpen,
   CheckCircle2,
   Lock,
-  PlayCircle,
   Sparkles,
 } from "lucide-react";
 import { CATALOG_COURSES, CatalogCourse } from "@/lib/catalog";
-import { getAllLessons } from "@/lib/curriculum";
 import { useCourse } from "./CourseContext";
 
 type FilterTab = "all" | "available" | "coming_soon";
 
 export function CourseCatalogSection() {
   const [filter, setFilter] = useState<FilterTab>("all");
-  const { state, hydrated, isCourseOwned, isWaitlisted, toggleWaitlist } =
-    useCourse();
-
-  const totalAntiGtmLessons = getAllLessons().length;
-  const doneAntiGtm = state.completedLessons.length;
-  const pctAntiGtm = Math.round((doneAntiGtm / totalAntiGtmLessons) * 100);
+  const { hydrated, isWaitlisted, toggleWaitlist } = useCourse();
 
   const filteredCourses = CATALOG_COURSES.filter((c) => {
     if (filter === "all") return true;
@@ -89,16 +82,13 @@ export function CourseCatalogSection() {
         </div>
       </div>
 
-      {/* Course Cards Grid */}
+      {/* Course Cards Grid: Pure LP Mode (no LMS ownership/progress state) */}
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {filteredCourses.map((course) => (
           <CourseCatalogCard
             key={course.slug}
             course={course}
-            owned={hydrated ? isCourseOwned(course.slug) : course.slug === "anti-gtm"}
             waitlisted={hydrated ? isWaitlisted(course.slug) : false}
-            progressPct={course.slug === "anti-gtm" ? pctAntiGtm : 0}
-            doneLessons={course.slug === "anti-gtm" ? doneAntiGtm : 0}
             onToggleWaitlist={() => toggleWaitlist(course.slug)}
           />
         ))}
@@ -109,17 +99,11 @@ export function CourseCatalogSection() {
 
 function CourseCatalogCard({
   course,
-  owned,
   waitlisted,
-  progressPct,
-  doneLessons,
   onToggleWaitlist,
 }: {
   course: CatalogCourse;
-  owned: boolean;
   waitlisted: boolean;
-  progressPct: number;
-  doneLessons: number;
   onToggleWaitlist: () => void;
 }) {
   const isAvailable = course.status === "available";
@@ -143,7 +127,7 @@ function CourseCatalogCard({
             {isAvailable ? (
               <span className="inline-flex items-center gap-1.5 rounded-full bg-[#12977A] px-3 py-1 font-display text-[11px] font-bold text-white">
                 <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-                {owned ? "Dimiliki · Aktif" : "Tersedia Sekarang"}
+                Tersedia Sekarang
               </span>
             ) : (
               <span className="inline-flex items-center gap-1.5 rounded-full bg-[#E8EBF2] px-3 py-1 font-display text-[11px] font-bold text-[#45557A]">
@@ -197,7 +181,7 @@ function CourseCatalogCard({
           </p>
 
           {/* Compact highlights */}
-          <ul className="space-y-1.5 mb-4">
+          <ul className="space-y-1.5 mb-2">
             {course.highlights.slice(0, 2).map((item) => (
               <li
                 key={item}
@@ -213,24 +197,6 @@ function CourseCatalogCard({
               </li>
             ))}
           </ul>
-
-          {/* Progress strip if available & owned */}
-          {isAvailable && owned && (
-            <div className="rounded-xl bg-[#F6F7F4] p-3 mb-2">
-              <div className="flex items-center justify-between font-display text-[11px] font-semibold mb-1">
-                <span className="text-[#4A546B]">Progres belajarmu</span>
-                <span className="tabular-nums text-[#0E7C64]">
-                  {doneLessons}/{course.lessonsCount} unit ({progressPct}%)
-                </span>
-              </div>
-              <div className="h-2 w-full overflow-hidden rounded-full bg-[#E7E5DD]">
-                <div
-                  className="h-full rounded-full bg-[#12977A] transition-all"
-                  style={{ width: `${progressPct}%` }}
-                />
-              </div>
-            </div>
-          )}
         </div>
       </div>
 
@@ -240,18 +206,14 @@ function CourseCatalogCard({
           <div>
             <div className="font-display text-base font-bold text-[#1A2744] tabular-nums">
               {isAvailable ? (
-                owned ? (
-                  <span className="text-[#0E7C64]">Akses Penuh Aktif</span>
-                ) : (
-                  <>
-                    {course.priceLabel}
-                    {course.originalPriceLabel && (
-                      <span className="ml-2 text-xs font-medium text-[#8A91A3] line-through">
-                        {course.originalPriceLabel}
-                      </span>
-                    )}
-                  </>
-                )
+                <>
+                  {course.priceLabel}
+                  {course.originalPriceLabel && (
+                    <span className="ml-2 text-xs font-medium text-[#8A91A3] line-through">
+                      {course.originalPriceLabel}
+                    </span>
+                  )}
+                </>
               ) : (
                 <span className="text-sm text-[#5B6B8F]">
                   {course.priceLabel}
@@ -268,29 +230,11 @@ function CourseCatalogCard({
           <div className="flex flex-col gap-2">
             <Link
               href={course.detailHref}
-              className="km-btn-primary inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl px-4 text-sm no-underline"
+              className="km-btn-primary inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-xl px-4 text-sm no-underline"
             >
-              {owned ? (
-                <>
-                  <PlayCircle className="h-4 w-4" aria-hidden="true" />
-                  <span>Buka Halaman Kelas</span>
-                </>
-              ) : (
-                <>
-                  <BookOpen className="h-4 w-4" aria-hidden="true" />
-                  <span>Lihat Detail & Beli Terpisah</span>
-                </>
-              )}
+              <BookOpen className="h-4 w-4" aria-hidden="true" />
+              <span>Lihat Detail &amp; Dapatkan Promo</span>
             </Link>
-            {course.previewHref && (
-              <Link
-                href={course.previewHref}
-                className="inline-flex min-h-[40px] w-full items-center justify-center gap-1.5 rounded-xl bg-[#F6F7F4] px-3 font-display text-xs font-semibold text-[#1A2744] hover:bg-[#D5F1E8] hover:text-[#0E7C64] transition-colors no-underline"
-              >
-                <span>{owned ? "Lanjut ke Ruang Belajar" : "Coba Preview Gratis (2 Unit)"}</span>
-                <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-              </Link>
-            )}
           </div>
         ) : (
           <div className="flex flex-col gap-2">

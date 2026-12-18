@@ -28,10 +28,10 @@ export async function generateMetadata({
   const { courseSlug } = await params;
   const course = getCourseBySlug(courseSlug);
   if (!course) {
-    return { title: "Kelas Tidak Ditemukan — Kidomido" };
+    return { title: "Kelas Tidak Ditemukan | Kidomido" };
   }
   return {
-    title: `${course.shortTitle} (Segera Hadir) — Kidomido Kelas Parenting`,
+    title: `${course.shortTitle} (Segera Hadir) | Kidomido Kelas Parenting`,
     description: course.description,
   };
 }
@@ -50,7 +50,7 @@ export default async function ComingSoonCoursePage({
 
   return (
     <div className="min-h-screen bg-[#F6F7F4]">
-      <CourseHeader />
+      <CourseHeader variant="landing-product" />
 
       {/* HERO SECTION */}
       <section className="relative overflow-hidden border-b border-[#E7E5DD] bg-white">
@@ -195,7 +195,7 @@ export default async function ComingSoonCoursePage({
               Sambil menunggu rilis, mulai dari Kursus Anti-GTM sekarang
             </h2>
             <p className="text-sm text-[#D5F1E8] max-w-xl mb-5">
-              21 unit belajar ringkas (11 video inti + 10 panduan interaktif), 6 alat praktik, 4 worksheet PDF A4, dan 106 referensi terverifikasi WHO/IDAI — tersedia Preview Gratis Lesson 0 & 1.1.
+              21 unit belajar ringkas (11 video inti + 10 panduan interaktif), 6 alat praktik, 4 worksheet PDF A4, dan 106 referensi terverifikasi WHO dan IDAI. Harga Rilis Perdana mulai Rp 109.000 dengan Garansi Kepuasan 7 Hari.
             </p>
             <div className="flex flex-wrap items-center gap-3">
               <Link

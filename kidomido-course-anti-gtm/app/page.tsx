@@ -15,11 +15,15 @@ import {
 import { CATALOG_COURSES } from "@/lib/catalog";
 import { CourseHeader } from "./components/course/CourseHeader";
 import { CourseCatalogSection } from "./components/course/CourseCatalogSection";
+import {
+  PromoAnnouncementBar,
+  WhatsAppHelpButton,
+} from "./components/course/LandingConversionKit";
 
 export const metadata = {
-  title: "Kidomido Kelas Parenting — Katalog Kursus Berbasis Sains",
+  title: "Kidomido Kelas Parenting | Katalog Kursus Parenting Ilmiah",
   description:
-    "Platform kelas parenting berbasis bukti ilmiah WHO, IDAI, AAP, dan AAPD. Beli terpisah per kelas sesuai fase tumbuh kembang si kecil — dimulai dari Kursus Anti-GTM.",
+    "Platform kelas parenting yang disusun dari pedoman resmi WHO, IDAI, AAP, dan AAPD. Beli terpisah per kelas sesuai fase tumbuh kembang si kecil, dimulai dari Kursus Anti-GTM.",
 };
 
 const PLATFORM_PILLARS = [
@@ -37,7 +41,7 @@ const PLATFORM_PILLARS = [
   },
   {
     title: "Alat praktik & PDF cetak",
-    body: "Bukan sekadar teori — tiap kelas dilengkapi alat interaktif di HP dan lembar kerja A4 yang bisa dibawa ke dokter.",
+    body: "Bukan sekadar teori. Setiap kelas dilengkapi alat interaktif di HP dan lembar kerja A4 yang bisa dibawa saat kontrol ke dokter.",
     Icon: ClipboardList,
     chip: "bg-[#FFF2C7] text-[#8A5F00]",
   },
@@ -69,8 +73,8 @@ const PLATFORM_FAQS = [
     a: "Saat ini Kursus Anti-GTM (21 unit belajar ringkas: 11 video inti + 10 panduan interaktif, 6 alat praktik, 4 worksheet PDF A4, dan 106 sumber ilmiah terverifikasi) sudah terbuka penuh. Lima kelas lainnya (MPASI Pertama, Tidur Nyenyak, Bicara Dini, Toilet Training, dan Emosi & Disiplin Positif) sedang dalam tahap kurasi dan dapat diikuti waitlist-nya.",
   },
   {
-    q: "Bisakah saya mencoba materi dulu sebelum membeli kelas?",
-    a: "Bisa. Pada setiap kelas yang sudah rilis, tersedia unit Preview Gratis (seperti Lesson 0 Trailer & Lesson 1.1 pada Kursus Anti-GTM) agar Bunda/Ayah bisa merasakan gaya belajar dan kedalaman materinya terlebih dahulu.",
+    q: "Bagaimana jika saya sudah membeli tapi merasa materinya belum cocok?",
+    a: "Tenang, Bunda dan Ayah dilindungi Garansi Kepuasan 7 Hari (100% uang kembali) sesuai syarat wajar di Kebijakan Pengembalian Dana, atau bisa tanya-tanya dulu ke Admin WhatsApp kami sebelum mendaftar.",
   },
   {
     q: "Apakah kelas di Kidomido menggantikan konsultasi dokter anak?",
@@ -86,9 +90,14 @@ export default function HomePage() {
 
   return (
     <div className="min-h-screen bg-[#F6F7F4]">
-      <CourseHeader />
+      <PromoAnnouncementBar
+        href="/kelas/anti-gtm#paket"
+        ctaLabel="Dapatkan Promo"
+        message="Promo Rilis Perdana Kursus Anti-GTM: Hemat s.d. 57% (Mulai Rp 109.000) · Garansi 7 Hari"
+      />
+      <CourseHeader variant="landing-main" />
 
-      {/* HERO SECTION — Multi-Course Platform */}
+      {/* HERO SECTION: Multi-Course Platform */}
       <section className="relative overflow-hidden border-b border-[#E7E5DD] bg-white">
         <div
           className="km-dots pointer-events-none absolute inset-0 opacity-50"
@@ -109,7 +118,7 @@ export default function HomePage() {
             </h1>
 
             <p className="text-base sm:text-lg text-[#4A546B] leading-relaxed mb-7 max-w-xl">
-              Tenang, Bunda dan Ayah — setiap fase tumbuh kembang ada petanya. Pilih kelas yang paling dibutuhkan hari ini tanpa langganan bulanan, dimulai dari kelas perdana kami: <strong>Kursus Anti-GTM</strong>.
+              Tenang, Bunda dan Ayah. Setiap fase tumbuh kembang ada panduannya. Pilih kelas yang paling dibutuhkan hari ini tanpa langganan bulanan, dimulai dari kelas perdana kami: <strong>Kursus Anti-GTM</strong>.
             </p>
 
             <div className="flex flex-wrap items-center gap-3.5 mb-7">
@@ -120,12 +129,12 @@ export default function HomePage() {
                 <span>Jelajahi Katalog Kelas</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </a>
-              <Link
-                href="/dashboard"
+              <a
+                href="#kenapa"
                 className="inline-flex min-h-[52px] items-center gap-2 rounded-[14px] border border-[#E7E5DD] bg-[#F6F7F4] px-6 font-display text-base font-semibold text-[#1A2744] hover:bg-[#E8EBF2] no-underline transition-colors"
               >
-                <span>Buka Kelasku</span>
-              </Link>
+                <span>Cara Kerja Kidomido</span>
+              </a>
             </div>
 
             <div className="flex flex-wrap items-center gap-5 text-xs sm:text-sm font-medium text-[#4A546B]">
@@ -139,7 +148,7 @@ export default function HomePage() {
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <CheckCircle2 className="h-4 w-4 text-[#12977A]" aria-hidden="true" />
-                Preview Gratis Sebelum Beli
+                Garansi Kepuasan 7 Hari
               </span>
             </div>
           </div>
@@ -200,13 +209,32 @@ export default function HomePage() {
                 </div>
               </div>
 
+              <div className="rounded-2xl bg-white p-3.5 shadow-xs mb-4 flex items-center justify-between gap-3 border border-[#EFEEE8]">
+                <div>
+                  <div className="text-[11px] font-display font-semibold text-[#5B6B8F]">
+                    Harga Rilis Perdana
+                  </div>
+                  <div className="flex items-baseline gap-2">
+                    <span className="font-display text-xl font-bold tabular-nums text-[#0E7C64]">
+                      Mulai Rp 109.000
+                    </span>
+                    <span className="text-xs text-[#8A91A3] line-through tabular-nums">
+                      Rp 249.000
+                    </span>
+                  </div>
+                </div>
+                <span className="shrink-0 rounded-full bg-[#FFE4E0] px-2.5 py-1 font-display text-[11px] font-bold text-[#C9332B]">
+                  Hemat 57%
+                </span>
+              </div>
+
               <div className="flex flex-col gap-2">
                 <Link
                   href="/kelas/anti-gtm"
-                  className="km-btn-primary inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-xl px-5 text-sm no-underline"
+                  className="km-btn-primary inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-xl px-5 text-sm no-underline"
                 >
                   <PlayCircle className="h-4 w-4" aria-hidden="true" />
-                  <span>Lihat Detail Kelas Anti-GTM</span>
+                  <span>Lihat Detail &amp; Dapatkan Promo Anti-GTM</span>
                 </Link>
                 <div className="flex items-center justify-center gap-1.5 text-[11px] text-[#5B6B8F] pt-1">
                   <Lock className="h-3 w-3" aria-hidden="true" />
@@ -243,7 +271,7 @@ export default function HomePage() {
       <CourseCatalogSection />
 
       {/* 4 PILLARS OF A LA CARTE MODEL */}
-      <section className="mx-auto max-w-6xl px-4 sm:px-6 pb-16">
+      <section id="kenapa" className="mx-auto max-w-6xl px-4 sm:px-6 pb-16">
         <div className="text-center max-w-2xl mx-auto mb-10">
           <span className="font-display text-xs font-semibold uppercase tracking-[0.14em] text-[#0E7C64]">
             KENAPA BELAJAR DI KIDOMIDO
@@ -304,22 +332,22 @@ export default function HomePage() {
             Siap mulai dari tantangan makan hari ini?
           </h2>
           <p className="text-sm sm:text-base text-[#D5F1E8] max-w-xl mx-auto mb-7">
-            Coba Preview Gratis Lesson 0 & Lesson 1.1 dari Kursus Anti-GTM sekarang, lalu daftarkan diri ke waitlist kelas berikutnya sesuai usia si kecil.
+            Dapatkan Harga Rilis Perdana Kursus Anti-GTM mulai{" "}
+            <strong className="text-[#FCBF10]">Rp 109.000</strong> (akses selamanya dengan Garansi Kepuasan 7 Hari), atau tanya tim admin kami lewat WhatsApp.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
             <Link
-              href="/kelas/anti-gtm"
+              href="/kelas/anti-gtm#paket"
               className="km-btn-primary inline-flex min-h-[52px] items-center gap-2 rounded-[14px] px-8 text-base no-underline"
             >
-              <span>Buka Kursus Anti-GTM</span>
+              <span>Dapatkan Promo Kursus Anti-GTM</span>
               <ArrowRight className="h-5 w-5" aria-hidden="true" />
             </Link>
-            <Link
-              href="/dashboard"
-              className="inline-flex min-h-[52px] items-center gap-2 rounded-[14px] border border-white/25 bg-white/10 px-6 font-display text-base font-semibold text-white hover:bg-white/20 transition-colors no-underline"
-            >
-              <span>Lihat Kelasku</span>
-            </Link>
+            <WhatsAppHelpButton
+              variant="dark"
+              label="Tanya Admin via WhatsApp"
+              message="Halo Admin Kidomido, saya ingin bertanya tentang kelas parenting Kidomido."
+            />
           </div>
         </div>
       </section>

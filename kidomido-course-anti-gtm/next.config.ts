@@ -24,17 +24,17 @@ const nextConfig: NextConfig = {
   async headers() {
     const csp = [
       "default-src 'self'",
-      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net https://app.midtrans.com https://app.sandbox.midtrans.com https://connect.facebook.net",
+      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net https://app.midtrans.com https://app.sandbox.midtrans.com https://*.midtrans.com https://connect.facebook.net",
       "style-src 'self' 'unsafe-inline'",
-      "img-src 'self' data: blob: https://www.facebook.com https://*.facebook.com",
+      "img-src 'self' data: blob: https://*.midtrans.com https://www.facebook.com https://*.facebook.com",
       "font-src 'self' data:",
-      "connect-src 'self' https://api.midtrans.com https://api.sandbox.midtrans.com https://app.midtrans.com https://app.sandbox.midtrans.com https://www.facebook.com https://connect.facebook.net",
-      "frame-src 'self' https://app.midtrans.com https://app.sandbox.midtrans.com",
+      "connect-src 'self' https://api.midtrans.com https://api.sandbox.midtrans.com https://app.midtrans.com https://app.sandbox.midtrans.com https://*.midtrans.com https://www.facebook.com https://connect.facebook.net",
+      "frame-src 'self' https://app.midtrans.com https://app.sandbox.midtrans.com https://*.midtrans.com",
       "frame-ancestors 'self'",
       "media-src 'self' blob: https:",
       "object-src 'none'",
       "base-uri 'self'",
-      "form-action 'self' https://app.midtrans.com https://app.sandbox.midtrans.com",
+      "form-action 'self' https://app.midtrans.com https://app.sandbox.midtrans.com https://*.midtrans.com",
     ].join("; ");
 
     return [

@@ -110,7 +110,7 @@ export default function DashboardPage() {
                           </div>
                           <h2 className="font-display text-xl sm:text-2xl font-bold leading-snug">
                             <Link
-                              href={course.detailHref}
+                              href={course.lmsHref ?? course.detailHref}
                               className="text-white hover:text-[#D5F1E8] no-underline transition-colors"
                             >
                               {course.shortTitle}
@@ -167,7 +167,7 @@ export default function DashboardPage() {
                     {/* Actions: Enter Detailed Course Home OR Resume Last Lesson */}
                     <div className="border-t border-[#EFEEE8] bg-white px-5 sm:px-6 py-4 flex flex-wrap items-center gap-2.5">
                       <Link
-                        href={course.detailHref}
+                        href={course.lmsHref ?? course.detailHref}
                         className="km-btn-primary inline-flex min-h-[46px] flex-1 items-center justify-center gap-2 rounded-xl px-5 text-sm no-underline"
                       >
                         <BookOpen className="h-4 w-4" aria-hidden="true" />
@@ -203,7 +203,7 @@ export default function DashboardPage() {
               Kelasku masih kosong
             </h2>
             <p className="text-sm text-[#4A546B] max-w-md mx-auto mb-6 leading-relaxed">
-              Setiap kelas di Kidomido dibeli terpisah sesuai kebutuhan usia si kecil. Jelajahi katalog kelas kami atau coba Preview Gratis Lesson 0 & 1.1 dari Kursus Anti-GTM terlebih dulu.
+              Setiap kelas di Kidomido dibeli terpisah sesuai kebutuhan usia si kecil. Masuk dengan email pembelian Anda atau lihat detail Kursus Anti-GTM terlebih dulu.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3">
               {!authUser && (

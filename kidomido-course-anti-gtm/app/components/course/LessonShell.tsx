@@ -245,7 +245,7 @@ export function LessonShell({
                 {antiGtmOwned ? "Kelasku" : "Katalog Kelas"}
               </Link>
               <span>/</span>
-              <Link href="/kelas/anti-gtm" className="hover:text-[#1A2744] no-underline">
+              <Link href="/belajar/anti-gtm" className="hover:text-[#1A2744] no-underline">
                 Kursus Anti-GTM
               </Link>
               <span>/</span>
@@ -348,13 +348,6 @@ export function LessonShell({
                   >
                     <span>Sudah Beli? Masuk</span>
                   </a>
-                  <Link
-                    href="/kelas/anti-gtm/modul-01/apa-itu-gtm"
-                    className="inline-flex min-h-[48px] items-center gap-2 rounded-[14px] border border-white/25 bg-white/10 px-5 font-display text-sm font-semibold text-white hover:bg-white/20 no-underline transition-colors"
-                  >
-                    <PlayCircle className="h-4 w-4" aria-hidden="true" />
-                    <span>Preview Gratis (1.1)</span>
-                  </Link>
                 </div>
               </div>
             )}

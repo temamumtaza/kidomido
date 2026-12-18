@@ -167,7 +167,7 @@ function ResetPasswordForm() {
 export default function ResetPasswordPage() {
   return (
     <div className="min-h-screen bg-[#F6F7F4] text-[#1A2744]">
-      <CourseHeader />
+      <CourseHeader variant="auth" />
       <main className="mx-auto max-w-md px-4 sm:px-6 py-12">
         <div className="rounded-3xl border border-[#E7E5DD] bg-white p-6 sm:p-8 shadow-sm">
           <div className="flex items-center gap-3 mb-5">

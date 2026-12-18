@@ -19,6 +19,7 @@ export interface CatalogCourse {
   originalPriceLabel?: string;
   accessModel: string;
   detailHref: string;
+  lmsHref?: string;
   previewHref?: string;
   releaseNote?: string;
   highlights: string[];
@@ -37,7 +38,7 @@ export const CATALOG_COURSES: CatalogCourse[] = [
     shortTitle: "Kursus Anti-GTM",
     subtitle: "Dari akar medis & non-medis hingga praktik meja makan tanpa paksaan",
     description:
-      "Panduan terpadu berbasis 106 sumber ilmiah WHO, IDAI, AAP, ESPGHAN, & AAPD untuk membantu Bunda/Ayah mengurai penyebab GTM, menata jadwal & tekstur, mempraktikkan sDOR, hingga mengenali Red Flags sejak dini.",
+      "Panduan lengkap yang disusun dari 106 sumber ilmiah WHO, IDAI, AAP, ESPGHAN, dan AAPD untuk membantu Bunda dan Ayah memahami penyebab GTM, menata jadwal dan tekstur, mempraktikkan sDOR, hingga mengenali Red Flags sejak dini.",
     category: "Makan & Gizi",
     ageRange: "6–36 Bulan",
     status: "available",
@@ -51,7 +52,7 @@ export const CATALOG_COURSES: CatalogCourse[] = [
     originalPriceLabel: "Rp 249.000",
     accessModel: "Beli terpisah · Akses selamanya",
     detailHref: "/kelas/anti-gtm",
-    previewHref: "/kelas/anti-gtm/modul-00/trailer-cara-belajar",
+    lmsHref: "/belajar/anti-gtm",
     highlights: [
       "5 Modul inti + Trailer & Rencana Aksi 14 Hari (21 unit ringkas: 11 video inti + 10 panduan interaktif)",
       "6 alat interaktif (Food Journal, mBSFS-C, Kalkulator Susu/MPASI, Jadwal, Food Chaining, Red Flag Checker)",
@@ -143,7 +144,7 @@ export const CATALOG_COURSES: CatalogCourse[] = [
     shortTitle: "Tidur Nyenyak",
     subtitle: "Pahami biologi tidur bayi-batita, safe sleep, dan rutinitas tidur lembut",
     description:
-      "Membantu Bunda/Ayah menata jam tidur siang dan malam secara realistis sesuai perkembangan otak si kecil — tanpa metode keras yang mengabaikan kebutuhan kelekatan anak.",
+      "Membantu Bunda dan Ayah menata jam tidur siang dan malam secara realistis sesuai perkembangan otak si kecil, tanpa metode keras yang mengabaikan kebutuhan kelekatan anak.",
     category: "Tidur & Rutinitas",
     ageRange: "0–24 Bulan",
     status: "coming_soon",
@@ -258,7 +259,7 @@ export const CATALOG_COURSES: CatalogCourse[] = [
     detailHref: "/kelas/toilet-training",
     releaseNote: "Dalam tahap perencanaan silabus",
     highlights: [
-      "Checklist kesiapan 3 dimensi (fisik, kognitif, emosional) — bukan patokan usia kaku",
+      "Checklist kesiapan 3 dimensi (fisik, kognitif, emosional), bukan patokan usia kaku",
       "Ergonomi duduk di toilet (footrest) agar BAB lancar tanpa mengejan keras",
       "Pencegahan stool withholding & regresi pasca-kecelakaan mengompol",
       "Panduan menyamakan bahasa dan respons netral antar pengasuh di rumah",
@@ -293,7 +294,7 @@ export const CATALOG_COURSES: CatalogCourse[] = [
     shortTitle: "Emosi & Disiplin Positif",
     subtitle: "Pahami perkembangan otak emosi balita, co-regulation, dan batas tegas tanpa teriak",
     description:
-      "Membekali Bunda/Ayah kerangka konkret menghadapi ledakan emosi balita di rumah maupun tempat umum — tetap berempati namun konsisten menjaga aturan yang jelas.",
+      "Membekali Bunda dan Ayah kerangka konkret menghadapi ledakan emosi balita di rumah maupun tempat umum, tetap berempati namun konsisten menjaga aturan yang jelas.",
     category: "Emosi & Perilaku",
     ageRange: "1–5 Tahun",
     status: "coming_soon",

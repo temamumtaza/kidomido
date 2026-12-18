@@ -13,6 +13,7 @@ const LMS_ONLY_PATHS = [
   "/lupa-password",
   "/reset-password",
   "/dashboard",
+  "/belajar",
   "/alat",
   "/sertifikat",
   "/kelas/anti-gtm/alat",
@@ -88,9 +89,22 @@ export function middleware(req: NextRequest) {
   if (isLmsHost(hostNoPort)) {
     requestHeaders.set("x-km-surface", "lms");
 
-    // Root of learn.kidomido.id -> /dashboard (which redirects to /login if unauthenticated)
+    // Root of learn.kidomido.id -> /dashboard
     if (pathname === "/") {
       return NextResponse.redirect(new URL("/dashboard", req.url), 307);
+    }
+
+    // Legacy /kelas/anti-gtm on learn.kidomido.id -> /belajar/anti-gtm
+    if (pathname === "/kelas/anti-gtm") {
+      return NextResponse.redirect(new URL("/belajar/anti-gtm", req.url), 307);
+    }
+
+    // Other product landing pages (/kelas/mpasi-pertama, etc.) belong on kidomido.id
+    if (
+      pathname.startsWith("/kelas/") &&
+      !pathname.startsWith("/kelas/anti-gtm/")
+    ) {
+      return NextResponse.redirect(`${MARKETING_BASE_URL}${pathname}${search}`, 307);
     }
 
     // Redirect checkout/legal/coming-soon sales pages cleanly to kidomido.id

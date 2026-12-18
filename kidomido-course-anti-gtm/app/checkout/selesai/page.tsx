@@ -189,7 +189,7 @@ function CheckoutSuccessContent() {
 export default function CheckoutSelesaiPage() {
   return (
     <div className="min-h-screen bg-[#F6F7F4] text-[#1A2744]">
-      <CourseHeader />
+      <CourseHeader variant="landing-main" />
       <main className="mx-auto max-w-xl px-4 sm:px-6 py-12">
         <Suspense
           fallback={

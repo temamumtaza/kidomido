@@ -31,7 +31,7 @@ export default function SourcesPage() {
           </Link>
           <span>/</span>
           <Link
-            href="/kelas/anti-gtm"
+            href="/belajar/anti-gtm"
             className="hover:text-[#1A2744] no-underline"
           >
             Kursus Anti-GTM
