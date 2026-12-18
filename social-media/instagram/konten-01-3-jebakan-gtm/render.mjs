@@ -201,7 +201,7 @@ function renderCover() {
         <img src="${LOGO_URL}" alt="Kidomido" />
         <div class="lockup-text">
           <div class="lockup-name">Kidomido</div>
-          <div class="lockup-tag" style="color:#12977A;">KELAS PARENTING</div>
+          <div class="lockup-tag" style="color:#12977A;">TEMAN PARENTING</div>
         </div>
       </div>
       <div class="display" style="border:2px solid #FF5757; background:rgba(255,87,87,0.10); color:#FF5757; font-weight:600; font-size:23px; letter-spacing:0.1em; padding:11px 24px; border-radius:999px;">
@@ -355,7 +355,7 @@ function renderCtaSlide() {
         <img src="${LOGO_URL}" alt="Kidomido" />
         <div class="lockup-text">
           <div class="lockup-name">Kidomido</div>
-          <div class="lockup-tag" style="color:#D5F1E8;">KELAS PARENTING</div>
+          <div class="lockup-tag" style="color:#D5F1E8;">TEMAN PARENTING</div>
         </div>
       </div>
       <div class="display" style="background:rgba(15,26,48,0.22); color:#FFFFFF; font-weight:600; font-size:21px; letter-spacing:0.11em; padding:10px 22px; border-radius:999px;">

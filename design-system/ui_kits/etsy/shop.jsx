@@ -11,7 +11,7 @@ function ShopBanner() {
       <div style={{ position: 'absolute', left: 80, top: '50%', transform: 'translateY(-50%)' }}>
         <ELockup dark scale={1.25} />
         <div style={{ fontFamily: K.body, fontSize: 27, color: 'rgba(255,255,255,.78)', marginTop: 26, maxWidth: 640, lineHeight: 1.4 }}>
-          Kelas parenting untuk Bunda <span style={{ color: K.blue, fontWeight: 600 }}>belajar</span>, <span style={{ color: K.teal, fontWeight: 600 }}>praktik</span> &amp; <span style={{ color: K.coral, fontWeight: 600 }}>tumbuh bareng</span> si kecil.
+          Teman parenting untuk Bunda <span style={{ color: K.blue, fontWeight: 600 }}>belajar</span>, <span style={{ color: K.teal, fontWeight: 600 }}>praktik</span> &amp; <span style={{ color: K.coral, fontWeight: 600 }}>tumbuh bareng</span> si kecil.
         </div>
         <div style={{ marginTop: 24 }}><InstantBadge scale={0.9} light /></div>
       </div>

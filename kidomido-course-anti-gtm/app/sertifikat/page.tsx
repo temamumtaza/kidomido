@@ -94,7 +94,7 @@ export default function CertificatePage() {
                       Kidomido
                     </div>
                     <div className="font-display text-[10px] font-semibold uppercase tracking-[0.2em] text-[#5B6B8F] mt-0.5">
-                      KELAS PARENTING
+                      TEMAN PARENTING
                     </div>
                   </div>
                 </div>
@@ -131,7 +131,7 @@ export default function CertificatePage() {
                     <div className="font-display font-bold text-[#1A2744]">
                       Tim Kurikulum Kidomido
                     </div>
-                    <div>Kelas Parenting Anti-GTM</div>
+                    <div>Teman Parenting · Kursus Anti-GTM</div>
                   </div>
                 </div>
               </div>

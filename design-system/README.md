@@ -21,7 +21,7 @@ Some classes also get a **dedicated landing page for Meta ads**; that page follo
 structure as the in-app course page (see *Mobile & PWA* in the brand guidelines).
 The learner app is **mobile-first and ships as a PWA**.
 
-Handle **@kidomido** · domain **kidomido.id** (placeholder) · tagline lockup **KELAS PARENTING**.
+Handle **@kidomido** · domain **kidomido.id** (placeholder) · tagline lockup **TEMAN PARENTING**.
 
 > **No mascot.** Kidomido deliberately has no character. The identity is carried by the
 > **K lettermark** (a red K circled by a yellow orbit and star), the Fredoka wordmark, and a family of
@@ -41,7 +41,7 @@ guys"). Documentation inside this system stays in English.
 - **Person:** Speak to "Bunda", refer to the child as "si kecil". The brand is "kami" / "Kidomido".
 - **Tone:** Friendly & warm · clear & simple · encouraging · empowering. A calm friend who happens
   to know the science (WHO, IDAI) — never a lecturing expert, never fear-based.
-- **Casing:** Sentence case. Caps only for eyebrows and the `KELAS PARENTING` tagline.
+- **Casing:** Sentence case. Caps only for eyebrows and the `TEMAN PARENTING` tagline.
 - **Sentence style:** Short, plain, benefit-first ("Si kecil lahap tanpa drama").
 - **Emphasis device:** colour **2–3 verbs** with brand colours — e.g. "Bantu Bunda **belajar**
   (blue), **praktik** (teal), dan **tumbuh bareng** (coral)."
@@ -103,7 +103,7 @@ scale .97 on press; a little confetti for wins.
   never recolour, redraw, drop the star or add gradients. The UI palette reuses the same red and yellow.
 - **Lockups** — vertical (`logo-primary.png`), horizontal (`logo-horizontal.png`,
   `logo-horizontal-dark.png`), icon (`logo-icon.png`, 1024px transparent). On screen, build lockups
-  from the K mark + live Fredoka "Kidomido" wordmark + wide-tracked `KELAS PARENTING` tagline.
+  from the K mark + live Fredoka "Kidomido" wordmark + wide-tracked `TEMAN PARENTING` tagline.
 - Clear space = ½ K height. Minimum: vertical 120px, horizontal 160px, icon 32px.
 
 ---

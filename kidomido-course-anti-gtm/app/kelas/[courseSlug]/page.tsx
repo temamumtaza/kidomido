@@ -31,7 +31,7 @@ export async function generateMetadata({
     return { title: "Kelas Tidak Ditemukan | Kidomido" };
   }
   return {
-    title: `${course.shortTitle} (Segera Hadir) | Kidomido Kelas Parenting`,
+    title: `${course.shortTitle} (Segera Hadir) | Kidomido Teman Parenting`,
     description: course.description,
   };
 }

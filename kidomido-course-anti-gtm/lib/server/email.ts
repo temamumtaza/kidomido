@@ -109,7 +109,7 @@ export async function sendPaymentInvoiceEmail(params: {
       Atau salin tautan ini ke browser: <a href="${params.invoiceUrl}" style="color:#0E7C64;">${params.invoiceUrl}</a>
     </p>
     `,
-    "Email tagihan otomatis dari Kidomido Kelas Parenting. Jika Bunda dan Ayah sudah menyelesaikan pembayaran, klik tombol di atas untuk melihat konfirmasi status terbaru."
+    "Email tagihan otomatis dari Kidomido Teman Parenting. Jika Bunda dan Ayah sudah menyelesaikan pembayaran, klik tombol di atas untuk melihat konfirmasi status terbaru."
   );
 
   const text = [
@@ -133,7 +133,7 @@ export async function sendPaymentInvoiceEmail(params: {
 
   try {
     await getTransporter().sendMail({
-      from: `Kidomido Kelas Parenting <${cfg.smtpFrom}>`,
+      from: `Kidomido Teman Parenting <${cfg.smtpFrom}>`,
       to: params.to,
       subject,
       html,
@@ -158,7 +158,7 @@ function wrapEmailHtml(title: string, bodyHtml: string, footerNote: string): str
   <div style="max-width:560px;margin:0 auto;background:#FFFFFF;border:1px solid #E7E5DD;border-radius:20px;overflow:hidden;">
     <div style="background:#1A2744;padding:22px 28px;">
       <div style="font-size:20px;font-weight:700;color:#FFFFFF;letter-spacing:-0.01em;">Kidomido</div>
-      <div style="font-size:11px;font-weight:600;color:#D5F1E8;letter-spacing:0.14em;text-transform:uppercase;margin-top:2px;">KELAS PARENTING</div>
+      <div style="font-size:11px;font-weight:600;color:#D5F1E8;letter-spacing:0.14em;text-transform:uppercase;margin-top:2px;">TEMAN PARENTING</div>
     </div>
     <div style="padding:28px;">
       ${bodyHtml}
@@ -221,7 +221,7 @@ export async function sendPurchaseWelcomeEmail(params: {
       Atau salin tautan ini ke browser: <a href="${params.lmsLoginUrl}" style="color:#0E7C64;">${params.lmsLoginUrl}</a>
     </p>
     `,
-    "Email otomatis dari Kidomido Kelas Parenting sebagai konfirmasi aktivasi akses kelas. Jika Bunda dan Ayah butuh bantuan masuk akun, hubungi Admin Kidomido melalui halaman Kontak."
+    "Email otomatis dari Kidomido Teman Parenting sebagai konfirmasi aktivasi akses kelas. Jika Bunda dan Ayah butuh bantuan masuk akun, hubungi Admin Kidomido melalui halaman Kontak."
   );
 
   const text = [
@@ -240,7 +240,7 @@ export async function sendPurchaseWelcomeEmail(params: {
 
   try {
     await getTransporter().sendMail({
-      from: `Kidomido Kelas Parenting <${cfg.smtpFrom}>`,
+      from: `Kidomido Teman Parenting <${cfg.smtpFrom}>`,
       to: params.to,
       subject,
       html,
@@ -281,7 +281,7 @@ export async function sendPasswordResetEmail(params: {
       Atau salin tautan ini ke browser: <a href="${params.resetUrl}" style="color:#0E7C64;">${params.resetUrl}</a>
     </p>
     `,
-    "Email otomatis dari Kidomido Kelas Parenting. Jika Bunda dan Ayah tidak meminta atur ulang password, silakan abaikan email ini."
+    "Email otomatis dari Kidomido Teman Parenting. Jika Bunda dan Ayah tidak meminta atur ulang password, silakan abaikan email ini."
   );
 
   const text = [
@@ -298,7 +298,7 @@ export async function sendPasswordResetEmail(params: {
 
   try {
     await getTransporter().sendMail({
-      from: `Kidomido Kelas Parenting <${cfg.smtpFrom}>`,
+      from: `Kidomido Teman Parenting <${cfg.smtpFrom}>`,
       to: params.to,
       subject,
       html,

@@ -55,7 +55,7 @@ function ShopBanner() {
       maxWidth: 640,
       lineHeight: 1.4
     }
-  }, "Kelas parenting untuk Bunda ", /*#__PURE__*/React.createElement("span", {
+  }, "Teman parenting untuk Bunda ", /*#__PURE__*/React.createElement("span", {
     style: {
       color: K.blue,
       fontWeight: 600

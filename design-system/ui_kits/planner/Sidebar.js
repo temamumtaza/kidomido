@@ -66,7 +66,7 @@ function Sidebar({
       letterSpacing: '.2em',
       color: K.teal
     }
-  }, "KELAS PARENTING"))), /*#__PURE__*/React.createElement("nav", {
+  }, "TEMAN PARENTING"))), /*#__PURE__*/React.createElement("nav", {
     style: {
       display: 'flex',
       flexDirection: 'column',

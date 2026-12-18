@@ -21,7 +21,7 @@ missing, extend the closest existing component instead of inventing a new look.
 | Icons | Lucide, 2px stroke, inside a 100-tint circle chip when decorative. No emoji. |
 | Copy | Indonesian, to "Bunda", child = "si kecil". Sentence case. Prices `Rp149rb`. Never fear-based. |
 | Mobile | Design at 390×844, check 360/430. Tap targets ≥ 44px, sticky CTA at the bottom, bottom nav ≤ 5. |
-| Logo | `assets/logo-mark.svg` + live Fredoka "Kidomido" + `KELAS PARENTING`. Never recolour; on red fields put it on a white plate. |
+| Logo | `assets/logo-mark.svg` + live Fredoka "Kidomido" + `TEMAN PARENTING`. Never recolour; on red fields put it on a white plate. |
 | Motion | 150–250ms, `cubic-bezier(.2,.8,.2,1)`; press = scale .97. |
 
 ### Shared JS primitives — `ui_kits/*/lib.jsx` (identical copy in every kit)
@@ -41,7 +41,7 @@ missing, extend the closest existing component instead of inventing a new look.
 | `.btn` + `.btn-primary` / `-secondary` / `-promo` / `-ghost`, `.btn-row` | `brand-guidelines/guidelines.css` | Static HTML buttons. |
 | `.badge` + `.b-success` / `-info` / `-promo` / `-warn` / `-neutral` | guidelines.css | Status pills. |
 | `.icon-chip` + `.ic-teal` / `-blue` / `-coral` / `-yellow` | guidelines.css | 56px tinted circle for a Lucide icon. |
-| `.kdm-logo` (+ `.v` vertical, `.dark`, `.icon`), `--ksz` | guidelines.css, `etsy-kit/banner.css` | Live logo lockup: `<span class="kdm-logo" style="--ksz:64px"><img class="kdm-icon" src="assets/logo-mark.svg"><span class="kdm-word"><span class="kdm-name">Kidomido</span><span class="kdm-tag">Kelas Parenting</span></span></span>` |
+| `.kdm-logo` (+ `.v` vertical, `.dark`, `.icon`), `--ksz` | guidelines.css, `etsy-kit/banner.css` | Live logo lockup: `<span class="kdm-logo" style="--ksz:64px"><img class="kdm-icon" src="assets/logo-mark.svg"><span class="kdm-word"><span class="kdm-name">Kidomido</span><span class="kdm-tag">Teman Parenting</span></span></span>` |
 | `.card`, `.callout(.teal/.yellow)`, `.dd` (do/don't), `.tbl` | guidelines.css | Document layout pieces. |
 
 ---

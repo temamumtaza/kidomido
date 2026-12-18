@@ -9,7 +9,7 @@ function Lockup({ dark, scale = 1 }) {
       <img src="../../assets/logo-mark.svg" alt="" style={{ height: 64 * scale, width: 64 * scale }} />
       <div style={{ lineHeight: 1 }}>
         <div style={{ fontFamily: K.display, fontWeight: 600, fontSize: 32 * scale, color: dark ? '#fff' : K.navy }}>Kidomido</div>
-        <div style={{ fontFamily: K.display, fontWeight: 600, fontSize: 11 * scale, letterSpacing: '.2em', color: K.teal, marginTop: 4 * scale }}>KELAS PARENTING</div>
+        <div style={{ fontFamily: K.display, fontWeight: 600, fontSize: 11 * scale, letterSpacing: '.2em', color: K.teal, marginTop: 4 * scale }}>TEMAN PARENTING</div>
       </div>
     </div>
   );
@@ -47,7 +47,7 @@ function PromoPost() {
         <div style={{ fontFamily: K.display, fontWeight: 700, fontSize: 150, color: '#fff', lineHeight: .95 }}>
           HEMAT <span style={{ color: K.coral }}>50%</span>
         </div>
-        <div style={{ fontFamily: K.display, fontWeight: 600, fontSize: 46, color: '#fff', marginTop: 10 }}>semua kelas parenting</div>
+        <div style={{ fontFamily: K.display, fontWeight: 600, fontSize: 46, color: '#fff', marginTop: 10 }}>semua teman parenting</div>
         <div style={{ display: 'flex', alignItems: 'baseline', gap: 22, marginTop: 30 }}>
           <span style={{ fontFamily: K.display, fontWeight: 700, fontSize: 80, color: K.teal }}>Rp149rb</span>
           <span style={{ fontFamily: K.body, fontSize: 44, color: 'rgba(255,255,255,.4)', textDecoration: 'line-through' }}>Rp298rb</span>

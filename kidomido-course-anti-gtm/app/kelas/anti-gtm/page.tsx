@@ -8,7 +8,7 @@ import { AntiGtmCourseDetailClient } from "./AntiGtmAccessBox";
 export const dynamic = "force-dynamic";
 
 export const metadata = {
-  title: "Kursus Anti-GTM | Kidomido Kelas Parenting",
+  title: "Kursus Anti-GTM | Kidomido Teman Parenting",
   description:
     "Akhiri drama GTM dan pahami penyebab si kecil susah makan tanpa suap paksa. 5 modul, 21 unit (11 video inti + 10 panduan interaktif), 6 alat praktik, 4 worksheet PDF A4, dan 106 sumber ilmiah WHO dan IDAI. Harga perdana mulai Rp 109.000 dengan Garansi 7 Hari.",
 };
@@ -27,7 +27,7 @@ export default async function AntiGtmSalesLandingPage() {
       <AntiGtmCourseDetailClient surface="marketing" livePricing={livePricing} />
       <footer className="border-t border-[#E7E5DD] bg-white pt-8 pb-24 sm:pb-20 text-center text-xs text-[#4A546B] px-4">
         <p className="font-display font-semibold text-[#1A2744] mb-1">
-          Kidomido · Kelas Parenting Ilmiah (@kidomido.id)
+          Kidomido · Teman Parenting Ilmiah (@kidomido.id)
         </p>
         <p className="mb-3 max-w-xl mx-auto">
           Konten ini disusun untuk tujuan edukasi orang tua dan bukan pengganti pemeriksaan medis langsung oleh dokter spesialis anak.

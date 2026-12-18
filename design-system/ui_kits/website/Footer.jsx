@@ -15,7 +15,7 @@ function Footer() {
             <img src="../../assets/logo-mark.svg" alt="Kidomido" style={{ width: 40, height: 40 }} />
             <div style={{ lineHeight: 1 }}>
               <div style={{ fontFamily: K.display, fontWeight: 700, fontSize: 19, color: K.navy }}>Kidomido</div>
-              <div style={{ fontFamily: K.display, fontWeight: 600, fontSize: 8.5, letterSpacing: '.22em', color: K.teal }}>KELAS PARENTING</div>
+              <div style={{ fontFamily: K.display, fontWeight: 600, fontSize: 8.5, letterSpacing: '.22em', color: K.teal }}>TEMAN PARENTING</div>
             </div>
           </div>
           <p style={{ fontFamily: K.body, fontSize: 13.5, color: K.fg2, lineHeight: 1.55, maxWidth: 280, margin: '0 0 16px' }}>

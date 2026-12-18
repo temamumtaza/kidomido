@@ -478,7 +478,7 @@ function renderHeader({ pillText, pillClass = "pill-teal", title, subtitle }) {
       <img src="${LOGO_URL}" alt="Logo Kidomido" class="brand-logo" />
       <div class="brand-wordmark">
         <span class="brand-name">Kidomido</span>
-        <span class="brand-sub">KELAS PARENTING</span>
+        <span class="brand-sub">TEMAN PARENTING</span>
       </div>
     </div>
     <div class="header-title-wrap">

@@ -1,6 +1,6 @@
 # Kidomido: Handover Prompt untuk Deployment Agent (Landing Page, LMS, Midtrans, Meta Ads & Coolify)
 
-Dokumen ini adalah **prompt serah-terima siap copy-paste** untuk **Deployment / Backend / DevOps Agent** yang bertanggung jawab men-deploy ekosistem web **Kidomido Kelas Parenting** ke produksi pada:
+Dokumen ini adalah **prompt serah-terima siap copy-paste** untuk **Deployment / Backend / DevOps Agent** yang bertanggung jawab men-deploy ekosistem web **Kidomido Teman Parenting** ke produksi pada:
 - **Landing Page Utama & Landing Page Produk:** `https://kidomido.id`
 - **Member Area / LMS:** `https://learn.kidomido.id`
 - **Infrastruktur:** VPS via **Coolify**
@@ -16,7 +16,7 @@ Dokumen ini adalah **prompt serah-terima siap copy-paste** untuk **Deployment / 
 # HANDOVER BRIEF: DEPLOYMENT PRODUKSI KIDOMIDO (LANDING PAGE + LMS + MIDTRANS + META ADS + COOLIFY)
 
 ## 0. PERAN & MISI KAMU
-Kamu adalah **Deployment, Backend, Payment & Growth Tracking Engineer** untuk **Kidomido Kelas Parenting**.
+Kamu adalah **Deployment, Backend, Payment & Growth Tracking Engineer** untuk **Kidomido Teman Parenting**.
 Tugasmu men-deploy aplikasi web yang SUDAH SELESAI desain & kontennya ke produksi melalui **VPS Coolify**, memisahkan domain marketing (`kidomido.id` + landing page spesifik per produk) dan domain LMS member (`learn.kidomido.id`), serta mengintegrasikan **Auth/Session + Database sinkronisasi progres + Midtrans Checkout/Webhook + Meta Ads (Pixel & Conversions API / CAPI)**.
 
 Kamu memiliki akses ke **Midtrans**, **Meta Ads / Business Manager**, **DNS domain `kidomido.id`**, dan **VPS Coolify**.

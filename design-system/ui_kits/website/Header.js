@@ -61,7 +61,7 @@ function Header({
       letterSpacing: '.22em',
       color: K.teal
     }
-  }, "KELAS PARENTING"))), /*#__PURE__*/React.createElement("nav", {
+  }, "TEMAN PARENTING"))), /*#__PURE__*/React.createElement("nav", {
     style: {
       display: 'flex',
       gap: 4,

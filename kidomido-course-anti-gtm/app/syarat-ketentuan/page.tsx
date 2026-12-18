@@ -4,7 +4,7 @@ import { ArrowLeft, FileText } from "lucide-react";
 import { CourseHeader } from "@/app/components/course/CourseHeader";
 
 export const metadata = {
-  title: "Syarat & Ketentuan | Kidomido Kelas Parenting",
+  title: "Syarat & Ketentuan | Kidomido Teman Parenting",
 };
 
 export default function SyaratKetentuanPage() {

@@ -1093,7 +1093,7 @@ function CoverBanner() {
       color: '#fff',
       lineHeight: 1.04
     }
-  }, "Kelas parenting yang bikin tenang."), /*#__PURE__*/React.createElement("div", {
+  }, "Teman parenting yang bikin tenang."), /*#__PURE__*/React.createElement("div", {
     style: {
       fontFamily: K.body,
       fontSize: 30,

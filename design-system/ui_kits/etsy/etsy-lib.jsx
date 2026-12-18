@@ -10,7 +10,7 @@ function ELockup({ dark, scale = 1 }) {
       <img src={ASSET + 'logo-mark.svg'} alt="" style={{ height: 72 * scale, width: 72 * scale }} />
       <div style={{ lineHeight: 1 }}>
         <div style={{ fontFamily: K.display, fontWeight: 600, fontSize: 36 * scale, color: dark ? '#fff' : K.navy }}>Kidomido</div>
-        <div style={{ fontFamily: K.display, fontWeight: 600, fontSize: 12.5 * scale, letterSpacing: '.22em', color: K.teal, marginTop: 5 * scale }}>KELAS PARENTING</div>
+        <div style={{ fontFamily: K.display, fontWeight: 600, fontSize: 12.5 * scale, letterSpacing: '.22em', color: K.teal, marginTop: 5 * scale }}>TEMAN PARENTING</div>
       </div>
     </div>
   );

@@ -41,7 +41,7 @@ function ELockup({
       color: K.teal,
       marginTop: 5 * scale
     }
-  }, "KELAS PARENTING")));
+  }, "TEMAN PARENTING")));
 }
 
 // The single most important Etsy signal for a digital product.

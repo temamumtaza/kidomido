@@ -17,7 +17,7 @@ function Header({ onNav, cartCount, onCart }) {
           <img src="../../assets/logo-mark.svg" alt="Kidomido" style={{ width: 40, height: 40 }} />
           <div style={{ lineHeight: 1 }}>
             <div style={{ fontFamily: K.display, fontWeight: 800, fontSize: 19, color: K.navy }}>Kidomido</div>
-            <div style={{ fontFamily: K.display, fontWeight: 600, fontSize: 8.5, letterSpacing: '.22em', color: K.teal }}>KELAS PARENTING</div>
+            <div style={{ fontFamily: K.display, fontWeight: 600, fontSize: 8.5, letterSpacing: '.22em', color: K.teal }}>TEMAN PARENTING</div>
           </div>
         </div>
 

@@ -8,7 +8,7 @@ import {
 } from "@/lib/support";
 
 export const metadata = {
-  title: "Kontak & Bantuan | Kidomido Kelas Parenting",
+  title: "Kontak & Bantuan | Kidomido Teman Parenting",
 };
 
 export default function KontakPage() {
@@ -102,7 +102,7 @@ export default function KontakPage() {
               <strong className="text-[#1A2744] font-display text-sm block mb-0.5">
                 Identitas Pengelola
               </strong>
-              Kidomido Kelas Parenting dikelola oleh <strong>PT Infinity Grup Indonesia</strong> · Instagram &amp; Facebook resmi: <code>@kidomido.id</code>.
+              Kidomido Teman Parenting dikelola oleh <strong>PT Infinity Grup Indonesia</strong> · Instagram &amp; Facebook resmi: <code>@kidomido.id</code>.
             </div>
           </div>
         </div>

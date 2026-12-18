@@ -4,7 +4,7 @@ import { ArrowLeft, ShieldCheck } from "lucide-react";
 import { CourseHeader } from "@/app/components/course/CourseHeader";
 
 export const metadata = {
-  title: "Kebijakan Privasi | Kidomido Kelas Parenting",
+  title: "Kebijakan Privasi | Kidomido Teman Parenting",
 };
 
 export default function KebijakanPrivasiPage() {

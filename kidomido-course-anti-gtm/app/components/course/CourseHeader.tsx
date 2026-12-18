@@ -78,7 +78,7 @@ export function CourseHeader({
                 Kidomido
               </span>
               <span className="font-display text-[9px] font-semibold uppercase tracking-[0.18em] text-[#5B6B8F] mt-0.5">
-                KELAS PARENTING
+                TEMAN PARENTING
               </span>
             </span>
           </div>
@@ -97,7 +97,7 @@ export function CourseHeader({
                 Kidomido
               </span>
               <span className="font-display text-[9px] font-semibold uppercase tracking-[0.18em] text-[#5B6B8F] mt-0.5">
-                KELAS PARENTING
+                TEMAN PARENTING
               </span>
             </span>
           </a>

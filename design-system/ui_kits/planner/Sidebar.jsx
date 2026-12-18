@@ -14,7 +14,7 @@ function Sidebar({ view, setView }) {
         <img src="../../assets/logo-mark.svg" alt="Kidomido" style={{ width: 38, height: 38 }} />
         <div style={{ lineHeight: 1 }}>
           <div style={{ fontFamily: K.display, fontWeight: 700, fontSize: 17, color: K.navy }}>Kidomido</div>
-          <div style={{ fontFamily: K.display, fontWeight: 600, fontSize: 8, letterSpacing: '.2em', color: K.teal }}>KELAS PARENTING</div>
+          <div style={{ fontFamily: K.display, fontWeight: 600, fontSize: 8, letterSpacing: '.2em', color: K.teal }}>TEMAN PARENTING</div>
         </div>
       </div>
 

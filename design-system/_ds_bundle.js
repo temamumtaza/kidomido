@@ -52,7 +52,7 @@ function ELockup({
       color: K.teal,
       marginTop: 5 * scale
     }
-  }, "KELAS PARENTING")));
+  }, "TEMAN PARENTING")));
 }
 
 // The single most important Etsy signal for a digital product.
@@ -1600,7 +1600,7 @@ function ShopBanner() {
       maxWidth: 640,
       lineHeight: 1.4
     }
-  }, "Kelas parenting untuk Bunda ", /*#__PURE__*/React.createElement("span", {
+  }, "Teman parenting untuk Bunda ", /*#__PURE__*/React.createElement("span", {
     style: {
       color: K.blue,
       fontWeight: 600
@@ -5401,7 +5401,7 @@ function Sidebar({
       letterSpacing: '.2em',
       color: K.teal
     }
-  }, "KELAS PARENTING"))), /*#__PURE__*/React.createElement("nav", {
+  }, "TEMAN PARENTING"))), /*#__PURE__*/React.createElement("nav", {
     style: {
       display: 'flex',
       flexDirection: 'column',
@@ -8703,7 +8703,7 @@ function CoverBanner() {
       color: '#fff',
       lineHeight: 1.04
     }
-  }, "Kelas parenting yang bikin tenang."), /*#__PURE__*/React.createElement("div", {
+  }, "Teman parenting yang bikin tenang."), /*#__PURE__*/React.createElement("div", {
     style: {
       fontFamily: K.body,
       fontSize: 30,
@@ -8792,7 +8792,7 @@ function Lockup({
       color: K.teal,
       marginTop: 4 * scale
     }
-  }, "KELAS PARENTING")));
+  }, "TEMAN PARENTING")));
 }
 function Handle({
   dark
@@ -8949,7 +8949,7 @@ function PromoPost() {
       color: '#fff',
       marginTop: 10
     }
-  }, "semua kelas parenting"), /*#__PURE__*/React.createElement("div", {
+  }, "semua teman parenting"), /*#__PURE__*/React.createElement("div", {
     style: {
       display: 'flex',
       alignItems: 'baseline',
@@ -9773,7 +9773,7 @@ function Footer() {
       letterSpacing: '.22em',
       color: K.teal
     }
-  }, "KELAS PARENTING"))), /*#__PURE__*/React.createElement("p", {
+  }, "TEMAN PARENTING"))), /*#__PURE__*/React.createElement("p", {
     style: {
       fontFamily: K.body,
       fontSize: 13.5,
@@ -9956,7 +9956,7 @@ function Header({
       letterSpacing: '.22em',
       color: K.teal
     }
-  }, "KELAS PARENTING"))), /*#__PURE__*/React.createElement("nav", {
+  }, "TEMAN PARENTING"))), /*#__PURE__*/React.createElement("nav", {
     style: {
       display: 'flex',
       gap: 4,

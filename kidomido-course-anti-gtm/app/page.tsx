@@ -21,9 +21,9 @@ import {
 } from "./components/course/LandingConversionKit";
 
 export const metadata = {
-  title: "Kidomido Kelas Parenting | Katalog Kursus Parenting Ilmiah",
+  title: "Kidomido Teman Parenting | Katalog Kursus Parenting Ilmiah",
   description:
-    "Platform kelas parenting yang disusun dari pedoman resmi WHO, IDAI, AAP, dan AAPD. Beli terpisah per kelas sesuai fase tumbuh kembang si kecil, dimulai dari Kursus Anti-GTM.",
+    "Teman parenting Bunda dan Ayah dengan kelas yang disusun dari pedoman resmi WHO, IDAI, AAP, dan AAPD. Beli terpisah per kelas sesuai fase tumbuh kembang si kecil, dimulai dari Kursus Anti-GTM.",
 };
 
 const PLATFORM_PILLARS = [
@@ -107,13 +107,13 @@ export default function HomePage() {
           <div>
             <span className="inline-flex items-center gap-2 rounded-full bg-[#D5F1E8] px-4 py-1.5 font-display text-xs font-semibold uppercase tracking-[0.14em] text-[#0E7C64] mb-4">
               <Layers className="h-3.5 w-3.5" aria-hidden="true" />
-              KELAS PARENTING · KIDOMIDO
+              TEMAN PARENTING · KIDOMIDO
             </span>
 
             <h1 className="font-display text-3xl sm:text-5xl font-bold tracking-tight text-[#1A2744] leading-[1.12] mb-5">
-              Kelas parenting{" "}
+              Teman parenting{" "}
               <span className="text-[#5B6B8F]">merujuk pedoman medis</span>,{" "}
-              <span className="text-[#12977A]">beli terpisah</span> sesuai{" "}
+              <span className="text-[#12977A]">pilih kelas</span> sesuai{" "}
               <span className="text-[#FF5757]">fase si kecil</span>.
             </h1>
 
@@ -239,7 +239,7 @@ export default function HomePage() {
                 <div className="flex items-center justify-center gap-1.5 text-[11px] text-[#5B6B8F] pt-1">
                   <Lock className="h-3 w-3" aria-hidden="true" />
                   <span>
-                    +{comingSoonCount} kelas parenting lain segera menyusul (beli terpisah)
+                    +{comingSoonCount} kelas lain segera menyusul (beli terpisah)
                   </span>
                 </div>
               </div>
@@ -346,7 +346,7 @@ export default function HomePage() {
             <WhatsAppHelpButton
               variant="dark"
               label="Tanya Admin via WhatsApp"
-              message="Halo Admin Kidomido, saya ingin bertanya tentang kelas parenting Kidomido."
+              message="Halo Admin Kidomido, saya ingin bertanya tentang kelas di Kidomido Teman Parenting."
             />
           </div>
         </div>
@@ -354,7 +354,7 @@ export default function HomePage() {
 
       <footer className="border-t border-[#E7E5DD] bg-white py-8 text-center text-xs text-[#4A546B] px-4">
         <p className="font-display font-semibold text-[#1A2744] mb-1">
-          Kidomido · Kelas Parenting Ilmiah (@kidomido.id)
+          Kidomido · Teman Parenting Ilmiah (@kidomido.id)
         </p>
         <p className="mb-3">
           Konten ini disusun untuk tujuan edukasi orang tua dan bukan pengganti pemeriksaan medis langsung oleh dokter spesialis anak.

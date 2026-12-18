@@ -5,7 +5,7 @@ import { CourseHeader } from "@/app/components/course/CourseHeader";
 import { WhatsAppHelpButton } from "@/app/components/course/LandingConversionKit";
 
 export const metadata = {
-  title: "Kebijakan Pengembalian Dana (Garansi 7 Hari) | Kidomido Kelas Parenting",
+  title: "Kebijakan Pengembalian Dana (Garansi 7 Hari) | Kidomido Teman Parenting",
 };
 
 export default function KebijakanPengembalianPage() {

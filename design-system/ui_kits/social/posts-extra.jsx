@@ -225,7 +225,7 @@ function CoverBanner() {
       <div style={{ position: 'absolute', width: 520, height: 520, borderRadius: '50%', background: 'rgba(255,255,255,.08)', right: -120, top: -120 }} />
       <div style={{ position: 'absolute', top: 70, left: 80 }}><Lockup dark scale={1.05} /></div>
       <div style={{ position: 'absolute', top: 220, left: 80, right: 440 }}>
-        <div style={{ fontFamily: K.display, fontWeight: 700, fontSize: 76, color: '#fff', lineHeight: 1.04 }}>Kelas parenting yang bikin tenang.</div>
+        <div style={{ fontFamily: K.display, fontWeight: 700, fontSize: 76, color: '#fff', lineHeight: 1.04 }}>Teman parenting yang bikin tenang.</div>
         <div style={{ fontFamily: K.body, fontSize: 30, color: 'rgba(255,255,255,.85)', marginTop: 22, lineHeight: 1.4 }}>Video singkat &amp; modul praktis untuk Bunda dengan anak 0–7 tahun.</div>
       </div>
       <div style={{ position: 'absolute', bottom: 70, left: 80, background: '#fff', color: K.teal700, fontFamily: K.display, fontWeight: 600, fontSize: 28, padding: '16px 34px', borderRadius: 16 }}>kidomido.id</div>

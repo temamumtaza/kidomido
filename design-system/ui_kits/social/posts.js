@@ -41,7 +41,7 @@ function Lockup({
       color: K.teal,
       marginTop: 4 * scale
     }
-  }, "KELAS PARENTING")));
+  }, "TEMAN PARENTING")));
 }
 function Handle({
   dark
@@ -198,7 +198,7 @@ function PromoPost() {
       color: '#fff',
       marginTop: 10
     }
-  }, "semua kelas parenting"), /*#__PURE__*/React.createElement("div", {
+  }, "semua teman parenting"), /*#__PURE__*/React.createElement("div", {
     style: {
       display: 'flex',
       alignItems: 'baseline',

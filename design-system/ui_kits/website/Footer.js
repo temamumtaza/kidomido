@@ -60,7 +60,7 @@ function Footer() {
       letterSpacing: '.22em',
       color: K.teal
     }
-  }, "KELAS PARENTING"))), /*#__PURE__*/React.createElement("p", {
+  }, "TEMAN PARENTING"))), /*#__PURE__*/React.createElement("p", {
     style: {
       fontFamily: K.body,
       fontSize: 13.5,

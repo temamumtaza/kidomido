@@ -9,7 +9,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Tagihan & Status Pembayaran · Kidomido",
   description:
-    "Halaman tagihan persisten dan pengecekan status pembayaran resmi Kidomido Kelas Parenting.",
+    "Halaman tagihan persisten dan pengecekan status pembayaran resmi Kidomido Teman Parenting.",
   robots: {
     index: false,
     follow: false,
