@@ -40,7 +40,9 @@ import {
   StickyOfferBar,
 } from "@/app/components/course/LandingConversionKit";
 import {
+  SUPPORT_EMAIL,
   formatWhatsAppDisplay,
+  getSupportEmailHref,
   getWhatsAppSupportUrl,
 } from "@/lib/support";
 import { trackMetaPixel } from "@/app/components/course/MetaPixel";
@@ -1355,8 +1357,16 @@ export function AntiGtmCourseDetailClient({
             className="inline-flex items-center gap-1 font-display font-semibold text-[#0E7C64] hover:underline no-underline"
           >
             <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>Hubungi Admin Kidomido melalui WhatsApp ({formatWhatsAppDisplay()})</span>
+            <span>WhatsApp Admin ({formatWhatsAppDisplay()})</span>
+          </a>{" "}
+          atau email ke{" "}
+          <a
+            href={getSupportEmailHref("Pertanyaan Kursus Anti-GTM")}
+            className="font-display font-semibold text-[#0E7C64] hover:underline"
+          >
+            {SUPPORT_EMAIL}
           </a>
+          .
         </p>
       </section>
 

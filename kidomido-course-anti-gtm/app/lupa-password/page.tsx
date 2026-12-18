@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { ArrowLeft, CheckCircle2, Loader2, Mail } from "lucide-react";
 import { CourseHeader } from "@/app/components/course/CourseHeader";
+import { LmsFooter } from "@/app/components/course/LmsFooter";
 
 export default function LupaPasswordPage() {
   const [email, setEmail] = useState("");
@@ -138,6 +139,7 @@ export default function LupaPasswordPage() {
           )}
         </div>
       </main>
+      <LmsFooter />
     </div>
   );
 }

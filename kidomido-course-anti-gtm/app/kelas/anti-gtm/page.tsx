@@ -3,6 +3,7 @@ import Link from "next/link";
 import { CourseHeader } from "@/app/components/course/CourseHeader";
 import { PromoAnnouncementBar } from "@/app/components/course/LandingConversionKit";
 import { getAntiGtmPricing } from "@/lib/server/midtrans";
+import { SUPPORT_EMAIL, getSupportEmailHref } from "@/lib/support";
 import { AntiGtmCourseDetailClient } from "./AntiGtmAccessBox";
 
 export const dynamic = "force-dynamic";
@@ -28,6 +29,15 @@ export default async function AntiGtmSalesLandingPage() {
       <footer className="border-t border-[#E7E5DD] bg-white pt-8 pb-24 sm:pb-20 text-center text-xs text-[#4A546B] px-4">
         <p className="font-display font-semibold text-[#1A2744] mb-1">
           Kidomido · Teman Parenting Ilmiah (@kidomido.id)
+        </p>
+        <p className="mb-2">
+          Kontak bantuan:{" "}
+          <a
+            href={getSupportEmailHref("Bantuan Kursus Anti-GTM")}
+            className="font-display font-semibold text-[#0E7C64] hover:underline"
+          >
+            {SUPPORT_EMAIL}
+          </a>
         </p>
         <p className="mb-3 max-w-xl mx-auto">
           Konten ini disusun untuk tujuan edukasi orang tua dan bukan pengganti pemeriksaan medis langsung oleh dokter spesialis anak.

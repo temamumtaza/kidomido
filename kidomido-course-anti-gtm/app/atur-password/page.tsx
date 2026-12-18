@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import { useRouter } from "next/navigation";
 import { CheckCircle2, Eye, EyeOff, Loader2, ShieldCheck } from "lucide-react";
 import { CourseHeader } from "@/app/components/course/CourseHeader";
+import { LmsFooter } from "@/app/components/course/LmsFooter";
 import { useCourse } from "@/app/components/course/CourseContext";
 
 export default function AturPasswordPage() {
@@ -152,6 +153,7 @@ export default function AturPasswordPage() {
           </form>
         </div>
       </main>
+      <LmsFooter />
     </div>
   );
 }

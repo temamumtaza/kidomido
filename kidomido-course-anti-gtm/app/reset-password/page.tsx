@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { CheckCircle2, Eye, EyeOff, KeyRound, Loader2 } from "lucide-react";
 import { CourseHeader } from "@/app/components/course/CourseHeader";
+import { LmsFooter } from "@/app/components/course/LmsFooter";
 
 function ResetPasswordForm() {
   const searchParams = useSearchParams();
@@ -195,6 +196,7 @@ export default function ResetPasswordPage() {
           </Suspense>
         </div>
       </main>
+      <LmsFooter />
     </div>
   );
 }

@@ -9,6 +9,8 @@ import {
 
 const LMS_ONLY_PATHS = [
   "/login",
+  "/daftar",
+  "/verifikasi-email",
   "/atur-password",
   "/lupa-password",
   "/reset-password",

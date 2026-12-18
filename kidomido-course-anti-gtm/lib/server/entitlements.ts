@@ -3,7 +3,7 @@ import { withTransaction } from "./db";
 import { generateTempPassword, hashPassword, normalizeEmail } from "./auth";
 import { normalizeWhatsApp } from "./identity";
 import { getServerConfig } from "./env";
-import { sendPurchaseWelcomeEmail } from "./email";
+import { sendPaymentReceiptEmail } from "./email";
 import { sendMetaCapiEvent } from "./meta-capi";
 
 export interface OrderSettlementResult {
@@ -112,27 +112,24 @@ export async function settlePaidOrder(params: {
       tempPassword = generateTempPassword();
       const pwHash = await hashPassword(tempPassword);
       const inserted = await client.query<{ id: number }>(
-        `INSERT INTO users (email, name, phone, phone_normalized, password_hash, must_set_password)
-         VALUES ($1, $2, $3, $4, $5, TRUE)
+        `INSERT INTO users (email, name, phone, phone_normalized, password_hash, must_set_password, email_verified_at)
+         VALUES ($1, $2, $3, $4, $5, TRUE, NOW())
          RETURNING id`,
         [email, order.name.trim(), order.phone.trim(), phoneNorm, pwHash]
       );
       userId = inserted.rows[0].id;
     } else {
       userId = userRes.rows[0].id;
-      const shouldUpdateName = Boolean(order.name.trim() && !userRes.rows[0].name);
-      const shouldUpdatePhone = Boolean(phoneNorm && !userRes.rows[0].phone_normalized);
-      if (shouldUpdateName || shouldUpdatePhone) {
-        await client.query(
-          `UPDATE users
-           SET name = CASE WHEN $2 <> '' AND name = '' THEN $2 ELSE name END,
-               phone = CASE WHEN $3 <> '' AND phone = '' THEN $3 ELSE phone END,
-               phone_normalized = CASE WHEN $4 <> '' AND phone_normalized = '' THEN $4 ELSE phone_normalized END,
-               updated_at = NOW()
-           WHERE id = $1`,
-          [userId, order.name.trim(), order.phone.trim(), phoneNorm]
-        );
-      }
+      await client.query(
+        `UPDATE users
+         SET name = CASE WHEN $2 <> '' AND name = '' THEN $2 ELSE name END,
+             phone = CASE WHEN $3 <> '' AND phone = '' THEN $3 ELSE phone END,
+             phone_normalized = CASE WHEN $4 <> '' AND phone_normalized = '' THEN $4 ELSE phone_normalized END,
+             email_verified_at = COALESCE(email_verified_at, NOW()),
+             updated_at = NOW()
+         WHERE id = $1`,
+        [userId, order.name.trim(), order.phone.trim(), phoneNorm]
+      );
     }
 
     // Grant or upgrade entitlement (extra_tools never downgraded)
@@ -178,20 +175,35 @@ export async function settlePaidOrder(params: {
       ? "Kursus Anti-GTM Kidomido + Ekstra Tools"
       : "Kursus Anti-GTM Kidomido (Paket Belajar)";
 
-    welcomeEmailSent = await sendPurchaseWelcomeEmail({
-      to: txResult.email,
-      name: txResult.name,
-      tempPassword: txResult.tempPassword,
-      isNewAccount: txResult.isNewAccount,
-      planLabel,
-      orderId: params.orderId,
-      lmsLoginUrl: `${cfg.lmsUrl}/login`,
-    });
+    try {
+      welcomeEmailSent = await sendPaymentReceiptEmail({
+        to: txResult.email,
+        name: txResult.name,
+        tempPassword: txResult.tempPassword,
+        isNewAccount: txResult.isNewAccount,
+        planLabel,
+        orderId: params.orderId,
+        amount: txResult.amount,
+        midtransTransactionId: params.midtransTransactionId,
+        midtransPaymentType: params.midtransPaymentType,
+        paidAtIso: new Date().toISOString(),
+        extraTools: txResult.extraTools,
+        isSandbox: cfg.midtransEnv === "sandbox",
+        lmsLoginUrl: `${cfg.lmsUrl}/login`,
+      });
+    } catch (err) {
+      console.error("[entitlements] Gagal kirim email bukti bayar (tidak menggagalkan settlement):", err);
+      welcomeEmailSent = false;
+    }
 
     if (welcomeEmailSent) {
       await withTransaction(async (c) => {
         await c.query(
-          `UPDATE orders SET welcome_email_sent = TRUE, updated_at = NOW() WHERE id = $1`,
+          `UPDATE orders
+           SET welcome_email_sent = TRUE,
+               receipt_email_sent_at = NOW(),
+               updated_at = NOW()
+           WHERE id = $1`,
           [params.orderId]
         );
       });

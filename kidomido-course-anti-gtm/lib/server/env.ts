@@ -29,6 +29,7 @@ export interface ServerConfig {
   smtpUser: string;
   smtpPass: string;
   smtpFrom: string;
+  supportEmail: string;
   metaPixelId: string;
   metaCapiToken: string;
   metaTestEventCode: string;
@@ -102,9 +103,35 @@ export function getServerConfig(): ServerConfig {
   const checkoutEnabled =
     checkoutFlag === "false" ? false : Boolean(midtransServerKey);
 
-  const smtpPort = Number.parseInt(clean(process.env.SMTP_PORT) || "465", 10) || 465;
+  const mailHost = clean(process.env.KIDOMIDO_MAIL_SMTP_HOST) || clean(process.env.SMTP_HOST) || "mail.aitaadev.biz.id";
+  const smtpPort =
+    Number.parseInt(
+      clean(process.env.KIDOMIDO_MAIL_SMTP_PORT) || clean(process.env.SMTP_PORT) || "465",
+      10
+    ) || 465;
+  const rawMailSecure = clean(process.env.KIDOMIDO_MAIL_SMTP_SECURE).toLowerCase();
   const smtpSecurity = clean(process.env.SMTP_SECURITY).toLowerCase();
-  const smtpSecure = smtpSecurity ? smtpSecurity === "tls" || smtpSecurity === "ssl" : smtpPort === 465;
+  const smtpSecure = rawMailSecure
+    ? rawMailSecure === "true" || rawMailSecure === "1"
+    : smtpSecurity
+      ? smtpSecurity === "tls" || smtpSecurity === "ssl"
+      : smtpPort === 465;
+
+  const hasKidomidoNoreply = Boolean(
+    clean(process.env.KIDOMIDO_NOREPLY_EMAIL) && clean(process.env.KIDOMIDO_NOREPLY_EMAIL_PASSWORD)
+  );
+  const smtpUser = hasKidomidoNoreply
+    ? clean(process.env.KIDOMIDO_NOREPLY_EMAIL)
+    : clean(process.env.SMTP_USERNAME);
+  const smtpPass = hasKidomidoNoreply
+    ? clean(process.env.KIDOMIDO_NOREPLY_EMAIL_PASSWORD)
+    : clean(process.env.SMTP_PASSWORD);
+  const smtpFrom =
+    clean(process.env.KIDOMIDO_NOREPLY_EMAIL) ||
+    clean(process.env.SMTP_FROM) ||
+    clean(process.env.EMAIL_FROM) ||
+    "noreply@kidomido.id";
+  const supportEmail = clean(process.env.KIDOMIDO_CS_EMAIL) || "cs@kidomido.id";
 
   return {
     appEnv,
@@ -123,12 +150,13 @@ export function getServerConfig(): ServerConfig {
     midtransSnapBase,
     midtransLinkBasic,
     midtransLinkExtra,
-    smtpHost: clean(process.env.SMTP_HOST) || "smtp.sumopod.com",
+    smtpHost: mailHost,
     smtpPort,
     smtpSecure,
-    smtpUser: clean(process.env.SMTP_USERNAME),
-    smtpPass: clean(process.env.SMTP_PASSWORD),
-    smtpFrom: clean(process.env.SMTP_FROM) || clean(process.env.EMAIL_FROM) || "noreply@kidomido.id",
+    smtpUser,
+    smtpPass,
+    smtpFrom,
+    supportEmail,
     metaPixelId: clean(process.env.META_PIXEL_ID) || clean(process.env.NEXT_PUBLIC_META_PIXEL_ID),
     metaCapiToken: clean(process.env.META_CAPI_ACCESS_TOKEN),
     metaTestEventCode: clean(process.env.META_TEST_EVENT_CODE),

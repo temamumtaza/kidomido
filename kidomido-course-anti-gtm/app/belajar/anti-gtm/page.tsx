@@ -1,5 +1,6 @@
 import React from "react";
 import { CourseHeader } from "@/app/components/course/CourseHeader";
+import { LmsFooter } from "@/app/components/course/LmsFooter";
 import { getAntiGtmPricing } from "@/lib/server/midtrans";
 import { AntiGtmCourseDetailClient } from "@/app/kelas/anti-gtm/AntiGtmAccessBox";
 
@@ -18,6 +19,7 @@ export default async function BelajarAntiGtmPage() {
     <div className="min-h-screen bg-[#F6F7F4]">
       <CourseHeader variant="lms" />
       <AntiGtmCourseDetailClient surface="lms" livePricing={livePricing} />
+      <LmsFooter />
     </div>
   );
 }

@@ -18,7 +18,9 @@ import {
 import { trackMetaPixel } from "@/app/components/course/MetaPixel";
 import { getLmsHref } from "@/lib/domains";
 import {
+  SUPPORT_EMAIL,
   formatWhatsAppDisplay,
+  getSupportEmailHref,
   getWhatsAppSupportUrl,
 } from "@/lib/support";
 import type { AntiGtmPricingCatalog } from "@/lib/server/midtrans";
@@ -628,6 +630,13 @@ export function CheckoutFormClient({
               className="font-display font-bold text-[#0E7C64] hover:underline"
             >
               Chat Admin ({formatWhatsAppDisplay()})
+            </a>{" "}
+            atau email ke{" "}
+            <a
+              href={getSupportEmailHref("Bantuan Pendaftaran Kursus Anti-GTM")}
+              className="font-display font-semibold text-[#0E7C64] hover:underline"
+            >
+              {SUPPORT_EMAIL}
             </a>
           </p>
         </aside>

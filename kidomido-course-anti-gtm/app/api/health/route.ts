@@ -27,7 +27,11 @@ export async function GET() {
         mode: cfg.midtransEnv,
         configured: Boolean(cfg.midtransServerKey),
       },
-      smtp: Boolean(cfg.smtpUser && cfg.smtpPass),
+      smtp: Boolean(cfg.smtpHost && cfg.smtpUser && cfg.smtpPass),
+      mail: {
+        from: cfg.smtpFrom,
+        support: cfg.supportEmail,
+      },
       meta: {
         pixel: Boolean(cfg.metaPixelId),
         capi: Boolean(cfg.metaPixelId && cfg.metaCapiToken),

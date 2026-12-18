@@ -8,6 +8,7 @@ import { isDatabaseConfigured, query } from "./db";
 export const SESSION_COOKIE_NAME = "km_session";
 const SESSION_TTL_DAYS = 30;
 const RESET_TOKEN_TTL_MINUTES = 30;
+const VERIFY_TOKEN_TTL_HOURS = 24;
 
 export interface AuthenticatedUser {
   id: number;
@@ -15,6 +16,7 @@ export interface AuthenticatedUser {
   name: string;
   phone: string;
   mustSetPassword: boolean;
+  emailVerified: boolean;
   ownedCourses: string[];
   extraToolsCourses: string[];
 }
@@ -151,8 +153,9 @@ export async function getSessionUser(): Promise<AuthenticatedUser | null> {
     name: string;
     phone: string;
     must_set_password: boolean;
+    email_verified_at: string | null;
   }>(
-    `SELECT u.id, u.email, u.name, u.phone, u.must_set_password
+    `SELECT u.id, u.email, u.name, u.phone, u.must_set_password, u.email_verified_at
      FROM sessions s
      JOIN users u ON u.id = s.user_id
      WHERE s.token_hash = $1 AND s.expires_at > NOW()
@@ -181,6 +184,7 @@ export async function getSessionUser(): Promise<AuthenticatedUser | null> {
     name: user.name,
     phone: user.phone,
     mustSetPassword: user.must_set_password,
+    emailVerified: Boolean(user.email_verified_at),
     ownedCourses,
     extraToolsCourses,
   };
@@ -243,6 +247,62 @@ export async function consumePasswordResetToken(
   await revokeAllUserSessions(row.user_id);
 
   return { ok: true, userId: row.user_id, email: row.email };
+}
+
+export async function createEmailVerificationToken(userId: number): Promise<string> {
+  const rawToken = crypto.randomBytes(32).toString("hex");
+  const tokenHash = sha256Hex(rawToken);
+  const expiresAt = new Date(Date.now() + VERIFY_TOKEN_TTL_HOURS * 3_600_000);
+
+  await query(
+    `UPDATE email_verification_tokens SET used_at = NOW()
+     WHERE user_id = $1 AND used_at IS NULL`,
+    [userId]
+  );
+
+  await query(
+    `INSERT INTO email_verification_tokens (user_id, token_hash, expires_at)
+     VALUES ($1, $2, $3)`,
+    [userId, tokenHash, expiresAt.toISOString()]
+  );
+
+  return rawToken;
+}
+
+export async function consumeEmailVerificationToken(
+  rawToken: string
+): Promise<{ ok: true; userId: number; email: string; name: string } | { ok: false; error: string }> {
+  const tokenHash = sha256Hex(rawToken);
+  const res = await query<{ id: number; user_id: number; email: string; name: string }>(
+    `SELECT t.id, t.user_id, u.email, u.name
+     FROM email_verification_tokens t
+     JOIN users u ON u.id = t.user_id
+     WHERE t.token_hash = $1 AND t.used_at IS NULL AND t.expires_at > NOW()
+     LIMIT 1`,
+    [tokenHash]
+  );
+
+  if (res.rows.length === 0) {
+    return {
+      ok: false,
+      error: "Tautan verifikasi email sudah kedaluwarsa atau pernah digunakan. Bunda dapat meminta tautan verifikasi baru.",
+    };
+  }
+
+  const row = res.rows[0];
+  await query(
+    `UPDATE users
+     SET email_verified_at = COALESCE(email_verified_at, NOW()),
+         updated_at = NOW()
+     WHERE id = $1`,
+    [row.user_id]
+  );
+  await query(
+    `UPDATE email_verification_tokens SET used_at = NOW() WHERE id = $1`,
+    [row.id]
+  );
+
+  return { ok: true, userId: row.user_id, email: row.email, name: row.name };
 }
 
 /**

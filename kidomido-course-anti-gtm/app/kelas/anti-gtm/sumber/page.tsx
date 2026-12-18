@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { CourseHeader } from "@/app/components/course/CourseHeader";
+import { LmsFooter } from "@/app/components/course/LmsFooter";
 import { getAllBibliographySources } from "@/lib/mdx";
 import { SourcesBrowser } from "./SourcesBrowser";
 
@@ -54,6 +55,7 @@ export default function SourcesPage() {
 
         <SourcesBrowser sources={sources} />
       </main>
+      <LmsFooter />
     </div>
   );
 }

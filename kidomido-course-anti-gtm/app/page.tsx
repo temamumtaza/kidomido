@@ -19,6 +19,7 @@ import {
   PromoAnnouncementBar,
   WhatsAppHelpButton,
 } from "./components/course/LandingConversionKit";
+import { SUPPORT_EMAIL, getSupportEmailHref } from "@/lib/support";
 
 export const metadata = {
   title: "Kidomido Teman Parenting | Katalog Kursus Parenting Ilmiah",
@@ -355,6 +356,15 @@ export default function HomePage() {
       <footer className="border-t border-[#E7E5DD] bg-white py-8 text-center text-xs text-[#4A546B] px-4">
         <p className="font-display font-semibold text-[#1A2744] mb-1">
           Kidomido · Teman Parenting Ilmiah (@kidomido.id)
+        </p>
+        <p className="mb-2">
+          Butuh bantuan? Hubungi tim kami di{" "}
+          <a
+            href={getSupportEmailHref("Bantuan Kidomido")}
+            className="font-display font-semibold text-[#0E7C64] hover:underline"
+          >
+            {SUPPORT_EMAIL}
+          </a>
         </p>
         <p className="mb-3">
           Konten ini disusun untuk tujuan edukasi orang tua dan bukan pengganti pemeriksaan medis langsung oleh dokter spesialis anak.

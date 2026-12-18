@@ -3,7 +3,9 @@ import Link from "next/link";
 import { ArrowLeft, Building2, Clock, Mail, MessageCircle } from "lucide-react";
 import { CourseHeader } from "@/app/components/course/CourseHeader";
 import {
+  SUPPORT_EMAIL,
   formatWhatsAppDisplay,
+  getSupportEmailHref,
   getWhatsAppSupportUrl,
 } from "@/lib/support";
 
@@ -73,8 +75,11 @@ export default function KontakPage() {
                 Email Dukungan
               </h2>
               <p className="text-sm text-[#4A546B]">
-                <a href="mailto:halo@kidomido.id" className="font-semibold text-[#0E7C64]">
-                  halo@kidomido.id
+                <a
+                  href={getSupportEmailHref("Bantuan Kidomido")}
+                  className="font-semibold text-[#0E7C64] hover:underline"
+                >
+                  {SUPPORT_EMAIL}
                 </a>
               </p>
               <p className="text-xs text-[#5B6B8F]">

@@ -20,7 +20,9 @@ import {
 } from "lucide-react";
 import { trackMetaPixel } from "@/app/components/course/MetaPixel";
 import {
+  SUPPORT_EMAIL,
   formatWhatsAppDisplay,
+  getSupportEmailHref,
   getWhatsAppSupportUrl,
 } from "@/lib/support";
 
@@ -1012,7 +1014,14 @@ export function InvoicePaymentClient({
                     rel="noopener noreferrer"
                     className="font-semibold text-[#0E7C64] hover:underline"
                   >
-                    Chat WhatsApp Admin ({formatWhatsAppDisplay()})
+                    WhatsApp Admin ({formatWhatsAppDisplay()})
+                  </a>{" "}
+                  atau{" "}
+                  <a
+                    href={getSupportEmailHref(`Bantuan Tagihan ${order.orderId}`)}
+                    className="font-semibold text-[#0E7C64] hover:underline"
+                  >
+                    {SUPPORT_EMAIL}
                   </a>
                 </span>
               </div>

@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Award, Lock, Printer, ArrowRight } from "lucide-react";
 import { useCourse } from "../components/course/CourseContext";
 import { CourseHeader } from "../components/course/CourseHeader";
+import { LmsFooter } from "../components/course/LmsFooter";
 
 export default function CertificatePage() {
   const { state, isCourseOwned, setCertificateName } = useCourse();
@@ -139,6 +140,7 @@ export default function CertificatePage() {
           </div>
         )}
       </main>
+      <LmsFooter />
     </div>
   );
 }

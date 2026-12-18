@@ -16,6 +16,7 @@ import { getAllLessons, lessonHref } from "@/lib/curriculum";
 import { getMarketingHref } from "@/lib/domains";
 import { useCourse } from "../components/course/CourseContext";
 import { CourseHeader } from "../components/course/CourseHeader";
+import { LmsFooter } from "../components/course/LmsFooter";
 
 export default function DashboardPage() {
   const {
@@ -247,6 +248,7 @@ export default function DashboardPage() {
           </a>
         </section>
       </main>
+      <LmsFooter />
     </div>
   );
 }

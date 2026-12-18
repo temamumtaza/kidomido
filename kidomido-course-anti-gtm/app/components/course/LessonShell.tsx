@@ -33,6 +33,7 @@ import { useCourse } from "./CourseContext";
 import { LessonProvider } from "./LessonContext";
 import { VideoPlayer } from "./VideoPlayer";
 import { CourseHeader } from "./CourseHeader";
+import { LmsFooter } from "./LmsFooter";
 import { getLmsHref, getMarketingHref } from "@/lib/domains";
 
 export function LessonShell({
@@ -599,6 +600,7 @@ export function LessonShell({
             )}
           </aside>
         </div>
+        <LmsFooter />
       </div>
     </LessonProvider>
   );

@@ -29,6 +29,7 @@ export async function GET() {
       email: user.email,
       name: user.name,
       mustSetPassword: user.mustSetPassword,
+      emailVerified: user.emailVerified,
       ownedCourses: user.ownedCourses,
       extraToolsCourses: user.extraToolsCourses,
     },

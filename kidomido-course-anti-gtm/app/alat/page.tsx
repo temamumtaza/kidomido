@@ -1,5 +1,6 @@
 import React from "react";
 import { CourseHeader } from "@/app/components/course/CourseHeader";
+import { LmsFooter } from "@/app/components/course/LmsFooter";
 import { AdaptiveToolsHub } from "./AdaptiveToolsHub";
 
 export const metadata = {
@@ -13,6 +14,7 @@ export default function GlobalToolsPage() {
     <div className="min-h-screen bg-[#F6F7F4]">
       <CourseHeader />
       <AdaptiveToolsHub />
+      <LmsFooter />
     </div>
   );
 }

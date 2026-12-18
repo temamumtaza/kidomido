@@ -52,29 +52,29 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ ok: true, message: NEUTRAL_OK_MESSAGE });
   }
 
-  // Only allow reset for accounts with at least 1 active purchased entitlement
+  // Allow password reset for any registered Kidomido account (self-registered or buyer).
   const userRes = await query<{ id: number; email: string; name: string }>(
     `SELECT u.id, u.email, u.name
      FROM users u
      WHERE u.email = $1
-       AND EXISTS (
-         SELECT 1 FROM entitlements e
-         WHERE e.user_id = u.id AND e.revoked_at IS NULL
-       )
      LIMIT 1`,
     [email]
   );
 
   if (userRes.rows.length > 0) {
     const user = userRes.rows[0];
-    const rawToken = await createPasswordResetToken(user.id);
-    const cfg = getServerConfig();
-    const resetUrl = `${cfg.lmsUrl}/reset-password?token=${encodeURIComponent(rawToken)}`;
-    await sendPasswordResetEmail({
-      to: user.email,
-      name: user.name,
-      resetUrl,
-    });
+    try {
+      const rawToken = await createPasswordResetToken(user.id);
+      const cfg = getServerConfig();
+      const resetUrl = `${cfg.lmsUrl}/reset-password?token=${encodeURIComponent(rawToken)}`;
+      await sendPasswordResetEmail({
+        to: user.email,
+        name: user.name,
+        resetUrl,
+      });
+    } catch (err) {
+      console.error("[auth-forgot-password] Gagal kirim email reset password:", err);
+    }
   }
 
   return NextResponse.json({ ok: true, message: NEUTRAL_OK_MESSAGE });

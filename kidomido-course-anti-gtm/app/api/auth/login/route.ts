@@ -62,8 +62,9 @@ export async function POST(req: NextRequest) {
     name: string;
     password_hash: string;
     must_set_password: boolean;
+    email_verified_at: string | null;
   }>(
-    `SELECT id, email, name, password_hash, must_set_password
+    `SELECT id, email, name, password_hash, must_set_password, email_verified_at
      FROM users
      WHERE email = $1
      LIMIT 1`,
@@ -86,7 +87,6 @@ export async function POST(req: NextRequest) {
     );
   }
 
-  // Strictly enforce buyer-only access: only emails with at least 1 active entitlement may log in.
   const entRes = await query<{ course_slug: string; extra_tools: boolean }>(
     `SELECT course_slug, extra_tools
      FROM entitlements
@@ -94,9 +94,16 @@ export async function POST(req: NextRequest) {
     [user.id]
   );
 
-  if (entRes.rows.length === 0) {
+  // Self-registered accounts without an active purchase must verify email before logging in.
+  // Paid members created via checkout are auto-verified upon settlement.
+  if (entRes.rows.length === 0 && !user.email_verified_at && !user.must_set_password) {
     return NextResponse.json(
-      { error: "Email ini belum memiliki akses kelas aktif. Pastikan memakai email yang digunakan saat pembelian." },
+      {
+        ok: false,
+        code: "EMAIL_UNVERIFIED",
+        error:
+          "Email akun Bunda belum diverifikasi. Klik tautan verifikasi di kotak masuk atau kirim ulang email verifikasi.",
+      },
       { status: 403 }
     );
   }
