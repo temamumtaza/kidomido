@@ -1,7 +1,7 @@
 # Production Brief · Lesson 1.1: Apa itu GTM? Normal vs Bermasalah (`l-1-1`)
 
 > **Status:** Siap Produksi Penuh (HyperFrames `1920×1080` · 30 fps · HTML + CSS + GSAP 3 `window.__timelines`).  
-> **Peringatan Orisinalitas:** 100% produksi orisinal Kursus Anti-GTM Kidomido. **Dilarang** mendaur ulang aset/komposisi `Kidomido Intro`.
+> **Peringatan Orisinalitas:** 100% produksi orisinal Kursus Anti-GTM Kidomido. **Dilarang** mendaur ulang aset atau komposisi `Kidomido Intro`.
 
 ---
 
@@ -11,15 +11,15 @@
 | :--- | :--- |
 | **ID Video & Lesson** | `l-1-1` · Modul 1, Lesson `1.1`: **Apa itu GTM? Normal vs Bermasalah** |
 | **Sumber MDX & Evidence** | [01-01-apa-itu-gtm.mdx](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/content/modul-01/01-01-apa-itu-gtm.mdx) · [modul-01-evidence.md](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/research/modul-01-evidence.md) (`M1-C01`, `M1-C02`) |
-| **Target Durasi** | **3:35** (`215 detik` · `6.450 frame` pada 30 fps) |
-| **Jumlah Kata VO** | **470 kata** (`videos/l-1-1/vo-script.txt`) · Ritme **~131,2 WPM** (hangat, mengalir natural seperti presenter) |
-| **Jumlah Scene** | **9 scene** (`s01`–`s09`) dalam 3 Act |
-| **Prinsip Narasi vs Visual** | **Presentasi Natural × Visual Detail Seimbang (*Voice Guides, Visual Details*):** VO memandu alur cerita dan analogi dengan bahasa lisan yang ringan serta empatik (tanpa membacakan kaku deretan nama penulis, tahun, atau jumlah artikel jurnal); sementara visual menyajikan sumber & tahun lengkap (`IDAI 2015`, `RSA UGM 2025`, `Dovey 2008`, `Lafraire 2016`, `Torres 2020 · 19 studi`, `Del Campo 2024 · 142 artikel`), rentang angka spesifik, contoh kalimat mikro, dan spektrum 3 zona secara bertahap (*progressive reveal* / *spotlight* / *scrubber*) sehingga tetap **bold kinetik, lega, anti-slide PPT, dan anti-website**. |
-| **Ritme Editing & Densitas Visual** | **Hyper-Editing / Kinetic Editing · Fast-Paced Rapid Cuts (Hampir Tiap Kata Ada Visualnya):** Tipografi bold Fredoka super kinetik dengan potongan cepat (`0.15s–0.28s` *snap-slam* / *whip-cut* / *match-cut* / *punch-in*), dan hampir setiap `1–3 kata` (`0.3–1.2 detik` mengikuti `vo-sXX.transcript.json`) wajib memicu kejadian visual nyata. Dilarang layar diam > `1.2 detik` saat VO berbicara. |
+| **Target Durasi** | **3:22** (`202 detik` · `6.060 frame` pada 30 fps) |
+| **Jumlah Kata VO** | **438 kata** (`videos/l-1-1/vo-script.txt`) · Ritme **~130,1 WPM** (hangat, mengalir natural seperti presenter) |
+| **Jumlah Scene** | **8 scene** (`s01`–`s08`) dalam 3 Act |
+| **Rumah Utama Konsep (`l-1-1`)** | Analogi demam (GTM = gejala perilaku), 5 perilaku tertulis artikel resmi IDAI (2015) dipisahkan tegas dari observasi mengemut (*pocketing*), penyebab tersering pola makan belum pas usia (**satu-satunya video dengan sudut "bukan penyakit langka"**), spektrum 3 zona (fluktuasi harian vs *food neophobia* puncak 2–5 tahun vs GTM bermasalah), dan **respons 60 detik pertama** (**satu-satunya video dengan instruksi literal jeda napas tenang**). |
+| **Ritme Editing & Densitas Visual** | **Hyper-Editing / Kinetic Editing · Fast-Paced Rapid Cuts:** Tipografi bold Fredoka super kinetik dengan potongan cepat (`0.15s–0.28s` *snap-slam* / *whip-cut* / *match-cut* / *punch-in*), dan hampir setiap `1–3 kata` (`0.3–1.2 detik` mengikuti `vo-sXX.transcript.json`) memicu kejadian visual nyata. Dilarang layar diam > `1.2 detik` saat VO berbicara. |
 | **Engine TTS & Urutan Terkunci** | **Wajib berurutan:** (1) Generate VO per scene dulu via **HeyGen TTS bawaan HyperFrames (`hf-media`, engine `Orca`, Bahasa Indonesia, suara `Putri - Soft & Friendly`)** + word timestamps `vo-sXX.transcript.json` → (2) Susun **Storyboard & Word-Level Beat Sheet** terkunci ke timestamp aktual VO → (3) Bangun komposisi HyperFrames sinkron tiap kata dengan BGM auto-ducking & SFX rapat. |
-| **Larangan Generative Image (100% Kode)** | **Dilarang keras** memakai *generative image* / AI raster PNG-JPG / foto stok. Visual hanya boleh menggunakan **generatif vektor SVG multi-part animatable**, **Three.js / WebGL 3D prosedural** (*seek-safe*, dikendalikan GSAP `window.__timelines`), atau **Canvas 2D / Lottie / CSS 3D**. |
-| **Arc Emosi** | **Relatable & Hentikan Panik** (`s01`) → **Kejelasan Definisi Ilmiah (Analogi Demam)** (`s02–s04`) → **Lega Memahami Fase Evolusioner *Food Neophobia*** (`s05–s06`) → **Berdaya di 60 Detik Pertama & Pengamatan 3 Hari** (`s07–s09`) |
-| **Mesin & Tipografi** | HyperFrames (`1920×1080`, 30 fps, GSAP 3) · **Fredoka** (`600–700`, `public/fonts/Fredoka.woff2`, sentence-case, `font-variant-numeric: tabular-nums`) + **Poppins** (`400–600`, label instrumen & sitasi mikro `24–28px`) |
+| **Larangan Generative Image (100% Kode)** | **Dilarang keras** memakai *generative image* / AI raster PNG-JPG / foto stok. Visual hanya menggunakan **generatif vektor SVG multi-part animatable**, **Three.js / WebGL 3D prosedural** (*seek-safe*, dikendalikan GSAP `window.__timelines`), atau **Canvas 2D / CSS 3D**. |
+| **Arc Emosi** | **Kontras Mendadak di Meja Makan** (`s01`) → **Kejelasan Definisi Ilmiah (Analogi Demam & 5 Perilaku IDAI)** (`s02`–`s04`) → **Lega Memahami *Food Neophobia* & Spektrum 3 Zona** (`s05`–`s06`) → **Berdaya pada Jeda 60 Detik Pertama & Arah ke Lesson 1.2** (`s07`–`s08`) |
+| **Mesin & Tipografi** | HyperFrames (`1920×1080`, 30 fps, GSAP 3) · **Fredoka** (`600–700`, `public/fonts/Fredoka.woff2`, *sentence case* untuk judul/kartu ≥ 4 kata, ALL-CAPS hanya untuk akronim & micro-tag ≤ 3 kata, `font-variant-numeric: tabular-nums`) + **Poppins** (`400–600`, label instrumen & sitasi mikro `24–28px`) |
 
 ### Palet Dominan · Palette v1.1 "Teal Kalem"
 
@@ -30,7 +30,7 @@
 | **Sorotan Masalah & Penolakan** | Kidomido Red | `#FF5757` | `#E5483F` | `#FFE4E0` |
 | **Zona *Food Neophobia* & Sorotan** | Star Yellow | `#FCBF10` | `#C99300` | `#FFF2C7` |
 | **Klasifikasi Ilmiah & Sitasi** | Slate | `#5B6B8F` | `#45557A` | `#E8EBF2` |
-| **Zona 3 GTM Bermasalah & Rujukan** | Alert Crimson | `#D93B3B` | `#B82B2B` | `#FDECEC` |
+| **Zona 3 GTM Bermasalah** | Alert Crimson | `#D93B3B` | `#B82B2B` | `#FDECEC` |
 | **Kanvas Terang & Kartu** | Off-white / Surface | `#F6F7F4` | `#F1F0EA` | `#FFFFFF` |
 
 ### Daftar Aset SVG & Brand Wajib
@@ -39,301 +39,237 @@
 > **Tanpa maskot, tanpa wajah atau karakter manusia, tanpa emoji, tanpa garis tepi kiri tebal (*left-border stripe*) pada kartu.** Semua kategori kartu ditandai memakai **ikon Lucide (stroke `2px`) di dalam chip tint-100** atau **slab pill badge**.
 
 1. **Aset Brand Eksisting (`public/brand/`):**
-   - `logo-mark.svg`: Wordmark Kidomido (`s01`, `s09`).
-   - `illo-bowl.svg`: Motif dasar mangkuk & sendok (`s01`, `s02`, `s07`).
-   - `illo-sprout.svg`: Motif daun/sayuran baru untuk perisai *food neophobia* (`s05`).
-   - `illo-journal.svg`: Referensi catatan pengamatan 3 hari (`s08`).
+   - `logo-mark.svg`: Wordmark Kidomido (`s01`, `s08`).
+   - `illo-bowl.svg`: Motif mangkuk & sendok (`s01`, `s02`, `s07`).
+   - `illo-sprout.svg`: Motif sayuran baru untuk perisai *food neophobia* (`s05`).
+   - `illo-journal.svg`: Aksen panduan pengamatan 3 hari pada end card (`s08`).
 2. **Aset Flat-Vector SVG Custom (Orisinal per Video):**
    - `fever-thermometer.svg`: Termometer klinis datar dengan skala merah-kuning (`s02`).
-   - `analysis-funnel-dual.svg`: Corong pemilah dua cabang (*Inappropriate Feeding Practice* vs *Faktor Fisik/Medis*) (`s04`).
+   - `analysis-funnel-dual.svg`: Corong pemilah dua cabang (*Inappropriate Feeding Practice* vs *Kenyamanan Fisik*) (`s04`).
    - `brain-shield-timeline.svg`: Perisai pelindung geometris + garis waktu usia `18–24 bln → 2–5 thn → 2–6 thn` (`s05`).
    - `spectrum-ruler-3zone.svg`: Bilah spektrum 3 zona proporsional (Teal / Star Yellow / Alert Crimson) (`s06`).
-   - `stopwatch-60s.svg`: Stopwatch datar `00:60` dengan busur progres detik (`s07`, `s08`).
-3. **Ikon Lucide (`stroke-width: 2px`, dalam chip tint-100 `56×56px`):** `thermometer`, `help-circle`, `clock`, `layers`, `alert-circle`, `shield-check`, `timer`, `tag`, `eye`, `stethoscope`, `arrow-right`.
+   - `stopwatch-60s.svg`: Stopwatch datar `00:60` dengan busur progres & cincin napas tenang (`s07`).
+3. **Ikon Lucide (`stroke-width: 2px`, dalam chip tint-100 `56×56px`):** `thermometer`, `help-circle`, `clock`, `layers`, `alert-circle`, `shield-check`, `timer`, `info`, `book-open`, `arrow-right`.
 
 ### Panduan Pelafalan Istilah Medis & Bahasa Inggris
 
-| Tertulis | Cara Pelafalan Natural (Bahasa Indonesia / HeyGen Orca, Putri) | Catatan |
+| Tertulis di VO | Cara Pelafalan Natural (Bahasa Indonesia / HeyGen Orca, Putri) | Catatan |
 | :--- | :--- | :--- |
 | **GTM** | *"ge-te-em"* | Dieja lembut, bukan *"getem"* |
 | **i-de-a-i** | *"i-de-a-i"* | Ditulis terurai di VO agar tidak dibaca *"idai"* |
 | **pocketing** | *"po-ke-ting"* | Diucapkan santai setelah *"mengemut atau"* |
 | **food neophobia** | *"fud ne-o-fo-bi-a"* | Pelafalan ilmiah jernih & ramah |
 | **familier** | *"fa-mi-li-er"* | Baku KBBI |
-| **Lesson satu titik dua** | Dieja utuh Bahasa Indonesia | TTS-safe tanpa tanda angka desimal |
-| **RSA UGM / inappropriate feeding practice** *(on-screen)* | Tampil detail di visual; VO menggunakan istilah natural Bahasa Indonesia | Menjaga VO luwes seperti presenter |
+| **Lesson satu titik dua** | Dieja utuh Bahasa Indonesia | 100% TTS-safe |
 
 ---
 
 ## 2. Arahan Suara (TTS / Voice Talent) & Desain Audio
 
 ### Profil Vokal & Delivery
-- **Persona:** Presenter & mentor parenting ilmiah yang hangat, santai, jernih, dan penuh empati, berbicara natural di depan layar grafis interaktif sehingga orang tua merasa *"oh, masuk akal banget!"* tanpa terasa seperti mendengarkan pembacaan makalah.
-- **Sapaan Wajib:** **"Bunda dan Ayah"** / **"Bunda, Ayah"** dan **"si kecil"**.
-- **Tempo Target:** **~131 WPM**, mengalir santai dengan jeda mikro `0.3–0.5s` saat berpindah daftar 5 perilaku (`s03`) dan saat menunjuk perbandingan 3 zona di layar (`s06`) agar mata penonton sempat menyerap detail visual.
+- **Persona:** Presenter edukasi parenting ilmiah yang hangat, santai, jernih, dan empatik, mengajak orang tua melihat GTM secara tenang dan masuk akal.
+- **Sapaan Wajib:** **"Bunda dan Ayah"** / **"orang tua"** dan **"si kecil"**.
+- **Tempo Target:** **~130 WPM**, mengalir santai dengan jeda mikro `0.3–0.5s` saat menyebut 5 perilaku IDAI (`s03`), berpindah 3 zona spektrum (`s06`), dan jeda napas tenang pada `s07`.
 - **Dinamika Emosi:**
-  - `s01`: Ringan, akrab, menyentuh pengalaman harian di meja makan.
-  - `s02–s04`: Jernih, melegakan, tidak menghakimi saat menjelaskan analogi demam dan penyebab tersering dari cara memberi makan.
-  - `s05–s06`: Penuh rasa ingin tahu yang hangat saat menjelaskan *"sistem keamanan bawaan otak"*, lalu tenang dan terstruktur saat mengarahkan pandangan ke 3 zona di layar.
-  - `s07–s08`: Sigap namun lembut pada *"enam puluh detik pertama"* dan latihan 3 hari; mantap pada pengingat konsultasi Dokter Spesialis Anak.
-  - `s09`: Hangat, membangun rasa ingin tahu ke Lesson 1.2.
+  - `s01`: Hidup, relatable, langsung masuk ke kontras minggu lalu lahap vs hari ini mingkem.
+  - `s02`–`s04`: Jernih dan melegakan saat menjelaskan analogi demam, 5 perilaku IDAI + mengemut, dan penyebab tersering bukan penyakit langka.
+  - `s05`–`s06`: Penuh rasa ingin tahu hangat pada *food neophobia* sebagai sistem keamanan otak, lalu terstruktur tegas pada 3 zona spektrum.
+  - `s07`–`s08`: Tenang dan membumi saat memandu jeda napas 60 detik pertama, lalu mengajak santai menuju halaman bacaan dan Lesson 1.2.
 
 ### Spesifikasi Generate VO Wajib (HeyGen TTS · `hf-media` · Engine `Orca`)
-
 - **Engine TTS Wajib:** **HeyGen TTS bawaan HyperFrames (`hf-media`, engine `Orca`)**
-- **Bahasa & Suara Wajib:** **Bahasa Indonesia (`id`), `Putri - Soft & Friendly`** (seragam di seluruh 11 video inti Kidomido)
-- **Input Naskah:** `videos/l-1-1/vo-script.txt` (pecah tepat **9 paragraf = `s01`–`s09`**, 100% plain text bebas markdown/emoji)
-- **Output Wajib per Scene:** `public/videos/l-1-1/assets/audio/vo-s01.mp3`..`vo-s09.mp3` beserta word-level timestamps `vo-s01.transcript.json`..`vo-s09.transcript.json`
-- **Urutan Produksi Terkunci:** **(1) Generate VO dulu** untuk seluruh 9 scene + ukur durasi aktual tiap clip via `ffprobe` → **(2) Susun Storyboard & Word-Level Beat Sheet (`STORYBOARD-BEATS.md`)** yang memetakan **hampir setiap `1–3 kata` (`0.3–1.2 detik`)** ke visual *Hyper-Editing / Rapid Cuts* → **(3) Bangun komposisi HTML/GSAP** dengan Track 2 `voiceover` sudah terpasang sejak preview pertama.
-- **Catatan Intonasi & Pelafalan (QC Audio / Talent Opsional):** *"Bacakan dalam Bahasa Indonesia seperti presenter edukasi parenting yang hangat, santai, jernih, dan empatik saat memandu orang tua di depan layar visual interaktif, bukan gaya membaca laporan atau jurnal kaku. Tempo nyaman sekitar 131 kata per menit, beri jeda mikro alami saat menyebut lima perilaku dan saat membedakan neophobia dengan GTM bermasalah. Eja akronim secara natural Indonesia: GTM dibaca ge-te-em, i-de-a-i mengalir lembut. Lafalkan food neophobia (fud ne-o-fo-bi-a), pocketing (po-ke-ting), dan familier secara jernih dan tidak kaku."*
+- **Bahasa & Suara Wajib:** **Bahasa Indonesia (`id`), `Putri - Soft & Friendly`**
+- **Input Naskah:** `videos/l-1-1/vo-script.txt` (pecah tepat **8 paragraf = `s01`–`s08`**, 100% plain text bebas markdown, angka mentah, dan emoji)
+- **Output Wajib per Scene:** `public/videos/l-1-1/assets/audio/vo-s01.mp3`..`vo-s08.mp3` beserta word-level timestamps `vo-s01.transcript.json`..`vo-s08.transcript.json`
+- **Urutan Produksi Terkunci:** **(1) Generate VO dulu** untuk seluruh 8 scene + ukur durasi aktual via `ffprobe` → **(2) Susun Storyboard & Word-Level Beat Sheet (`STORYBOARD-BEATS.md`)** → **(3) Bangun komposisi HTML/GSAP** sinkron tiap kata.
+- **Catatan Intonasi & Pelafalan:** *"Bacakan dalam Bahasa Indonesia seperti presenter edukasi parenting yang hangat, jernih, dan santai. Tempo nyaman sekitar 130 kata per menit. Eja GTM (ge-te-em) dan i-de-a-i secara lembut; lafalkan food neophobia (fud ne-o-fo-bi-a), pocketing (po-ke-ting), dan familier secara natural. Pelankan napas sedikit di scene tujuh saat memandu jeda enam puluh detik pertama."*
 
 ### Arahan Musik Bed (BGM) & Ducking
-- **Karakter Musik:** *Curious Calm Acoustic Explainer*, **96–100 BPM**, tangga nada mayor cerah lembut (mis. C mayor atau D mayor), memberi kesan rasa ingin tahu yang tenang dan terarah.
+- **Karakter Musik:** *Curious Calm Acoustic Explainer*, **96–100 BPM**, tangga nada mayor cerah lembut (C mayor).
 - **Instrumen:** Pizzicato string/plucked acoustic guitar halus, felt piano hangat, marimba kayu lembut, dan *soft shaker* ringan mulai `s03`.
 - **Aturan Mixing & Ducking:**
-  - **Saat VO aktif:** Ducking **`-16` s.d. `-18 dB`** di bawah VO (`data-volume="0.18"` s.d. `"0.21"`).
-  - **Swell antar-Act (`1:26`, `2:22`) & Outro (`3:31–3:35`):** Naik lembut ke **`-10 dB`** (`data-volume="0.34"` s.d. `"0.40"`).
-  - **Saat rujukan Dokter Spesialis Anak di ujung `s08`:** Perkusi melandai 2 detik agar pesan klinis terdengar bersih.
+  - **Saat VO aktif:** Ducking **`-16` s.d. `-18 dB`** (`data-volume="0.18"` s.d. `"0.21"`).
+  - **Swell antar-Act (`1:32`, `2:30`) & Outro (`3:18–3:22`):** Naik lembut ke **`-10 dB`** (`data-volume="0.34"` s.d. `"0.40"`).
 
 ### Palet SFX Mikro Halus
 - `sfx-spoon-hover.wav`: Sentuhan sendok halus saat berhenti di udara (`s01`, `-20 dB`).
-- `sfx-soft-whoosh.wav`: Transisi iris/split/ribbon (`-18 dB`).
+- `sfx-soft-whoosh.wav`: Transisi iris, split, dan ribbon (`-18 dB`).
 - `sfx-wood-pop.wav`: Ketukan kayu hangat saat 5 stempel IDAI & 3 kartu zona muncul (`-18 dB`).
-- `sfx-pencil-strike.wav`: Goresan coret lembut saat membatalkan label *"Anak Nakal"* dan pill paksaan (`-16 dB`).
-- `sfx-shield-chime.wav`: Harmoni kaca/marimba lembut saat perisai *food neophobia* aktif (`s05`, `-17 dB`).
+- `sfx-pencil-strike.wav`: Goresan coret lembut saat membatalkan label stigma & paksaan (`-16 dB`).
+- `sfx-shield-chime.wav`: Harmoni marimba lembut saat perisai *food neophobia* aktif (`s05`, `-17 dB`).
 - `sfx-tick-60s.wav`: 4 klik stopwatch mekanik halus (`s07`, `-22 dB`).
-- `sfx-check-bell.wav`: Nada dua tangga saat 3 ceklis latihan 3 hari tercentang (`s08`, `-16 dB`).
-- `sfx-card-flip.wav`: Balik kertas halus di `s08 → s09` (`-18 dB`).
+- `sfx-breath-chime.wav`: Denting kaca lembut mengiringi tarikan napas tenang (`s07`, `-18 dB`).
 
 ---
 
 ## 3. Naskah VO Lengkap · Director's Read (Beranotasi)
 
-> **Sinkronisasi 100%:** Seluruh kata lisan (tanpa `[...]` dan `**`) identik 100% (470 kata) dengan [vo-script.txt](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-1-1/vo-script.txt).
+> **Sinkronisasi 100%:** Seluruh kata lisan di bawah (tanpa tag `[...]` dan tanda bold `**`) identik 100% karakter-demi-karakter (**438 kata, 8 paragraf**) dengan [vo-script.txt](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-1-1/vo-script.txt).
 
-### [s01 · 0:00–0:20] Pembuka: Minggu Lalu Lahap, Hari Ini Menolak *(43 kata)*
-`[akrab, ringan, empatik]`  
-Minggu lalu **nasi dan lauk** si kecil habis lahap, tapi hari ini begitu ditambah **brokoli baru**, mulutnya langsung **menutup rapat**. `[jeda 0.4s]` Sebelum buru-buru melabelinya susah makan, yuk kita samakan dulu, Bunda dan Ayah: **GTM itu apa, sih**, dan kapan menolak makan masih tergolong **wajar**? `[jeda 0.4s]`
+### [s01 · 0:00–0:20] Pembuka: Minggu Lalu Lahap, Hari Ini Mingkem *(43 kata)*
+`[hidup, akrab, empatik]`  
+Minggu lalu **nasi dan lauk** si kecil habis lahap, hari ini baru lihat sendok langsung **mingkem** dan **memalingkan kepala**. `[jeda 0.3s]` Reaksi mendadak seperti ini sering bikin orang tua bingung. Sebelum buru-buru menempelkan label susah makan, mari kita samakan dulu **arti GTM** dan **batas wajarnya**. `[jeda 0.4s]`
 
-### [s02 · 0:20–0:41] Analogi Demam: GTM Itu Sinyal, Bukan Penyakit *(47 kata)*
+### [s02 · 0:20–0:41] Analogi Demam: GTM Itu Gejala Perilaku *(45 kata)*
 `[jernih, menenangkan]`  
-Menurut **Ikatan Dokter Anak Indonesia**, GTM atau Gerakan Tutup Mulut **bukan nama penyakit**, apalagi tanda **anak nakal**. `[jeda 0.3s]` Bayangkan saja seperti **demam**. Demam kan cuma sinyal, bukan penyakitnya sendiri. GTM juga begitu: ia **tanda** ada pemicu di baliknya. Jadi jangan berhenti di labelnya ya, kita **cari tahu penyebabnya**. `[jeda 0.4s]`
+Menurut **Ikatan Dokter Anak Indonesia**, GTM atau Gerakan Tutup Mulut adalah **gejala perilaku penolakan makan**, **bukan nama penyakit tunggal** dan **bukan vonis sifat anak yang nakal**. `[jeda 0.3s]` Bayangkan seperti **demam**. Saat anak demam, kita tidak berhenti pada label demamnya, tetapi langsung **mencari tahu pemicu** di baliknya. `[jeda 0.4s]`
 
-### [s03 · 0:41–1:06] Lima Perilaku IDAI + Catatan Klinis Mengemut *(55 kata)*
+### [s03 · 0:41–1:08] Lima Perilaku Tertulis IDAI 2015 + Observasi Mengemut *(60 kata)*
 `[terstruktur, ritmis, beri jeda mikro antar-butir]`  
-Mengacu ke **i-de-a-i**, ada **lima perilaku** GTM pada batita: **mulut mengatup rapat**, **kepala dipalingkan**, **menangis**, **menyemburkan**, dan **melepeh makanan**. `[jeda 0.4s]` `[nada tambahan jujur & teliti]` Di luar lima itu, ada satu kebiasaan lain yang sering banget ditemui di rumah, yaitu **mengemut** atau **pocketing**. Makanan cuma ditahan di mulut tanpa dikunyah, biasanya karena **otot mulut**, **tekstur belum pas**, **bosan**, atau **sudah kenyang**. `[jeda 0.4s]`
+Dalam artikel resmi **i-de-a-i tahun dua ribu lima belas**, ada **lima perilaku GTM tertulis** pada batita: **menutup mulut rapat**, **memalingkan kepala**, **menyemburkan makanan**, **melepehkan makanan**, dan **menangis**. `[jeda 0.4s]` `[nada teliti memisahkan]` Di luar lima perilaku itu, kita juga sering melihat kebiasaan **mengemut atau pocketing**, yaitu menahan makanan lama di mulut tanpa dikunyah, biasanya karena **keterampilan otot mulut**, **tekstur kurang pas**, **bosan**, atau **sudah kenyang**. `[jeda 0.4s]`
 
-### [s04 · 1:06–1:27] Akar Tersering Menurut IDAI: Cara Memberi Makan vs Kondisi Fisik *(47 kata)*
+### [s04 · 1:08–1:32] Penyebab Tersering IDAI: Bukan Penyakit Langka *(53 kata)*
 `[melegakan, hangat]`  
-Temuan **i-de-a-i** menunjukkan hal yang melegakan: penyebab GTM **tersering** pada batita umumnya **cara memberi makan yang belum sesuai usia**, bukan penyakit langka. Misalnya **jadwal acak**, **tekstur telat naik**, atau **suasana makan yang tegang**. `[jeda 0.4s]` `[seimbang, waspada tenang]` Meski begitu, **kondisi fisiknya** tetap perlu kita cek: **tumbuh gigi**, **sariawan**, **sembelit**, atau **anemia**. `[jeda 0.4s]`
+Temuan penelitian **i-de-a-i** memberi kelegaan besar: penyebab GTM **tersering** pada batita umumnya **pola pemberian makan yang belum pas dengan usia**, **bukan penyakit langka**. Contohnya **jadwal yang acak**, **tekstur terlambat naik**, atau **suasana meja makan yang tegang**. `[jeda 0.4s]` `[seimbang]` Meski begitu, **kenyamanan fisik** tetap perlu kita perhatikan, seperti **tumbuh gigi**, **sariawan**, **sembelit**, atau **kurang zat besi**. `[jeda 0.4s]`
 
-### [s05 · 1:27–1:54] Food Neophobia: Sistem Keamanan Bawaan Otak Anak *(59 kata)*
+### [s05 · 1:32–2:01] Food Neophobia: Sistem Keamanan Bawaan Otak *(63 kata)*
 `[penuh rasa ingin tahu, menghangatkan]`  
-Nah, nggak semua penolakan makan itu tanda bahaya, Bunda, Ayah. Ada fase normal bernama **food neophobia**, yaitu sikap hati-hati alami pada **makanan baru**. `[jeda 0.3s]` Banyak riset melihatnya sebagai **sistem keamanan bawaan otak**, supaya anak nggak asal memasukkan sembarang benda ke mulut. Fase ini mulai menguat di usia **delapan belas sampai dua puluh empat bulan**, saat si kecil makin lancar berjalan. `[jeda 0.4s]`
+Di samping itu, tidak semua penolakan makan berarti masalah. Ada fase tumbuh kembang alami bernama **food neophobia**, yaitu sikap hati-hati terhadap makanan, warna, atau potongan yang terasa asing. `[jeda 0.3s]` Banyak riset melihatnya sebagai **sistem keamanan bawaan otak** agar anak tidak asal memasukkan sembarang benda ke mulut. Fase ini mulai menguat pada usia **delapan belas sampai dua puluh empat bulan** saat langkah kakinya makin lancar. `[jeda 0.4s]`
 
-### [s06 · 1:54–2:23] Peta Spektrum 3 Zona: Fluktuasi, Neophobia, atau Bermasalah? *(64 kata)*
-`[jelas, presenter mengarahkan pandangan ke 3 zona di layar]`  
-Riset menunjukkan fase ini wajar terjadi di usia **dua sampai enam tahun**, puncaknya di **dua sampai lima tahun**, lalu pelan-pelan mereda. **Selera makan naik-turun sesekali** juga masih wajar. `[jeda 0.4s]` Bedanya bisa Bunda dan Ayah lihat di layar: pada **neophobia**, yang ditolak cuma **makanan baru**, menu **familier** tetap mau. `[jeda 0.3s]` Pada **GTM bermasalah**, menu **baru dan lama** sama-sama ditolak, sampai variasi gizi menyempit atau berat badan melambat. `[jeda 0.4s]`
+### [s06 · 2:01–2:30] Spektrum Tiga Zona Penolakan Makan *(64 kata)*
+`[jelas, terstruktur, tegas lembut]`  
+Pola penolakan makan terbagi dalam **tiga zona spektrum**. Pertama, **fluktuasi selera harian** saat anak sedang lelah, yang wajar satu sampai dua hari. `[jeda 0.3s]` Kedua, **food neophobia normal** dengan **puncak di usia dua sampai lima tahun**: yang ditolak cuma makanan baru, sementara **menu familier tetap mau**. `[jeda 0.3s]` Ketiga, **GTM bermasalah yang menetap**, ketika menu **baru dan lama sama-sama ditolak** sampai variasi gizi menyempit atau berat badan melambat. `[jeda 0.4s]`
 
-### [s07 · 2:23–2:46] 60 Detik Pertama: Respons Kita Menentukan *(51 kata)*
-`[sigap namun lembut]`  
-Hati-hati ya, fase yang tadinya normal bisa memanjang kalau reaksi kita di **enam puluh detik pertama** keliru. Misalnya **memaksa sendok masuk**, atau kapok lalu **berhenti menyajikan sayur** itu selamanya. `[jeda 0.4s]` Pesan **i-de-a-i** sederhana: saat si kecil memalingkan kepala, **tetap tenang**. Biarkan makanan baru hadir di piring, lalu **tawarkan lagi nanti tanpa memaksa**. `[jeda 0.4s]`
+### [s07 · 2:30–2:59] Respons Enam Puluh Detik Pertama: Jeda Napas Tenang *(63 kata)*
+`[sigap namun lembut, melambat halus saat jeda napas]`  
+Fase yang tadinya normal bisa berubah panjang kalau respons kita di **enam puluh detik pertama** keliru, misalnya **memaksa sendok masuk** atau langsung kapok dan **berhenti menyajikan sayur** itu selamanya. `[jeda 0.4s]` Saat kepala si kecil berpaling, lakukan **jeda enam puluh detik**: **tarik napas pelan**, **jaga ekspresi tetap netral**, biarkan makanan baru hadir di piring, lalu **tawarkan lagi di lain hari tanpa memaksa** sesuai pesan **i-de-a-i**. `[jeda 0.4s]`
 
-### [s08 · 2:46–3:14] Coba di Rumah: Latihan Pengamatan Tenang 3 Hari *(61 kata)*
-`[praktis, mengajak bertindak ringan]`  
-Minggu ini, coba pengamatan tenang selama **tiga hari**. Satu, **stop menyebut anak susah makan** di depan si kecil. Dua, **amati polanya**: yang ditolak cuma menu baru, atau menu kesukaannya juga? Tiga, **latih jeda enam puluh detik pertama**: **tarik napas**, **jaga ekspresi netral**, lalu **tawarkan lagi tanpa memaksa**. `[jeda 0.4s]` `[mantap, peduli]` Kalau penolakan menetap, nyeri menelan, atau berat badan turun, segera ke **Dokter Spesialis Anak**. `[jeda 0.4s]`
-
-### [s09 · 3:14–3:35] Penutup & Jembatan ke Lesson 1.2 *(43 kata)*
+### [s08 · 2:59–3:22] Arah Latihan di Halaman Bacaan & Jembatan ke Lesson 1.2 *(47 kata)*
 `[hangat, memotivasi ke langkah berikutnya]`  
-Sekarang gambarannya makin jelas: **GTM itu cara si kecil menyampaikan sesuatu**, bukan tanda ia membangkang. `[jeda 0.3s]` Di **Lesson satu titik dua** nanti, kita bedah **tiga jebakan pengasuhan** yang tanpa sadar paling sering bikin GTM makin panjang. Yuk, lanjut ke simulasi dan kuis di bawah. `[musik swell & fade out 1.5s]`
+Untuk membantu memetakan pola di rumah, halaman bacaan di bawah sudah menyiapkan **panduan pengamatan tiga hari** dan **simulasi skenario brokoli** yang bisa langsung dicoba. `[jeda 0.3s]` Setelah memahami arti sinyal penolakan ini, di **Lesson satu titik dua** kita membedah **tiga refleks pengasuhan** yang diam-diam sering membuat GTM makin panjang. `[musik swell & fade out 1.5s]`
 
 ---
 
-## 4. Shot Sheet & Koreografi Visual Scene-by-Scene (`s01`–`s09`)
+## 4. Shot Sheet & Koreografi Visual Scene-by-Scene (`s01`–`s08`)
 
-### Scene `s01` · Pembuka: Minggu Lalu Lahap, Hari Ini Menolak
-- **Timing & Durasi + Act/Beat:** `0:00–0:20` (`20s` · frame `0–600`) · **Act 1: Menyamakan Definisi GTM** · Beat 1 (Hook & Pertanyaan Utama).
+> **Kontrak Permukaan (Alternating Surface Rhythm · 0 Duplikasi Berurutan):**  
+> `s01` Deep Navy `#0F1A30` → `s02` Off-white `#F6F7F4` → `s03` Dark Navy `#1A2744` → `s04` Color-block Deep Slate `#45557A` → `s05` Off-white `#F6F7F4` → `s06` Deep Navy `#0F1A30` → `s07` Color-block Deep Teal `#0E7C64` → `s08` Navy `#1A2744`.
+
+### Scene `s01` · Pembuka: Minggu Lalu Lahap, Hari Ini Mingkem
+- **Timing & Durasi + Act/Beat:** `0:00–0:20` (`20s` · frame `0–600`) · **Act 1: Definisi GTM** · Beat 1.
 - **Stage & Layer Permukaan (3 lapis):**
-  1. Dasar: Dark Navy `#0F1A30`.
-  2. Dual Mesh Glow: Radial glow Teal `#12977A` (`opacity 0.20`, kiri-bawah) + Coral `#FF5757` (`opacity 0.16`, kanan-atas).
-  3. Lapisan Kedalaman: Teks hantu `"01.1 · GTM"` (`Fredoka 700 tabular-nums`, `270px`, putih `opacity 0.06`, horizontal tengah).
-- **Komposisi Layar (`1920×1080`):** Kiri-atas (`x: 96, y: 72`): badge kecil `MODUL 1 · 1.1` + `logo-mark.svg` di kanan-atas. Pusat (`x: 960, y: 410`): mangkuk & sendok hero. Bawah (`y: 670..895`): 2 slab pill judul bertumpuk dengan kemiringan berlawanan + 3 tag subtopik.
-- **Visual Hero:** Flat-vector `illo-bowl.svg` (`300×300px`) dengan sendok geometris datar datang dari kanan (`x: +140 → +26`) lalu berhenti mendadak dengan getaran halus `±3px` di depan mangkuk (tanpa wajah manusia), ditemani 3 garis tanda jeda Star Yellow `#FCBF10`.
+  1. Dasar: Deep Navy `#0F1A30`.
+  2. Dual Mesh Glow: Teal `#12977A` (`opacity 0.20`, kiri bawah) + Coral `#FF5757` (`opacity 0.16`, kanan atas).
+  3. Lapisan Kedalaman: Teks hantu `"01.1 · GTM"` (`Fredoka 700 tabular-nums`, `260px`, putih `opacity 0.06`).
+- **Komposisi Layar (`1920×1080`):** Kiri atas: micro-tag `MODUL 1 · 1.1`; kanan atas: `logo-mark.svg`. Pusat (`x: 960, y: 400`): `illo-bowl.svg` dengan sendok datar mengerem mendadak di udara. Bawah (`y: 660..895`): 2 slab pill judul.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `Saat VO: "nasi dan lauk si kecil habis lahap ... brokoli baru"` (`0:01.2`) → Mangkuk terbit lembut; potongan brokoli hijau hadir lalu sendok mengerem seketika di udara.
-  - `Saat VO: "GTM itu apa, sih"` (`0:13.2`) → Slab pill miring `-2.5deg` Kidomido Red `#FF5757` (teks putih `Fredoka 700 · 74px`): `"Apa itu GTM?"` masuk dinamis (`back.out(1.5)`).
-  - `Saat VO: "menolak makan masih tergolong wajar"` (`0:16.8`) → Pill miring `+2deg` Teal `#12977A` (`Fredoka 600 · 44px`, putih): `"Normal vs bermasalah"` memantul tepat di bawah kanan.
-- **Detail Visual di Luar VO (Balanced Presentation):** Di samping mangkuk muncul 2 tag konteks mikro bergantian (*spotlight*): `Minggu Lalu · Nasi & Sup Ayam (✓)` → `Hari Ini · + Brokoli Kukus Baru (Mulut Mengatup)` (`Skenario Batita 20–24 Bulan`); lalu di kaki layar muncul 3 mikro-chip isi Lesson 1.1 (`Definisi IDAI 2015` · `Food Neophobia` · `Spektrum 3 Zona`) secara bertahap agar penonton langsung melihat struktur materi dengan lapang.
-- **Sitasi Mikro di Layar:** Tidak ada (pembuka Lesson 1.1).
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift `scale: 1.00 → 1.03`. **Transisi keluar (`0:19.2–0:20.0`):** Kepala sendok berayun ke tengah lalu melingkar membesar (`scale: 1 → 22`, fill `#F6F7F4`) menjadi **iris wipe** terang membuka `s02`.
-- **Cue Musik & SFX:** `0:00` BGM intro `0.34`, duck ke `0.18` di `0:00.6`. `0:05.2` `sfx-spoon-hover.wav`; `0:13.2` & `0:16.8` `sfx-wood-pop.wav`; `0:19.2` `sfx-soft-whoosh.wav`.
+  - `Saat VO: "nasi dan lauk si kecil habis lahap"` (`0:01.0`) → Mangkuk `illo-bowl.svg` terbit penuh bersama chip `"Minggu lalu · Lahap"`.
+  - `Saat VO: "hari ini baru lihat sendok langsung mingkem dan memalingkan kepala"` (`0:04.5`) → Sendok mengerem seketika di udara; chip berganti Coral `"Hari ini · Langsung mingkem"`.
+  - `Saat VO: "samakan dulu arti GTM dan batas wajarnya"` (`0:15.2`) → Slab pill miring `-2.5deg` Kidomido Red `#FF5757` `"Apa itu GTM?"` + pill miring `+2deg` Teal `#12977A` `"Normal vs bermasalah"`.
+- **Gerak Kamera & Transisi Morfik:** Drift `scale: 1.00 → 1.03`. **Transisi keluar (`0:19.2–0:20.0`):** Kepala sendok membesar melingkar (`scale: 1 → 22`, fill `#F6F7F4`) menjadi **iris wipe** terang membuka `s02`.
+- **Cue Musik & SFX:** `0:00` BGM intro `0.34` → duck `0.18` di `0:00.6`. `0:04.8` `sfx-spoon-hover.wav`; `0:15.2` `sfx-wood-pop.wav`; `0:19.2` `sfx-soft-whoosh.wav`.
 
-### Scene `s02` · Analogi Demam: GTM Itu Sinyal, Bukan Penyakit
-- **Timing & Durasi + Act/Beat:** `0:20–0:41` (`21s` · frame `600–1230`) · **Act 1** · Beat 2 (Reframing Definisi IDAI).
+### Scene `s02` · Analogi Demam: GTM Itu Gejala Perilaku
+- **Timing & Durasi + Act/Beat:** `0:20–0:41` (`21s` · frame `600–1.230`) · **Act 1** · Beat 2.
 - **Stage & Layer Permukaan (3 lapis):**
   1. Dasar: Off-white `#F6F7F4`.
-  2. Pattern: Dot-grid halus Slate `#E8EBF2` (`spacing 36px`).
-  3. Lapisan Kedalaman: Teks hantu `"GEJALA"` (`Fredoka 700`, `300px`, Navy `opacity 0.05`).
-- **Komposisi Layar (`1920×1080`):** Puncak (`y: 118px`): slab pill miring Teal `"GTM = Gejala perilaku"` + stempel Coral kecil `"Anak nakal"` di kanan atas yang dicoret. Tengah (`y: 330..770`): persamaan visual `Kiri (Termometer Demam) ≈ Kanan (Mangkuk + Tanda Tanya)` dengan simbol `≈` besar di pusat (`x: 960`).
-- **Visual Hero:**
-  - Kiri (`x: 220..740`): Kartu putih (`520×420px`, `rx: 28px`, tanpa left-border stripe) berisi `fever-thermometer.svg` (batang merkuri naik `#FF5757` + `#FCBF10`) dan label `"Demam · Gejala, telusuri penyebabnya"`.
-  - Tengah (`x: 960, y: 540`): Simbol `≈` raksasa (`Fredoka 700 · 150px`, Navy `#1A2744`).
-  - Kanan (`x: 1180..1700`): Kartu putih berisi `illo-bowl.svg` + chip ikon Lucide `help-circle` dalam `#D5F1E8` dan label `"GTM · Perilaku penolakan, telusuri pemicunya"`.
+  2. Tekstur: Dot-grid halus Slate `#E8EBF2` (`spacing 36px`).
+  3. Lapisan Kedalaman: Teks hantu `"GEJALA"` (`Fredoka 700`, `290px`, Navy `opacity 0.05`).
+- **Komposisi Layar (`1920×1080`):** Puncak: slab pill miring Teal `"GTM adalah gejala perilaku, bukan penyakit"` + stempel Coral kecil `"Anak nakal"` yang dicoret. Tengah: persamaan visual `Termometer Demam ≈ Mangkuk + Tanda Tanya` dengan simbol `≈` besar di pusat.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `Saat VO: "bukan nama penyakit"` (`0:23.0`) → Slab pill miring `-2.5deg` Teal `"GTM = Gejala perilaku, bukan penyakit tunggal"` masuk di puncak.
-  - `Saat VO: "apalagi tanda anak nakal"` (`0:26.0`) → Stempel Coral `"Anak nakal"` muncul singkat lalu dicoret diagonal tegas oleh garis Teal.
-  - `Saat VO: "Bayangkan saja seperti demam"` (`0:28.5`) → Kartu Termometer terbit dari kiri, simbol `≈` berdenyut di tengah, Kartu Mangkuk terbit dari kanan.
-  - `Saat VO: "jangan berhenti di labelnya ya, kita cari tahu penyebabnya"` (`0:35.8`) → Pita bawah Slate tint `#E8EBF2`: `"Berhenti di label → Mulai menelusuri pemicu"`.
-- **Detail Visual di Luar VO (Balanced Presentation):** Di dalam 2 kartu persamaan muncul baris anotasi mikro bertahap (*progressive reveal*): Kartu Kiri (`Sebab beragam: virus ringan · tumbuh gigi · infeksi`), Kartu Kanan (`Pemicu beragam: praktik makan · fase usia · kondisi fisik`), serta rujukan dokumen penuh pada footer (`IDAI: Hanindita, Widjaja, Hidayati & Irawan, 4 Juli 2015, merujuk konsensus UKK NPM IDAI 2014`) sehingga presisi ilmiah terjaga sementara VO tetap mengalir santai.
-- **Sitasi Mikro di Layar:** `Poppins 400 · 24px`, warna `#45557A`, `left: 96px; bottom: 38px`: `"Sumber: IDAI (Hanindita, Widjaja, Hidayati & Irawan, 2015), merujuk konsensus UKK NPM IDAI (2014)"`, tampil sejak `0:21.0`.
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift `scale: 1.00 → 1.025`. **Transisi keluar (`0:40.2–0:41.0`):** Simbol `≈` di pusat memanjang vertikal (`scaleY: 1 → 14`) membentuk garis pembelah tegak lalu membuka kanvas ke kiri-kanan menyingkap panggung gelap `s03`.
-- **Cue Musik & SFX:** BGM `0.18`. `0:26.4` `sfx-pencil-strike.wav`; `0:28.5` `sfx-wood-pop.wav`; `0:40.2` `sfx-soft-whoosh.wav`.
+  - `Saat VO: "gejala perilaku penolakan makan, bukan nama penyakit tunggal"` (`0:23.0`) → Slab pill Teal masuk di puncak.
+  - `Saat VO: "bukan vonis sifat anak yang nakal"` (`0:27.0`) → Stempel Coral `"Vonis anak nakal"` muncul lalu dicoret garis Teal.
+  - `Saat VO: "Bayangkan seperti demam"` (`0:30.2`) → Kartu `fever-thermometer.svg` kiri, simbol `≈` tengah, dan kartu `illo-bowl.svg` kanan pop-in berurutan.
+  - `Saat VO: "langsung mencari tahu pemicu di baliknya"` (`0:36.2`) → Pita bawah Slate tint `"Berhenti di label → Cari tahu pemicunya"`.
+- **Sitasi Mikro (`source_on_screen`):** `Sumber: IDAI (Hanindita dkk., 2015), merujuk konsensus UKK NPM IDAI (2014)` (`Poppins 400 · 24px`, `#45557A`, `left: 96px; bottom: 38px`).
+- **Gerak Kamera & Transisi Morfik:** Drift `scale: 1.00 → 1.025`. **Transisi keluar (`0:40.2–0:41.0`):** Simbol `≈` memanjang vertikal menjadi pembelah tirai membuka panggung Navy `s03`.
+- **Cue Musik & SFX:** BGM `0.18`. `0:27.2` `sfx-pencil-strike.wav`; `0:30.4` `sfx-wood-pop.wav`; `0:40.2` `sfx-soft-whoosh.wav`.
 
-### Scene `s03` · Lima Perilaku IDAI + Satu Catatan Klinis Mengemut
-- **Timing & Durasi + Act/Beat:** `0:41–1:06` (`25s` · frame `1230–1980`) · **Act 1** · Beat 3 (Presisi Definisi Operasional `M1-C01`).
+### Scene `s03` · Lima Perilaku Tertulis IDAI 2015 + Observasi Mengemut
+- **Timing & Durasi + Act/Beat:** `0:41–1:08` (`27s` · frame `1.230–2.040`) · **Act 1** · Beat 3.
 - **Stage & Layer Permukaan (3 lapis):**
   1. Dasar: Dark Navy `#1A2744`.
-  2. Glow: Radial glow Coral `#FF5757` (`opacity 0.16`, di belakang grup 5 perilaku) + Slate `#45557A` di panel bawah.
-  3. Lapisan Kedalaman: Angka hantu `"05 + 1"` (`Fredoka 700 tabular-nums`, `310px`, putih `opacity 0.05`).
-- **Komposisi Layar (`1920×1080`):** Zona atas (`y: 105..615`): grup `"Tercantum tertulis di artikel IDAI (2015)"` berisi 5 stempel kartu miring `-2deg` dalam grid 3 atas + 2 bawah terpusat. Garis pemisah putus-putus horizontal (`y: 662px`, Slate `#5B6B8F`). Zona bawah (`y: 702..935`): panel terpisah beraksen Slate `#E8EBF2` khusus `"Di luar 5 butir teks IDAI · Observasi klinis di rumah"`.
-- **Visual Hero:**
-  - **5 Stempel Miring IDAI (putih / Navy-cerah, tanpa left-border stripe, badge nomor `tabular-nums` Coral `#FF5757`):**
-    1. `01 · Mengatupkan mulut rapat`
-    2. `02 · Memalingkan kepala`
-    3. `03 · Menangis`
-    4. `04 · Menyemburkan makanan`
-    5. `05 · Melepehkan makanan`
-  - **Kartu Terpisah di Bawah (Permukaan Slate Tint `#E8EBF2`, teks Navy, chip ikon Lucide `info` dalam `#FFF2C7`):** `"Mengemut (Pocketing)"`, subteks `Poppins 500 · 24px`: `"Observasi klinis di luar 5 butir teks IDAI 2015 · Menahan makanan di pipi/mulut tanpa dikunyah atau ditelan"`.
+  2. Glow: Coral `#FF5757` (`opacity 0.16`, di belakang grup 5 perilaku) + Slate `#45557A` di panel bawah.
+  3. Lapisan Kedalaman: Angka hantu `"05 + 1"` (`Fredoka 700 tabular-nums`, `300px`, putih `opacity 0.05`).
+- **Komposisi Layar (`1920×1080`):** Zona atas (`y: 100..615`): label `"5 perilaku tertulis di artikel IDAI 2015"` + 5 stempel kartu putih dalam grid 3 atas + 2 bawah (badge nomor Coral `01`–`05`: `Menutup mulut rapat`, `Memalingkan kepala`, `Menyemburkan makanan`, `Melepehkan makanan`, `Menangis`). Garis putus-putus horizontal (`y: 660px`). Zona bawah (`y: 700..935`): panel terpisah Slate tint `#E8EBF2` khusus `"Di luar 5 butir teks IDAI · Mengemut (pocketing)"` + 4 chip penyebab (`Otot mulut`, `Tekstur`, `Bosan`, `Sudah kenyang`).
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `Saat VO: "lima perilaku GTM pada batita"` (`0:43.0`) → Label grup atas menyala.
-  - `Saat VO: "mulut mengatup rapat, kepala dipalingkan, menangis, menyemburkan, dan melepeh makanan"` (`0:45.2–0:51.5`) → Kelima stempel muncul satu per satu tepat pada tiap kata (`stagger` tersinkronisasi VO, `back.out(1.4)`).
-  - `Saat VO: "Di luar lima itu ... mengemut atau pocketing"` (`0:53.8`) → Garis putus-putus tergambar dari kiri ke kanan, lalu kartu bawah Slate tint terangkat rapi menegaskan pemisahan sumber.
-  - `Saat VO: "otot mulut, tekstur belum pas, bosan, atau sudah kenyang"` (`0:59.5`) → 4 mikro-chip penyebab di kanan kartu bawah menyala berurutan.
-- **Detail Visual di Luar VO (Balanced Presentation):** Di bawah label grup atas tertera kredit sumber spesifik **`IDAI (4 Juli 2015), Hanindita dkk.`** dan setiap kartu nomor `01–05` menampilkan 1 frasa mikro operasional (mis. `01 · Menutup rapat saat sendok mendekat`, `05 · Mengeluarkan setelah masuk mulut`) yang muncul tipis tanpa menambah keramaian. Di panel bawah yang dipisahkan garis putus-putus, 4 mikro-chip (`Oromotor`, `Tekstur`, `Bosan`, `Tidak Lapar`) plus tag `Bedah detail di Modul 2` menyorot bergantian (*spotlight*) menjaga pemisahan ketat antara daftar tertulis IDAI 2015 dan observasi klinis mengemut.
-- **Sitasi Mikro di Layar:** `Poppins 400 · 24px`, `#E8EBF2`, `left: 96px; bottom: 38px`: `"Sumber: IDAI, 2015 (5 perilaku tertulis); mengemut/pocketing dipisahkan sebagai observasi klinis & oromotor"`, tampil `0:42.5`.
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift halus `y: 0 → -12px`. **Transisi keluar (`1:05.2–1:06.0`):** Kelima stempel IDAI dan kartu mengemut tersedot secara magnetis ke titik pusat bawah (`x: 960, y: 860`), membentuk **corong analisis** yang membuka panggung Slate `s04`.
-- **Cue Musik & SFX:** BGM `0.18` (shaker lembut mulai aktif). 5 ketukan ritmis `sfx-wood-pop.wav` (`0:45.2`–`0:51.5`); `0:54.5` `sfx-wood-pop.wav` (nada sedikit lebih hangat); `1:05.2` `sfx-soft-whoosh.wav`.
+  - `Saat VO: "menutup mulut rapat, memalingkan kepala, menyemburkan makanan, melepehkan makanan, dan menangis"` (`0:45.0`–`0:52.5`) → Kelima stempel muncul sinkron tepat per frasa (`back.out(1.4)`).
+  - `Saat VO: "Di luar lima perilaku itu, kita juga sering melihat kebiasaan mengemut atau pocketing"` (`0:54.5`) → Garis pemisah putus-putus tergambar kiri ke kanan, kartu bawah Slate tint terangkat menegaskan pemisahan sumber.
+  - `Saat VO: "keterampilan otot mulut, tekstur kurang pas, bosan, atau sudah kenyang"` (`1:02.0`) → 4 mikro-chip penyebab menyala berurutan.
+- **Sitasi Mikro (`source_on_screen`):** `Sumber: IDAI (2015) untuk 5 perilaku tertulis; mengemut (pocketing) dipisahkan sebagai observasi klinis harian` (`Poppins 400 · 24px`, `#E8EBF2`, `left: 96px; bottom: 38px`).
+- **Gerak Kamera & Transisi Morfik:** Drift `y: 0 → -12px`. **Transisi keluar (`1:07.2–1:08.0`):** Keenam kartu tersedot ke titik pusat bawah membentuk **corong analisis** `s04`.
+- **Cue Musik & SFX:** BGM `0.18` (shaker masuk). 5 ketukan `sfx-wood-pop.wav`; `1:07.2` `sfx-soft-whoosh.wav`.
 
-### Scene `s04` · Akar Tersering Menurut IDAI: Cara Memberi Makan vs Kondisi Fisik
-- **Timing & Durasi + Act/Beat:** `1:06–1:27` (`21s` · frame `1980–2610`) · **Act 1** · Beat 4 (Akar Penyebab Utama vs Faktor Fisik).
+### Scene `s04` · Penyebab Tersering IDAI: Bukan Penyakit Langka
+- **Timing & Durasi + Act/Beat:** `1:08–1:32` (`24s` · frame `2.040–2.760`) · **Act 1** · Beat 4.
 - **Stage & Layer Permukaan (3 lapis):**
-  1. Dasar: Color-block Slate `#45557A`.
-  2. Garis Sirkuit Halus: Garis cabang putus-putus putih (`opacity 0.14`) memancar dari corong puncak ke dua kolom bawah.
-  3. Lapisan Kedalaman: Teks hantu `"AKAR"` (`Fredoka 700`, `340px`, putih `opacity 0.06`).
-- **Komposisi Layar (`1920×1080`):** Puncak tengah (`y: 108..265`): corong `analysis-funnel-dual.svg` bertuliskan `"1 gejala (GTM) → banyak akar"`. Bawah terbelah proporsional 56% kiri (penyebab tersering, lebih besar & bercahaya) vs 40% kanan (faktor fisik/medis pendamping).
+  1. Dasar: Color-block Deep Slate `#45557A`.
+  2. Garis Cabang: Jalur putus-putus putih (`opacity 0.14`) memancar dari corong puncak ke dua kartu.
+  3. Lapisan Kedalaman: Teks hantu `"AKAR"` (`Fredoka 700`, `320px`, putih `opacity 0.06`).
+- **Komposisi Layar (`1920×1080`):** Puncak: `analysis-funnel-dual.svg` (`1 gejala GTM → banyak pemicu`). Bawah: 2 kartu putih sejajar (56% kiri penyebab tersering, 40% kanan kenyamanan fisik).
 - **Visual Hero:**
-  - **Cabang Kiri (Utama · 840×545px, kartu putih bersih + pill miring `-2deg` Star Yellow `#FCBF10` berteks Navy `"Penyebab tersering (IDAI)"`):** Judul `Fredoka 700 · 42px`: `"Inappropriate Feeding Practice"` (`Praktik pemberian makan belum sesuai usia`), dilengkapi 4 chip ikon Lucide tint `#D5F1E8`: `Jadwal acak` (`clock`), `Tekstur terlambat naik` (`layers`), `Suasana penuh tekanan` (`alert-circle`), `Susu berlebih` (`droplet`).
-  - **Cabang Kanan (Pendamping · 640×545px, kartu putih bersih + pill Coral tint `#FFE4E0` berteks `#B82B2B` `"Tetap perlu disaring"`):** Judul `"Faktor fisik & medis"`, 5 chip ikon Lucide tint `#FFE4E0`: `Tumbuh gigi`, `Sariawan`, `Sembelit`, `Refluks`, `Anemia (ADB)`.
+  - **Kartu Kiri:** Pill miring Star Yellow (teks Navy) `"Penyebab tersering · Bukan penyakit langka"` + judul `"Pola makan belum pas usia"` (*Inappropriate feeding practice · IDAI 2015*) + 3 chip Teal (`Jadwal acak`, `Tekstur telat naik`, `Suasana tegang`).
+  - **Kartu Kanan:** Pill Coral tint `"Tetap perhatikan kondisi fisik"` + 4 chip Coral (`Tumbuh gigi`, `Sariawan`, `Sembelit`, `Kurang zat besi`).
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `Saat VO: "penyebab GTM tersering pada batita umumnya"` (`1:08.5`) → Aliran cahaya Teal-Yellow mengalir dari corong ke cabang kiri.
-  - `Saat VO: "cara memberi makan yang belum sesuai usia ... jadwal acak, tekstur telat naik, atau suasana makan yang tegang"` (`1:11.8`) → 4 chip di kartu kiri menyala berurutan seiring pengucapan.
-  - `Saat VO: "kondisi fisiknya tetap perlu kita cek: tumbuh gigi, sariawan, sembelit, atau anemia"` (`1:19.5`) → Aliran Coral mengalir ke cabang kanan; chip faktor medis menyala berurutan.
-- **Detail Visual di Luar VO (Balanced Presentation):** Sementara VO memakai bahasa sehari-hari (*"cara memberi makan yang belum sesuai usia"*), kartu kiri menampilkan istilah klinis lengkap **`Inappropriate Feeding Practice`** + kredit **`Penelitian Multisenter IDAI (2015)`** + chip ke-4 (`Susu berlebih`) sebagai jembatan halus ke Lesson 1.2. Kartu kanan menampilkan kredit **`RSA UGM (dr. Fita Wirastuti, Sp.A, 2025)`** dan menambahkan indikator `Refluks` + `(ADB)` di sebelah Anemia secara rapi tanpa membuat kartu terasa penuh.
-- **Sitasi Mikro di Layar:** `Poppins 400 · 24px`, `#E8EBF2`, `left: 96px; bottom: 38px`: `"Sumber: Penelitian Multisenter IDAI (2015) & RSA UGM (dr. Fita Wirastuti, Sp.A, 2025)"`, tampil `1:08.0`.
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift `scale: 1.00 → 1.025`. **Transisi keluar (`1:26.2–1:27.0`):** Di pojok kanan-atas muncul siluet **perisai daun pelindung** Star Yellow `#FFF2C7` yang melakukan **zoom-in cepat** memenuhi seluruh frame membuka kanvas terang `s05`.
-- **Cue Musik & SFX:** BGM `0.18`, swell singkat `0.28` di `1:26.2`. `1:12.0` & `1:19.8` `sfx-wood-pop.wav`; `1:26.2` `sfx-shield-chime.wav`.
+  - `Saat VO: "pola pemberian makan yang belum pas dengan usia, bukan penyakit langka"` (`1:11.5`) → Aliran cahaya mengalir ke Kartu Kiri; pill Star Yellow terkunci.
+  - `Saat VO: "jadwal yang acak, tekstur terlambat naik, atau suasana meja makan yang tegang"` (`1:17.2`) → 3 chip Teal menyala berurutan.
+  - `Saat VO: "kenyamanan fisik tetap perlu kita perhatikan, seperti tumbuh gigi, sariawan, sembelit, atau kurang zat besi"` (`1:24.0`) → Aliran Coral menyalakan Kartu Kanan & 4 chip fisik.
+- **Sitasi Mikro (`source_on_screen`):** `Sumber: Penelitian Multisenter IDAI (2015) & RSA UGM (dr. Fita Wirastuti, Sp.A, 2025)` (`Poppins 400 · 24px`, `#E8EBF2`, `left: 96px; bottom: 38px`).
+- **Gerak Kamera & Transisi Morfik:** Drift `scale: 1.00 → 1.025`. **Transisi keluar (`1:31.2–1:32.0`):** Siluet perisai daun Star Yellow di kanan atas melakukan **zoom-in cepat** membuka kanvas terang `s05`.
+- **Cue Musik & SFX:** BGM `0.18`, swell singkat `0.28` di `1:31.2`. `1:17.2` & `1:24.2` `sfx-wood-pop.wav`; `1:31.2` `sfx-shield-chime.wav`.
 
-### Scene `s05` · Food Neophobia: Sistem Keamanan Bawaan Otak Anak
-- **Timing & Durasi + Act/Beat:** `1:27–1:54` (`27s` · frame `2610–3420`) · **Act 2: Membedakan Fase Normal vs Bermasalah** · Beat 1 (Biologi & Bukti *Food Neophobia*).
+### Scene `s05` · Food Neophobia: Sistem Keamanan Bawaan Otak
+- **Timing & Durasi + Act/Beat:** `1:32–2:01` (`29s` · frame `2.760–3.630`) · **Act 2: Normal vs Bermasalah** · Beat 1.
 - **Stage & Layer Permukaan (3 lapis):**
-  1. Dasar: Kanvas terang Off-white `#F6F7F4`.
-  2. Halo Besar: Lingkaran radial lembut Star Yellow `#FFF2C7` (`radius 540px`, kiri-tengah).
-  3. Lapisan Kedalaman: Teks hantu `"NEOPHOBIA"` (`Fredoka 700`, `250px`, Navy `opacity 0.05`).
-- **Komposisi Layar (`1920×1080`):** Kiri (`x: 110..1040`): perisai daun pelindung + definisi singkat & contoh mikro. Kanan (`x: 1100..1810`): 2 kartu bukti ilmiah sistematis bertumpuk. Bawah (`y: 745..930`): garis waktu usia horizontal `tabular-nums`.
-- **Visual Hero:**
-  - **Kiri (`brain-shield-timeline.svg`):** Perisai datar Navy-Teal (`235×265px`) berpelindung halo Star Yellow `#FCBF10` memayungi motif sayuran baru `illo-sprout.svg` di atas piring kecil (melambangkan "sistem keamanan bawaan otak"). Di sampingnya slab pill miring `-2.5deg` Star Yellow `#FCBF10` (teks Navy `Fredoka 700 · 52px`): `"Food Neophobia"` + subjudul `"Kehati-hatian alami pada makanan baru"`.
-  - **Kanan (2 Kartu Bukti Slate Tint `#E8EBF2`, tanpa left-border stripe):**
-    - Kartu 1: **`142` Artikel Ilmiah** (`Del Campo et al., 2024 · Foods`): *"Mekanisme protektif evolusioner, mulai menguat 18–24 bln saat mobilitas meningkat"*.
-    - Kartu 2: **`19` Studi (`12,8%–100%`)** (`Torres et al., 2020`): *"Sangat umum secara global; puncak usia 2–5 tahun"*.
-  - **Bawah (Garis Waktu Usia Proporsional `0..6 tahun`):** Titik penanda menyala urut: `18–24 bln (Mulai menguat)` → pita kuning `2–5 thn (Puncak)` → `2–6 thn (Fase normal · RSA UGM)`.
+  1. Dasar: Off-white `#F6F7F4`.
+  2. Halo Besar: Lingkaran radial lembut Star Yellow `#FFF2C7` (`radius 520px`, kiri tengah).
+  3. Lapisan Kedalaman: Teks hantu `"NEOPHOBIA"` (`Fredoka 700`, `240px`, Navy `opacity 0.05`).
+- **Komposisi Layar (`1920×1080`):** Kiri (`x: 110..1020`): `brain-shield-timeline.svg` (perisai datar memayungi `illo-sprout.svg` di piring kecil) + slab pill Star Yellow `"Food neophobia"` + sub-label `"Sikap hati-hati alami pada makanan baru"`. Kanan (`x: 1080..1810`): 2 kartu bukti Slate tint (`142 artikel ilmiah · Del Campo 2024`, `19 studi global · Torres 2020`). Bawah (`y: 750..925`): garis waktu usia horizontal `18–24 bln (Mulai menguat) → 2–5 thn (Puncak) → 2–6 thn (Fase normal)`.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `Saat VO: "food neophobia, yaitu sikap hati-hati alami pada makanan baru"` (`1:31.5`) → Perisai + slab pill `"Food Neophobia"` memantul masuk.
-  - `Saat VO: "Banyak riset melihatnya sebagai sistem keamanan bawaan otak"` (`1:36.8`) → Kartu `142 Artikel Ilmiah (Del Campo et al., 2024)` menyala (*spotlight*); aura perisai berdenyut lembut.
-  - `Saat VO: "delapan belas sampai dua puluh empat bulan, saat si kecil makin lancar berjalan"` (`1:46.2`) → Garis waktu bawah tergambar dari kiri ke kanan, mengunci titik `18–24 bln`, lalu Kartu `19 Studi (Torres et al., 2020)` menyala pendamping.
-- **Detail Visual di Luar VO (Balanced Presentation):** VO sengaja tidak membacakan *"Tinjauan 142 artikel ilmiah Del Campo 2024..."* agar mengalir natural; semua bobot ilmiah itu tampil bersih di layar lewat *progressive reveal*: (1) Kartu `142 artikel (Del Campo et al., 2024)` + Kartu `19 studi · prevalensi 12,8%–100% (Torres et al., 2020)`; (2) Kotak catatan mikro di bawah perisai kiri: *"Termasuk bentuk atau olahan baru, misalnya telur orak-arik vs telur rebus (Dovey et al., 2008; Lafraire et al., 2016)"*; (3) Garis waktu `tabular-nums` menampilkan seluruh rentang usia `18–24 bln → 2–5 thn → 2–6 thn` sekaligus sebagai jembatan ke spektrum `s06`.
-- **Sitasi Mikro di Layar:** `Poppins 400 · 24px`, `#45557A`, `left: 96px; bottom: 38px`: `"Sumber: Dovey et al., 2008; Lafraire et al., 2016; Torres et al., 2020 (19 studi); Del Campo et al., 2024 (142 artikel); RSA UGM, 2025"`, tampil `1:32.0`.
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift `x: 0 → -12px`. **Transisi keluar (`1:53.2–1:54.0`):** Garis waktu horizontal di bawah naik ke puncak layar (`y: 820 → 155`) sambil membelah menjadi **penggaris spektrum 3 warna** (Teal | Yellow | Crimson) di atas panggung Navy gelap `s06`.
-- **Cue Musik & SFX:** BGM `0.19`. `1:31.8` `sfx-shield-chime.wav`; `1:37.2` & `1:46.5` `sfx-wood-pop.wav`; `1:53.2` `sfx-soft-whoosh.wav`.
+  - `Saat VO: "fase tumbuh kembang alami bernama food neophobia"` (`1:36.5`) → Perisai + slab pill `"Food neophobia"` memantul masuk.
+  - `Saat VO: "sistem keamanan bawaan otak agar anak tidak asal memasukkan sembarang benda ke mulut"` (`1:45.2`) → Aura perisai berdenyut lembut + Kartu `Del Campo et al., 2024` menyala.
+  - `Saat VO: "usia delapan belas sampai dua puluh empat bulan saat langkah kakinya makin lancar"` (`1:53.2`) → Garis waktu bawah tergambar mengunci titik `18–24 bln` + Kartu `Torres et al., 2020`.
+- **Sitasi Mikro (`source_on_screen`):** `Sumber: Dovey et al. (2008); Lafraire et al. (2016); Torres et al. (2020, 19 studi); Del Campo et al. (2024, 142 artikel); RSA UGM (2025)` (`Poppins 400 · 22px`, `#45557A`, `left: 96px; bottom: 38px`).
+- **Gerak Kamera & Transisi Morfik:** Drift `x: 0 → -12px`. **Transisi keluar (`2:00.2–2:01.0`):** Garis waktu bawah naik ke puncak layar lalu membelah menjadi **bilah spektrum 3 warna** di atas panggung Navy gelap `s06`.
+- **Cue Musik & SFX:** BGM `0.19`. `1:36.8` `sfx-shield-chime.wav`; `1:45.5` & `1:53.5` `sfx-wood-pop.wav`; `2:00.2` `sfx-soft-whoosh.wav`.
 
-### Scene `s06` · Peta Spektrum 3 Zona: Fluktuasi, Neophobia, atau Bermasalah?
-- **Timing & Durasi + Act/Beat:** `1:54–2:23` (`29s` · frame `3420–4290`) · **Act 2** · Beat 2 (Komparasi 3 Zona Spektrum, Inti Pemahaman Lesson).
+### Scene `s06` · Spektrum Tiga Zona Penolakan Makan
+- **Timing & Durasi + Act/Beat:** `2:01–2:30` (`29s` · frame `3.630–4.500`) · **Act 2** · Beat 2.
 - **Stage & Layer Permukaan (3 lapis):**
-  1. Dasar: Dark Navy `#0F1A30`.
-  2. Grid Teknis: Dot-grid halus Slate `#45557A` (`opacity 0.22`).
-  3. Lapisan Kedalaman: Teks hantu `"SPEKTRUM"` (`Fredoka 700`, `240px`, putih `opacity 0.05`).
-- **Komposisi Layar (`1920×1080`):** Puncak (`y: 115..170`): bilah spektrum *scrubber* 3 segmen bercahaya (`lebar total 1680px`, dibagi 3 segmen `540px` + gap `30px`). Tengah (`y: 215..885`): 3 kartu instrumen vertikal sejajar (`lebar 540px`, `tinggi 650px`, `rx: 28px`, tanpa left-border stripe) tepat di bawah masing-masing segmen warna.
-- **Visual Hero (`spectrum-ruler-3zone.svg` + 3 Kartu Instrumen Putih/Navy-Clean):**
-  - **Kartu 1 · Zona 1 · Wajar (`Teal #12977A` · Chip `#D5F1E8`):** *"Fluktuasi harian"*. Makan sedikit 1–2 hari (lelah/ngantuk) · Menu familier tetap masuk · Anak aktif, kurva BB naik.
-  - **Kartu 2 · Zona 2 · Fase normal (`Star Yellow #FCBF10` · Chip `#FFF2C7`):** *"Food neophobia"*. Usia `2–6 thn` (puncak `2–5 thn`) · Waspada pada **menu baru** · **Menu familier tetap masuk** · Mereda seiring waktu.
-  - **Kartu 3 · Zona 3 · Perlu evaluasi (`Alert Crimson #D93B3B` · Chip `#FDECEC`):** *"Picky eating / GTM bermasalah"*. Tolak **menu baru & familier** · Variasi gizi menyempit · Konflik menetap · Kurva BB melambat/turun.
+  1. Dasar: Deep Navy `#0F1A30`.
+  2. Grid Teknis: Dot-grid Slate `#45557A` (`opacity 0.22`).
+  3. Lapisan Kedalaman: Teks hantu `"3 ZONA"` (`Fredoka 700 tabular-nums`, `260px`, putih `opacity 0.05`).
+- **Komposisi Layar (`1920×1080`):** Puncak (`y: 112..168`): `spectrum-ruler-3zone.svg` 3 segmen bercahaya (Teal | Star Yellow | Alert Crimson). Tengah (`y: 215..885`): 3 kartu vertikal sejajar (`540×640px`, `rx: 28px`, tanpa left-border stripe):
+  - **Kartu 1 (Teal · `ZONA 1 · WAJAR`):** `"Fluktuasi selera harian"` (`1–2 hari saat lelah · Menu familier masuk · Anak aktif`).
+  - **Kartu 2 (Star Yellow · `ZONA 2 · NORMAL`):** `"Food neophobia normal"` (`Puncak usia 2–5 tahun · Tolak menu baru (×) · Menu familier tetap mau (✓)`).
+  - **Kartu 3 (Alert Crimson · `ZONA 3 · MENETAP`):** `"GTM bermasalah"` (`Menu baru (×) & lama (×) ditolak · Variasi gizi menyempit · Berat badan melambat`).
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `Saat VO: "usia dua sampai enam tahun, puncaknya di dua sampai lima tahun"` (`1:56.8`) → Bilah tengah Yellow dan Kartu 2 menyala penuh dengan badge `tabular-nums` `2–6 thn (Puncak 2–5 thn)`.
-  - `Saat VO: "Selera makan naik-turun sesekali juga masih wajar"` (`2:02.8`) → Sorotan *scrubber* bergeser cepat menyalakan Kartu 1 Teal (`Fluktuasi harian`).
-  - `Saat VO: "Bedanya bisa Bunda dan Ayah lihat di layar: pada neophobia, yang ditolak cuma makanan baru, menu familier tetap mau"` (`2:07.2`) → Kartu 2 menyala terang; badge kontras **`Menu baru (×) · Menu familier (✓)`** menyala tajam.
-  - `Saat VO: "Pada GTM bermasalah, menu baru dan lama sama-sama ditolak ... berat badan melambat"` (`2:14.2`) → *Scrubber* bergeser tegas ke Kartu 3 Alert Crimson; label **`Baru (×) + Familier (×)`** & **`BB melambat / variasi sempit`** menyala tegas.
-- **Detail Visual di Luar VO (Balanced Presentation):** *Spotlight* bergerak mengikuti VO (Zona 2 → Zona 1 → Zona 2 → Zona 3) sehingga tiap kartu dapat membawa detail studi & tanda klinis dari tabel MDX tanpa terlihat seperti slide penuh teks: Kartu 1 memuat mikro-baris `"Amati pola 1–2 minggu, bukan 1 kali makan"`; Kartu 2 memuat badge sumber **`RSA UGM 2025 · Torres et al., 2020 (19 studi, 12,8%–100%)`** + `"Bisa memanjang jika dipaksa"`; Kartu 3 memuat badge **`Dovey 2008 · Lafraire 2016`** + `"Bisa muncul sejak MPASI 6–12 bln · Evaluasi Sp.A"`.
-- **Sitasi Mikro di Layar:** `Poppins 400 · 24px`, `#E8EBF2`, `left: 96px; bottom: 38px`: `"Sumber: Dovey et al., 2008; Lafraire et al., 2016; Torres et al., 2020 (19 studi); RSA UGM, 2025"`, tampil `1:55.5`.
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Pan lembut kiri → kanan mengikuti sorotan zona (`x: +14px → -14px`). **Transisi keluar (`2:22.2–2:23.0`):** Kamera **menukik tepat di batas antara Zona 2 (Yellow) dan Zona 3 (Crimson)**, di mana ikon stopwatch `00:60` muncul dan membesar memenuhi layar menjadi kanvas terang `s07`.
-- **Cue Musik & SFX:** BGM `0.18`. 3 ketukan `sfx-wood-pop.wav` per kartu zona; `2:22.2` `sfx-lens-zoom.wav`.
+  - `Saat VO: "fluktuasi selera harian saat anak sedang lelah, yang wajar satu sampai dua hari"` (`2:04.8`) → Sorotan *scrubber* menyalakan Kartu 1 Teal.
+  - `Saat VO: "food neophobia normal dengan puncak di usia dua sampai lima tahun: yang ditolak cuma makanan baru, sementara menu familier tetap mau"` (`2:11.0`) → Sorotan berpindah ke Kartu 2 Yellow; badge kontras `Menu baru (×) · Familier (✓)` menyala tajam.
+  - `Saat VO: "GTM bermasalah yang menetap, ketika menu baru dan lama sama-sama ditolak sampai variasi gizi menyempit atau berat badan melambat"` (`2:20.2`) → Sorotan mengunci Kartu 3 Crimson.
+- **Sitasi Mikro (`source_on_screen`):** `Sumber: Dovey et al. (2008); Lafraire et al. (2016); Torres et al. (2020); RSA UGM (2025)` (`Poppins 400 · 24px`, `#E8EBF2`, `left: 96px; bottom: 38px`).
+- **Gerak Kamera & Transisi Morfik:** Pan kiri → kanan mengikuti 3 zona (`x: +14px → -14px`). **Transisi keluar (`2:29.2–2:30.0`):** Kamera menukik ke ikon stopwatch `00:60` di perbatasan Zona 2 & Zona 3 yang membesar menjadi panggung Deep Teal `s07`.
+- **Cue Musik & SFX:** BGM `0.18`. 3 ketukan `sfx-wood-pop.wav`; `2:29.2` `sfx-soft-whoosh.wav`.
 
-### Scene `s07` · 60 Detik Pertama: Mengapa Respons Kita Menentukan?
-- **Timing & Durasi + Act/Beat:** `2:23–2:46` (`23s` · frame `4290–4980`) · **Act 3: Respons Pertama & Aksi di Rumah** · Beat 1 (Respons Emosional Orang Tua).
-- **Stage & Layer Permukaan (3 lapis):**
-  1. Dasar: Kanvas terang Off-white `#F6F7F4`.
-  2. Dual Wash Samping: Kiri sapuan tipis Coral tint `#FFE4E0` (`opacity 0.55`) | Kanan sapuan tipis Teal tint `#D5F1E8` (`opacity 0.60`).
-  3. Lapisan Kedalaman: Angka hantu `"60s"` (`Fredoka 700 tabular-nums`, `340px`, Navy `opacity 0.05`).
-- **Komposisi Layar (`1920×1080`):** Poros tengah (`x: 960, y: 485`): `stopwatch-60s.svg` (`270×270px`) dengan angka `00:60` `tabular-nums`. Sisi kiri (`x: 105..775`): 2 respons keliru yang dicoret. Sisi kanan (`x: 1145..1815`): kartu respons tenang sesuai kutipan IDAI (2015).
-- **Visual Hero:**
-  - **Tengah:** Stopwatch flat-vector Navy-Yellow dengan jarum menyapu 60 detik.
-  - **Kiri (Coral Tint · Dicoret):** 2 pill miring Coral `"Paksa / sembunyikan di nasi"` & `"Berhenti sajikan sayur selamanya"` → panah Coral `"Memperpanjang neophobia"`.
-  - **Kanan (Teal Tint · Tercentang):** Kartu putih bersih dengan chip ikon Lucide `check-circle` `#D5F1E8` + slab pill miring `-2deg` Teal `#12977A`: `"1. Tetap tenang · 2. Hadirkan di piring · 3. Tawarkan lagi tanpa paksa"`.
-- **Teks On-Screen & Kinetic Word-Sync:**
-  - `Saat VO: "reaksi kita di enam puluh detik pertama keliru"` (`2:26.5`) → Stopwatch berdenyut, angka `00:60` menyala.
-  - `Saat VO: "memaksa sendok masuk, atau kapok lalu berhenti menyajikan sayur itu selamanya"` (`2:30.2`) → Kedua pill kiri muncul lalu dicoret garis Navy/Coral.
-  - `Saat VO: "Pesan i-de-a-i sederhana ... tetap tenang. Biarkan makanan baru hadir di piring, lalu tawarkan lagi nanti tanpa memaksa"` (`2:36.2`) → Sisi kanan menyala penuh Teal dengan 3 langkah tercentang rapi.
-- **Detail Visual di Luar VO (Balanced Presentation):** Di bawah 2 pill kiri yang dicoret muncul alasan mikro singkat (`Rusak rasa percaya meja makan` & `Hilangkan paparan sensori · RSA UGM 2025`); di dalam kartu kanan muncul kotak kutipan verbatim resmi **`IDAI (2015)`** (`"Tawarkan kembali makanan tanpa memaksa"`) serta 1 baris pratinjau tipis di bawah kartu (`Teknik Repeated Exposure & Food Chaining → Modul 4`) via *progressive reveal*.
-- **Sitasi Mikro di Layar:** `Poppins 400 · 24px`, `#45557A`, `left: 96px; bottom: 38px`: `"Sumber: IDAI (2015), \"tawarkan kembali makanan tanpa memaksa\", & RSA UGM (2025)"`, tampil `2:35.5`.
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift `scale: 1.00 → 1.02`. **Transisi keluar (`2:45.2–2:46.0`):** Lingkaran ikon centang Teal di kanan memanjang menjadi **pita horizontal penuh Deep Teal `#0E7C64`** (*ribbon pan*) yang menyapu seluruh layar ke `s08`.
-- **Cue Musik & SFX:** BGM `0.18`. `2:26.5` `sfx-tick-60s.wav`; `2:32.0` `sfx-pencil-strike.wav`; `2:37.5` `sfx-check-bell.wav`; `2:45.2` `sfx-soft-whoosh.wav`.
-
-### Scene `s08` · Coba di Rumah: Latihan Pengamatan Tenang 3 Hari
-- **Timing & Durasi + Act/Beat:** `2:46–3:14` (`28s` · frame `4980–5820`) · **Act 3** · Beat 2 (Aksi Praktis & Peringatan Rujukan Klinis).
+### Scene `s07` · Respons Enam Puluh Detik Pertama: Jeda Napas Tenang
+- **Timing & Durasi + Act/Beat:** `2:30–2:59` (`29s` · frame `4.500–5.370`) · **Act 3: Respons Pertama & Langkah Lanjut** · Beat 1.
 - **Stage & Layer Permukaan (3 lapis):**
   1. Dasar: Color-block Deep Teal `#0E7C64`.
-  2. Tekstur: Dot-grid halus `#D5F1E8` (`opacity 0.14`, spacing `38px`).
-  3. Lapisan Kedalaman: Teks hantu `"3 HARI"` (`Fredoka 700 tabular-nums`, `310px`, putih `opacity 0.06`).
-- **Komposisi Layar (`1920×1080`):** Puncak (`y: 92px`): slab pill miring `-2deg` Star Yellow `#FCBF10` (teks Navy) `"Coba di rumah · Pengamatan tenang 3 hari"`. Tengah (`y: 220..755`): 3 kartu ceklis putih lebar horizontal (`1560×152px`, `rx: 22px`, tanpa left-border stripe). Bawah (`y: 795..940`): strip tegas Alert Crimson `#B82B2B` sebagai pengingat rujukan dokter.
-- **Visual Hero:**
-  - **Kartu 1:** Chip `#FFE4E0` (ikon `tag`): **`1. Hentikan label "anak susah makan"`**
-  - **Kartu 2:** Chip `#E8EBF2` (ikon `eye`): **`2. Amati pola penolakan (3 hari)`**
-  - **Kartu 3:** Chip `#D5F1E8` (ikon `timer`): **`3. Latih jeda 60 detik pertama`**
-  - **Strip Bawah Alert Crimson (`#B82B2B`, `rx: 18px`, ikon `stethoscope` putih):** `"Penolakan menetap · Tolak hampir semua menu · Nyeri/tersedak saat menelan · Kurva BB mendatar/turun → Segera ke Dokter Spesialis Anak (Sp.A)"`.
+  2. Tekstur: Lingkaran gelombang napas konsentris halus `#12977A` (`opacity 0.32`) di pusat.
+  3. Lapisan Kedalaman: Angka hantu `"60 DETIK"` (`Fredoka 700 tabular-nums`, `260px`, putih `opacity 0.06`).
+- **Komposisi Layar (`1920×1080`):** Poros tengah (`x: 960, y: 465`): `stopwatch-60s.svg` (`270×270px`) berangka `00:60` dengan cincin napas meluas-menyusut halus. Kiri (`x: 100..765`): 2 respons keliru yang dicoret (`Memaksa sendok masuk`, `Berhenti menyajikan sayur selamanya`). Kanan (`x: 1155..1820`): kartu putih bersih dengan 4 langkah tenang (`1. Tarik napas pelan`, `2. Jaga ekspresi netral`, `3. Biarkan hadir di piring`, `4. Tawarkan lagi tanpa memaksa`).
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `Saat VO: "stop menyebut anak susah makan"` (`2:49.5`) → Kartu 1 masuk + centang animasi Teal.
-  - `Saat VO: "amati polanya: yang ditolak cuma menu baru, atau menu kesukaannya juga"` (`2:53.5`) → Kartu 2 masuk + centang animasi Teal.
-  - `Saat VO: "latih jeda enam puluh detik pertama: tarik napas, jaga ekspresi netral, lalu tawarkan lagi tanpa memaksa"` (`2:58.5`) → Kartu 3 masuk + centang animasi Teal + miniatur ikon stopwatch `60s` berdenyut lembut seirama napas.
-  - `Saat VO: "penolakan menetap, nyeri menelan, atau berat badan turun, segera ke Dokter Spesialis Anak"` (`3:06.5`) → Strip Alert Crimson di bawah naik mantap dan menyala jelas.
-- **Detail Visual di Luar VO (Balanced Presentation):** Di dalam tiap kartu ceklis muncul 1 baris contoh praktis mikro (`Poppins 400 · 22px`, `#45557A`) secara bertahap saat kartu di-*spotlight* (tetap tanpa mengulang tugas Buku KIA dari `l-0-0`): Kartu 1 (*"Ganti 'Yah, GTM lagi!' → 'Oke, hari ini belum mau coba wortelnya, tidak apa-apa.'"*), Kartu 2 (*"Cek: menu baru saja (neophobia), jam ngantuk/habis susu, atau semua menu familier?"*), Kartu 3 (*"Tarik napas · Ekspresi netral · Tawarkan ulang di lain hari tanpa paksa"*); di ujung strip Crimson tampil tag mikro `Daftar Red Flags lengkap → Modul 5`.
-- **Sitasi Mikro di Layar:** `Poppins 400 · 24px`, `#D5F1E8`, `left: 96px; bottom: 36px`: `"Sumber: Adaptasi Edukasi Klinis IDAI (2015) & RSA UGM (2025)"`, tampil `2:49.0`.
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift vertikal halus `y: +8px → -8px`. **Transisi keluar (`3:13.2–3:14.0`):** Kartu ketiga berputar **3D flip horizontal** (`rotateY: 0 → 180deg`) membalik kanvas menuju panggung gelap Navy `s09`.
-- **Cue Musik & SFX:** BGM `0.18` (perkusi melandai lembut pada `3:06.5` saat strip Crimson masuk). 3 ketukan `sfx-check-bell.wav`; `3:13.2` `sfx-card-flip.wav`.
+  - `Saat VO: "respons kita di enam puluh detik pertama keliru"` (`2:33.5`) → Stopwatch `00:60` berdenyut di poros tengah.
+  - `Saat VO: "memaksa sendok masuk atau langsung kapok dan berhenti menyajikan sayur itu selamanya"` (`2:36.8`) → Dua kartu Coral kiri muncul lalu dicoret diagonal tegas.
+  - `Saat VO: "jeda enam puluh detik: tarik napas pelan, jaga ekspresi tetap netral, biarkan makanan baru hadir di piring, lalu tawarkan lagi di lain hari tanpa memaksa"` (`2:44.0`) → Cincin napas mengembang tenang; 4 langkah di kartu kanan tercentang satu per satu sinkron per frasa + kutipan mikro `IDAI (2015)`.
+- **Sitasi Mikro (`source_on_screen`):** `Sumber: IDAI (2015), "tawarkan kembali makanan tanpa memaksa", & RSA UGM (2025)` (`Poppins 400 · 24px`, `#D5F1E8`, `left: 96px; bottom: 38px`).
+- **Gerak Kamera & Transisi Morfik:** Drift tenang `scale: 1.00 → 1.02`. **Transisi keluar (`2:58.2–2:59.0`):** Kartu kanan melakukan **3D flip horizontal** (`rotateY: 0 → 180deg`) membuka panggung Navy `s08`.
+- **Cue Musik & SFX:** BGM `0.18`. `2:33.5` `sfx-tick-60s.wav`; `2:38.0` `sfx-pencil-strike.wav`; `2:45.2` `sfx-breath-chime.wav`; `2:58.2` `sfx-soft-whoosh.wav`.
 
-### Scene `s09` · Penutup & Jembatan ke Lesson 1.2
-- **Timing & Durasi + Act/Beat:** `3:14–3:35` (`21s` · frame `5820–6450`) · **Act 3** · Beat 3 (Kesimpulan & Preview Lesson Berikutnya).
+### Scene `s08` · Arah Latihan di Halaman Bacaan & Jembatan ke Lesson 1.2
+- **Timing & Durasi + Act/Beat:** `2:59–3:22` (`23s` · frame `5.370–6.060`) · **Act 3** · Beat 2 (Penutup & Preview 1.2).
 - **Stage & Layer Permukaan (3 lapis):**
-  1. Dasar: Dark Navy `#1A2744`.
-  2. Dual Bloom: Radial glow Teal `#12977A` (`opacity 0.24`, kiri) + Star Yellow `#FCBF10` (`opacity 0.14`, kanan).
-  3. Lapisan Kedalaman: Teks hantu `"1.2 →"` (`Fredoka 700 tabular-nums`, `320px`, putih `opacity 0.05`).
-- **Komposisi Layar (`1920×1080`):** Atas (`y: 118px`): `logo-mark.svg` versi terang. Tengah-atas (`y: 235..430`): tipografi kinetik kesimpulan + 3 chip ringkas. Tengah-bawah (`y: 505..725`): kartu preview `Lesson 1.2` dengan 3 ikon jebakan. Bawah (`y: 795..915`): tombol pill Teal CTA.
-- **Visual Hero:** Teks `Fredoka 700 · 78px` putih `"GTM = pesan komunikasi,"` / `"bukan pembangkangan."` (kata `"pesan komunikasi"` digarisbawahi swoosh Star Yellow `#FCBF10`). Kartu preview Navy-terang (`#0F1A30`, border `#45557A`) bertajuk `"Berikutnya · Lesson 1.2: Tiga Jebakan Pengasuhan"` dengan 3 chip ikon tint-100: sendok (`Suap paksa`), layar (`Distraksi`), botol (`Susu berlebih`). Tombol pill Teal `#12977A`: `"Lanjut simulasi brokoli & kuis di bawah →"`.
+  1. Dasar: Navy `#1A2744`.
+  2. Dual Bloom: Teal `#12977A` (`opacity 0.24`, kiri) + Star Yellow `#FCBF10` (`opacity 0.14`, kanan).
+  3. Lapisan Kedalaman: Teks hantu `"1.2 →"` (`Fredoka 700 tabular-nums`, `300px`, putih `opacity 0.05`).
+- **Komposisi Layar (`1920×1080`):** Atas (`y: 112px`): `logo-mark.svg` versi terang. Tengah (`y: 255..740`): 2 kartu sejajar (`770×440px`, `rx: 26px`, tanpa left-border stripe):
+  - **Kartu Kiri (Fill `#0E7C64` · `Coba di halaman bacaan`):** `illo-journal.svg` mini + 2 chip putih (`Panduan pengamatan 3 hari`, `Simulasi skenario brokoli`) + kuis 1.1. *(Nol pembacaan butir checklist satu per satu, nol blok daftar tanda ke dokter).*
+  - **Kartu Kanan (Fill `#0F1A30`, border `#FCBF10` · `Berikutnya · Lesson 1.2`):** Judul `"Tiga jebakan pengasuhan"` + 3 chip ikon mikro (`Suap paksa`, `Distraksi`, `Susu berlebih`).
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `Saat VO: "GTM itu cara si kecil menyampaikan sesuatu, bukan tanda ia membangkang"` (`3:16.5`) → Tipografi hero muncul per kata + swoosh kuning.
-  - `Saat VO: "Lesson satu titik dua nanti, kita bedah tiga jebakan pengasuhan"` (`3:22.2`) → Kartu preview Lesson 1.2 dan 3 chip ikon memantul masuk berurutan.
-  - `Saat VO: "lanjut ke simulasi dan kuis di bawah"` (`3:29.2`) → Tombol CTA Teal memantul masuk + hold bersih `2.5s`.
-- **Detail Visual di Luar VO (Balanced Presentation):** Di bawah tipografi hero tampil 3 chip rangkuman kecil Lesson 1.1 (`Gejala ≠ penyakit` · `Neophobia 2–6 thn` · `Jeda 60 detik`) secara cepat lalu meredup halus saat fokus berpindah ke kartu preview Lesson 1.2; di bawah tombol CTA muncul mikro-label `"Skenario: Brokoli Pertama di Usia 22 Bulan + 4 Soal Kuis"`.
-- **Sitasi Mikro di Layar:** Tidak ada (ringkasan & jembatan ke Lesson 1.2).
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift `scale: 1.02 → 1.00`, berhenti tenang di *end card*.
-- **Cue Musik & SFX:** `3:31.5` BGM swell ke `0.38`, resolve chord & fade out di `3:33.8–3:35.0`. `3:16.8` `sfx-breath-chime.wav`; `3:22.5` `sfx-wood-pop.wav`; `3:29.4` `sfx-check-bell.wav`.
+  - `Saat VO: "panduan pengamatan tiga hari dan simulasi skenario brokoli yang bisa langsung dicoba"` (`3:02.5`) → Kartu Kiri pop-in bersama 2 chip latihan halaman bacaan.
+  - `Saat VO: "Lesson satu titik dua kita membedah tiga refleks pengasuhan yang diam-diam sering membuat GTM makin panjang"` (`3:11.5`) → Kartu Kanan Lesson 1.2 menyala Star Yellow; 3 chip refleks memantul masuk berurutan; hold bersih `2.5s`.
+- **Gerak Kamera & Transisi Morfik:** Drift tenang `scale: 1.02 → 1.00`, berhenti stabil di *end card*.
+- **Cue Musik & SFX:** `3:18.0` BGM swell ke `0.38`, resolve chord & *fade out* di `3:20.5–3:22.0`. `3:02.8` & `3:11.8` `sfx-wood-pop.wav`.
 
 ---
 
@@ -343,47 +279,38 @@ Sekarang gambarannya makin jelas: **GTM itu cara si kecil menyampaikan sesuatu**
 
 | Angka / Klaim di Video (`sXX`) | Cocok dengan MDX / Evidence | Sumber Primer & Kekuatan Bukti |
 | :--- | :--- | :--- |
-| GTM adalah gejala perilaku penolakan makan, bukan penyakit tunggal (`s02`) | 100% cocok (`01-01-apa-itu-gtm.mdx` & `M1-C01`) | **IDAI (2015)**, Hanindita dkk. (`edukasi_klinis`, merujuk konsensus UKK NPM IDAI 2014) |
-| 5 perilaku tertulis IDAI: mengatupkan mulut rapat, memalingkan kepala, menangis, menyemburkan, melepehkan (`s03`) | 100% cocok (`M1-C01`) | **IDAI (2015)** (`edukasi_klinis`) |
-| Mengemut (*pocketing*) disajikan **terpisah** di luar 5 butir teks IDAI 2015 sebagai observasi klinis/oromotor (`s03`) | 100% cocok dengan koreksi `M1-C01` | Observasi klinis/oromotor (eksplisit dipisahkan dari teks IDAI 2015) |
-| Penyebab tersering GTM pada batita = *inappropriate feeding practice* (`s04`) | 100% cocok (`M1-C01`) | Penelitian multisenter **IDAI (2015)** (`edukasi_klinis`) |
-| Ketidaknyamanan fisik (tumbuh gigi, sariawan, sembelit, refluks, anemia) tetap perlu disaring (`s04`) | 100% cocok (`01-01-apa-itu-gtm.mdx`) | **RSA UGM (dr. Fita Wirastuti, Sp.A, 2025)** (`edukasi_klinis`) |
-| *Food neophobia* = kehati-hatian pada makanan baru (termasuk bentuk/cara olah baru); beda dari *picky eating* yang menolak baru & familier (`s05–s06`) | 100% cocok (`M1-C02`) | **Dovey et al. (2008)** & **Lafraire et al. (2016)** (tinjauan ilmiah) |
-| Mekanisme protektif evolusioner, mulai menguat usia `18–24 bulan` (`142` artikel ilmiah tampil di visual `s05`) | 100% cocok (`M1-C02`) | **Del Campo et al. (2024)**, *Foods* `PMC11720204` (`systematic_review`, 142 artikel) |
-| Fase normal *food neophobia* `2–6 tahun`, bisa memanjang bila salah ditangani (`s06–s07`) | 100% cocok (`M1-C02`) | **RSA UGM (2025)** (`edukasi_klinis`) |
-| Prevalensi luas `12,8%–100%` (`19` studi), memuncak di usia `2–5 tahun` (`s05–s06`) | 100% cocok (`M1-C02`) | **Torres et al. (2020/2021)**, `PMC7649857` (`systematic_review`, 19 studi) |
-| Respons IDAI saat anak menolak: tawarkan kembali makanan tanpa memaksa (`s07`) | 100% cocok (`M1-C01` kutipan verbatim) | **IDAI (2015)** (`edukasi_klinis`) |
+| GTM = gejala perilaku penolakan makan, bukan penyakit tunggal (`s02`) | 100% cocok (`01-01-apa-itu-gtm.mdx` & `M1-C01`) | **IDAI (2015)**, Hanindita dkk. (`edukasi_klinis`) |
+| 5 perilaku tertulis artikel IDAI (2015): menutup mulut rapat, memalingkan kepala, menyemburkan, melepehkan, menangis; mengemut (*pocketing*) dipisahkan tegas sebagai observasi luar daftar tertulis (`s03`) | 100% cocok (`M1-C01`) | **IDAI (2015)** + observasi klinis oromotor |
+| Penyebab tersering GTM batita = pola pemberian makan belum pas usia, **bukan penyakit langka**; kenyamanan fisik (tumbuh gigi, sariawan, sembelit, kurang zat besi) tetap dicek (`s04`) | 100% cocok (`M1-C01`) | Penelitian multisenter **IDAI (2015)** & **RSA UGM (2025)** |
+| *Food neophobia* = sistem keamanan bawaan otak, mulai menguat usia `18–24 bulan`, normal `2–6 tahun` dengan puncak `2–5 tahun` (`s05`–`s06`) | 100% cocok (`M1-C02`) | **Dovey et al. (2008)**, **Lafraire et al. (2016)**, **Torres et al. (2020)**, **Del Campo et al. (2024)**, **RSA UGM (2025)** |
+| Spektrum 3 zona (fluktuasi harian vs *food neophobia* vs GTM bermasalah menetap) & respons 60 detik pertama (`s06`–`s07`) | 100% cocok (`01-01-apa-itu-gtm.mdx`) | **IDAI (2015)** & **RSA UGM (2025)** |
 
 ### Daftar Larangan (Do Not Say / Do Not Show · Wajib Dipatuhi)
-- **Dilarang** memasukkan kata *"mengemut"* ke dalam daftar 5 perilaku yang diatribusikan langsung ke teks artikel IDAI (2015). Wajib dipisahkan tegas seperti pada `s03`.
-- **Dilarang** mengulang tugas persiapan Buku KIA dari `l-0-0` di dalam 3 langkah Coba di Rumah `s08` (langkah ke-3 tetap **Latih Jeda 60 Detik Pertama**).
-- **Dilarang** menyamakan *food neophobia* (menolak makanan baru saja) dengan GTM bermasalah/*picky eating* (menolak menu familier maupun baru hingga variasi gizi menyempit/BB melambat).
-- **Dilarang** mengutip angka prevalensi sekunder viral yang belum terverifikasi (`60,3%`, `41,9%`) sebagai data GTM nasional atau provinsi resmi.
-- **Dilarang** menyebut WHO 2023 menetapkan batas susu mL/hari atau mendaur ulang `Kidomido Intro` mentah.
-- **Dilarang** menampilkan maskot, wajah/karakter manusia, emoji, merek komersial, atau *left-border stripe* pada kartu.
-- **Dilarang** memakai transisi *fade-slide* generik.
+- **Dilarang** memasukkan *"mengemut"* ke dalam daftar 5 perilaku tertulis IDAI (2015).
+- **Dilarang** membacakan item checklist pengamatan 3 hari satu per satu di VO, atau menempatkan blok daftar panjang Red Flags / aturan 2 minggu di akhir video (hak eksklusif `l-5-1`).
+- **Dilarang** menampilkan catatan peringatan medis terkait batas layanan dokter di VO maupun layar video.
+- **Dilarang** menampilkan maskot, wajah/karakter manusia, emoji, merek komersial, atau *left-border stripe*.
 
 ---
 
-## 6. Brief Thumbnail / Poster (`1920×1080`) & Peta Saran `<Timestamp>` MDX
+## 6. Brief Thumbnail / Poster (`1920×1080`) & Peta Saran `<Timestamp />` MDX
 
 ### Brief Poster / Thumbnail (`public/videos/l-1-1.jpg` · `1920×1080`)
-- **Latar:** Dark Navy `#0F1A30` dengan radial glow Star Yellow `#FCBF10` di sisi kanan dan grid tipis Slate `#45557A`; teks hantu `"1.1"` `opacity 0.06`.
+- **Latar:** Deep Navy `#0F1A30` dengan radial glow Star Yellow `#FCBF10` di sisi kanan dan grid tipis Slate `#45557A`; angka hantu `"1.1"` `opacity 0.06`.
 - **Kiri (`x: 110..1040`):**
-  - Badge pill Slate tint `#E8EBF2` (`Poppins 600 · 28px`, Navy): `"MODUL 1 · 1.1"`
-  - Judul besar 2 baris (`Fredoka 700 · 94px`, putih): `"Apa itu GTM?"` / slab pill miring `-2.5deg` Teal `#12977A` `"Normal vs bermasalah"`
-  - Sub-label (`Poppins 500 · 32px`, `#FFF2C7`): `"Beda Food Neophobia & GTM Menurut IDAI"`
+  - Micro-tag pill Slate tint `#E8EBF2` (`Poppins 600 · 28px`, Navy): `MODUL 1 · 1.1`
+  - Judul besar 2 baris (`Fredoka 700 · 92px`, putih, sentence case): `"Apa itu GTM?"` / slab pill miring `-2.5deg` Teal `#12977A` `"Normal vs bermasalah"`
+  - Sub-label (`Poppins 500 · 32px`, `#FFF2C7`): `"Beda food neophobia & GTM menurut IDAI"`
   - Pojok kiri bawah: `logo-mark.svg` versi terang.
-- **Kanan (`x: 1100..1800`):** Visual hero datar `spectrum-ruler-3zone.svg` bergaya dial/spektrum 3 warna (`Teal · Yellow · Crimson`) dengan ikon `illo-bowl.svg` dan perisai daun `illo-sprout.svg` di atasnya, nol wajah/maskot, nol emoji.
+- **Kanan (`x: 1100..1800`):** Visual hero datar `spectrum-ruler-3zone.svg` 3 zona warna (`Teal · Yellow · Crimson`) dengan `illo-bowl.svg` dan perisai `illo-sprout.svg` di atasnya, nol wajah/maskot, nol emoji.
 
-### Peta Saran `<Timestamp>` untuk Integrasi MDX (`01-01-apa-itu-gtm.mdx`)
+### Peta Saran `<Timestamp />` untuk Integrasi MDX (`01-01-apa-itu-gtm.mdx`)
 
 | Timestamp | Label Saran | Sub-bab / Blok MDX Tujuan |
 | :--- | :--- | :--- |
-| `<Timestamp t="0:20" label="GTM seperti demam: gejala, bukan penyakit" />` | Analogi demam & definisi IDAI | `## Apa Sebenarnya Definisi GTM Menurut IDAI?` |
-| `<Timestamp t="0:41" label="5 perilaku IDAI vs kebiasaan mengemut" />` | Rincian 5 perilaku tertulis & *pocketing* | Daftar bernomor 1–5 & catatan mengemut |
-| `<Timestamp t="1:06" label="Akar tersering menurut penelitian IDAI" />` | *Inappropriate feeding practice* vs fisik | `### Mengapa GTM Terjadi? Satu Gejala, Banyak Kemungkinan Akar` |
-| `<Timestamp t="1:27" label="Food neophobia: sistem keamanan bawaan" />` | Mekanisme evolusioner 18–24 bln | `## Mengenal Food Neophobia` |
-| `<Timestamp t="1:54" label="Peta spektrum 3 zona penolakan makan" />` | Zona 1, Zona 2, Zona 3 | `## Membedakan Spektrum: Adaptasi Normal, Food Neophobia, vs GTM Bermasalah` |
-| `<Timestamp t="2:23" label="Respons krusial pada 60 detik pertama" />` | Hindari paksa & tetap hadirkan di piring | `## Simulasi Singkat: Reaksi Pertama Sangat Menentukan` |
-| `<Timestamp t="2:46" label="Latihan pengamatan tenang 3 hari" />` | Ceklis aksi rumah & tanda ke Sp.A | `## Coba di Rumah: Latihan Pengamatan 3 Hari Tanpa Label` |
+| `<Timestamp t="0:20" label="GTM seperti demam: gejala perilaku, bukan penyakit" />` | Analogi demam & definisi IDAI | `## Definisi GTM Menurut IDAI` |
+| `<Timestamp t="0:41" label="5 perilaku tertulis IDAI 2015 vs mengemut" />` | Daftar 5 perilaku & observasi *pocketing* | Daftar bernomor 1–5 |
+| `<Timestamp t="1:08" label="Penyebab tersering menurut penelitian IDAI" />` | Pola makan belum pas usia vs fisik | `### Satu Gejala, Banyak Kemungkinan Penyebab` |
+| `<Timestamp t="1:32" label="Food neophobia: sistem keamanan bawaan otak" />` | Mekanisme evolusioner 18–24 bln | `## Mengenal Food Neophobia sebagai Fase Perkembangan` |
+| `<Timestamp t="2:01" label="Peta spektrum 3 zona penolakan makan" />` | Fluktuasi, neophobia, GTM bermasalah | `## Membedakan Adaptasi Normal, Food Neophobia, dan GTM Bermasalah` |
+| `<Timestamp t="2:30" label="Jeda 60 detik pertama saat anak menolak" />` | Respons napas tenang & tawarkan ulang | `## Latihan Respons 60 Detik Pertama` |

@@ -9,14 +9,14 @@ export const DEFAULT_OG_IMAGE = {
   url: `${SITE_URL}/og-kidomido.png`,
   width: 1200,
   height: 630,
-  alt: "Kidomido Teman Parenting — Platform Kelas Parenting Ilmiah Indonesia",
+  alt: "Kidomido Teman Parenting: Platform Kelas Parenting Ilmiah Indonesia",
 };
 
 export const ANTI_GTM_OG_IMAGE = {
   url: `${SITE_URL}/og-anti-gtm.png`,
   width: 1200,
   height: 630,
-  alt: "Kursus Anti-GTM Kidomido — Panduan Praktis Mengatasi GTM Sesuai Pedoman WHO & IDAI",
+  alt: "Kursus Anti-GTM Kidomido: Panduan Praktis Mengatasi GTM Sesuai Pedoman WHO & IDAI",
 };
 
 export const PUBLIC_ROBOTS: NonNullable<Metadata["robots"]> = {

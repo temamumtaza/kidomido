@@ -1,7 +1,7 @@
 # Production Brief · Lesson 0.0: Trailer & Cara Belajar (`l-0-0`)
 
 > **Status:** Siap Produksi Penuh (HyperFrames `1920×1080` · 30 fps · HTML + CSS + GSAP 3 `window.__timelines`).  
-> **Peringatan Orisinalitas:** 100% produksi orisinal Kursus Anti-GTM Kidomido. **Dilarang** mendaur ulang atau menayangkan aset/komposisi mentah `Kidomido Intro`.
+> **Peringatan Orisinalitas:** 100% produksi orisinal Kursus Anti-GTM Kidomido. **Dilarang** mendaur ulang aset atau komposisi mentah `Kidomido Intro`.
 
 ---
 
@@ -10,16 +10,16 @@
 | Atribut | Spesifikasi |
 | :--- | :--- |
 | **ID Video & Lesson** | `l-0-0` · Modul 0, Lesson `0.0`: **Trailer & Cara Belajar** |
-| **Sumber MDX & Evidence** | [00-00-trailer-cara-belajar.mdx](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/content/modul-00/00-00-trailer-cara-belajar.mdx) · [modul-01-evidence.md](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/research/modul-01-evidence.md) (untuk skala data jujur di `s03`) |
-| **Target Durasi** | **3:03** (`183 detik` · `5.490 frame` pada 30 fps) |
-| **Jumlah Kata VO** | **401 kata** (`videos/l-0-0/vo-script.txt`) · Ritme **~131,5 WPM** (hangat, mengalir natural seperti presenter) |
-| **Jumlah Scene** | **9 scene** (`s01`–`s09`) dalam 3 Act |
-| **Prinsip Narasi vs Visual** | **Presentasi Natural × Visual Detail Seimbang (*Voice Guides, Visual Details*):** VO berperan sebagai pemandu cerita lisan yang hangat, luwes, dan tidak kaku membacakan laporan/jurnal; sementara layar visual menyajikan detail sumber & tahun lengkap, angka spesifik, catatan metodologis jujur, dan sub-diagram terstruktur secara bertahap (*progressive reveal* / *spotlight* / *scrubber*) sehingga tetap **bold kinetik, lega, anti-slide PowerPoint, dan anti-website**. |
-| **Ritme Editing & Densitas Visual** | **Hyper-Editing / Kinetic Editing · Fast-Paced Rapid Cuts (Hampir Tiap Kata Ada Visualnya):** Tipografi bold Fredoka super kinetik dengan potongan cepat (`0.15s–0.28s` *snap-slam* / *whip-cut* / *match-cut* / *punch-in*), dan hampir setiap `1–3 kata` (`0.3–1.2 detik` mengikuti `vo-sXX.transcript.json`) wajib memicu kejadian visual nyata. Dilarang layar diam > `1.2 detik` saat VO berbicara. |
+| **Sumber MDX** | [00-00-trailer-cara-belajar.mdx](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/content/modul-00/00-00-trailer-cara-belajar.mdx) · `app/alat/AdaptiveToolsHub.tsx` · `WorksheetDownloadsCard.tsx` |
+| **Target Durasi** | **2:51** (`171 detik` · `5.130 frame` pada 30 fps) |
+| **Jumlah Kata VO** | **370 kata** (`videos/l-0-0/vo-script.txt`) · Ritme **~129,8 WPM** (hangat, mengalir natural seperti presenter) |
+| **Jumlah Scene** | **8 scene** (`s01`–`s08`) dalam 3 Act |
+| **Prinsip Narasi vs Visual** | **Presentasi Natural × Visual Detail Seimbang (*Voice Guides, Visual Details*):** VO menyampaikan peta 5 modul, format jujur 21 unit (11 video inti + 10 panduan interaktif), ritme 15 menit sehari, 6 alat praktik harian + 4 lembar PDF cetak, dan persiapan 2 menit secara langsung tanpa melempar penonton membaca sendiri; sementara layar menghidupkan struktur kursus lewat grafis kinetik progresif yang **bold, lega, anti-slide PowerPoint, dan anti-website**. |
+| **Ritme Editing & Densitas Visual** | **Hyper-Editing / Kinetic Editing · Fast-Paced Rapid Cuts:** Tipografi bold Fredoka super kinetik dengan potongan cepat (`0.15s–0.28s` *snap-slam* / *whip-cut* / *match-cut* / *punch-in*), dan hampir setiap `1–3 kata` (`0.3–1.2 detik` mengikuti `vo-sXX.transcript.json`) memicu kejadian visual nyata. Dilarang layar diam > `1.2 detik` saat VO berbicara. |
 | **Engine TTS & Urutan Terkunci** | **Wajib berurutan:** (1) Generate VO per scene dulu via **HeyGen TTS bawaan HyperFrames (`hf-media`, engine `Orca`, Bahasa Indonesia, suara `Putri - Soft & Friendly`)** + word timestamps `vo-sXX.transcript.json` → (2) Susun **Storyboard & Word-Level Beat Sheet** terkunci ke timestamp aktual VO → (3) Bangun komposisi HyperFrames sinkron tiap kata dengan BGM auto-ducking & SFX rapat. |
-| **Larangan Generative Image (100% Kode)** | **Dilarang keras** memakai *generative image* / AI raster PNG-JPG / foto stok. Visual hanya boleh menggunakan **generatif vektor SVG multi-part animatable**, **Three.js / WebGL 3D prosedural** (*seek-safe*, dikendalikan GSAP `window.__timelines`), atau **Canvas 2D / Lottie / CSS 3D**. |
-| **Arc Emosi** | **Sambutan Hangat Langsung & Validasi Empatik** (`s01–s02`) → **Normalisasi Jujur pada Data** (`s03`) → **Kejelasan Alur 5 Modul & Batas Medis Aman** (`s04–s06`) → **Ringan & Mudah Dimulai** (`s07–s08`) → **Harapan Tenang & Ajakan Aksi** (`s09`) |
-| **Mesin & Tipografi** | HyperFrames (`1920×1080`, 30 fps, GSAP 3) · **Fredoka** (`600–700`, `public/fonts/Fredoka.woff2`, sentence-case, `font-variant-numeric: tabular-nums`) + **Poppins** (`400–600`, label instrumen & sitasi mikro `24–28px`) |
+| **Larangan Generative Image (100% Kode)** | **Dilarang keras** memakai *generative image* / AI raster PNG-JPG / foto stok. Visual hanya menggunakan **generatif vektor SVG multi-part animatable**, **Three.js / WebGL 3D prosedural** (*seek-safe*, dikendalikan GSAP `window.__timelines`), atau **Canvas 2D / CSS 3D**. |
+| **Arc Emosi** | **Sambutan Hangat & Validasi Meja Makan** (`s01`) → **Kejelasan Peta 5 Modul** (`s02`–`s04`) → **Kejujuran Format 21 Unit, Ritme 15 Menit & Kotak Alat** (`s05`–`s06`) → **Persiapan 2 Menit & Langkah Pertama Tenang** (`s07`–`s08`) |
+| **Mesin & Tipografi** | HyperFrames (`1920×1080`, 30 fps, GSAP 3) · **Fredoka** (`600–700`, `public/fonts/Fredoka.woff2`, *sentence case* untuk judul/kartu ≥ 4 kata, ALL-CAPS hanya untuk akronim & micro-tag ≤ 3 kata, `font-variant-numeric: tabular-nums`) + **Poppins** (`400–600`, label instrumen `24–28px`) |
 
 ### Palet Dominan · Palette v1.1 "Teal Kalem"
 
@@ -27,315 +27,255 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **Panggung Gelap & Teks Utama** | Navy | `#1A2744` | `#0F1A30` | `#E8EBF2` |
 | **Ketenangan, Solusi & CTA Primer** | Teal | `#12977A` | `#0E7C64` | `#D5F1E8` |
-| **Sorotan Masalah Terkontrol** | Kidomido Red | `#FF5757` | `#E5483F` | `#FFE4E0` |
+| **Sorotan Tantangan Terkontrol** | Kidomido Red | `#FF5757` | `#E5483F` | `#FFE4E0` |
 | **Energi, Halo & Sorotan Positif** | Star Yellow | `#FCBF10` | `#C99300` | `#FFF2C7` |
-| **Data Ilmiah, Peta & Sitasi** | Slate | `#5B6B8F` | `#45557A` | `#E8EBF2` |
-| **Khusus Red Flags & Rujukan Sp.A** | Alert Crimson | `#D93B3B` | `#B82B2B` | `#FDECEC` |
+| **Peta Modul & Struktur Unit** | Slate | `#5B6B8F` | `#45557A` | `#E8EBF2` |
+| **Khusus Modul 5 Tanda Bahaya** | Alert Crimson | `#D93B3B` | `#B82B2B` | `#FDECEC` |
 | **Kanvas Terang & Kartu** | Off-white / Surface | `#F6F7F4` | `#F1F0EA` | `#FFFFFF` |
 
 ### Daftar Aset SVG & Brand Wajib
 
 > **Aturan visual keras (zero tolerance):**  
-> **Tanpa maskot, tanpa wajah atau karakter manusia, tanpa emoji, tanpa garis tepi kiri tebal (*left-border stripe*) pada kartu.** Semua kategori kartu ditandai memakai **ikon Lucide (stroke `2px`) di dalam chip tint-100** atau **slab pill badge**.
+> **Tanpa maskot, tanpa wajah atau karakter manusia, tanpa emoji, tanpa garis tepi kiri tebal (*left-border stripe*) pada kartu, dan nol pita peringatan medis di layar.** Semua kategori kartu ditandai memakai **ikon Lucide (stroke `2px`) di dalam chip tint-100** atau **slab pill badge**.
 
 1. **Aset Brand Eksisting (`public/brand/`):**
-   - `logo-mark.svg`: Wordmark & tanda bintang Kidomido (dipakai pada `s01` dan `s09`, tanpa maskot).
-   - `illo-bowl.svg`: Motif dasar flat-vector mangkuk hangat & sendok (`s01`, `s02`, `s03`).
-   - `illo-journal.svg`: Motif dasar Food Journal 7 hari (`s05`, `s07`).
-   - `illo-sprout.svg`: Motif pertumbuhan & nutrisi bertahap (`s05`).
-   - `illo-star.svg`: Aksen bintang geometris datar untuk confetti & halo (`s09`).
+   - `logo-mark.svg`: Wordmark & tanda bintang Kidomido (`s01`, `s08`).
+   - `illo-bowl.svg`: Motif dasar flat-vector mangkuk hangat & sendok (`s01`).
+   - `illo-journal.svg`: Motif Food Journal 7 hari (`s03`, `s06`).
+   - `illo-sprout.svg`: Motif pertumbuhan bertahap (`s03`).
+   - `illo-star.svg`: Aksen bintang geometris datar untuk confetti & halo (`s08`).
 2. **Aset Flat-Vector SVG Custom (Orisinal per Video, `stroke-linecap: round`, `stroke-linejoin: round`):**
-   - `desk-clock-30m.svg`: Jam meja datar dengan dial arsir 30 menit (`s02`).
-   - `five-bowls-ratio.svg`: Deretan 5 mangkuk proporsional rasio `1 : 5` + batang perbandingan lokal (`s03`).
-   - `root-cause-lens-orbit.svg`: Kaca pembesar datar + 4 node orbit (medis, cerna, sensori, non-medis) (`s04`).
-   - `mpasi-texture-ladder.svg`: Tangga infografik 3 tingkat (`6–8 bln`, `9–11 bln`, `12–23 bln`) (`s05`).
-   - `flat-stethoscope-kia.svg`: Stetoskop flat-vector putih & mini grafik kurva KIA (`s06`).
-   - `kia-booklet-check.svg`: Buku KIA datar + 3 kartu ceklis interaktif (`s08`).
-3. **Ikon Lucide (`stroke-width: 2px`, dalam chip bulat/squircle tint-100 `56×56px`):** `bar-chart-3`, `alert-triangle`, `search`, `utensils`, `book-open`, `play`, `check-square`, `clipboard-list`, `stethoscope`, `users`, `sparkles`.
+   - `stigma-cancel-cards.svg`: Dua stempel miring `"Anak nakal"` & `"Gagal masak"` yang dicoret coretan diagonal Teal di samping mangkuk utuh (`s01`).
+   - `five-module-rail.svg`: Rel progres 5 simpul proporsional (`01`–`05`) terhubung kurva halus dengan kaca pembesar orbit (`s02`), tangga tekstur 3 tingkat (`s03`), dan jalur kolaborasi stetoskop + kurva KIA (`s04`).
+   - `unit-split-21.svg`: Komposisi dua kolom proporsional `21 Unit = 11 Video Inti + 10 Panduan Interaktif` dengan blok pemutar mini dan kartu bacaan lipat (`s05`).
+   - `toolbox-6-and-4pdf.svg`: Dial waktu `15 menit / hari` di atas rak 6 chip alat praktik harian + 4 lembar PDF cetak A4 berikon unduh (`s06`).
+   - `kia-prep-2min.svg`: Buku KIA datar + 3 kartu persiapan 2 menit (`Buku KIA`, `Pasangan / pengasuh`, `Pre-test 5 soal`) (`s07`).
+3. **Ikon Lucide (`stroke-width: 2px`, dalam chip bulat/squircle tint-100 `56×56px`):** `play`, `book-open`, `search`, `utensils`, `stethoscope`, `clock`, `calculator`, `calendar-clock`, `file-down`, `clipboard-list`, `users`, `check-circle-2`, `arrow-right`.
 
 ### Panduan Pelafalan Istilah Medis & Bahasa Inggris
 
-| Tertulis | Cara Pelafalan Natural (Bahasa Indonesia / HeyGen Orca, Putri) | Catatan |
+| Tertulis di VO | Cara Pelafalan Natural (Bahasa Indonesia / HeyGen Orca, Putri) | Catatan |
 | :--- | :--- | :--- |
 | **GTM** | *"ge-te-em"* (dieja huruf per huruf, lembut) | Jangan dibaca *"getem"* |
 | **Kidomido** | *"ki-do-mi-do"* (tekanan ringan di *"ki"* dan *"mi"*) | Hangat, ramah |
-| **MPASI** | *"em-pe-a-si"* | Standar IDAI/parenting Indonesia |
+| **MPASI** | *"em-pe-a-si"* | Standar parenting Indonesia |
 | **WHO** | *"we-ha-o"* | Ejaan Indonesia baku |
 | **i-de-a-i** | *"i-de-a-i"* | Ditulis terurai di VO agar tidak dibaca *"idai"* |
+| **PDF** | *"pe-de-ef"* | Ejaan Indonesia natural |
 | **Buku KIA** | *"bu-ku ka-i-a"* | Kesehatan Ibu dan Anak |
-| **picky eating** | *"pi-ki i-ting"* | Pelafalan Inggris ringan, natural |
-| **Feeding Rules** | *"fi-ding ruls"* | Mengalir santai dalam kalimat |
-| **Food Journal** | *"fud jur-nal"* | Jelas pada konsonan *"d"* lembut |
-| **Red Flags** | *"red fleks"* | Sedikit tegas tapi tetap tenang |
 | **Pre-test** | *"pri-tes"* | Nada ringan tanpa kesan ujian |
-| **lesson** | *"le-sen"* | Natural Indonesia-Inggris |
-| **Sp.A** *(di teks layar)* | Diucapkan utuh **"Dokter Spesialis Anak"** | Tidak disingkat di VO |
+| **Angka** | Seluruh angka dieja penuh (*lima*, *dua puluh satu*, *sebelas*, *sepuluh*, *lima belas*, *enam*, *empat*, *dua*, *tiga*) | 100% TTS-safe |
 
 ---
 
 ## 2. Arahan Suara (TTS / Voice Talent) & Desain Audio
 
 ### Profil Vokal & Delivery
-- **Persona:** Presenter edukasi parenting dewasa usia 28–35 tahun yang hangat, luwes, terpercaya, dan membumi, berbicara natural seolah sedang memandu Bunda dan Ayah di depan layar visual interaktif (bukan membaca naskah laporan atau jurnal dengan kaku).
-- **Sapaan Wajib:** **"Bunda dan Ayah"** / **"Halo Bunda, halo Ayah"** serta **"si kecil"**.
-- **Tempo Target:** **~131 WPM** (santai, komunikatif, memberi jeda mikro agar penonton nyaman menikmati detail visual yang muncul bertahap di layar).
+- **Persona:** Presenter edukasi parenting dewasa usia 28–35 tahun yang hangat, luwes, terpercaya, dan membumi, berbicara santai langsung kepada Bunda dan Ayah tanpa nada menggurui.
+- **Sapaan Wajib:** **"Bunda dan Ayah"** dan **"si kecil"**.
+- **Tempo Target:** **~130 WPM** (hangat, komunikatif, jeda napas mikro `0.3–0.5s` antarbagian).
 - **Dinamika Emosi:**
-  - `s01`: Sambutan langsung yang ramah, cerah-kalem, tersenyum hangat tanpa bertele-tele.
-  - `s02`: Empatik dan dekat di telinga (*intimate*), tegas lembut saat meluruskan bukan nakal dan bukan gagal masak.
-  - `s03`: Menenangkan dan meyakinkan, bernada mengarahkan pandangan saat menyebut *"detailnya bisa Bunda dan Ayah lihat di layar"*.
-  - `s04–s06`: Terstruktur, mengalir seperti memandu alur belajar interaktif; sedikit lebih mantap dan penuh tanggung jawab pada kalimat batas edukasi medis di `s06`.
-  - `s07–s08`: Ringan, praktis, mendorong rasa *"oh, ternyata mudah diikuti"*.
-  - `s09`: Hangat, optimistis, menutup dengan energi positif yang tulus.
+  - `s01`: Sambutan tulus dan merangkul rasa lelah meja makan, mantap lembut saat mematahkan stigma anak nakal dan gagal memasak.
+  - `s02`–`s04`: Terstruktur, mengalir rapi menyusuri lima modul hingga langkah kolaborasi bersama dokter spesialis anak.
+  - `s05`–`s06`: Jujur, transparan, dan melegakan saat merinci 21 unit, ritme 15 menit, 6 alat praktik, dan 4 lembar PDF cetak.
+  - `s07`–`s08`: Ringan dan mengundang tanpa tekanan menuju Pre-test dan Modul satu.
 
 ### Spesifikasi Generate VO Wajib (HeyGen TTS · `hf-media` · Engine `Orca`)
-
 - **Engine TTS Wajib:** **HeyGen TTS bawaan HyperFrames (`hf-media`, engine `Orca`)**
-- **Bahasa & Suara Wajib:** **Bahasa Indonesia (`id`), `Putri - Soft & Friendly`** (seragam di seluruh 11 video inti Kidomido)
-- **Input Naskah:** `videos/l-0-0/vo-script.txt` (pecah tepat **9 paragraf = `s01`–`s09`**, 100% plain text bebas markdown/emoji)
-- **Output Wajib per Scene:** `public/videos/l-0-0/assets/audio/vo-s01.mp3`..`vo-s09.mp3` beserta word-level timestamps `vo-s01.transcript.json`..`vo-s09.transcript.json`
-- **Urutan Produksi Terkunci:** **(1) Generate VO dulu** untuk seluruh 9 scene + ukur durasi aktual tiap clip via `ffprobe` → **(2) Susun Storyboard & Word-Level Beat Sheet (`STORYBOARD-BEATS.md`)** yang memetakan **hampir setiap `1–3 kata` (`0.3–1.2 detik`)** ke visual *Hyper-Editing / Rapid Cuts* → **(3) Bangun komposisi HTML/GSAP** dengan Track 2 `voiceover` sudah terpasang sejak preview pertama.
-- **Catatan Intonasi & Pelafalan (QC Audio / Talent Opsional):** *"Bacakan dalam Bahasa Indonesia seperti presenter edukasi parenting yang hangat, natural, luwes, dan terpercaya saat memandu orang tua di depan layar visual interaktif. Hindari gaya membaca naskah laporan atau jurnal yang kaku. Tempo santai sekitar 131 kata per menit, intonasi hidup dan bersahabat, beri jeda napas halus di akhir setiap paragraf. Eja akronim secara natural Indonesia: GTM dibaca ge-te-em, MPASI dibaca em-pe-a-si, WHO dibaca we-ha-o, i-de-a-i mengalir lembut, KIA dibaca ka-i-a. Lafalkan istilah Inggris seperti picky eating, Feeding Rules, Food Journal, Red Flags, lesson, dan Pre-test dengan santai dan natural."*
+- **Bahasa & Suara Wajib:** **Bahasa Indonesia (`id`), `Putri - Soft & Friendly`**
+- **Input Naskah:** `videos/l-0-0/vo-script.txt` (pecah tepat **8 paragraf = `s01`–`s08`**, 100% plain text bebas markdown, angka mentah, dan emoji)
+- **Output Wajib per Scene:** `public/videos/l-0-0/assets/audio/vo-s01.mp3`..`vo-s08.mp3` beserta word-level timestamps `vo-s01.transcript.json`..`vo-s08.transcript.json`
+- **Urutan Produksi Terkunci:** **(1) Generate VO dulu** untuk seluruh 8 scene + ukur durasi aktual tiap clip via `ffprobe` → **(2) Susun Storyboard & Word-Level Beat Sheet (`STORYBOARD-BEATS.md`)** → **(3) Bangun komposisi HTML/GSAP** dengan Track 2 `voiceover` terpasang sejak preview pertama.
+- **Catatan Intonasi & Pelafalan:** *"Bacakan dalam Bahasa Indonesia seperti presenter edukasi parenting yang hangat, luwes, dan bersahabat. Tempo nyaman sekitar 130 kata per menit dengan jeda halus di akhir kalimat. Eja akronim secara natural Indonesia: GTM (ge-te-em), MPASI (em-pe-a-si), WHO (we-ha-o), i-de-a-i mengalir lembut, PDF (pe-de-ef), KIA (ka-i-a), dan Pre-test (pri-tes)."*
 
 ### Arahan Musik Bed (BGM) & Ducking
-- **Karakter Musik:** *Warm Acoustic Minimalist / Gentle Parenting Explainer*, **92–96 BPM**, tangga nada mayor hangat (mis. F mayor atau G mayor).
-- **Instrumen:** Felt piano lembut, acoustic plucked guitar / ukulele berjarak lapang, marimba/kalimba kayu halus sebagai aksen ritme, bass akustik bulat tipis, dan *light brush shaker* yang baru masuk halus di `s04` saat alur 5 modul dimulai. Hindari *brass* keras, EDM, atau ketukan sinematik dramatis.
+- **Karakter Musik:** *Warm Acoustic Minimalist / Gentle Parenting Explainer*, **92–96 BPM**, tangga nada mayor hangat (G mayor).
+- **Instrumen:** Felt piano lembut, acoustic plucked guitar berjarak lapang, marimba kayu halus, bass akustik bulat tipis, dan *light brush shaker* mulai masuk di `s02`.
 - **Aturan Mixing & Ducking:**
-  - **Saat VO aktif:** Ducking konstan **`-16` s.d. `-18 dB`** di bawah puncak VO (dalam HyperFrames: `data-volume="0.18"` s.d. `"0.22"`).
-  - **Intro (`0:00–0:01`), jeda antar-Act (`0:53`, `2:05`), & Outro (`2:59–3:03`):** Swell lembut ke **`-9` s.d. `-11 dB`** (`data-volume="0.36"` s.d. `"0.42"`), lalu *fade out* halus di 1,5 detik terakhir.
-  - **Khusus `s06` (Red Flags & Catatan Medis):** Turunkan ritme perkusi/kalimba sementara (tinggalkan pad felt piano hangat & bass tenang) agar pesan batas klinis terdengar serius namun tidak menakutkan.
+  - **Saat VO aktif:** Ducking konstan **`-16` s.d. `-18 dB`** di bawah puncak VO (`data-volume="0.18"` s.d. `"0.22"`).
+  - **Intro (`0:00–0:01`), jeda antar-Act (`1:28`, `2:13`), & Outro (`2:47–2:51`):** Swell lembut ke **`-10 dB`** (`data-volume="0.34"` s.d. `"0.40"`), lalu *fade out* halus 1,5 detik terakhir.
 
 ### Palet SFX Mikro Halus (Non-Kartun, Organik)
-- `sfx-breath-chime.wav`: Denting kaca/kalimba halus nada tunggal (pembuka & penutup).
-- `sfx-ceramic-set.wav`: Sentuhan mangkuk keramik lembut saat mangkuk hadir (`-20 dB`).
-- `sfx-soft-whoosh.wav`: Sapuan kertas/udara halus berfrekuensi rendah untuk transisi iris & whip-pan (`-18 dB`).
-- `sfx-pencil-strike.wav`: Goresan pena lembut namun tegas saat mencoret stempel mitos (`-16 dB`).
-- `sfx-wood-pop.wav`: Ketukan kayu *marimba pop* mikro saat pill/kartu/ceklis muncul (`-18 dB`).
-- `sfx-lens-zoom.wav`: Sweep halus bernada naik saat zoom-dive menembus lensa (`-17 dB`).
+- `sfx-ceramic-set.wav`: Sentuhan mangkuk keramik lembut saat `illo-bowl.svg` hadir (`s01`, `-20 dB`).
+- `sfx-pencil-strike.wav`: Goresan pena lembut saat mencoret stempel stigma (`s01`, `-16 dB`).
+- `sfx-wood-pop.wav`: Ketukan kayu marimba mikro saat simpul modul, kartu unit, dan 6 alat muncul (`-18 dB`).
+- `sfx-soft-whoosh.wav`: Sapuan udara halus untuk transisi iris, whip-pan, dan wipe (`-18 dB`).
 - `sfx-card-flip.wav`: Balik kartu kertas halus untuk transisi 3D flip (`-18 dB`).
-- `sfx-check-bell.wav`: Nada dua tangga naik lembut saat centang ceklis & finale (`-16 dB`).
+- `sfx-check-bell.wav`: Denting dua tangga lembut saat 3 ceklis persiapan tercentang & penutup (`-16 dB`).
 
 ---
 
 ## 3. Naskah VO Lengkap · Director's Read (Beranotasi)
 
-> **Sinkronisasi 100%:** Seluruh kata lisan di bawah (tanpa tag `[...]` dan tanda bold `**`) identik 100% (401 kata) dengan [vo-script.txt](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-0-0/vo-script.txt). Kata **tebal** menandai pemicu *kinetic pop* di layar.
+> **Sinkronisasi 100%:** Seluruh kata lisan di bawah (tanpa tag `[...]` dan tanda bold `**`) identik 100% karakter-demi-karakter (**370 kata, 8 paragraf**) dengan [vo-script.txt](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-0-0/vo-script.txt).
 
-### [s01 · 0:00–0:07] Pembuka Hangat: Sambutan Langsung & Mangkuk Hangat *(11 kata)*
-`[hangat, ramah, langsung, beri ruang 0.8s musik pembuka]`  
-Halo Bunda, halo Ayah. Selamat datang di **Kursus Anti-GTM** dari **Kidomido**. `[jeda 0.6s]`
+### [s01 · 0:00–0:24] Sambutan Hangat & Realitas Meja Makan *(53 kata)*
+`[hangat, ramah, empatik]`  
+Selamat datang di **Kursus Anti-GTM Kidomido**. Kalau akhir-akhir ini **mangkuk makan** si kecil sering kembali utuh, mulutnya terkatup rapat, atau jam makan berubah jadi momen penuh air mata, wajar sekali bila Bunda dan Ayah merasa lelah. `[jeda 0.4s]` `[mantap lembut]` Pegang satu hal dulu: kondisi ini **bukan tanda si kecil nakal** maupun bukti orang tua **gagal memasak**. `[jeda 0.4s]`
 
-### [s02 · 0:07–0:29] Validasi Meja Makan: Bukan Anak Nakal, Bukan Gagal Masak *(48 kata)*
-`[empatik, lembut, mengalir seperti obrolan hangat]`  
-Kalau akhir-akhir ini **mangkuk makan** si kecil sering kembali utuh, mulutnya terkatup rapat, atau jam makan berubah jadi momen penuh air mata, wajar banget kalau Bunda dan Ayah merasa lelah. `[jeda 0.4s]` `[penekanan lembut, meyakinkan]` Tapi pegang satu hal ya: ini **bukan** tanda si kecil **nakal**, dan **bukan** bukti orang tua **gagal masak**. `[jeda 0.5s]`
+### [s02 · 0:24–0:47] Peta Lima Modul: Modul Satu & Modul Dua *(51 kata)*
+`[terstruktur, mengalir tenang]`  
+Di kelas ini, kita melangkah pelan lewat **lima modul** yang saling menyambung. **Modul satu** membantu Bunda dan Ayah memahami pola penolakan makan yang masih wajar, **tiga jebakan pengasuhan** harian, serta membaca **data GTM** dengan jernih. `[jeda 0.3s]` Lanjut ke **Modul dua**, kita menelusuri **akar penyebabnya**, mulai dari kebiasaan di rumah hingga kondisi kesehatan. `[jeda 0.4s]`
 
-### [s03 · 0:29–0:54] Skala Nyata & Jujur: Tidak Sendirian *(55 kata)*
-`[jernih, menenangkan, gaya presenter mengarahkan ke visual layar]`  
-Masalah makan dialami banyak keluarga di berbagai negara. **Data global** menunjukkan sekitar **satu dari lima anak** hingga usia **tiga puluh bulan** mengalami **picky eating**, dan pada **studi lokal Indonesia** angkanya lebih tinggi lagi, detailnya bisa Bunda dan Ayah lihat di layar. `[jeda 0.4s]` Jadi, Bunda dan Ayah **tidak sendirian**. Kita hanya perlu **langkah yang runtut dan tenang**. `[jeda 0.5s]`
+### [s03 · 0:47–1:10] Peta Lima Modul: Modul Tiga & Modul Empat *(51 kata)*
+`[cerah, ritmis]`  
+Masuk ke **Modul tiga**, kita menata ulang fondasi **MPASI** mengacu pedoman **WHO** dan **i-de-a-i**, dari **kenaikan tekstur**, **kepadatan gizi**, sampai cara mengenalkan **alergen**. `[jeda 0.3s]` Setelah itu, **Modul empat** membawa kita langsung ke **praktik meja makan**: merapikan jadwal, membagi peran orang tua dan anak, mengisi **jurnal makan**, serta mengenalkan menu baru secara bertahap. `[jeda 0.4s]`
 
-### [s04 · 0:54–1:18] Alur 5 Modul (Bagian 1): Modul 1 & Modul 2 *(53 kata)*
-`[terstruktur, bersemangat lembut, artikulasi rapi]`  
-Di kelas ini, kita melangkah berurutan lewat **lima modul**. Di **Modul 1**, kita bedah apa itu GTM, **tiga jebakan pengasuhan** yang paling sering terjadi, dan **data ilmiahnya** secara jujur. `[jeda 0.3s]` Lalu di **Modul 2**, kita telusuri **akar penyebabnya** dengan tenang, dari **sebelas pemicu harian** di rumah sampai **faktor medis** seperti anemia, alergi, atau sembelit. `[jeda 0.4s]`
+### [s04 · 1:10–1:28] Peta Lima Modul: Modul Lima & Kolaborasi Dokter *(39 kata)*
+`[mantap, menenangkan]`  
+Terakhir di **Modul lima**, kita belajar mengenali **tanda bahaya** pertumbuhan dan klinis, sekaligus menyiapkan **catatan rapi** untuk langkah **kolaborasi bersama dokter spesialis anak**. `[jeda 0.3s]` Dengan alur ini, Bunda dan Ayah tahu persis bagian mana yang bisa ditata sendiri di rumah. `[jeda 0.4s]`
 
-### [s05 · 1:18–1:42] Alur 5 Modul (Bagian 2): Modul 3 & Modul 4 *(55 kata)*
-`[mengalir ritmis, penuh optimisme]`  
-Lanjut ke **Modul 3**, kita tata ulang fondasi **MPASI** mengacu pedoman **WHO** dan **i-de-a-i**, mulai dari **tangga tekstur**, **kepadatan gizi**, sampai cara mengenalkan **alergen**. `[jeda 0.3s]` Setelah itu, di **Modul 4**, kita langsung praktik di meja makan: menerapkan **Feeding Rules**, membagi peran orang tua dan anak, mengisi **Food Journal tujuh hari**, plus mengenalkan makanan baru secara bertahap. `[jeda 0.4s]`
+### [s05 · 1:28–1:49] Format Jujur Dua Puluh Satu Unit Belajar *(45 kata)*
+`[jernih, transparan, akrab]`  
+Seluruh materi kelas tersusun dalam **dua puluh satu unit belajar** dengan **dua format** yang saling melengkapi. **Sebelas topik inti** hadir bersama **video ringkas** untuk membedah konsep kunci, sedangkan **sepuluh unit pendalaman** disusun sebagai **panduan interaktif** agar nyaman dibaca pelan dan dibuka kembali kapan pun dibutuhkan. `[jeda 0.4s]`
 
-### [s06 · 1:42–2:06] Modul 5 & Batas Edukasi Medis: Kapan Harus ke Dokter *(55 kata)*
-`[mantap, bertanggung jawab, tenang, jangan menakutkan]`  
-Terakhir di **Modul 5**, kita belajar mengenali tanda bahaya atau **Red Flags**, supaya Bunda dan Ayah tahu kapan cukup ditata di rumah dan kapan harus segera ke **Dokter Spesialis Anak**. `[jeda 0.4s]` `[nada jujur & jelas]` Satu hal penting: kelas ini **materi edukasi untuk orang tua**, **bukan pengganti** pemeriksaan dokter, tapi justru jadi **bekal catatan objektif** saat Bunda dan Ayah berkonsultasi. `[jeda 0.5s]`
-
-### [s07 · 2:06–2:27] Cara Belajar Ringan: Ritme 15 Menit per Lesson *(46 kata)*
+### [s06 · 1:49–2:13] Ritme Lima Belas Menit, Enam Alat Praktik & Empat PDF Cetak *(53 kata)*
 `[ringan, praktis, memotivasi]`  
-Supaya belajar tetap ringan di sela mengurus si kecil, cukup luangkan sekitar **lima belas menit sehari** untuk satu lesson. `[jeda 0.3s]` Mulai dari **tonton** ringkasan videonya, **baca** panduan sambil klik kartu interaktifnya, **catat** tantangan minggu ini, lalu **coba satu langkah kecil** di rumah dan tutup dengan **kuis singkat**. `[jeda 0.4s]`
+Supaya tetap ringan di sela mengurus si kecil, cukup luangkan sekitar **lima belas menit sehari** untuk satu unit. `[jeda 0.3s]` Di dalam kelas juga tersedia **enam alat praktik harian**, mulai dari jurnal makan sampai kalkulator batas susu dan penyusun jadwal, ditambah **empat lembar PDF cetak** yang bisa ditempel di kulkas atau dibawa saat kontrol rutin. `[jeda 0.4s]`
 
-### [s08 · 2:27–2:47] Persiapan 2 Menit: Buku KIA & Pre-Test Tanpa Tekanan *(45 kata)*
+### [s07 · 2:13–2:34] Persiapan Singkat Dua Menit Sebelum Modul Satu *(45 kata)*
 `[ramah, mengajak pelan]`  
-Sebelum lanjut ke Modul 1, ada persiapan singkat **dua menit** aja. Siapkan **Buku KIA** si kecil tiga bulan terakhir, ajak **pasangan atau pengasuh** menyamakan satu langkah kecil, lalu coba isi **Pre-test lima soal** di bawah. `[jeda 0.3s]` Tenang ya, ini **bukan ujian**, cuma **gambaran awal** belajar kita. `[jeda 0.4s]`
+Sebelum masuk ke **Modul satu**, ada persiapan singkat **dua menit** saja. Siapkan **Buku KIA** atau catatan berat dan tinggi badan si kecil **tiga bulan terakhir**, ajak **pasangan atau pengasuh** menyamakan satu langkah kecil, lalu coba isi **Pre-test lima soal** di bawah. Tenang, ini **bukan ujian**. `[jeda 0.4s]`
 
-### [s09 · 2:47–3:03] Penutup: Proses, Bukan Sulap *(33 kata)*
-`[hangat penuh harapan, tersenyum di akhir kalimat]`  
-Ingat ya Bunda dan Ayah, memperbaiki pola makan si kecil itu **proses, bukan sulap** semalam. `[jeda 0.3s]` Satu kebiasaan kecil yang dijalankan dengan **hati tenang** jauh lebih terasa dampaknya. `[jeda 0.4s]` Yuk, mulai belajar bareng **Kidomido** sekarang. `[musik swell & fade out 1.5s]`
+### [s08 · 2:34–2:51] Penutup: Kebiasaan Kecil dengan Hati Tenang *(33 kata)*
+`[hangat, optimistis, tersenyum di akhir kalimat]`  
+Pelan saja, Bunda dan Ayah. Mengubah pola makan si kecil itu kerja **kebiasaan kecil** yang diulang dengan **hati tenang**, **bukan sulap semalam**. `[jeda 0.3s]` Mari mulai langkah pertama hari ini bersama **Kidomido** menuju **Modul satu**. `[musik swell & fade out 1.5s]`
 
 ---
 
-## 4. Shot Sheet & Koreografi Visual Scene-by-Scene (`s01`–`s09`)
+## 4. Shot Sheet & Koreografi Visual Scene-by-Scene (`s01`–`s08`)
 
-> **Konvensi Koordinat:** Kanvas `1920×1080` (`30 fps`), safe area teks/kartu `x: 96..1824px`, `y: 72..1008px`, pusat `(960, 540)`. Seluruh elemen visual berada di dalam kontainer `#world` agar kamera dapat bernapas halus.
+> **Kontrak Permukaan (Alternating Surface Rhythm · 0 Duplikasi Berurutan, ≥ 3 Lapis per Scene, 0 *Left-Border Stripe*, 0 *Fade-Slide* Generik):**  
+> `s01` Deep Navy `#0F1A30` → `s02` Off-white `#F6F7F4` → `s03` Color-block Deep Slate `#45557A` → `s04` Off-white `#F6F7F4` (split kanan Alert Crimson `#B82B2B`) → `s05` Deep Navy `#0F1A30` → `s06` Color-block Warm Yellow `#FFF2C7` → `s07` Off-white `#F6F7F4` → `s08` Luminous Teal `#12977A`.
 
-### Scene `s01` · Pembuka Hangat: Sambutan Langsung & Mangkuk Hangat
-- **Timing & Durasi + Act/Beat:** `0:00–0:07` (`7s` · frame `0–210`) · **Act 1: Empati & Realitas Tanpa Menyalahkan** · Beat 1 (Sambutan Langsung & Identitas Kelas).
+### Scene `s01` · Sambutan Hangat & Realitas Meja Makan
+- **Timing & Durasi + Act/Beat:** `0:00–0:24` (`24s` · frame `0–720`) · **Act 1: Sambutan & Empati Meja Makan** · Beat 1.
 - **Stage & Layer Permukaan (3 lapis):**
-  1. Dasar: Dark Navy `#0F1A30`.
-  2. Mesh Glow: Radial gradient Teal `#12977A` (`opacity 0.22`, radius `640px` di pusat) + rim glow halus Star Yellow `#FCBF10` (`opacity 0.10`, kanan atas).
-  3. Lapisan Kedalaman: Teks hantu raksasa `"ANTI-GTM"` (`Fredoka 700`, `270px`, putih `opacity 0.06`, `letter-spacing: 0.05em`, melayang di `y: 440px`).
-- **Komposisi Layar (`1920×1080`):** Simetris terpusat dan lega. Atas (`y: 112px`): wordmark `logo-mark.svg` versi terang (`height: 52px`) + badge mikro orientasi. Pusat (`x: 960, y: 445`): objek hero mangkuk hangat di atas piring tipis. Bawah (`y: 690–885px`): slab pill miring judul + 3 mikro-chip prinsip kelas.
-- **Visual Hero:** Ilustrasi flat-vector turunan `public/brand/illo-bowl.svg` (skala `310×310px`) tanpa wajah/maskot: mangkuk melengkung putih-cream `#FFFFFF` bergaris Navy `#1A2744` (`stroke 4px`), isi hangat beraksen Teal `#12977A` & Star Yellow `#FCBF10`, uap melengkung 3 garis tipis yang naik perlahan (*wave path animation*), berdiri di atas piring lingkaran pipih `#D5F1E8` (`rx=150, ry=28`) dengan sendok datar bersandar halus. 3 confetti geometris datar kecil (lingkaran `#FCBF10`, kapsul `#12977A`, bintang kecil `#FF5757`) melayang lembut.
+  1. Dasar: Deep Navy `#0F1A30`.
+  2. Mesh Glow: Radial glow Teal `#12977A` (`opacity 0.22`, kiri) + Star Yellow `#FCBF10` (`opacity 0.12`, kanan atas).
+  3. Lapisan Kedalaman: Teks hantu `"ANTI-GTM"` (`Fredoka 700`, `250px`, putih `opacity 0.05`).
+- **Komposisi Layar (`1920×1080`):** Atas (`y: 96px`): micro-tag `MODUL 0 · 0.0` + `logo-mark.svg` versi terang. Split asimetris tengah (`y: 230..860`): kiri mangkuk `illo-bowl.svg` hangat dengan uap bergerak; kanan slab pill miring judul + 2 stempel stigma `stigma-cancel-cards.svg` yang dicoret garis diagonal Teal.
+- **Visual Hero:** `illo-bowl.svg` (skala `320×320px`) berdiri di atas piring `#D5F1E8` dengan sendok diam; di sisi kanan muncul 2 stempel Coral tint `"Anak nakal"` & `"Gagal memasak"` yang dicoret tegas lalu digantikan pill Teal `"Selalu ada pemicu yang bisa ditelusuri"`.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `Saat VO: "Halo Bunda, halo Ayah"` (`0:00.8`) → Wordmark `logo-mark.svg` + mangkuk `illo-bowl` naik mantul lembut (`y: +36 → 0`, `back.out(1.4)`).
-  - `Saat VO: "Kursus Anti-GTM"` (`0:03.0`) → Slab pill miring `-2.5deg` Teal `#12977A` (teks putih `Fredoka 700 · 64px`, padding `18px 44px`, radius `22px`) menghantam ringan ke `(960, 715)`.
-  - `Saat VO: "dari Kidomido"` (`0:04.6`) → Label `Poppins 500 · 26px` warna `#D5F1E8`: `"Panduan Ilmiah & Tenang untuk Orang Tua"` + 3 mikro-chip prinsip muncul halus berurutan di bawah pill.
-- **Detail Visual di Luar VO (Balanced Presentation):** Di bawah wordmark atas tampil badge mikro tipis (`Modul 0 · Orientasi · 11 Video Inti + 10 Panduan Interaktif`), dan di bawah pill judul muncul 3 chip kapsul ringkas (*progressive reveal* `0.15s` stagger): `Mengacu WHO 2023 & IDAI 2015` · `Tanpa paksaan` · `Bebas menyalahkan`. Ketiganya memberi kredibilitas instan tanpa memenuhi VO maupun membuat layar sesak.
-- **Sitasi Mikro di Layar:** Tidak ada (pembuka orientasi tanpa klaim statistik).
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** `#world` melakukan zoom-in lembut `scale: 1.00 → 1.03`. **Transisi keluar (`0:06.3–0:07.0`):** Piring lingkaran di bawah mangkuk mendadak membesar cepat secara eksponensial (`scale: 1 → 16`, `expo.inOut`, warna berubah ke `#F6F7F4`) menjadi **iris wipe** terang yang membuka `s02`.
-- **Cue Musik & SFX:** `0:00` BGM intro (`data-volume="0.38"`) lalu duck ke `0.18` di `0:00.7`. `0:00.9` `sfx-ceramic-set.wav`; `0:03.0` `sfx-wood-pop.wav`; `0:06.3` `sfx-soft-whoosh.wav`.
+  - `Saat VO: "Kursus Anti-GTM Kidomido"` (`0:01.2`) → Wordmark `logo-mark.svg` + slab pill miring `-2.5deg` Teal `#12977A` (`Fredoka 700 · 60px`, sentence case): `"Kursus Anti-GTM Kidomido"`.
+  - `Saat VO: "mangkuk makan si kecil sering kembali utuh"` (`0:05.2`) → Mangkuk `illo-bowl.svg` terbit di kiri dengan aura hangat.
+  - `Saat VO: "wajar sekali bila Bunda dan Ayah merasa lelah"` (`0:12.5`) → Teks `Fredoka 600 · 42px` putih: `"Wajar sekali merasa lelah."`
+  - `Saat VO: "bukan tanda si kecil nakal maupun bukti orang tua gagal memasak"` (`0:17.2`) → Dua stempel `"Anak nakal"` dan `"Gagal memasak"` dicoret cepat oleh garis Teal (`stroke-dashoffset` `0.3s`), lalu muncul pill Teal `"Selalu ada penyebab yang bisa ditelusuri"`.
+- **Gerak Kamera & Transisi Morfik:** Drift `scale: 1.00 → 1.03`. **Transisi keluar (`0:23.2–0:24.0`):** Piring lingkaran mangkuk membesar cepat (`scale: 1 → 18`, fill `#F6F7F4`) menjadi **iris wipe** terang membuka `s02`.
+- **Cue Musik & SFX:** `0:00` BGM intro `0.36` → duck `0.18` di `0:00.8`. `0:05.2` `sfx-ceramic-set.wav`; `0:17.8` & `0:20.0` `sfx-pencil-strike.wav`; `0:23.2` `sfx-soft-whoosh.wav`.
 
-### Scene `s02` · Validasi Meja Makan: Bukan Anak Nakal, Bukan Gagal Masak
-- **Timing & Durasi + Act/Beat:** `0:07–0:29` (`22s` · frame `210–870`) · **Act 1** · Beat 2 (Validasi Emosi & Patahkan Stigma).
+### Scene `s02` · Peta Lima Modul: Modul Satu & Modul Dua
+- **Timing & Durasi + Act/Beat:** `0:24–0:47` (`23s` · frame `720–1.410`) · **Act 2: Peta 5 Modul** · Beat 1.
 - **Stage & Layer Permukaan (3 lapis):**
-  1. Dasar: Kanvas terang Off-white `#F6F7F4`.
-  2. Sapuan Diagonal: Bidang diagonal lembut sisi kanan Coral tint `#FFE4E0` (`opacity 0.65`, sudut `-12deg`).
-  3. Tekstur: Dot-grid halus Slate `#5B6B8F` (`opacity 0.08`, spacing `36px`).
-- **Komposisi Layar (`1920×1080`):** Split asimetris 45% kiri / 55% kanan. Kiri (`x: 120..820`): adegan objek meja makan (jam meja + mangkuk utuh). Kanan (`x: 900..1800`): 2 kartu stempel stigma yang dicoret lalu digantikan pill kebenaran Teal.
+  1. Dasar: Off-white `#F6F7F4`.
+  2. Tekstur: Dot-grid Slate `#E8EBF2` (`spacing 36px`).
+  3. Lapisan Kedalaman: Angka hantu `"01–02"` (`Fredoka 700 tabular-nums`, `320px`, Navy `opacity 0.05`).
+- **Komposisi Layar (`1920×1080`):** Puncak (`y: 96px`): `five-module-rail.svg` (5 simpul `01–02–03–04–05`, simpul `01` dan `02` aktif menyala). Tengah (`y: 230..860`): 2 kartu putih besar (`750×560px`, `rx: 28px`, tanpa left-border stripe) dihubungkan panah lengkung Teal.
 - **Visual Hero:**
-  - Kiri: Kartu putih bulat (`rx: 28px`, tanpa left-border stripe, shadow navy tipis) memuat `desk-clock-30m.svg` (`220×220px`, sektor `0–30 menit` terarsir `#FFE4E0`, jarum Navy berputar halus dari `12` ke `6`) berdampingan dengan `illo-bowl.svg` utuh penuh (sendok tergeletak diam di sampingnya).
-  - Kanan: Dua kartu/stempel miring (`-2deg` dan `+2deg`) berlatar `#FFE4E0` bertuliskan Navy/Coral `"Anak Nakal"` dan `"Gagal Masak"` lengkap dengan chip ikon Lucide `x-circle` tint-100 (`#FFE4E0`).
+  - **Kartu Kiri (`Modul 1`):** Slab pill miring Slate `"Modul 1 · Pahami pola & data"` + 3 chip mikro (`Fase wajar`, `3 jebakan pengasuhan`, `Data GTM jujur`).
+  - **Kartu Kanan (`Modul 2`):** Slab pill miring Teal `"Modul 2 · Telusuri akar penyebab"` + kaca pembesar vektor dengan 2 jalur orbit (`Kebiasaan harian di rumah`, `Kondisi kesehatan`).
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `Saat VO: "mangkuk makan si kecil sering kembali utuh"` (`0:08.5`) → Jarum jam berputar mulus mengisi busur 30 menit sementara mangkuk tetap penuh; badge kecil `Poppins 600 · 24px` Slate: `"30 menit berlalu"`.
-  - `Saat VO: "wajar banget kalau Bunda dan Ayah merasa lelah"` (`0:15.8`) → Teks `Fredoka 600 · 42px` Navy di atas kanan: `"Wajar banget merasa lelah."`
-  - `Saat VO: "bukan tanda si kecil nakal"` (`0:20.6`) → Stempel `"Anak Nakal"` (`Fredoka 700 · 48px`) muncul lalu seketika dicoret garis diagonal Teal `#12977A` (`stroke-dashoffset` cepat `0.35s`).
-  - `Saat VO: "bukan bukti orang tua gagal masak"` (`0:23.5`) → Stempel `"Gagal Masak"` dicoret garis Teal kedua; kedua stempel meredup ke `opacity 0.28`.
-  - `Saat VO: akhir kalimat` (`0:26.2`) → Slab pill miring `-2.5deg` Teal `#12977A` memantul di bawahnya: `"Selalu ada pemicu yang bisa ditelusuri"` (`Fredoka 700 · 38px`, putih).
-- **Detail Visual di Luar VO (Balanced Presentation):** Saat busur jam selesai di `30 menit`, tampil mikro-tag tipis di bawah kartu kiri (`Batas durasi makan ideal: maks 30 mnt · IDAI 2015`); lalu ketika pill Teal muncul di kanan bawah, 4 mikro-pill pemicu tersorot bergantian (*spotlight* halus): `Jadwal` · `Tekstur` · `Suasana` · `Kondisi Fisik` + subteks singkat `"GTM = gejala perilaku, bukan sikap membangkang"` agar penonton mendapat gambaran awal tanpa membebani VO.
-- **Sitasi Mikro di Layar:** Tidak ada (validasi empatik & prinsip dasar edukasi).
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift horizontal halus `x: 0 → -14px`. **Transisi keluar (`0:28.3–0:29.0`):** Garis coretan Teal memanjang horizontal penuh melintasi `1920px`, menjadi sumbu pembelah layar yang membuka tirai gelap Navy `#1A2744` ke atas dan bawah menuju `s03`.
-- **Cue Musik & SFX:** BGM `0.18`. `0:08.5` lembut detak jam 3 klik halus (`-24 dB`); `0:21.0` & `0:23.9` `sfx-pencil-strike.wav`; `0:26.2` `sfx-wood-pop.wav`; `0:28.3` `sfx-soft-whoosh.wav`.
+  - `Saat VO: "lima modul yang saling menyambung"` (`0:26.5`) → Kelima simpul rel puncak berdenyut urut `01–05`.
+  - `Saat VO: "Modul satu membantu Bunda dan Ayah memahami pola penolakan makan yang masih wajar"` (`0:29.5`) → Kartu Modul 1 pop-in (`back.out(1.3)`), diikuti chip `"tiga jebakan pengasuhan"` dan `"data GTM"`.
+  - `Saat VO: "Lanjut ke Modul dua, kita menelusuri akar penyebabnya"` (`0:39.2`) → Panah lengkung tergambar ke kanan, Kartu Modul 2 menyala penuh dengan orbit kebiasaan rumah & kondisi kesehatan.
+- **Gerak Kamera & Transisi Morfik:** Pan mikro ke kanan `x: +14px → -14px`. **Transisi keluar (`0:46.2–0:47.0`):** Lensa kaca pembesar di Modul 2 melakukan **zoom-dive** cepat (`scale: 1 → 10`) menembus ke panggung Slate `s03`.
+- **Cue Musik & SFX:** BGM `0.18` (*light brush shaker* masuk halus). `0:29.8` & `0:39.5` `sfx-wood-pop.wav`; `0:46.2` `sfx-soft-whoosh.wav`.
 
-### Scene `s03` · Skala Nyata & Jujur: Tidak Sendirian
-- **Timing & Durasi + Act/Beat:** `0:29–0:54` (`25s` · frame `870–1620`) · **Act 1** · Beat 3 (Normalisasi dengan Data Jujur).
+### Scene `s03` · Peta Lima Modul: Modul Tiga & Modul Empat
+- **Timing & Durasi + Act/Beat:** `0:47–1:10` (`23s` · frame `1.410–2.100`) · **Act 2** · Beat 2.
 - **Stage & Layer Permukaan (3 lapis):**
-  1. Dasar: Panggung data Navy `#1A2744`.
-  2. Tekstur: Dot-grid Slate `#45557A` (`opacity 0.24`, spacing `40px`).
-  3. Lapisan Kedalaman: Angka hantu raksasa `"1 : 5"` (`Fredoka 700 tabular-nums`, `360px`, putih `opacity 0.06`, sisi kiri tengah).
-- **Komposisi Layar (`1920×1080`):** Layout data 2 kolom (`50%` kiri global, `46%` kanan lokal) dengan judul panggung di atas (`y: 90px`), strip konteks gizi nasional tipis di atas sitasi, dan sitasi mikro di pojok kiri bawah (`y: 1018px`).
+  1. Dasar: Color-block Deep Slate `#45557A`.
+  2. Pattern: Garis orbit tipis putih (`opacity 0.10`, `stroke-dasharray: 8 10`).
+  3. Lapisan Kedalaman: Angka hantu `"03–04"` (`Fredoka 700 tabular-nums`, `320px`, putih `opacity 0.06`).
+- **Komposisi Layar (`1920×1080`):** Rel 5 simpul di puncak (`03` dan `04` menyala Coral/Yellow). Tengah: 2 kartu putih besar (`750×560px`, `rx: 28px`, tanpa left-border stripe).
 - **Visual Hero:**
-  - **Kolom Kiri (Global · Cole et al., 2017):** Deretan 5 ikon mangkuk datar identik (`110×88px`, jarak `22px`) dalam satu baris horizontal. Empat mangkuk beroutline Slate `#5B6B8F` (`opacity 0.45`); mangkuk ke-1 menyala penuh Star Yellow `#FCBF10` dengan aura tipis. Di bawahnya angka besar `Fredoka 700 tabular-nums · 84px` Star Yellow: `~22%` + sub-label putih `(~1 dari 5 anak ≤ 30 bln)`.
-  - **Kolom Kanan (Studi Lokal Indonesia · Dewi et al., 2025):** Kartu instrumen Navy-Slate (`#0F1A30`, border `1.5px solid #45557A`, `rx: 24px`, tanpa left-border stripe) dengan chip ikon Lucide `bar-chart-3` tint-100 `#FFE4E0` dan grafik batang horizontal proporsional: batang Global (`22%` = lebar `132px` dari `600px` skala 100%) vs batang Studi Lokal Sumedang (`62,7%` = lebar `376px`, warna Kidomido Red `#FF5757`) berlabel jujur `Poppins 500 · 24px`: `"52/83 batita 1–3 thn · Cakupan lokal, bukan survei nasional"`.
+  - **Kartu Kiri (`Modul 3`):** Slab pill Kidomido Red `"Modul 3 · Fondasi MPASI WHO & IDAI"` + tangga tekstur 3 tingkat menanjak (`Lumat`, `Cincang`, `Menu keluarga`) + 2 chip (`Kepadatan gizi`, `Pengenalan alergen`) + `illo-sprout.svg`.
+  - **Kartu Kanan (`Modul 4`):** Slab pill Star Yellow (teks Navy) `"Modul 4 · Praktik langsung meja makan"` + `illo-journal.svg` + 4 lencana kapsul (`Jadwal makan`, `Bagi peran`, `Jurnal makan`, `Menu bertahap`).
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `Saat VO: "satu dari lima anak hingga usia tiga puluh bulan"` (`0:33.5`) → Mangkuk 1 menyala Star Yellow; angka `~22%` count-up cepat `0 → 22%`.
-  - `Saat VO: "studi lokal Indonesia angkanya lebih tinggi lagi, detailnya bisa Bunda dan Ayah lihat di layar"` (`0:39.2`) → Kartu kanan terangkat (*spotlight*), batang `62,7%` memanjang halus dengan label jujur `"cakupan lokal"`.
-  - `Saat VO: "Bunda dan Ayah tidak sendirian ... langkah yang runtut dan tenang"` (`0:46.8`) → Pill miring `-2deg` Teal `#12977A` muncul di pusat bawah (`y: 845px`): `"Bunda & Ayah tidak sendirian · Langkah runtut & tenang"`.
-- **Detail Visual di Luar VO (Balanced Presentation):** Sementara VO mengalir ringan tanpa deretan angka studi, visual menampilkan detail metodologis penuh secara *progressive reveal*: (1) Kolom Kiri menyertakan tag **`Cole et al., 2017 · Meta-analisis 32 studi global (Nutrition Reviews)`**; (2) Kolom Kanan menyertakan tag jujur **`Dewi et al., 2025 · 2 desa Sumedang, n = 83 (batita 1–3 thn terpapar gawai ≥ 7 hari)`** + lencana kecil `"Bukan data survei nasional"`; (3) Di bawah kartu kanan muncul 1 baris konteks nasional resmi saat `0:44.0`: `"Konteks gizi balita Indonesia (SKI 2023): 21,5% stunting · 15,9% underweight · 8,5% wasting"`. Detail ini kaya informasi namun tetap lapang dan tidak tumpang-tindih dengan pill CTA Teal.
-- **Sitasi Mikro di Layar:** `Poppins 400 · 24px`, warna `#E8EBF2` (`opacity 0.85`), posisi `left: 96px; bottom: 38px`: `"Sumber: Cole et al., 2017 (32 studi, ≤ 30 bln); Dewi et al., 2025 (lokal Sumedang, n = 83); SKI Kemenkes RI (2023)"`, muncul saat `0:33.0`.
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift mikro `scale: 1.00 → 1.025`. **Transisi keluar (`0:53.2–0:54.0`):** Kelima ikon mangkuk di kiri menyusut menjadi 5 titik lingkaran node berwarna yang terhubung garis rel horizontal (`01–02–03–04–05`), lalu melakukan **whip-pan cepat ke kanan** menuju panggung color-block Slate `s04`.
-- **Cue Musik & SFX:** BGM `0.18`, swell singkat `0.28` di jeda `0:53.2` bersamaan masuknya *light brush shaker* lembut untuk Act 2. `0:33.5` `sfx-wood-pop.wav`; `0:39.5` `sfx-wood-pop.wav`; `0:53.2` `sfx-soft-whoosh.wav`.
+  - `Saat VO: "Modul tiga, kita menata ulang fondasi MPASI mengacu pedoman WHO dan i-de-a-i"` (`0:48.5`) → Kartu Modul 3 naik; 3 anak tangga tekstur tumbuh satu per satu saat menyebut `"kenaikan tekstur, kepadatan gizi, sampai cara mengenalkan alergen"`.
+  - `Saat VO: "Modul empat membawa kita langsung ke praktik meja makan"` (`0:59.5`) → Kartu Modul 4 menyala; 4 kapsul praktik pop-in sinkron `"merapikan jadwal"`, `"membagi peran"`, `"mengisi jurnal makan"`, `"menu baru secara bertahap"`.
+- **Gerak Kamera & Transisi Morfik:** Drift `scale: 1.00 → 1.025`. **Transisi keluar (`1:09.2–1:10.0`):** Garis diagonal Alert Crimson menyapu dari kanan atas membuka split panggung `s04`.
+- **Cue Musik & SFX:** BGM `0.18`. `0:49.0` & `1:00.0` `sfx-wood-pop.wav`; `1:09.2` `sfx-soft-whoosh.wav`.
 
-### Scene `s04` · Alur 5 Modul (Bagian 1): Modul 1 & Modul 2
-- **Timing & Durasi + Act/Beat:** `0:54–1:18` (`24s` · frame `1620–2340`) · **Act 2: Alur 5 Modul & Batas Edukasi** · Beat 1 (Fondasi Data & Penelusuran Akar).
+### Scene `s04` · Peta Lima Modul: Modul Lima & Kolaborasi Dokter
+- **Timing & Durasi + Act/Beat:** `1:10–1:28` (`18s` · frame `2.100–2.640`) · **Act 2** · Beat 3.
 - **Stage & Layer Permukaan (3 lapis):**
-  1. Dasar: Color-block Slate `#45557A`.
-  2. Pattern: Garis orbit geometris tipis melengkung putih (`opacity 0.10`, `stroke-dasharray: 8 10`).
-  3. Lapisan Kedalaman: Angka hantu `"01–02"` (`Fredoka 700 tabular-nums`, `340px`, putih `opacity 0.06`, tepi bawah kanan).
-- **Komposisi Layar (`1920×1080`):** Rel progres 5 node di puncak (`y: 96px`, node `01` dan `02` menyala Teal/Yellow). Dua kartu putih besar (`740×590px`, `rx: 28px`, sudut perspektif 3D ringan `rotateY(±4deg)`, tanpa left-border stripe) berdampingan di kiri (`x: 130..870`) dan kanan (`x: 1050..1790`), dihubungkan panah lengkung Teal di pusat.
-- **Visual Hero:**
-  - **Kartu Kiri (`Modul 01`):** Slab pill miring `-2.5deg` Slate `#5B6B8F` `"Modul 01 · Fenomena & data ilmiah"`, ikon Lucide `bar-chart-3` dalam chip `#E8EBF2`, disertai 3 miniatur chip jebakan (sendok, layar, botol susu) dan grafik batang 3 lapis mini proporsional.
-  - **Kartu Kanan (`Modul 02`):** Slab pill miring `-2.5deg` Teal `#12977A` `"Modul 02 · Akar penyebab GTM"`, ilustrasi flat-vector `root-cause-lens-orbit.svg` (`200×200px`: kaca pembesar Navy-Teal di tengah dikelilingi 4 chip orbit: `11 Non-Medis`, `Sensori`, `Cerna`, `Medis`).
+  1. Dasar Split Diagonal: Sisi kiri Off-white `#F6F7F4` (zona tata di rumah) | Sisi kanan Alert Crimson Deep `#B82B2B` (zona tanda bahaya & kolaborasi dokter).
+  2. Poros Pemisah Diagonal `-10deg` selebar `10px` warna Navy `#1A2744`.
+  3. Lapisan Kedalaman: Teks hantu `"05"` (`Fredoka 700 tabular-nums`, `340px`, `opacity 0.06`).
+- **Komposisi Layar (`1920×1080`):** Puncak poros: lencana miring Navy `MODUL 5`. Kiri (`x: 110..840`): kartu putih zona penataan mandiri di rumah (chip Teal `check-circle-2` + kurva KIA naik). Kanan (`x: 1080..1810`): stetoskop flat-vector putih + judul sentence case `"Tanda bahaya & kolaborasi dokter"` + 2 chip putih (`Pertumbuhan & klinis`, `Catatan rapi untuk Sp.A`). **Nol pita peringatan medis di bawah layar.**
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `Saat VO: "lima modul"` (`0:56.8`) → Kelima node di rel puncak berdenyut urut `1–2–3–4–5`.
-  - `Saat VO: "Modul 1 ... tiga jebakan pengasuhan ... data ilmiahnya"` (`0:58.6`) → Kartu Modul 01 naik masuk (`back.out(1.2)`), 3 chip jebakan muncul berurutan dengan jarak `0.25s`.
-  - `Saat VO: "Modul 2 ... sebelas pemicu harian ... anemia, alergi, atau sembelit"` (`1:07.2`) → Garis orbit Teal tergambar ke kanan, Kartu Modul 02 aktif (*spotlight*), 4 node orbit berputar halus menampilkan pill `11 Pemicu Non-Medis` dulu, lalu label `Anemia · Alergi · Sembelit`.
-- **Detail Visual di Luar VO (Balanced Presentation):** Di dalam Kartu Modul 01 tampil sub-tag `Lesson 1.1–1.3 · 2 Video Inti + 1 Panduan` + label spesifik di bawah 3 ikon jebakan (`Suap Paksa`, `Distraksi`, `Susu Berlebih`) + mikro-label bukti (`IDAI 2015 · WHO 2023 · 26 RCT`). Di dalam Kartu Modul 02, *spotlight* menyorot rincian 4 klaster secara bergantian tanpa memadati kartu: `11 Pemicu Harian (Jadwal · Tekstur · Layar · Susu)` → `Sensori & Oromotor` → `Cerna (Sembelit · Refluks)` → `Medis (Anemia/ADB · Alergi · Tumbuh Gigi)`.
-- **Sitasi Mikro di Layar:** `Poppins 400 · 24px`, warna `#E8EBF2`, `left: 96px; bottom: 38px`: `"Sumber: Kerangka Kurikulum Mengacu Pedoman WHO (2023) & IDAI (2015)"`, muncul `0:58.0`.
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift ke kanan mengikuti narasi `x: +12px → -16px`. **Transisi keluar (`1:17.2–1:18.0`):** Kamera melakukan **zoom-dive** cepat (`scale: 1 → 9`, berpusat pada lensa kaca pembesar Modul 02) menembus kaca bening ke kanvas terang `s05`.
-- **Cue Musik & SFX:** BGM `0.18`. `0:58.6` `sfx-wood-pop.wav`; `1:07.4` `sfx-wood-pop.wav`; `1:17.2` `sfx-lens-zoom.wav`.
+  - `Saat VO: "Modul lima, kita belajar mengenali tanda bahaya pertumbuhan dan klinis"` (`1:11.2`) → Lencana `MODUL 5` terkunci; sisi kanan stetoskop dan label `"Tanda bahaya pertumbuhan & klinis"` menyala tegas.
+  - `Saat VO: "menyiapkan catatan rapi untuk langkah kolaborasi bersama dokter spesialis anak"` (`1:16.5`) → Kartu catatan rapi + ikon stetoskop berpasangan menyala hangat.
+  - `Saat VO: "tahu persis bagian mana yang bisa ditata sendiri di rumah"` (`1:22.2`) → Sisi kiri Teal menyala cerah menonjolkan kejelasan batas mandiri di rumah.
+- **Gerak Kamera & Transisi Morfik:** Drift minimal tenang `scale: 1.00 → 1.015`. **Transisi keluar (`1:27.2–1:28.0`):** Poros Navy tengah melebar penuh ke kiri-kanan menjadi panggung Deep Navy `s05`.
+- **Cue Musik & SFX:** BGM `0.17` (shaker mereda sejenak di `s04` lalu kembali di `s05`). `1:11.5` & `1:22.5` `sfx-wood-pop.wav`; `1:27.2` `sfx-soft-whoosh.wav`.
 
-### Scene `s05` · Alur 5 Modul (Bagian 2): Modul 3 & Modul 4
-- **Timing & Durasi + Act/Beat:** `1:18–1:42` (`24s` · frame `2340–3060`) · **Act 2** · Beat 2 (Fondasi MPASI & Praktik Harian).
+### Scene `s05` · Format Jujur Dua Puluh Satu Unit Belajar
+- **Timing & Durasi + Act/Beat:** `1:28–1:49` (`21s` · frame `2.640–3.270`) · **Act 3: Cara Belajar, Alat & Langkah Pertama** · Beat 1.
 - **Stage & Layer Permukaan (3 lapis):**
-  1. Dasar: Kanvas terang Off-white `#F6F7F4`.
-  2. Dual Halo Glow: Lingkaran lembut Star Yellow `#FFF2C7` (`opacity 0.85`, kiri) dan Teal `#D5F1E8` (`opacity 0.85`, kanan).
-  3. Lapisan Kedalaman: Angka hantu `"03–04"` (`Fredoka 700 tabular-nums`, `340px`, Navy `opacity 0.05`, pusat bawah).
-- **Komposisi Layar (`1920×1080`):** Rel progres 5 node di atas (node `03` dan `04` menyala Coral/Teal). Kiri (`x: 130..890`): panggung Tangga MPASI Modul 03. Kanan (`x: 1030..1790`): kartu instrumen Praktik Harian Modul 04.
-- **Visual Hero:**
-  - **Kiri (`Modul 03`):** `mpasi-texture-ladder.svg` (3 anak tangga menanjak proporsional, tinggi `110px → 180px → 250px`) dalam kartu putih bersih: Anak tangga 1 `#FFF2C7` (`6–8 bln · Lumat`), Anak tangga 2 `#FFE4E0` (`9–11 bln · Cincang`), Anak tangga 3 `#D5F1E8` (`12–23 bln · Menu Keluarga`), disertai 2 chip kecil `Kepadatan Energi` & `Alergen` serta slab pill miring `-2.5deg` Kidomido Red `#FF5757` `"Modul 03 · Fondasi MPASI"`.
-  - **Kanan (`Modul 04`):** Kartu putih 3D miring ringan memuat `public/brand/illo-journal.svg` (`210×210px`) dengan 4 lencana kapsul yang menyala berurutan: `Feeding Rules` (Teal), `sDOR · Bagi Peran` (Slate), `Food Journal 7 Hari` (Yellow), dan `Food Chaining` (Teal), di atasnya slab pill miring Star Yellow `#FCBF10` (teks Navy) `"Modul 04 · Praktik harian"`.
-- **Teks On-Screen & Kinetic Word-Sync:**
-  - `Saat VO: "Modul 3 ... WHO dan i-de-a-i ... tangga tekstur, kepadatan gizi, sampai cara mengenalkan alergen"` (`1:19.5`) → Ketiga anak tangga MPASI tumbuh naik satu per satu (`scaleY: 0 → 1`, `power3.out`), diikuti 2 chip di puncak.
-  - `Saat VO: "Modul 4 ... Feeding Rules, membagi peran orang tua dan anak, mengisi Food Journal tujuh hari"` (`1:29.5`) → `illo-journal.svg` masuk, keempat lencana kapsul memantul urut ke kolom kanan.
-- **Detail Visual di Luar VO (Balanced Presentation):** Pada Tangga MPASI `Modul 03`, setiap anak tangga menampilkan rincian mikro (*progressive reveal*): `6–8 bln · Lumat/Saring` → `9–11 bln · Cincang Halus & Finger Food` → `12–23 bln · Menu Keluarga` + mikro-badge `Protein Hewani & Lemak Tambahan` dan `Alergen Dini`. Pada Kartu `Modul 04`, saat lencana `sDOR` tersorot (*spotlight*), muncul ringkasan mikro 2 baris (`Ortu: Apa, Kapan, Di Mana` · `Anak: Mau & Seberapa Banyak · Ellyn Satter`) serta label `Repeated Exposure & Food Chaining` di lencana ke-4. Visual tetap informatif tanpa membebani tempo bicara.
-- **Sitasi Mikro di Layar:** `Poppins 400 · 24px`, warna `#45557A`, `left: 96px; bottom: 38px`: `"Sumber: WHO Guideline (2023), IDAI (2015) & Ellyn Satter Institute (sDOR)"`, muncul `1:20.5`.
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift halus `scale: 1.00 → 1.03`. **Transisi keluar (`1:41.2–1:42.0`):** Sudut kanan-atas kartu Modul 04 menyala titik peringatan Alert Crimson `#D93B3B`, lalu membelah kanvas dengan **diagonal slash Crimson** dari kanan-atas ke kiri-bawah menuju `s06`.
-- **Cue Musik & SFX:** BGM `0.18`. `1:19.8` 3 ketukan naik `sfx-wood-pop.wav`; `1:29.8` `sfx-wood-pop.wav`; `1:41.2` `sfx-soft-whoosh.wav` (nada lebih dalam sedikit).
-
-### Scene `s06` · Modul 5 & Batas Edukasi Medis: Kapan Harus ke Dokter
-- **Timing & Durasi + Act/Beat:** `1:42–2:06` (`24s` · frame `3060–3780`) · **Act 2** · Beat 3 (Red Flags & Disclaimer Medis Tegas).
-- **Stage & Layer Permukaan (3 lapis):**
-  1. Split Diagonal Kontras Tinggi: Sisi kiri Off-white `#F6F7F4` (beraksen titik halus Teal `#D5F1E8`) | Sisi kanan blok Alert Crimson `#B82B2B` (bertekstur dot-grid putih `opacity 0.08`).
-  2. Poros Pemisah Diagonal: Garis miring `-10deg` selebar `10px` warna Navy `#1A2744` di tengah layar (`x ≈ 960`).
-  3. Pita Disclaimer Bawah: Blok penuh Dark Navy `#0F1A30` (`y: 896..1080px`, tinggi `184px`).
-- **Komposisi Layar (`1920×1080`):** Kiri (`x: 110..830`, `y: 150..820`): zona aman penataan di rumah. Poros tengah (`x: 960, y: 210`): lencana miring Navy `"Modul 05"`. Kanan (`x: 1090..1810`, `y: 150..820`): zona Red Flags & rujukan Sp.A. Bawah: pita disclaimer edukasi medis.
-- **Visual Hero:**
-  - Kiri (Teal): Chip ikon Lucide `home` / `check-circle` dalam `#D5F1E8` + mini kurva pertumbuhan naik hijau di atas kartu putih bertajuk `"Atur di rumah · Pantau kurva KIA"`.
-  - Kanan (Alert Crimson): `flat-stethoscope-kia.svg` (stetoskop flat-vector putih tegas `210×210px`, tanpa wajah) di atas teks putih `Fredoka 700 · 56px`: `"RED FLAGS"` + pill putih berteks Crimson `"Segera rujuk ke Dokter Spesialis Anak (Sp.A)"` + 4 indikator ringkas (`BB Turun / Mendatar`, `Tersedak / Sulit Telan`, `Muntah Menetap`, `Tampak Lemas / Pucat`).
-- **Teks On-Screen & Kinetic Word-Sync:**
-  - `Saat VO: "Modul 5 ... tanda bahaya atau Red Flags"` (`1:43.4`) → Badge miring Navy `"Modul 05"` terkunci di poros tengah; sisi kanan stetoskop menyala tegas.
-  - `Saat VO: "kapan cukup ditata di rumah dan kapan harus segera ke Dokter Spesialis Anak"` (`1:47.5`) → Sisi kiri Teal menyala singkat (*spotlight*), lalu sorotan berpindah mantap ke sisi kanan Crimson.
-  - `Saat VO: "materi edukasi untuk orang tua, bukan pengganti pemeriksaan dokter, tapi justru jadi bekal catatan objektif"` (`1:54.5`) → Pita Dark Navy bawah naik mantap (`y: +184 → 0`) menampilkan teks `Poppins 600 · 30px` putih & aksen Star Yellow `#FCBF10`: `"Catatan medis: Materi edukasi orang tua · Bukan pengganti pemeriksaan Dokter Spesialis Anak · Bekal catatan objektif konsultasi"`.
-- **Detail Visual di Luar VO (Balanced Presentation):** Sisi Kiri menampilkan 3 penanda mikro zona aman (`Anak aktif & ceria`, `Kurva BB naik ikuti pita KIA`, `Penolakan masih terbatas`); Sisi Kanan menyorot 4 Red Flags konkret dari MDX secara *progressive reveal* (`BB Turun/Datar di Buku KIA`, `Batuk/Tersedak/Sulit Menelan`, `Muntah Menetap`, `Tampak Lemas atau Pucat`); dan Pita Disclaimer bawah memuat sub-label mikro `"Bawa catatan Food Journal + tren kurva KIA saat konsultasi Sp.A"`.
-- **Sitasi Mikro di Layar:** `Poppins 400 · 24px`, warna `#D5F1E8`, di dalam pita bawah `left: 96px; bottom: 28px`: `"Standar Edukasi Klinis Kidomido · Evaluasi langsung ke Sp.A bila ada Red Flags"`.
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Kamera stabil dengan drift sangat minimal (`scale: 1.00 → 1.015`, menumbuhkan rasa mantap). **Transisi keluar (`2:05.2–2:06.0`):** Pita Dark Navy `#0F1A30` di bagian bawah naik penuh ke atas seperti **tirai Navy** menyapu layar menjadi panggung gelap `s07`.
-- **Cue Musik & SFX:** BGM perkusi mereda lembut di `1:42`, menyisakan felt piano hangat (`0.16`). `1:43.5` muted low wood thud (`-19 dB`); `1:54.5` `sfx-wood-pop.wav`; `2:05.2` `sfx-soft-whoosh.wav` (tirai naik, perkusi ringan kembali masuk di `s07`).
-
-### Scene `s07` · Cara Belajar Ringan: Ritme 15 Menit per Lesson
-- **Timing & Durasi + Act/Beat:** `2:06–2:27` (`21s` · frame `3780–4410`) · **Act 3: Cara Belajar & Langkah Pertama** · Beat 1 (Ritme 4 Langkah).
-- **Stage & Layer Permukaan (3 lapis):**
-  1. Dasar: Dark Navy `#0F1A30`.
+  1. Dasar: Deep Navy `#0F1A30`.
   2. Grid Teknis: Garis grid halus Teal `#12977A` (`opacity 0.12`, kotak `64×64px`).
-  3. Lapisan Kedalaman: Angka hantu `"15 MIN"` (`Fredoka 700 tabular-nums`, `320px`, putih `opacity 0.05`, atas tengah).
-- **Komposisi Layar (`1920×1080`):** Puncak (`y: 118px`): timer kapsul Star Yellow `"15 Menit / Hari · 1 Lesson"`. Tengah (`y: 340..790px`): 4 kartu kapsul vertikal sejajar (`lebar 380px`, `tinggi 420px`, gap `40px`, total `1640px` di dalam safe area `x: 140..1780`) duduk di atas rel *scrubber* progres horizontal yang menyala dari kiri ke kanan.
-- **Visual Hero:** Empat kartu permukaan Navy-terang (`#1A2744`, border `2px solid #45557A` yang berubah menyala `#12977A` / `#FCBF10` saat aktif, `rx: 24px`, tanpa left-border stripe):
-  1. **`1. Video / Pembuka`** (`2–5 menit`): chip ikon Lucide `play` dalam `#D5F1E8`.
-  2. **`2. Baca & Klik`** (`5–12 menit`): chip ikon Lucide `book-open` dalam `#E8EBF2`.
-  3. **`3. Catat Pribadi`** (`tab Catatan`): chip ikon Lucide `check-square` dalam `#D5F1E8`.
-  4. **`4. Praktik & Kuis`** (`1 aksi + kuis`): chip ikon Lucide `clipboard-list` dalam `#FFF2C7`.
+  3. Lapisan Kedalaman: Angka hantu `"21 UNIT"` (`Fredoka 700 tabular-nums`, `280px`, putih `opacity 0.05`).
+- **Komposisi Layar (`1920×1080`):** Puncak (`y: 100px`): slab pill miring Star Yellow (teks Navy) `"21 unit belajar dalam 2 format"`. Tengah (`y: 250..870`): `unit-split-21.svg`, dua kolom proporsional besar berdampingan (`760×560px`, `rx: 26px`, tanpa left-border stripe):
+  - **Kiri (Border Teal `#12977A`, chip `play` `#D5F1E8`):** Angka besar `Fredoka 700 tabular-nums · 120px` Star Yellow: **`11`** + label `"Video ringkas untuk konsep kunci"` (2–5 menit per topik inti).
+  - **Kanan (Border Slate `#5B6B8F`, chip `book-open` `#E8EBF2`):** Angka besar `Fredoka 700 tabular-nums · 120px` Teal terang: **`10`** + label `"Panduan interaktif untuk pendalaman"` (nyaman dibaca pelan & dibuka kembali).
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `Saat VO: "lima belas menit sehari"` (`2:09.8`) → Timer kapsul `tabular-nums` berhitung cepat `00 → 15 Menit / Hari` (`Fredoka 700 · 52px`, Star Yellow).
-  - `Saat VO: "tonton ringkasan videonya"` (`2:13.8`) → Kartu 1 terangkat (`y: -14px`), border menyala Teal.
-  - `Saat VO: "baca panduan sambil klik kartu interaktifnya"` (`2:16.5`) → Sorotan Star Yellow meluncur di rel *scrubber* ke Kartu 2.
-  - `Saat VO: "catat tantangan minggu ini"` (`2:19.6`) → Sorotan meluncur ke Kartu 3, ikon catatan aktif.
-  - `Saat VO: "coba satu langkah kecil di rumah dan tutup dengan kuis singkat"` (`2:22.2`) → Sorotan meluncur ke Kartu 4, ikon bintang menyala.
-- **Detail Visual di Luar VO (Balanced Presentation):** Setiap kartu di atas rel *scrubber* menampilkan 1 baris keterangan spesifik platform (hanya menyala penuh saat kartu sedang di-*spotlight*, meredup saat pindah): Kartu 1 (`11 topik inti bervideo 2–5 mnt · 10 unit Panduan Interaktif`), Kartu 2 (`Klik sitasi terverifikasi, Glossary & FlipCard`), Kartu 3 (`Tersimpan otomatis di perangkat pada panel kanan`), Kartu 4 (`Centang 1 ceklis Coba di Rumah + kuis skenario`).
-- **Sitasi Mikro di Layar:** Tidak ada (panduan tata cara memakai platform belajar).
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Pan mikro halus mengikuti sorotan `x: +16px → -16px`. **Transisi keluar (`2:26.2–2:27.0`):** Kartu ke-4 berputar **3D card flip** (`rotateY: 0 → 180deg`, `scale: 1 → 5.5`) membuka permukaan putih-Off-white `s08`.
-- **Cue Musik & SFX:** BGM `0.20` (ritme ringan kembali ceria-kalem). 4 ketukan `sfx-wood-pop.wav` (pitch naik lembut di tiap kartu); `2:26.2` `sfx-card-flip.wav`.
+  - `Saat VO: "dua puluh satu unit belajar dengan dua format"` (`1:30.2`) → Header pill + angka `21` berdenyut lalu terbelah ke kiri dan kanan.
+  - `Saat VO: "Sebelas topik inti hadir bersama video ringkas untuk membedah konsep kunci"` (`1:34.2`) → Kolom kiri menyala terang; counter count-up cepat `0 → 11`.
+  - `Saat VO: "sepuluh unit pendalaman disusun sebagai panduan interaktif"` (`1:40.2`) → Kolom kanan menyala terang; counter count-up cepat `0 → 10` dengan animasi kartu bacaan terbuka.
+- **Gerak Kamera & Transisi Morfik:** Pan lembut kiri → kanan. **Transisi keluar (`1:48.2–1:49.0`):** Lencana kuning puncak membesar menjadi **radial bloom Warm Yellow `#FFF2C7`** membuka `s06`.
+- **Cue Musik & SFX:** BGM `0.19`. `1:34.5` & `1:40.5` `sfx-wood-pop.wav`; `1:48.2` `sfx-soft-whoosh.wav`.
 
-### Scene `s08` · Persiapan 2 Menit: Buku KIA & Pre-Test Tanpa Tekanan
-- **Timing & Durasi + Act/Beat:** `2:27–2:47` (`20s` · frame `4410–5010`) · **Act 3** · Beat 2 (Ceklis Persiapan 2 Menit).
+### Scene `s06` · Ritme Lima Belas Menit, Enam Alat Praktik & Empat PDF Cetak
+- **Timing & Durasi + Act/Beat:** `1:49–2:13` (`24s` · frame `3.270–3.990`) · **Act 3** · Beat 2.
 - **Stage & Layer Permukaan (3 lapis):**
-  1. Dasar: Kanvas terang Off-white `#F6F7F4`.
-  2. Bloom: Radial bloom lembut Teal `#D5F1E8` (`opacity 0.70`, kanan atas & kiri bawah).
-  3. Lapisan Kedalaman: Teks hantu `"SIAP?"` (`Fredoka 700`, `300px`, Navy `opacity 0.05`).
-- **Komposisi Layar (`1920×1080`):** Kiri (`x: 130..640`): ilustrasi `kia-booklet-check.svg` (Buku KIA datar dengan kurva pertumbuhan mini) + badge `"Persiapan 2 Menit"`. Kanan (`x: 720..1790`): 3 kartu ceklis horizontal menumpuk rapi + pill miring penenang di bawah.
-- **Visual Hero:** Tiga kartu putih (`lebar 1040px`, `tinggi 142px`, `rx: 22px`, shadow lembut, tanpa left-border stripe) dengan chip ikon Lucide `56×56px` di kiri dan kotak centang bulat Teal yang teranimasi centang (`stroke-dashoffset`):
-  1. Chip `#D5F1E8` (`book-open`): **"Siapkan Buku KIA / Catatan BB & TB 3 Bulan Terakhir"**
-  2. Chip `#E8EBF2` (`users`): **"Ajak Pasangan atau Pengasuh Menyamakan 1 Langkah Kecil"**
-  3. Chip `#FFF2C7` (`clipboard-list`): **"Kerjakan Pre-Test 5 Soal di Bawah"**
+  1. Dasar: Color-block Warm Yellow `#FFF2C7`.
+  2. Pola Geometris: Dot-grid Star Yellow `#FCBF10` (`opacity 0.25`, spacing `40px`).
+  3. Lapisan Kedalaman: Teks hantu `"15 MIN"` (`Fredoka 700 tabular-nums`, `280px`, Navy `opacity 0.05`).
+- **Komposisi Layar (`1920×1080`):** Puncak (`y: 92px`): kapsul timer Navy `"15 menit sehari · 1 unit santai"`. Tengah-bawah (`y: 230..910`): `toolbox-6-and-4pdf.svg` terbagi 2 panel putih bersih (`rx: 24px`, border keliling `2px`, tanpa left-border stripe):
+  - **Panel Kiri (`920×630px` · `6 alat praktik harian`):** Grid 2×3 chip rapi: `Food Journal`, `Kalkulator batas susu`, `Kalkulator energi MPASI`, `Penyusun jadwal makan`, `Red Flag Checker`, `Food Chaining Builder`.
+  - **Panel Kanan (`660×630px` · `4 lembar PDF cetak A4`):** 4 kartu mini bertumpuk dengan chip unduh Teal: `Food Journal 7 hari`, `Checklist Red Flags`, `Jadwal makan per usia`, `Rencana aksi 14 hari` + tag `"Tempel di kulkas atau bawa kontrol"`.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `Saat VO: "persiapan singkat dua menit"` (`2:28.5`) → Badge `"Persiapan 2 Menit"` + `kia-booklet-check.svg` terbit di kiri.
-  - `Saat VO: "Buku KIA si kecil tiga bulan terakhir"` (`2:30.8`) → Kartu 1 masuk + centang animasi Teal.
-  - `Saat VO: "pasangan atau pengasuh menyamakan satu langkah kecil"` (`2:34.2`) → Kartu 2 masuk + centang animasi Teal.
-  - `Saat VO: "Pre-test lima soal di bawah"` (`2:38.2`) → Kartu 3 masuk + centang animasi Teal.
-  - `Saat VO: "bukan ujian, cuma gambaran awal belajar kita"` (`2:41.5`) → Slab pill miring `-2.5deg` Star Yellow `#FCBF10` (teks Navy `Fredoka 700 · 38px`) memantul di bawah: `"Tanpa tekanan · Bukan ujian · Gambaran awal belajar"`.
-- **Detail Visual di Luar VO (Balanced Presentation):** Di bawah tiap judul kartu ceklis muncul 1 baris *hint* mikro ringkas (`Poppins 400 · 22px`, Slate `#45557A`) secara *progressive reveal*: Kartu 1 (*"Dipakai lagi saat membaca kurva pertumbuhan di Modul 5"*), Kartu 2 (*"Konsistensi pengasuh bikin si kecil merasa aman di meja makan"*), Kartu 3 (*"Plus coba tulis 1 tantangan makan di tab Catatan panel kanan"*).
-- **Sitasi Mikro di Layar:** Tidak ada (ceklis persiapan orientasi Lesson 0.0).
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift naik lembut `y: +10px → -8px`. **Transisi keluar (`2:46.2–2:47.0`):** Gelombang bidang penuh **Luminous Teal `#12977A`** menyapu diagonal dari kiri-bawah menutupi seluruh kanvas ke `s09`.
-- **Cue Musik & SFX:** BGM `0.20`. `2:31.0`, `2:34.6`, `2:38.5` `sfx-check-bell.wav` (halus); `2:41.8` `sfx-wood-pop.wav`; `2:46.2` `sfx-soft-whoosh.wav`.
+  - `Saat VO: "lima belas menit sehari untuk satu unit"` (`1:53.0`) → Kapsul timer puncak count-up `00 → 15 menit`.
+  - `Saat VO: "enam alat praktik harian, mulai dari jurnal makan sampai kalkulator batas susu dan penyusun jadwal"` (`1:57.5`) → Panel kiri aktif; ke-6 chip alat pop-in cepat (`stagger 0.12s`).
+  - `Saat VO: "empat lembar PDF cetak yang bisa ditempel di kulkas atau dibawa saat kontrol rutin"` (`2:05.5`) → Panel kanan aktif; 4 lembar PDF A4 meluncur masuk rapi.
+- **Gerak Kamera & Transisi Morfik:** Pan kiri → kanan `x: +14px → -14px`. **Transisi keluar (`2:12.2–2:13.0`):** Panel kanan melakukan **3D card flip** (`rotateY: 0 → 180deg`) membuka kanvas terang Off-white `s07`.
+- **Cue Musik & SFX:** BGM `0.20`. `1:57.8` & `2:05.8` `sfx-wood-pop.wav`; `2:12.2` `sfx-card-flip.wav`.
 
-### Scene `s09` · Penutup: Proses, Bukan Sulap
-- **Timing & Durasi + Act/Beat:** `2:47–3:03` (`16s` · frame `5010–5490`) · **Act 3** · Beat 3 (Finale & CTA Mulai Belajar).
+### Scene `s07` · Persiapan Singkat Dua Menit Sebelum Modul Satu
+- **Timing & Durasi + Act/Beat:** `2:13–2:34` (`21s` · frame `3.990–4.620`) · **Act 3** · Beat 3.
+- **Stage & Layer Permukaan (3 lapis):**
+  1. Dasar: Off-white `#F6F7F4`.
+  2. Bloom: Radial bloom lembut Teal `#D5F1E8` (`opacity 0.65`, kanan atas & kiri bawah).
+  3. Lapisan Kedalaman: Teks hantu `"2 MENIT"` (`Fredoka 700 tabular-nums`, `280px`, Navy `opacity 0.05`).
+- **Komposisi Layar (`1920×1080`):** Kiri (`x: 120..620`): `kia-prep-2min.svg` (Buku KIA datar dengan mini kurva pertumbuhan + micro-tag `PERSIAPAN 2 MENIT`). Kanan (`x: 700..1800`): 3 kartu ceklis putih (`1060×146px`, `rx: 22px`, tanpa left-border stripe) + slab pill penenang Star Yellow di bawah.
+- **Visual Hero:**
+  1. Chip `#D5F1E8` (`book-open`): **`Siapkan Buku KIA 3 bulan terakhir`** *(catatan berat & tinggi badan)*.
+  2. Chip `#E8EBF2` (`users`): **`Ajak pasangan atau pengasuh menyamakan 1 langkah kecil`**.
+  3. Chip `#FFF2C7` (`clipboard-list`): **`Coba isi Pre-test 5 soal di bawah`**.
+  - Pill miring Star Yellow (teks Navy): **`Tenang, ini bukan ujian`**.
+- **Teks On-Screen & Kinetic Word-Sync:**
+  - `Saat VO: "persiapan singkat dua menit saja"` (`2:15.2`) → Buku KIA & micro-tag `PERSIAPAN 2 MENIT` terbit di kiri.
+  - `Saat VO: "Buku KIA atau catatan berat dan tinggi badan si kecil tiga bulan terakhir"` (`2:17.8`) → Kartu 1 masuk + centang animasi Teal.
+  - `Saat VO: "pasangan atau pengasuh menyamakan satu langkah kecil"` (`2:22.8`) → Kartu 2 masuk + centang animasi Teal.
+  - `Saat VO: "Pre-test lima soal di bawah. Tenang, ini bukan ujian"` (`2:27.5`) → Kartu 3 masuk + centang Teal, disusul pill Star Yellow `"Tenang, ini bukan ujian"`.
+- **Gerak Kamera & Transisi Morfik:** Drift vertikal halus `y: +10px → -8px`. **Transisi keluar (`2:33.2–2:34.0`):** Gelombang bidang **Luminous Teal `#12977A`** menyapu diagonal dari kiri bawah menutupi kanvas ke `s08`.
+- **Cue Musik & SFX:** BGM `0.20`. `2:18.0`, `2:23.0`, `2:27.8` `sfx-check-bell.wav`; `2:33.2` `sfx-soft-whoosh.wav`.
+
+### Scene `s08` · Penutup: Kebiasaan Kecil dengan Hati Tenang
+- **Timing & Durasi + Act/Beat:** `2:34–2:51` (`17s` · frame `4.620–5.130`) · **Act 3** · Beat 4 (Finale & CTA).
 - **Stage & Layer Permukaan (3 lapis):**
   1. Dasar: Luminous Teal `#12977A`.
   2. Vignette Radial: Gradient tepi Deep Teal `#0E7C64` (`opacity 0.65`) sehingga pusat layar berkilau terang.
   3. Elemen Perayaan Datar: 12 confetti geometris flat-vector (lingkaran `#FCBF10`, kapsul `#D5F1E8`, bintang kecil `illo-star.svg` `#FFFFFF`, tanpa maskot/emoji) mengapung lambat.
-- **Komposisi Layar (`1920×1080`):** Simetris vertikal lega di tengah. Atas (`y: 155px`): `logo-mark.svg` versi putih/terang. Tengah (`y: 325..555px`): tipografi kinetik besar 2 baris + garis swoosh Star Yellow + kutipan mikro. Bawah (`y: 660..865px`): tombol CTA primer berbentuk pill Navy + badge estimasi Pre-test.
-- **Visual Hero:** Tipografi hero kinetik `"Proses, bukan sulap."` (`Fredoka 700 · 108px`, putih bersih), di bawah kata `"proses"` terlukis garis swoosh melengkung Star Yellow `#FCBF10` (`stroke-width: 10px`, `stroke-linecap: round`). Di bawahnya tombol pill besar Navy `#1A2744` (`padding: 26px 56px`, `rx: 999px`, shadow dalam lembut) bertuliskan `"Kerjakan Pre-Test & Mulai Modul 1"` + ikon panah kanan Lucide `arrow-right` (`2px`).
+- **Komposisi Layar (`1920×1080`):** Simetris vertikal lega di tengah. Atas (`y: 150px`): `logo-mark.svg` versi terang. Tengah (`y: 320..565px`): tipografi hero besar 2 baris + garis swoosh Star Yellow. Bawah (`y: 660..865px`): tombol pill Navy CTA.
+- **Visual Hero:** Tipografi hero kinetik `Fredoka 700 · 96px` putih (sentence case): `"Kebiasaan kecil,"` / `"bukan sulap semalam."` dengan garis swoosh melengkung Star Yellow `#FCBF10` di bawah kata `"Kebiasaan kecil"`. Di bawahnya tombol pill besar Navy `#1A2744` bertuliskan `"Kerjakan Pre-test & mulai Modul 1"` + ikon `arrow-right`.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - `Saat VO: "proses, bukan sulap semalam"` (`2:50.2`) → Teks `"Proses, bukan sulap."` terungkap per kata (`y: +30 → 0`), garis swoosh Star Yellow tergambar cepat di bawahnya.
-  - `Saat VO: "Satu kebiasaan kecil yang dijalankan dengan hati tenang"` (`2:53.8`) → Subjudul `Poppins 500 · 32px` `#D5F1E8`: `"Satu kebiasaan kecil dengan hati tenang jauh lebih terasa dampaknya."` muncul halus.
-  - `Saat VO: "mulai belajar bareng Kidomido"` (`2:57.6`) → Tombol pill Navy memantul masuk + confetti berdenyut halus; hold visual bersih `2.5s` hingga akhir.
-- **Detail Visual di Luar VO (Balanced Presentation):** Di bawah tombol CTA muncul badge kapsul tipis (`Estimasi Pre-Test 5 Soal: ± 2 menit · Gratis pratinjau Modul 0 & 1.1`) dan kutipan tipis `Poppins 400 · 22px` `#D5F1E8` (`"Anak belajar mencintai makanan di meja yang terasa aman (Tim Kurikulum Kidomido)"`) yang muncul di fase akhir hold agar end card terasa bernapas dan utuh.
-- **Sitasi Mikro di Layar:** Tidak ada (penutup motivasi & CTA).
-- **Gerak Kamera (`#world` drift) & Transisi Morfik:** Drift tenang `scale: 1.02 → 1.00` (memberi kesan lega saat berhenti). Akhir video: tahan *end card* `2 detik` bersih untuk tombol putar ulang / lanjut baca MDX.
-- **Cue Musik & SFX:** `2:59.5` BGM swell hangat ke `0.40`, lalu *natural acoustic chord resolve* & fade out lembut di `3:01.8–3:03.0`. `2:50.5` `sfx-breath-chime.wav`; `2:57.8` `sfx-check-bell.wav`.
+  - `Saat VO: "kerja kebiasaan kecil yang diulang dengan hati tenang, bukan sulap semalam"` (`2:36.8`) → Tipografi hero muncul per kata + garis swoosh Star Yellow tergambar cepat.
+  - `Saat VO: "Mari mulai langkah pertama hari ini bersama Kidomido menuju Modul satu"` (`2:43.2`) → Tombol pill Navy memantul masuk + confetti berdenyut halus; hold bersih `2.5s`.
+- **Gerak Kamera & Transisi Morfik:** Drift tenang `scale: 1.02 → 1.00`, berhenti stabil pada *end card*.
+- **Cue Musik & SFX:** `2:46.8` BGM swell hangat ke `0.38`, resolve chord & *fade out* lembut di `2:49.5–2:51.0`. `2:43.5` `sfx-check-bell.wav`.
 
 ---
 
@@ -343,43 +283,38 @@ Ingat ya Bunda dan Ayah, memperbaiki pola makan si kecil itu **proses, bukan sul
 
 ### Tabel Verifikasi Angka & Klaim
 
-| Angka / Klaim di Video (`sXX`) | Cocok dengan MDX / Evidence | Sumber Primer & Kekuatan Bukti |
+| Angka / Klaim di Video (`sXX`) | Cocok dengan MDX / Platform | Sumber Primer |
 | :--- | :--- | :--- |
-| `~22%` (`~1 dari 5 anak`) *picky eating* global anak usia `≤ 30 bulan` (`s03`) | 100% cocok dengan `modul-01-evidence.md` (`M1-C06`) | **Cole et al. (2017)**, *Nutrition Reviews*, meta-analisis 32 studi internasional (`systematic_review`) |
-| Studi lokal Indonesia (`62,7%`, `52/83` batita 1–3 thn terpapar gawai ≥7 hari di 2 desa Sumedang, `n = 83`) berlabel jelas **cakupan lokal, bukan survei nasional** (`s03`) | 100% cocok dengan `modul-01-evidence.md` (`M1-C06`) | **Dewi et al. (2025)**, *Jurnal Penelitian Kesehatan Suara Forikes* (`observasional`, potong-lintang lokal, tidak diklaim nasional) |
-| Konteks gizi balita Indonesia di visual `s03`: `21,5%` stunting, `15,9%` underweight, `8,5%` wasting | 100% cocok dengan `modul-01-evidence.md` (`M1-C06`) | **SKI 2023 (Kemenkes RI)**, survei kesehatan nasional resmi |
-| Alur 5 Modul: Modul 1 (fenomena, 3 jebakan, data), Modul 2 (medis & 11 pemicu non-medis), Modul 3 (MPASI WHO & IDAI), Modul 4 (Feeding Rules, sDOR, Food Journal 7 hari, Food Chaining), Modul 5 (Red Flags & rujukan Sp.A) (`s04–s06`) | 100% cocok dengan `00-00-trailer-cara-belajar.mdx` | Kurikulum Kidomido mengacu **WHO (2023)**, **IDAI (2015)**, & **Ellyn Satter Institute (sDOR)** |
-| Materi bersifat edukasi untuk orang tua, bukan pengganti pemeriksaan/diagnosis/terapi langsung Dokter Spesialis Anak (`s06`) | 100% cocok dengan `<Callout type="disclaimer">` di `00-00-trailer-cara-belajar.mdx` | Standar Edukasi Klinis Kidomido (`STYLE-GUIDE.md`) |
-| Ritme belajar 15 menit/hari (video ringkas 2–5 mnt di 11 topik inti / Panduan Interaktif di 10 unit, baca & klik 5–12 mnt, tab Catatan, centang 1 aksi kecil & kuis singkat) + persiapan Buku KIA 3 bln terakhir & Pre-test 5 soal (`s07–s08`) | 100% cocok dengan `00-00-trailer-cara-belajar.mdx` | Desain Instruksional Platform Kidomido |
+| Alur 5 Modul: Modul 1 (pola wajar, 3 jebakan, data), Modul 2 (akar kebiasaan rumah hingga kondisi kesehatan), Modul 3 (MPASI WHO & IDAI, tekstur, gizi, alergen), Modul 4 (praktik meja makan: jadwal, peran, jurnal, menu bertahap), Modul 5 (tanda bahaya pertumbuhan/klinis & kolaborasi Sp.A) (`s02`–`s04`) | 100% cocok (`00-00-trailer-cara-belajar.mdx`) | Kurikulum Anti-GTM Kidomido mengacu **WHO (2023)** & **IDAI (2015)** |
+| Format jujur **21 unit belajar**: **11 topik inti bervideo ringkas** + **10 unit pendalaman Panduan Interaktif** (`s05`) | 100% cocok (`00-00-trailer-cara-belajar.mdx`) | Struktur kurikulum aktual Kidomido |
+| Ritme **15 menit sehari** + **6 alat praktik harian** (Food Journal, Kalkulator batas susu, Kalkulator energi MPASI, Penyusun jadwal makan, Red Flag Checker, Food Chaining Builder) + **4 lembar PDF cetak** (`s06`) | 100% cocok (`AdaptiveToolsHub.tsx` & `WorksheetDownloadsCard.tsx`) | Inventaris fitur aktual platform Kidomido |
+| Persiapan 2 menit: Buku KIA 3 bulan terakhir, samakan 1 langkah bersama pasangan/pengasuh, Pre-test 5 soal bukan ujian (`s07`) | 100% cocok (`00-00-trailer-cara-belajar.mdx`) | Ceklis orientasi Lesson `0.0` |
 
 ### Daftar Larangan (Do Not Say / Do Not Show · Wajib Dipatuhi)
-- **Dilarang** menyebut angka prevalensi sekunder viral yang belum terverifikasi (`60,3%`, `41,9%`) sebagai data GTM nasional atau provinsi resmi.
-- **Dilarang** mendaur ulang komposisi, teks, atau audio dari `Kidomido Intro` mentah-mentah.
-- **Dilarang** mengklaim kursus ini "menyembuhkan GTM dalam X hari", "dijamin nafsu makan naik instan", atau menggantikan konsultasi Dokter Spesialis Anak.
-- **Dilarang** menampilkan maskot, wajah/karakter manusia, emoji, merek susu/suplemen komersial, atau garis tepi kiri tebal (*left-border stripe*) pada kartu.
-- **Dilarang** menggunakan transisi *fade-slide* generik antar-scene.
+- **Dilarang** menampilkan angka prevalensi global/lokal (`1 dari 5 anak`, `22%`, `62,7%`) di `l-0-0` karena rumah utama data prevalensi berada di Lesson `1.3`.
+- **Dilarang** memasukkan kalimat peringatan medis terkait batas layanan dokter di VO maupun di teks layar video (cukup hadir di halaman bacaan MDX).
+- **Dilarang** mengesankan seluruh 21 unit memiliki video; wajib jujur `11 video inti + 10 panduan interaktif`.
+- **Dilarang** menampilkan maskot, wajah/karakter manusia, emoji, merek komersial, atau garis tepi kiri tebal (*left-border stripe*).
 
 ---
 
-## 6. Brief Thumbnail / Poster (`1920×1080`) & Peta Saran `<Timestamp>` MDX
+## 6. Brief Thumbnail / Poster (`1920×1080`) & Peta Saran `<Timestamp />` MDX
 
 ### Brief Poster / Thumbnail (`public/videos/l-0-0.jpg` · `1920×1080`)
-- **Tujuan:** Terbaca seketika pada kartu video mobile (`320×180px`) dan *hero player* desktop, memancarkan rasa tenang dan terpercaya.
-- **Latar:** Dark Navy `#0F1A30` dengan radial mesh glow Teal `#12977A` di kanan dan Star Yellow `#FCBF10` tipis di sudut kiri atas; teks hantu `"0.0"` `opacity 0.06`.
+- **Latar:** Deep Navy `#0F1A30` dengan radial mesh glow Teal `#12977A` di kanan dan Star Yellow `#FCBF10` tipis di kiri atas; angka hantu `"0.0"` `opacity 0.06`.
 - **Kiri (`x: 110..1080`):**
-  - Badge pill kecil Teal tint `#D5F1E8` (teks `#0E7C64` `Poppins 600 · 28px`): `"MODUL 0 · 0.0"`
-  - Judul besar 2 baris (`Fredoka 700 · 96px`, putih): `"Alur 5 Modul"` / `"Anti-GTM"` (kata `"Anti-GTM"` di dalam slab pill miring `-2.5deg` Teal `#12977A`).
-  - Sub-label singkat (`Poppins 500 · 34px`, `#D5F1E8`): `"Tenang · Sesuai Pedoman · Tanpa Paksaan"`
+  - Micro-tag pill Teal tint `#D5F1E8` (teks `#0E7C64` `Poppins 600 · 28px`): `MODUL 0 · 0.0`
+  - Judul besar 2 baris (`Fredoka 700 · 92px`, putih, sentence case): `"Peta 5 modul"` / slab pill miring `-2.5deg` Teal `#12977A` `"Kursus Anti-GTM"`
+  - Sub-label (`Poppins 500 · 32px`, `#D5F1E8`): `"11 video inti · 10 panduan · 6 alat praktik"`
   - Pojok kiri bawah: `logo-mark.svg` versi terang.
-- **Kanan (`x: 1140..1800`):** Visual hero `illo-bowl.svg` ukuran besar (`520×520px`) melayang di atas 5 titik node rel belajar warna-warni palet v1.1 (`Slate`, `Teal`, `Coral`, `Yellow`, `Crimson`), nol wajah/maskot, nol emoji.
+- **Kanan (`x: 1140..1800`):** Visual hero `illo-bowl.svg` (`500×500px`) melayang di atas 5 simpul modul warna palet v1.1 (`Slate`, `Teal`, `Coral`, `Yellow`, `Crimson`), nol wajah/maskot, nol emoji.
 
-### Peta Saran `<Timestamp>` untuk Integrasi MDX (`00-00-trailer-cara-belajar.mdx`)
+### Peta Saran `<Timestamp />` untuk Integrasi MDX (`00-00-trailer-cara-belajar.mdx`)
 
 | Timestamp | Label Saran | Sub-bab / Blok MDX Tujuan |
 | :--- | :--- | :--- |
-| `<Timestamp t="0:07" label="Bukan nakal, bukan gagal masak" />` | Validasi empatik meja makan | `<Callout type="story">` pembuka |
-| `<Timestamp t="0:29" label="Skala nyata & jujur: Bunda & Ayah tidak sendirian" />` | Data global vs lokal Indonesia | Pengantar normalisasi data |
-| `<Timestamp t="0:54" label="Alur 5 modul kursus" />` | Ringkasan alur Modul 1–5 | `## Alur Belajar di Kursus Ini` |
-| `<Timestamp t="1:42" label="Modul 5 & batas edukasi medis" />` | Red Flags & disclaimer Sp.A | `<Callout type="disclaimer">` |
-| `<Timestamp t="2:06" label="Ritme belajar 15 menit per lesson" />` | 4 langkah memakai platform | `## Cara Memakai Platform Ini Agar Hasilnya Maksimal` |
-| `<Timestamp t="2:27" label="Ceklis persiapan & Pre-test" />` | Buku KIA & Pre-test 5 soal | `## Persiapan Sebelum Masuk ke Modul 1` |
+| `<Timestamp t="0:00" label="Bukan anak nakal, bukan gagal memasak" />` | Validasi empatik meja makan | `<Callout type="story">` pembuka |
+| `<Timestamp t="0:24" label="Peta 5 modul dari pola makan hingga kolaborasi dokter" />` | Alur Modul 1–5 | `## Alur 5 Modul di Kursus Ini` |
+| `<Timestamp t="1:28" label="Format 21 unit: 11 video inti & 10 panduan interaktif" />` | Penjelasan jujur 2 format belajar | Paragraf pembuka `## Alur 5 Modul` |
+| `<Timestamp t="1:49" label="Ritme 15 menit, 6 alat praktik & 4 lembar PDF cetak" />` | Cara mengikuti pelajaran & kotak alat | `## Cara Mengikuti Setiap Pelajaran` |
+| `<Timestamp t="2:13" label="Persiapan 2 menit: Buku KIA & Pre-test 5 soal" />` | Ceklis persiapan sebelum Modul 1 | `## Persiapan Sebelum Masuk ke Modul 1` |

@@ -1,7 +1,7 @@
 # Production Brief · Lesson 3.2: Tangga Tekstur, Frekuensi & Porsi per Usia (`l-3-2`)
 
 > **Paket Produksi Siap Eksekusi (HyperFrames / Motion Graphics · Palette v1.1 "Teal Kalem")**
-> Dokumen ini adalah spesifikasi penyutradaraan, audio, koreografi visual, dan verifikasi medis lengkap untuk video Lesson `3.2` Kursus Anti-GTM Kidomido. Seluruh angka kalori (`200 / 300 / 550 kkal/hari`), klarifikasi porsi 9–11 bulan tabel resmi IDAI (`125 mL`), penyelarasan ritme makan (`3× utama + 2× selingan` dalam rentang `3–4× + 1–2×`), rasio energi (`70:30 → 50:50 → 30:70`), teknik dapur (`uji sendok miring`, `75:25`, `Uji Penyet Dua Jari`), dan batas susu batita selaras Lesson `2.3` telah disinkronkan 100% dengan `content/modul-03/03-02-tangga-tekstur-porsi.mdx` dan `research/modul-03-evidence.md` (`M3-C02`).
+> Dokumen ini adalah spesifikasi penyutradaraan, audio, koreografi visual, dan verifikasi medis lengkap untuk video Lesson `3.2` Kursus Anti-GTM Kidomido. Seluruh angka target kalori (`200 / 300 / 550 kkal/hari`), frekuensi, volume per porsi (termasuk fakta tabel resmi IDAI `125 mL` di usia `9–11 bulan`), teknik dapur (`Uji Sendok Miring` & `campuran 75:25`), keamanan potongan, serta pergeseran rasio `70% MPASI : 30% susu` telah disinkronkan dengan [03-02-tangga-tekstur-porsi.mdx](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/content/modul-03/03-02-tangga-tekstur-porsi.mdx) dan [modul-03-evidence.md](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/research/modul-03-evidence.md) (`M3-C02`).
 
 ---
 
@@ -11,380 +11,343 @@
 | :--- | :--- |
 | **ID Lesson / Folder** | `3.2` · `videos/l-3-2/` (HTML: `/videos/l-3-2/index.html`, MP4: `/videos/l-3-2.mp4`, Poster: `/videos/l-3-2.jpg`, Captions: `/videos/l-3-2.vtt`) |
 | **Judul & Subjudul** | **Tangga Tekstur, Frekuensi & Porsi per Usia**: *Panduan praktis 6–8 bulan, 9–11 bulan, dan 12–23 bulan* |
-| **Sumber MDX & Evidence** | `content/modul-03/03-02-tangga-tekstur-porsi.mdx` · `research/modul-03-evidence.md` (`M3-C02`) · 5 sumber terverifikasi (`idai-2020-nutrisi-batita`, `idai-2018-mpasi-booklet`, `dewey-brown-2003-cf-energy`, `who-cf-health-topic`, `who-2023-cf`) + sinkronisasi batas susu Lesson `2.3` (`idai-2015-gtm`, `espghan-2017-cf`) |
-| **Target Durasi & Frame** | **3:54** (`234 detik`, `7.020 frame` @ `30 fps`, resolusi `1920×1080`, HTML + CSS + GSAP 3 `window.__timelines`) |
-| **Jumlah Kata VO & Ritme** | **512 kata** (plain text di `videos/l-3-2/vo-script.txt`), ritme presenter natural **~131,3 WPM** efektif (~135 WPM bicara + jeda antar-scene & *hold* penutup) |
-| **Prinsip Narasi vs Visual** | **Presentasi Natural × Visual Detail Seimbang (*Voice Guides, Visual Details*):** VO menyampaikan alur naik tekstur, porsi, dan prinsip kunci secara renyah layaknya konsultan gizi anak yang mengobrol di depan tabel interaktif (tanpa kaku membacakan deretan `200/300/550 kkal`, silsilah PAHO/WHO/Dewey-Brown, atau klarifikasi editorial berbelit); sementara panggung visual menampilkan angka presisi (`200 / 300 / 550 kkal`, `2–3 sdm → 125 mL`, `150–250 mL`, catatan klarifikasi `IDAI 2018 & 2020: 125 mL`, rasio `70:30 → 50:50 → 30:70`, `500–600 mL IDAI / < 500 mL ESPGHAN`, dan keamanan potongan `< 5 thn`) secara bertahap (*progressive reveal* / *spotlight* / *scrubber*) agar tetap **bold kinetik, lega, anti-slide PPT, dan anti-website** |
+| **Sumber MDX & Evidence** | `content/modul-03/03-02-tangga-tekstur-porsi.mdx` · `research/modul-03-evidence.md` (`M3-C02`) · 5 sumber terverifikasi (`idai-2020-nutrisi-batita`, `idai-2018-mpasi-booklet`, `dewey-brown-2003-cf-energy`, `who-cf-health-topic`, `who-2023-cf`) |
+| **Target Durasi & Frame** | **3:40** (`220 detik`, `6.600 frame` @ `30 fps`, resolusi `1920×1080`, HTML + CSS + GSAP 3 `window.__timelines`) |
+| **Jumlah Kata VO & Ritme** | **484 kata** (plain text di [vo-script.txt](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-3-2/vo-script.txt)), ritme presenter natural **~132,0 WPM** efektif (~136 WPM bicara aktif + jeda antar-scene & *hold* penutup) |
+| **Prinsip Narasi vs Visual** | **Angka Kunci Diucapkan Langsung × Visual Kinetik Memperkuat (*Spoken Core Numbers, Kinetic Visual Depth*):** VO langsung menyebutkan target kalori (`200`, `300`, `550 kalori`), frekuensi, tekstur, dan volume porsi tiap rentang usia plus teknik dapur `Uji Sendok Miring` & `75:25` (`0×` frasa "di layar"). Panggung visual memvisualkan mangkuk ukur `250 mL`, sendok miring `45°`, campuran `75:25`, potongan buah dibelah empat, dan pergeseran rasio `70:30` secara kinetik lega, anti-slide PPT, dan anti-website. |
 | **Ritme Editing & Densitas Visual** | **Hyper-Editing / Kinetic Editing · Fast-Paced Rapid Cuts (Hampir Tiap Kata Ada Visualnya):** Tipografi bold Fredoka super kinetik dengan potongan cepat (`0.15s–0.28s` *snap-slam* / *whip-cut* / *match-cut* / *punch-in*), dan hampir setiap `1–3 kata` (`0.3–1.2 detik` mengikuti `vo-sXX.transcript.json`) wajib memicu kejadian visual nyata. Dilarang layar diam > `1.2 detik` saat VO berbicara. |
 | **Engine TTS & Urutan Terkunci** | **Wajib berurutan:** (1) Generate VO per scene dulu via **HeyGen TTS bawaan HyperFrames (`hf-media`, engine `Orca`, Bahasa Indonesia, suara `Putri - Soft & Friendly`)** + word timestamps `vo-sXX.transcript.json` → (2) Susun **Storyboard & Word-Level Beat Sheet** terkunci ke timestamp aktual VO → (3) Bangun komposisi HyperFrames sinkron tiap kata dengan BGM auto-ducking & SFX rapat. |
 | **Larangan Generative Image (100% Kode)** | **Dilarang keras** memakai *generative image* / AI raster PNG-JPG / foto stok. Visual hanya boleh menggunakan **generatif vektor SVG multi-part animatable**, **Three.js / WebGL 3D prosedural** (*seek-safe*, dikendalikan GSAP `window.__timelines`), atau **Canvas 2D / Lottie / CSS 3D**. |
-| **Jumlah Scene** | **10 Scene** (`s01`–`s10`), 4 Act terstruktur + jembatan ke Lesson `3.3` |
-| **Arc Emosi** | Empati hangat ("takut tersedak & bingung takaran") → Lega mendapat peta angka presisi 3 anak tangga (`200 / 300 / 550 kkal`) → Teliti di tiap jenjang usia (termasuk campuran `75:25`, penyelarasan ritme `3× + 2×`, & klarifikasi `125 mL` IDAI) → Terbuka matanya melihat pergeseran rasio `70:30` agar tidak terbalik di usia 1 tahun → Percaya diri naik tekstur dengan Uji Penyet Dua Jari → Sigap konsultasi Sp.A & siap masuk Lesson `3.3` |
+| **Jumlah Scene** | **9 Scene** (`s01`–`s09`), 4 Act terstruktur + jembatan ke Lesson `3.3` |
+| **Arc Emosi** | Mematahkan mitos "gigi baru dua masih bubur saring" (`s01`) → Jelas menguasai tangga `6–8 bulan` (`200 kkal`, `Uji Sendok Miring`, `75:25`) (`s02`–`s03`) → Lega melihat fakta `9–11 bulan` porsi tetap `125 mL` tapi kalori naik ke `300 kkal` (`s04`) → Terarah di `12–23 bulan` (`550 kkal`, makanan keluarga, potongan aman) (`s05`–`s06`) → Paham pergeseran rasio `70% MPASI : 30% susu` (`s07`) → Praktis memakai Tangga Tekstur & Kalkulator Energi di Alat Praktik (`s08`) → Penasaran masuk Lesson `3.3` (`s09`) |
 | **Palet Dominan (v1.1 "Teal Kalem")** | Navy `#1A2744` / `#0F1A30` · Teal `#12977A` / `#0E7C64` / `#D5F1E8` · Kidomido Red `#FF5757` / `#E5483F` / `#FFE4E0` · Star Yellow `#FCBF10` / `#FFF2C7` · Slate `#5B6B8F` / `#45557A` / `#E8EBF2` · Alert Crimson `#D93B3B` / `#B82B2B` / `#FDECEC` · Off-white `#F6F7F4` / `#FFFFFF` |
-| **Tipografi** | **Fredoka** (`600`–`700`, sentence-case, `font-variant-numeric: tabular-nums`) untuk angka energi (`200`, `300`, `550 kkal`), volume (`125 mL`, `150–250 mL`), rasio (`70:30`, `50:50`), & slab pill · **Poppins** (`400`–`600`) untuk rincian tekstur, catatan akurasi, & sitasi mikro (`24–28px`) |
+| **Tipografi** | **Fredoka** (`600`–`700`, *sentence case* wajib untuk judul/kartu ≥ 4 kata; ALL-CAPS hanya untuk akronim & micro-tag ≤ 3 kata seperti `MODUL 3 · 3.2`, `6–8 BLN`, `75 : 25`, `125 mL`, `70 : 30`; `font-variant-numeric: tabular-nums`) · **Poppins** (`400`–`600`) untuk rincian tekstur & sitasi mikro (`24–28px`) |
 
 ### Daftar Aset SVG & Brand Wajib
 
 > **Aturan visual keras (zero tolerance):**
-> **Tanpa maskot, tanpa wajah atau karakter manusia, tanpa emoji, dan tanpa garis tepi kiri (*left-border stripe*).** Gunakan mangkuk gelas ukur geometris, tangga progresif, sendok miring uji kekentalan, diagram potongan aman, gelombang akustik *gagging* vs *choking*, dan ikon kapsul jari geometris. Semua elemen memakai border keliling penuh (`rx: 18–24px`).
+> **Tanpa maskot, tanpa wajah atau karakter manusia, tanpa emoji, dan tanpa garis tepi kiri (*left-border stripe*).** Gunakan mangkuk ukur `250 mL` geometris, sendok miring `45°`, rasio campuran `75:25`, diagram potongan belah empat, batang rasio `70:30`, dan miniatur antarmuka alat interaktif dengan border keliling penuh (`rx: 18–24px`).
 
 - **Aset Brand Eksisting (`/public/brand/`):**
-  - `logo-mark.svg`: watermark kanan-atas penutup (`s10`) & thumbnail poster.
-  - `illo-bowl.svg`: basis mangkuk ukur `250 mL` bertanda garis skala `½ (125 mL)` & `¾–1 (150–250 mL)`.
-  - `illo-abacus.svg`: aksen hitung kalkulator energi (`s08`).
+  - `logo-mark.svg`: identitas Kidomido di pembuka (`s01`), penutup (`s09`), & thumbnail poster.
+  - `illo-bowl.svg`: mangkuk ukur `250 mL` dengan garis skala `½ (125 mL)` & `¾–1 (150–250 mL)`.
+  - `illo-abacus.svg`: aksen hitung Kalkulator Energi MPASI (`s08`).
 - **Aset Flat-Vector SVG Kustom Wajib Dibangun (`stroke-linecap: round`, `stroke-linejoin: round`):**
-  1. `nine-month-pause-bowl.svg`: mangkuk bubur saring terlalu halus berlabel `9 bulan` + ikon tanda tanya Coral dan botol susu mendominasi di kanan.
-  2. `three-step-texture-ladder.svg`: tangga visual 3 anak tangga menanjak (`6–8 bln · 200 kkal`, `9–11 bln · 300 kkal`, `12–23 bln · 550 kkal`) dengan badge harmonisasi `IDAI 2018 & 2020 · PAHO/WHO 2003 · Selaras WHO 2023`.
-  3. `spoon-tilt-viscosity.svg`: dua sendok miring `45°` berdampingan: kiri Teal (`Bubur kental · Menempel stabil`) vs kanan Coral dicoret (`Bubur encer · Menetes cair`) + mangkuk ukur `2–3 sdm → 125 mL`.
-  4. `stage2-125ml-clarify-rhythm.svg`: mangkuk ukur `250 mL` terisi tepat garis **`125 mL (½ mangkuk · Tabel resmi IDAI)`** dengan badge klarifikasi `IDAI 2018 & 2020: 125 mL (bukan 125–200 mL)` + kartu penyelarasan ritme makan **`3× utama + 2× selingan`** di dalam rentang anjuran IDAI **`3–4× utama + 1–2× selingan`**.
-  5. `family-table-safe-cuts.svg`: piring makanan keluarga `150–250 mL` + 3 ikon potongan aman geometris (buah bulat dibelah empat memanjang, kubus sayur empuk, ikon kacang utuh dicoret `< 5 thn`).
-  6. `energy-ratio-flip-bars.svg`: 3 batang horizontal bertumpuk animatif (`70% ASI : 30% MPASI` → `50% : 50%` → **`30% ASI/susu : 70% MPASI`**) dengan penanda batas susu batita `500–600 mL (IDAI) / < 500 mL (ESPGHAN)` selaras Lesson `2.3`.
-  7. `gums-and-gagging-panel.svg`: kiri: skema abstrak busur gusi melumat kubus lunak (tanpa wajah); kanan: perbandingan gelombang akustik `Gagging` (gelombang suara aktif Teal) vs `Choking` (garis datar senyap Crimson).
-  8. `squish-test-calculator.svg`: animasi 2 kapsul jari menekan kubus kukus hingga penyet lumat (`Uji Penyet Dua Jari`) + miniatur antarmuka `<Calculator mode="mpasi-energy" />`.
-  9. `next-lesson-density-bridge.svg`: mangkuk ukur `125 mL` bercahaya yang membuka komposisi 3 segmen warna menuju `Lesson 3.3 · Kepadatan Energi`.
-- **Ikon UI Standar:** **Lucide Icons** (`stroke-width: 2px`, dalam chip tint-100): `TrendingUp`, `Utensils`, `Clock`, `Scale`, `Info`, `Scissors`, `Volume2`, `VolumeX`, `Calculator`, `AlertTriangle`, `Stethoscope`, `ArrowRight`.
+  1. `nine-month-myth-bowl.svg`: mangkuk bubur saring halus bertag `9 bulan · Gigi baru 2` + stempel mitos Coral yang bergeser menjadi jalur 3 anak tangga naik (`6–8`, `9–11`, `12–23 bln`).
+  2. `stage1-bowl-gauge.svg`: mangkuk ukur `250 mL` dengan indikator naik dari `2–3 sdm` ke garis `125 mL (½ mangkuk)` + kartu target `200 kkal/hari` dan `2–3× utama + 1–2× selingan`.
+  3. `spoon-tilt-and-7525.svg`: dua panel visual: kiri animasi `Uji Sendok Miring 45°` (Teal stabil vs Coral encer menetes dicoret); kanan diagram proporsi `75% tekstur lama + 25% tekstur baru` menjelang usia 8 bulan.
+  4. `stage2-125ml-density.svg`: mangkuk ukur tetap di garis **`125 mL (½ mangkuk)`** sementara meteran kalori melonjak `200 → 300 kkal/hari` berkat 2 panah pendorong (`Kepadatan bahan` + `Frekuensi 3–4×`).
+  5. `stage3-family-bowl.svg`: piring makanan keluarga `550 kkal/hari` dengan pengukur volume `150–250 mL (¾–1 mangkuk)` dan ritme `3–4× utama + 1–2× selingan`.
+  6. `safe-cuts-anatomy.svg`: 3 modul keamanan geometris: bentuk bulat licin (anggur, tomat ceri, bakso) dibelah 4 memanjang oleh garis potong Teal, kubus sayur empuk, dan stempel Alert Crimson **`Nol kacang utuh < 5 tahun`**.
+  7. `energy-ratio-flip-bars.svg`: 3 batang horizontal bertumpuk animatif (`6–8 bln: 70% ASI / 30% MPASI` → `9–11 bln: 50% / 50%` → **`12–23 bln: 30% susu / 70% MPASI`**) beserta kutipan resmi IDAI (2020).
+  8. `texture-tools-bridge.svg`: dua kartu antarmuka interaktif (kiri: miniatur `Tangga Tekstur` di bawah bacaan; kanan: miniatur `Kalkulator Energi MPASI` di menu `Alat Praktik`) + pita catatan evaluasi dokter bila selalu muntah lewat 10 bulan.
+  9. `next-lesson-density-bridge.svg`: mangkuk ukur `125 mL` bercahaya yang membuka 3 cincin makronutrien menuju `Lesson 3.3`.
+- **Ikon UI Standar:** **Lucide Icons** (`stroke-width: 2px`, dalam chip tint-100): `TrendingUp`, `Utensils`, `Clock`, `Scale`, `Info`, `Scissors`, `Calculator`, `AlertTriangle`, `Stethoscope`, `ArrowRight`, `Layers`.
 
 ### Panduan Pelafalan Istilah Medis & Inggris
 
-| Istilah | Pelafalan Panduan (Bahasa Indonesia Ramah Telinga) | Catatan |
+| Istilah | Pelafalan Panduan (Bahasa Indonesia / HeyGen Orca · Putri) | Catatan |
 | :--- | :--- | :--- |
-| *finger food* | **FING-ger fud** | Akrab dan natural |
+| *finger food* | **FING-ger fud** | Akrab dan natural (`s04`) |
 | *i-de-a-i* | **i-de-a-i** | Di `vo-script.txt` ditulis `i-de-a-i` agar TTS melafalkan tiap huruf secara jernih |
-| *WHO* | **we-ha-o** | Natural Indonesia |
 | *MPASI* | **em-pe-a-si** | Konsisten di seluruh seri |
+| *ASI* | **a-si** | Natural |
 | *GTM* | **ge-te-em** | Dieja lembut, bukan *"getem"* |
-| *gagging* | **GE-ging** | Kontras jelas dengan *choking* |
-| *choking* | **CO-king** | Tegas saat menyebut kondisi darurat |
-| *PAHO / Dewey & Brown / ESPGHAN / minced-chopped* *(on-screen)* | Tampil presisi di grafik, tabel tangga, dan kartu batas susu layar | Tidak perlu dibacakan kaku di VO agar narasi mengalir akrab seperti presenter |
+| *mililiter* | **mi-li-LI-ter** | Jernih saat menyebut seratus dua puluh lima dan dua ratus lima puluh mililiter |
+| *kalori* | **ka-LO-ri** | Ringkas dan ramah telinga orang tua (`200 / 300 / 550 kalori`) |
 
 ---
 
 ## 2. Arahan Suara (TTS / Voice Talent) & Desain Audio
 
-- **Karakter Suara:** Presenter edukasi gizi anak yang hangat, renyah, dan praktis, seperti sahabat ahli yang sedang menunjuk tangga tekstur dan mangkuk ukur interaktif bersama **"Bunda dan Ayah"** di dapur. Nada santai-meyakinkan tanpa kaku membacakan tabel angka; ajak mata penonton melihat detail layar (`"sudah tersusun rapi di layar"`, `"sesuai jadwal dan rasio di layar"`, `"di batas aman pada layar"`), tekankan lembut saat meluruskan patokan setengah mangkuk usia 9–11 bulan (`s04`) dan kunci rasio `tujuh puluh persen` padat (`s06`), lalu beralih tenang-protektif pada keamanan potongan (`s05`), *choking* (`s07`), dan tanda Sp.A (`s09`).
+- **Karakter Suara:** Presenter edukasi gizi anak yang hangat, renyah, dan praktis di dapur bersama **"Bunda dan Ayah"** dan **"si kecil"**. Nada akrab saat mengutip mitos gigi baru dua lalu langsung lugas meluruskannya (`s01`), artikulasi jernih pada setiap angka kalori dan mililiter (`s02`–`s05`), sedikit penekanan hangat saat mengungkap fakta porsi tetap seratus dua puluh lima mililiter di usia sembilan sampai sebelas bulan (`s04`), tegas-protektif pada keamanan potongan belah empat dan nol kacang utuh (`s06`), serta praktis saat mengarahkan ke Tangga Tekstur dan menu Alat Praktik (`s08`).
 - **Target Mixing & Loudness:** VO **`-14 LUFS`** integrated (`true peak ≤ -1,0 dBTP`).
 
 ### Spesifikasi Generate VO Wajib (HeyGen TTS · `hf-media` · Engine `Orca`)
 
 - **Engine TTS Wajib:** **HeyGen TTS bawaan HyperFrames (`hf-media`, engine `Orca`)**
-- **Bahasa & Suara Wajib:** **Bahasa Indonesia (`id`), `Putri - Soft & Friendly`** (seragam di seluruh 11 video inti Kidomido)
-- **Input Naskah:** `videos/l-3-2/vo-script.txt` (pecah tepat **10 paragraf = `s01`–`s10`**, 100% plain text bebas markdown/emoji)
-- **Output Wajib per Scene:** `public/videos/l-3-2/assets/audio/vo-s01.mp3`..`vo-s10.mp3` beserta word-level timestamps `vo-s01.transcript.json`..`vo-s10.transcript.json`
-- **Urutan Produksi Terkunci:** **(1) Generate VO dulu** untuk seluruh 10 scene + ukur durasi aktual tiap clip via `ffprobe` → **(2) Susun Storyboard & Word-Level Beat Sheet (`STORYBOARD-BEATS.md`)** yang memetakan **hampir setiap `1–3 kata` (`0.3–1.2 detik`)** ke visual *Hyper-Editing / Rapid Cuts* → **(3) Bangun komposisi HTML/GSAP** dengan Track 2 `voiceover` sudah terpasang sejak preview pertama.
-- **Catatan Intonasi & Pelafalan (QC Audio / Talent Opsional):** *"Speak in warm, conversational, practical Indonesian like a trusted parenting educator presenting beside an interactive texture ladder and portion chart for Indonesian parents (Bunda dan Ayah). Keep a smooth, natural presenter pace around 133 to 135 words per minute with crisp breathing pauses between paragraphs, never sounding stiff or reading off a spreadsheet. Pronounce terms cleanly: MPASI (em-pe-a-si), GTM (ge-te-em), WHO (we-ha-o), i-de-a-i, finger food (FING-ger fud), gagging (GE-ging), choking (CO-king). Sound reassuring when explaining the 9-11 month half-bowl guideline and the 70-30 solid-food ratio at one year, and shift to a calm protective tone during choking cut safety and pediatrician red flags."*
+- **Bahasa & Suara Wajib:** **Bahasa Indonesia (`id`), `Putri - Soft & Friendly`**
+- **Input Naskah:** `videos/l-3-2/vo-script.txt` (pecah tepat **9 paragraf = `s01`–`s09`**, 100% plain text TTS-safe bebas markdown, angka mentah, dan simbol)
+- **Output Wajib per Scene:** `public/videos/l-3-2/assets/audio/vo-s01.mp3`..`vo-s09.mp3` beserta word-level timestamps `vo-s01.transcript.json`..`vo-s09.transcript.json`
+- **Urutan Produksi Terkunci:** **(1) Generate VO dulu** untuk seluruh 9 scene + ukur durasi aktual tiap clip via `ffprobe` → **(2) Susun Storyboard & Word-Level Beat Sheet (`STORYBOARD-BEATS.md`)** yang memetakan **hampir setiap `1–3 kata` (`0.3–1.2 detik`)** ke visual *Hyper-Editing / Rapid Cuts* → **(3) Bangun komposisi HTML/GSAP** dengan Track 2 `voiceover` sudah terpasang sejak preview pertama.
+- **Catatan Intonasi & Pelafalan (QC Audio / Talent Opsional):** *"Speak in warm, conversational, practical Indonesian like a trusted parenting educator standing in the kitchen with Indonesian parents (Bunda dan Ayah). Keep an energetic yet relaxed pace around 132 to 136 words per minute with clean natural pauses between paragraphs. Pronounce all numbers clearly without sounding robotic: dua ratus kalori, tiga ratus kalori, lima ratus lima puluh kalori, seratus dua puluh lima mililiter, tujuh puluh lima banding dua puluh lima. Pronounce MPASI (em-pe-a-si), GTM (ge-te-em), i-de-a-i, finger food (FING-ger fud) smoothly. Add a friendly eye-opening emphasis on the 9-11 month 125 mL insight and stay calm and protective during safe cutting rules."*
 
 - **Arahan Musik Bed:**
-  - **Tempo & Nuansa:** `92 BPM`, kunci **D Mayor** (*upbeat-calm instructional*), instrumen *soft marimba*, *felt piano*, *light acoustic guitar*, dan *warm pluck bass* halus yang memberi sensasi naik tangga bertahap.
-  - **Dinamika & Ducking:** Ducking **`-17 dB`** di bawah VO (`-16` s.d. `-18 dB`); *swell* `+3 dB` saat berpindah anak tangga usia (`1:12`, `1:44`, `2:10`) dan `+4 dB` di penutup (`3:48–3:54`).
+  - **Tempo & Nuansa:** `92 BPM`, kunci **D Mayor** (*upbeat-calm instructional*), instrumen *soft marimba*, *felt piano*, *light acoustic guitar*, dan *warm pluck bass* halus.
+  - **Dinamika & Ducking:** Ducking **`-17 dB`** di bawah VO (`-16` s.d. `-18 dB`); *swell* `+3 dB` saat berpindah anak tangga usia (`0:49`, `1:18`, `1:49`, `2:34`) dan `+4 dB` di penutup (`3:34–3:40`).
   - **Modulasi Babak:**
-    - `s01`–`s02`: felt piano + pluck ringan (membuka peta besar 3 anak tangga).
-    - `s03`–`s05`: marimba ritmis lembut masuk, tiap naik tangga usia sedikit lebih cerah secara harmonis.
-    - `s06`–`s08`: ritme data yang jernih dan praktis saat rasio 70:30 & Uji Penyet Dua Jari.
-    - `s09` (Alert Crimson): perkusi berhenti; *calm low strings pad* protektif.
-    - `s10`: kembali hangat menyambut jembatan ke Lesson `3.3`.
+    - `s01`: felt piano + pluck gitar ringan.
+    - `s02`–`s05`: marimba ritmis lembut masuk, naik harmonis tiap anak tangga usia.
+    - `s06`: perkusi menipis sesaat agar aturan keamanan potongan terasa jernih.
+    - `s07`–`s08`: ritme data yang jernih saat rasio `70:30` & panduan alat praktik.
+    - `s09`: hangat menuju Lesson `3.3`.
 - **Katalog SFX Mikro Halus (`≤ -18 dB` relatif VO):**
-  - `sfx_step_ascend.wav`: 3 nada marimba menanjak untuk 3 anak tangga usia (`s02`).
-  - `sfx_spoon_drop.wav`: tetes halus vs klik padat saat uji kemiringan sendok (`s03`).
-  - `sfx_info_chime.wav`: denting jernih saat kotak klarifikasi `125 mL` & kartu penyelarasan ritme muncul (`s04`).
-  - `sfx_bar_slide.wav`: geseran lembut saat batang rasio `70:30 → 50:50 → 30:70` berbalik (`s06`).
-  - `sfx_squish_soft.wav`: bunyi tekan lembut saat animasi Uji Penyet Dua Jari (`s08`).
-  - `sfx_caution_pulse.wav`: denyut lembut pada *choking* (`s07`) dan blok Sp.A (`s09`).
+  - `sfx_step_ascend.wav`: nada marimba menanjak tiap naik tangga usia (`s02`, `s04`, `s05`).
+  - `sfx_spoon_drop.wav`: klik lembut vs tetes halus pada Uji Sendok Miring (`s03`).
+  - `sfx_info_chime.wav`: denting jernih pada fakta `125 mL` tetap (`s04`) & alat praktik (`s08`).
+  - `sfx_stamp_clear.wav`: stempel halus pada `Nol kacang utuh < 5 tahun` (`s06`).
+  - `sfx_bar_slide.wav`: geseran lembut saat batang rasio `70:30 → 50:50 → 30:70` berbalik (`s07`).
+  - `sfx_soft_whoosh.wav`: transisi morfik lembut antar-scene.
 
 ---
 
-## 3. Naskah VO Lengkap · Director's Read (Beranotasi)
+## 3. Naskah VO Lengkap: Director's Read (Beranotasi)
 
-> **Catatan Sinkronisasi:** Seluruh kata yang diucapkan di bawah ini (tanpa `[...]` dan `**`) identik 100% (512 kata) karakter-demi-karakter dengan plain text di `videos/l-3-2/vo-script.txt`.
+> **Catatan Sinkronisasi:** Seluruh kata yang diucapkan di bawah ini (tanpa `[...]` dan `**`) identik 100% (**484 kata**) karakter-demi-karakter dengan plain text di [vo-script.txt](file:///Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-3-2/vo-script.txt).
 
-### [s01 · 0:00–0:22] Hook: Gigi Baru Dua, Takut Naik Tekstur? *(50 kata)*
-[hangat, menirukan curhatan orang tua] Anakku **sembilan bulan** masih bubur saring halus soalnya giginya baru dua, takut tersedak. Tapi kok sekarang malah melepeh dan cuma mau susu ya? [empatik, meyakinkan] Curhatan ini akrab sekali, Bunda dan Ayah. Di **Lesson tiga titik dua**, kita bedah **tangga tekstur, frekuensi, dan porsi** agar si kecil naik tekstur dengan lebih lancar.
+### [s01 · 0:00–0:21] Hook Mitos: Gigi Baru Dua, Masih Bubur Saring? *(46 kata)*
+[hangat, menirukan ucapan populer lalu langsung lugas meluruskan] Anakku **sembilan bulan** masih bubur saring halus soalnya giginya baru dua. Kalimat ini sangat sering kita dengar, padahal **menunda naik tekstur** lewat **sembilan sampai sepuluh bulan** justru salah satu pemicu paling sering munculnya **GTM**. Mari kita ukur langsung **target kalori, tekstur, dan porsi** tiap tahap usia.
 
-### [s02 · 0:22–0:45] Peta Besar 3 Anak Tangga Usia & Harmonisasi WHO 2023 *(47 kata)*
-[presenter natural, memandu mata ke tangga layar] Secara garis besar, MPASI naik bertahap lewat **tiga tangga usia**: **enam sampai delapan bulan**, **sembilan sampai sebelas bulan**, lalu **satu sampai dua tahun**. [hangat, melegakan] Angka kalori, frekuensi, dan takarannya sudah **tersusun rapi** di layar mengikuti panduan **i-de-a-i**, dan semuanya **sejalan** dengan **pedoman WHO terbaru** tanpa ada yang bertabrakan.
+### [s02 · 0:21–0:49] Tangga 1 (6–8 Bulan): 200 Kalori, Frekuensi & Volume Bertahap *(62 kata)*
+[rapi, jelas pada setiap angka] **Tangga pertama** adalah usia **enam sampai delapan bulan**. Target energinya **dua ratus kalori per hari** dari MPASI, dibagi ke **dua sampai tiga kali makan utama** plus **satu sampai dua selingan**. Teksturnya **bubur lumat kental**. Untuk volume, mulai dari **dua sampai tiga sendok makan** lalu naik bertahap hingga **setengah mangkuk** ukuran **dua ratus lima puluh mililiter**, atau sekitar **seratus dua puluh lima mililiter**.
 
-### [s03 · 0:45–1:13] Tahap 1 (6–8 Bulan): Bubur Kental & Transisi 75:25 *(63 kata)*
-[rapi, praktis] **Tangga pertama**, **enam sampai delapan bulan**. Pastikan teksturnya **bubur kental lumat atau tim saring** yang tidak jatuh menetes saat sendok dimiringkan, supaya perut mungilnya tak cepat penuh air. Mulai dari **beberapa sendok makan** lalu naik perlahan ke **setengah mangkuk**, sesuai jadwal dan rasio di layar. [ringan, solutif] Jelang akhir delapan bulan, kurangi saringan lewat **campuran saring dan lumat garpu**, sambil kenalkan **finger food super lembut**.
+### [s03 · 0:49–1:18] Teknik Dapur 6–8 Bulan: Uji Sendok Miring & Campuran 75:25 *(64 kata)*
+[praktis, ringan seperti demo dapur] Agar kekentalannya pas di dapur, lakukan **Uji Sendok Miring**. Ambil sesendok bubur lalu miringkan; bubur yang tepat **tidak langsung tumpah mengalir** seperti sup encer sehingga perut mungil bayi tidak keburu penuh air. [jeda 0.3s] Menjelang **delapan bulan**, kurangi saringan memakai metode **campuran tujuh puluh lima banding dua puluh lima**: **tujuh puluh lima persen** tekstur lama dicampur **dua puluh lima persen** tekstur baru agar transisi terasa mulus.
 
-### [s04 · 1:13–1:45] Tahap 2 (9–11 Bulan): Cincang, Penyelarasan Ritme & Klarifikasi `125 mL` IDAI *(71 kata)*
-[terstruktur, penuh ketelitian] Naik ke **tangga kedua**, **sembilan sampai sebelas bulan**: tekstur beralih ke **cincang halus, cincang kasar, dan finger food lunak**. [hangat, menyelaraskan] Ritme praktis **tiga kali utama plus dua selingan** yang kita pakai di kursus ini sudah berada tepat di dalam rentang anjuran **i-de-a-i** di layar. [jeda 0.3s] [santai, jernih meluruskan] Nah, soal porsi, patokan resmi **i-de-a-i** tetap di sekitar **setengah mangkuk** dulu ya, lalu pelan-pelan naik jelang setahun; kalorinya bertambah lewat **frekuensi makan** dan **tekstur yang makin padat**.
+### [s04 · 1:18–1:49] Tangga 2 (9–11 Bulan): 300 Kalori & Fakta Volume Tetap 125 mL *(69 kata)*
+[terstruktur, penekanan hangat saat meluruskan volume] Masuk **tangga kedua**, usia **sembilan sampai sebelas bulan**. Target kalori naik menjadi **tiga ratus kalori per hari**, lewat **tiga sampai empat kali makan utama** ditambah **satu sampai dua selingan**. Teksturnya beralih ke **cincang halus hingga kasar** dan **finger food lembut**. [jeda 0.3s] [ramah, mencerahkan] Fakta penting dari tabel **i-de-a-i**: **volume per porsi tetap di kisaran seratus dua puluh lima mililiter**. Jadi kenaikan kalori datang dari **kepadatan bahan dan frekuensi**, bukan memaksa mangkuk penuh.
 
-### [s05 · 1:45–2:11] Tahap 3 (12–23 Bulan): Meja Makan Keluarga & Keamanan Potongan *(58 kata)*
-[cerah, protektif di akhir] **Tangga ketiga**, usia **satu sampai dua tahun**: si kecil sudah ikut menyantap **makanan keluarga** yang dimasak empuk dan dipotong seperlunya, dengan porsi naik menuju **tiga perempat hingga satu mangkuk penuh** sesuai detail di layar. [tegas-tenang] Jaga keamanan potongan: **belah empat memanjang** anggur, tomat ceri, bakso, atau sosis, masak sayur keras empuk, dan **nol kacang utuh di bawah lima tahun**.
+### [s05 · 1:49–2:15] Tangga 3 (12–23 Bulan): 550 Kalori & Makanan Keluarga *(57 kata)*
+[cerah, mantap] Di **tangga ketiga**, usia **dua belas sampai dua puluh tiga bulan**, target energi MPASI mencapai **lima ratus lima puluh kalori per hari**. Frekuensinya tetap **tiga sampai empat kali makan utama** plus **satu sampai dua selingan**. Si kecil menyantap **makanan keluarga** yang dicincang sesuai kemampuannya, dengan volume sekitar **seratus tujuh puluh lima sampai dua ratus lima puluh mililiter**.
 
-### [s06 · 2:11–2:42] Pergeseran Rasio Energi 70:30: Jangan Sampai Terbalik! *(69 kata)*
-[analitis ringan, menekankan poin kunci] Kunci paling besar mencegah GTM di usia satu tahun ada pada **grafik pergeseran rasio energi** di layar: dari dominan ASI, seimbang di sembilan bulan, hingga di usia setahun **tujuh puluh persen energi** datang dari **makanan padat** dan **tiga puluh persen** dari susu. Panduan **i-de-a-i** mengingatkan tegas, **jangan sampai terbalik**. [jeda 0.3s] Selaras **Lesson dua titik tiga**, jaga susu batita di batas aman pada layar agar tak memicu kenyang susu dan anemia.
+### [s06 · 2:15–2:34] Keamanan Bentuk Potongan Makanan Keluarga *(43 kata)*
+[tenang, tegas-protektif] Begitu makanan keluarga masuk piring, jaga **keamanan bentuk potongannya**. Buah dan lauk bulat licin seperti **anggur, tomat ceri, dan bakso** wajib **dibelah empat memanjang**. Masak sayuran keras hingga empuk, serta pastikan **nol kacang utuh** bagi anak **di bawah usia lima tahun**.
 
-### [s07 · 2:42–3:02] Pengingat Singkat Lesson 2.1: Gusi Kuat & *Gagging* vs *Choking* *(44 kata)*
-[menenangkan, kontras jernih] Seperti dibahas di **Lesson dua titik satu**, jangan tunggu gigi geraham karena **gusi bayi kuat melumat makanan lunak matang**. Di hari-hari awal naik tekstur, refleks hoek atau **gagging** yang masih bersuara atau batuk itu wajar, [lebih fokus] berbeda dari tersedak atau **choking** yang **senyap dan darurat**.
+### [s07 · 2:34–2:58] Pergeseran Rasio Energi 70% MPASI : 30% Susu di Usia Batita *(53 kata)*
+[jernih, analitis ringan] Perubahan besar di usia batita juga tampak pada **pembagian sumber energinya**. Sejalan dengan lonjakan kebutuhan energi di Lesson tiga titik satu, memasuki usia **satu tahun** komposisinya bergeser menjadi **tujuh puluh persen MPASI** dan **tiga puluh persen susu**. Panduan **i-de-a-i** mengingatkan agar rasio ini **tidak terbalik**, supaya makanan padat benar-benar menopang energi harian si kecil.
 
-### [s08 · 3:02–3:19] Coba di Rumah: Uji Penyet Dua Jari & Kalkulator Energi *(37 kata)*
-[praktis, ringan] Coba di rumah minggu ini: lakukan **Uji Penyet Dua Jari** untuk potongan sembilan sampai sebelas bulan. Bila **langsung penyet lumat** ditekan ibu jari dan telunjuk, gusi si kecil siap melumatnya. Pakai juga **kalkulator energi** di halaman kursus.
+### [s08 · 2:58–3:22] Sinyal Evaluasi Spesifik & Akses Tangga Tekstur + Kalkulator Energi *(54 kata)*
+[menenangkan, praktis] Adaptasi tekstur baru wajar butuh beberapa hari latihan. Namun bila **lewat sepuluh bulan** si kecil **selalu muntah** setiap menyentuh tekstur sedikit berbutir, catat agar dievaluasi dokter. [jeda 0.3s] Untuk mengintip detail tiap rentang usia kapan saja, buka **Tangga Tekstur interaktif** di bawah bacaan ini, dan hitung target harian lewat **Kalkulator Energi MPASI** di menu **Alat Praktik**.
 
-### [s09 · 3:19–3:37] Kapan Harus ke Sp.A Saat Kesulitan Naik Tekstur? *(39 kata)*
-[serius, tenang, protektif] **Segera ke dokter spesialis anak** bila setiap mencoba makanan padat lembut muncul **batuk hebat, suara basah, atau tersedak berulang**; **muntah terus-menerus atau tolak total tekstur** lewat **sepuluh sampai dua belas bulan**; atau berat badan melambat karena hanya mau cairan.
-
-### [s10 · 3:37–3:54] Ringkasan & Jembatan ke Lesson 3.3 *(34 kata)*
-[hangat, menyemangati] Sekarang **panduan tiga tangga tekstur**, takaran mangkuk, dan rasio **tujuh puluh persen makanan padat** sudah di tangan Bunda dan Ayah. Kerjakan kuis di bawah, lalu lanjut ke **Lesson tiga titik tiga** tentang **kepadatan energi**.
+### [s09 · 3:22–3:40] Penutup & Jembatan ke Lesson 3.3 *(36 kata)*
+[hangat, memicu rasa ingin tahu ke pelajaran berikut] Dengan ukuran mangkuk dan anak tangga tekstur yang jelas, tantangan dapur berikutnya tinggal satu: bagaimana memadatkan gizi di dalam porsi **seratus dua puluh lima mililiter** yang kecil itu? Kita bahas racikannya di **Lesson tiga titik tiga**.
 
 ---
 
-## 4. Shot Sheet & Koreografi Visual Scene-by-Scene (`s01`–`s10`)
+## 4. Shot Sheet & Koreografi Visual Scene-by-Scene (`s01`–`s09`)
 
 > **Kontrak Permukaan (Alternating Surface Rhythm):**
-> `s01` Dark Navy → `s02` Off-white → `s03` Dark Navy → `s04` Color-block Deep Teal → `s05` Off-white → `s06` Dark Navy → `s07` Color-block Slate → `s08` Off-white → `s09` Alert Crimson → `s10` Dark Navy. *(0 permukaan sama berurutan, ≥2 lapis per scene, 0 left-border stripe, 0 maskot/wajah manusia/emoji, 0 fade-slide generik).*
+> `s01` Deep Navy → `s02` Off-white → `s03` Deep Teal → `s04` Dark Navy → `s05` Off-white → `s06` Deep Slate → `s07` Dark Navy → `s08` Off-white → `s09` Deep Navy. *(0 permukaan sama berurutan, ≥ 2 lapis per scene, 0 left-border stripe, 0 maskot/wajah manusia/emoji, 0 fade-slide generik).*
 
 ---
 
-### Scene `s01` · Hook: Gigi Baru Dua, Takut Naik Tekstur?
-- **Timing & Act:** `0:00–0:22` (`22s` · frame `0–660`) · Act 1: Dilema Umum di Dapur MPASI
+### Scene `s01` · Hook Mitos: Gigi Baru Dua, Masih Bubur Saring?
+- **Timing & Act:** `0:00–0:21` (`21s` · frame `0–630`) · Act 1: Mematahkan Mitos Menunda Tekstur
 - **Stage & Layer Permukaan:**
   - Lapis 1: **Deep Navy** `#0F1A30`.
-  - Lapis 2: Dual glow **Coral** `#FF5757` (`opacity 0.15`) kiri + **Teal** `#12977A` (`opacity 0.17`) kanan + dot-grid halus `#1A2744`.
+  - Lapis 2: Dual glow **Coral** `#FF5757` (`opacity 0.16`) kiri + **Teal** `#12977A` (`opacity 0.18`) kanan + dot-grid halus `#1A2744`.
 - **Komposisi Layar (`1920×1080`, safe area `120px/80px`):**
   - Teks hantu latar: `03.2 · PORSI` (`Fredoka 700`, `220px`, `#FFFFFF`, `opacity 0.06`).
-  - Atas (`y: 110`): pill `MODUL 3 · 3.2` (`#12977A` teks putih) + slab judul miring `-2.5deg` Star Yellow `#FCBF10` teks `#1A2744`: **`Tangga Tekstur, Frekuensi & Porsi`**.
-  - Tengah (`y: 350–780`): `nine-month-pause-bowl.svg`: mangkuk bubur saring halus bertag `Usia 9 bln · Gigi baru 2` + 2 chip masalah Coral (`Melepeh`, `Cuma mau susu`) yang meluncur teratur ke 3 titik tangga naik di kanan.
-- **Visual Hero:** `nine-month-pause-bowl.svg` yang memperlihatkan kontras "bubur terus-terusan di 9 bulan" menuju panduan presisi 3 anak tangga.
+  - Pojok kanan-atas (`x: 1740, y: 80`): `logo-mark.svg` (`56×56px`).
+  - Atas (`y: 110`): pill `MODUL 3 · 3.2` (`#12977A` teks putih) + slab miring `-2.5deg` Star Yellow `#FCBF10` teks `#1A2744`: **`Tangga tekstur, frekuensi, dan porsi per usia`**.
+  - Tengah (`y: 350–800`): `nine-month-myth-bowl.svg`: mangkuk bubur saring halus bertag `9 bulan · Gigi baru 2` dengan stempel Coral `"Tunda naik tekstur > 9–10 bln → pemicu GTM"` lalu 3 titik tangga usia (`6–8`, `9–11`, `12–23 bln`) menyala menanjak ke kanan.
+- **Visual Hero:** `nine-month-myth-bowl.svg` yang mematahkan stempel bubur halus terus-terusan menjadi jalur tangga terukur.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"sembilan bulan masih bubur saring halus soalnya giginya baru dua"* → Mangkuk kiri + tag `9 bulan · Gigi baru 2` pop-in.
-  - Saat VO: *"malah melepeh dan cuma mau susu"* → Chip Coral `Melepeh` & ikon botol susu menyala.
-  - Saat VO: *"tangga tekstur, frekuensi, dan porsi"* → 3 chip Teal + 1 chip aksen (`Tekstur`, `Frekuensi`, `Porsi`, `Kalori`) berjejer rapi di jalur tangga kanan.
-- **Detail Visual di Luar VO (Balanced Presentation):** *Progressive reveal* tiga penanda titik pratinjau di jalur tangga kanan (`6–8 bln` · `9–11 bln` · `12–23 bln`) + tag acuan kecil `IDAI (2018 & 2020) · PAHO/WHO · WHO (2023)`, membingkai kredibilitas panduan sejak pembuka tanpa memadatkan ruang dan tanpa dibacakan di VO.
-- **Sitasi Mikro (`source_on_screen`):** `Acuan: UKK NPM IDAI (2018); IDAI (2020); PAHO/WHO (2003); WHO (2023)` (`Poppins 24px`, `#D5F1E8`, `y: 1018`, muncul saat 3 titik tangga menyala).
-- **Gerak Kamera & Transisi Morfik:** Drift halus `scale 1.00→1.03`. **Transisi keluar (`21.2s–22.0s`):** 3 titik tangga di kanan membesar membentuk struktur tangga 3 tingkat di atas kanvas terang Off-white `s02`.
-- **Cue Musik & SFX:** Felt piano + pluck ringan `92 BPM`; `sfx_wood_tick` pada chip; `sfx_soft_whoosh` ke `s02`.
+  - Saat VO: *"Anakku sembilan bulan masih bubur saring halus soalnya giginya baru dua"* → Mangkuk bubur halus + balon mitos Coral pop-in.
+  - Saat VO: *"menunda naik tekstur lewat sembilan sampai sepuluh bulan justru salah satu pemicu paling sering munculnya GTM"* → Stempel Coral `> 9–10 bulan` dicoret dengan panah peringatan GTM.
+  - Saat VO: *"target kalori, tekstur, dan porsi tiap tahap usia"* → 3 anak tangga pratinjau (`6–8`, `9–11`, `12–23 bln`) meluncur naik.
+- **Detail Visual Pelengkap:** Sub-badge `IDAI (2018 & 2020) · PAHO/WHO (2003) · Selaras WHO (2023)` muncul rapi di bawah tangga kanan.
+- **Sitasi Mikro (`source_on_screen`):** `Acuan: UKK NPM IDAI (2018); IDAI (2020); PAHO/WHO (2003); WHO (2023)` (`Poppins 24px`, `#D5F1E8`, `y: 1018`).
+- **Gerak Kamera & Transisi Morfik:** Drift `scale 1.00→1.03`. **Transisi keluar (`20.2s–21.0s`):** anak tangga pertama `6–8 bln` membesar menyapu layar ke kanvas terang Off-white `s02`.
+- **Cue Musik & SFX:** Felt piano + pluck gitar `92 BPM`; `sfx_wood_tick`; `sfx_soft_whoosh` ke `s02`.
 
 ---
 
-### Scene `s02` · Peta Besar 3 Anak Tangga Usia & Harmonisasi WHO 2023
-- **Timing & Act:** `0:22–0:45` (`23s` · frame `660–1350`) · Act 1: Peta Energi & Harmonisasi Pedoman
+### Scene `s02` · Tangga 1 (6–8 Bulan): 200 Kalori, Frekuensi & Volume Bertahap
+- **Timing & Act:** `0:21–0:49` (`28s` · frame `630–1470`) · Act 2: Tiga Anak Tangga Usia (Tahap 1)
 - **Stage & Layer Permukaan:**
   - Lapis 1: **Off-white** `#F6F7F4`.
-  - Lapis 2: Blueprint grid **Slate Tint** `#E8EBF2` + halo lembut **Teal Tint** `#D5F1E8` di puncak tangga kanan.
+  - Lapis 2: Blueprint grid **Slate Tint** `#E8EBF2` + halo **Coral Tint** `#FFE4E0` lembut di sudut kanan-atas.
 - **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `200·300·550` (`Fredoka 700 tabular-nums`, `210px`, `#1A2744`, `opacity 0.06`).
-  - Header pill miring `-2deg` Navy `#1A2744` teks `#FCBF10`: **`3 anak tangga usia MPASI (IDAI 2018 & 2020 · PAHO/WHO 2003)`**.
-  - Tengah (`y: 230–780`): `three-step-texture-ladder.svg`: 3 kartu tangga bertingkat dari kiri bawah ke kanan atas (`#FFFFFF`, `rx: 20px`, border keliling `2px`, nol left-border stripe):
-    1. **Tangga 1 · `6–8 bulan`** (border Coral `#E5483F`): **`200 kkal/hari`** · *Bubur kental / lumat* · `2–3× utama + 1–2× selingan` · `2–3 sdm → 125 mL`.
-    2. **Tangga 2 · `9–11 bulan`** (border Star Yellow `#FCBF10`): **`300 kkal/hari`** · *Cincang & finger food* · `3–4× utama + 1–2× selingan` · `125 mL (½ mangkuk)`.
-    3. **Tangga 3 · `12–23 bulan`** (border Teal `#12977A`): **`550 kkal/hari`** · *Makanan keluarga* · `3–4× utama + 1–2× selingan` · `150–250 mL`.
-  - **Strip Harmonisasi di Bawah (`y: 820`, fill `#D5F1E8`, border keliling `#12977A`, `rx: 16px`):** chip `Info` Teal + **`Selaras penuh WHO (2023):`** *WHO 2023 tidak menerbitkan tabel kkal/mL baru. Angka PAHO/WHO & Dewey-Brown (2003) serta tabel IDAI (2018 & 2020) tetap selaras (nol kontradiksi)*.
-- **Visual Hero:** `three-step-texture-ladder.svg` dengan counter `tabular-nums` (`200` → `300` → `550 kkal/hari`) menyala menanjak.
+  - Teks hantu latar: `6–8 BLN` (`Fredoka 700 tabular-nums`, `260px`, `#1A2744`, `opacity 0.06`).
+  - Header pill miring `-2deg` Coral `#FF5757` teks putih: **`Tangga 1 · Usia 6 sampai 8 bulan`**.
+  - Kiri (`x: 120–860, y: 240–860`): `stage1-bowl-gauge.svg`: mangkuk ukur `250 mL` (`illo-bowl.svg`) dengan skala isi bergerak mulus dari **`2–3 sdm`** naik ke garis **`125 mL (½ mangkuk 250 mL)`**.
+  - Kanan (`x: 910–1800, y: 240–860`): 3 kartu instrumen putih bertumpuk (`#FFFFFF`, `rx: 20px`, border keliling `2px` `#12977A`, nol left-border stripe):
+    1. **Target energi:** **`200 kkal/hari`** (`Fredoka 700 tabular-nums`, `56px`).
+    2. **Frekuensi:** **`2–3× makan utama + 1–2× selingan`** *(mulai 2× di awal 6 bln)*.
+    3. **Tekstur:** **`Bubur lumat kental`** *(puree / mashed / tim saring)*.
+- **Visual Hero:** `stage1-bowl-gauge.svg` dengan animasi level isi mangkuk naik bertahap dan counter `200 kkal/hari`.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"enam sampai delapan bulan, sembilan sampai sebelas bulan, lalu satu sampai dua tahun"* → Tangga 1, 2, dan 3 meluncur naik berurutan sambil memunculkan counter `200`, `300`, `550 kkal/hari`.
-  - Saat VO: *"Angka kalori, frekuensi, dan takarannya sudah tersusun rapi di layar"* → *Scrubber spotlight* menyorot baris frekuensi & volume mL di ketiga kartu tangga.
-  - Saat VO: *"semuanya sejalan dengan pedoman WHO terbaru tanpa ada yang bertabrakan"* → Strip harmonisasi Teal bawah menyala dengan ikon centang.
-- **Detail Visual di Luar VO (Balanced Presentation):** Saat VO memandu dengan ringan tanpa membaca tabel kalori, 3 anak tangga menampilkan angka eksak **`200 / 300 / 550 kkal/hari`**, rentang volume **`2–3 sdm → 125 mL` / `125 mL` / `150–250 mL`**, catatan rentang Booklet IDAI 2018 (`6–9`, `9–12`, `12–24 bln`), serta keterangan harmonisasi eksplisit **`WHO (2023) tidak menerbitkan tabel kkal/mL baru. Landasan Dewey & Brown (2003) & IDAI (2018, 2020) tetap selaras`**, terbaca lega dalam 3 tangga bertingkat, bukan slide tabel penuh sesak.
-- **Sitasi Mikro (`source_on_screen`):** `Sumber: IDAI (2018 & 2020); PAHO/WHO (2003) / Dewey & Brown (2003); WHO Guideline (2023)` (`Poppins 24px`, `#45557A`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Pan lembut naik mengikuti tangga. **Transisi keluar (`44.2s–45.0s`):** kamera zoom-in tepat ke kartu Tangga 1 (`6–8 bulan`), membaliknya ke panggung gelap Navy `s03`.
-- **Cue Musik & SFX:** 3× `sfx_step_ascend` naik; `sfx_info_chime` pada strip WHO 2023; `sfx_soft_whoosh` ke `s03`.
+  - Saat VO: *"dua ratus kalori per hari dari MPASI"* → Counter `200 kkal/hari` di Kartu 1 menyala.
+  - Saat VO: *"dua sampai tiga kali makan utama plus satu sampai dua selingan"* → Kartu 2 pop-in.
+  - Saat VO: *"Teksturnya bubur lumat kental"* → Kartu 3 memantul masuk.
+  - Saat VO: *"dua sampai tiga sendok makan lalu naik bertahap hingga setengah mangkuk ukuran dua ratus lima puluh mililiter, atau sekitar seratus dua puluh lima mililiter"* → Skala mangkuk ukur kiri naik mulus dari `2–3 sdm` mengunci tepat di garis `125 mL`.
+- **Detail Visual Pelengkap:** Chip mikro di bawah mangkuk `Rasio 6–8 bln: 70% ASI · 30% MPASI (IDAI 2020)` melengkapi konteks tanpa memperpanjang VO.
+- **Sitasi Mikro (`source_on_screen`):** `Sumber: Booklet UKK NPM IDAI (2018); IDAI (2020); PAHO/WHO (2003)` (`Poppins 24px`, `#45557A`, `y: 1018`).
+- **Gerak Kamera & Transisi Morfik:** Drift tenang ke kiri. **Transisi keluar (`48.2s–49.0s`):** sendok ukur melesat dari mangkuk kiri membuka Color-block Deep Teal `s03`.
+- **Cue Musik & SFX:** Marimba masuk; `sfx_step_ascend`; 3× `sfx_wood_tick`; `sfx_soft_whoosh` ke `s03`.
 
 ---
 
-### Scene `s03` · Tahap 1 (6–8 Bulan): Bubur Kental & Transisi 75:25
-- **Timing & Act:** `0:45–1:13` (`28s` · frame `1350–2190`) · Act 2: Bedah Rinci 3 Anak Tangga (Tahap 1)
+### Scene `s03` · Teknik Dapur 6–8 Bulan: Uji Sendok Miring & Campuran 75:25
+- **Timing & Act:** `0:49–1:18` (`29s` · frame `1470–2340`) · Act 2: Teknik Transisi Dapur 6–8 Bulan
 - **Stage & Layer Permukaan:**
-  - Lapis 1: **Navy** `#1A2744`.
-  - Lapis 2: Glow hangat **Teal** `#12977A` (`opacity 0.16`) di kiri + grid ukur halus `#5B6B8F` (`opacity 0.18`).
+  - Lapis 1: **Deep Teal** `#0E7C64`.
+  - Lapis 2: Pola garis ukur halus `#12977A` (`opacity 0.35`) + 2 panel putih kontras tinggi.
 - **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `6–8 BLN` (`Fredoka 700 tabular-nums`, `260px`, `#FFFFFF`, `opacity 0.06`).
-  - Header pill miring `-2deg` Coral `#FF5757` teks putih: **`Tahap 1 · Usia 6–8 bulan (200 kkal/hari)`**.
-  - **Sisi Kiri (`760px`) · `spoon-tilt-viscosity.svg`:** Dua sendok miring `45°`:
-    - Atas (Teal `#12977A` centang): **`Bubur kental / lumat`**: *Stabil di sendok, padat kalori*.
-    - Bawah (Coral `#FF5757` dicoret): ~~`Bubur encer menetes`~~: *Penuh air, kalori minim*.
-  - **Sisi Kanan (`820px`) · 4 Kartu Instrumen Presisi (`#0F1A30`, border keliling `1.8px` `#12977A`, `rx: 20px`, nol left-border stripe):**
-    1. **Frekuensi:** **`2–3× makan utama + 1–2× selingan`** *(mulai 2× di awal 6 bln · IDAI 2018 & PAHO/WHO 2003)*.
-    2. **Volume:** **`2–3 sdm → bertahap 125 mL`** *(½ mangkuk 250 mL)*.
-    3. **Rasio Energi:** **`70% ASI/susu : 30% MPASI`** (`200 kkal/hari`).
-    4. **Transisi Akhir 8 Bln:** *Campuran **75% saring + 25% lumat garpu** & finger food lembut*.
-- **Visual Hero:** `spoon-tilt-viscosity.svg` dengan animasi sendok miring dan tetesan air yang dicoret tegas.
+  - Teks hantu latar: `75 : 25` (`Fredoka 700 tabular-nums`, `260px`, `#FFFFFF`, `opacity 0.06`).
+  - Header pill miring `-2deg` Star Yellow `#FCBF10` teks `#1A2744`: **`Teknik dapur: Uji Sendok Miring dan campuran 75:25`**.
+  - `spoon-tilt-and-7525.svg`: 2 panel sejajar (`780×670px`, `#FFFFFF`, `rx: 24px`, border keliling `2px`, nol left-border stripe):
+    - **Panel Kiri (Border `#12977A`) · `Uji Sendok Miring (6–8 bulan)`:**
+      - Sendok atas miring `45°` (Teal centang): **`Bubur kental · Menempel stabil`** *(padat kalori)*.
+      - Sendok bawah miring `45°` (Coral dicoret): ~~`Sup encer · Langsung tumpah mengalir`~~ *(cepat penuh air)*.
+    - **Panel Kanan (Border `#FCBF10`) · `Metode campuran 75:25 (jelang 8 bulan)`:**
+      - Diagram lingkaran/batang terbagi tegas: **`75% tekstur lama`** (saring) + **`25% tekstur baru`** (lumat garpu) → panah **`Transisi mulus tanpa kaget`**.
+- **Visual Hero:** Animasi kemiringan sendok `45°` di kiri dan pembagian batang `75% : 25%` yang membaur lembut di kanan.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"bubur kental lumat atau tim saring yang tidak jatuh menetes saat sendok dimiringkan"* → Kedua sendok beranimasi miring `45°`, versi encer dicoret.
-  - Saat VO: *"beberapa sendok makan lalu naik perlahan ke setengah mangkuk, sesuai jadwal dan rasio di layar"* → Kartu 1 (`2–3× + 1–2×`), Kartu 2 (`2–3 sdm → 125 mL` + skala mangkuk), dan Kartu 3 (`70% ASI : 30% MPASI · 200 kkal`) *spotlight* berurutan.
-  - Saat VO: *"campuran saring dan lumat garpu, sambil kenalkan finger food super lembut"* → Kartu 4 memantul dengan badge besar **`75% : 25%`**.
-- **Detail Visual di Luar VO (Balanced Presentation):** Saat VO berbicara mengalir tanpa mengulang semua angka, 4 kartu kanan melakukan *progressive reveal* untuk seluruh angka presisi: **`2–3× utama (mulai 2× awal 6 bln) + 1–2× selingan`**, **`2–3 sdm → 125 mL (½ mangkuk 250 mL)`**, **`70% ASI : 30% MPASI (200 kkal/hari)`**, serta **`75% saring + 25% lumat garpu`** dengan contoh mikro *finger food* lulus uji penyet (`Labu kukus · Alpukat matang · Pisang lunak`).
-- **Sitasi Mikro (`source_on_screen`):** `Sumber: Booklet UKK NPM IDAI (2018); IDAI (2020); PAHO/WHO (2003)` (`Poppins 24px`, `#D5F1E8`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Drift tenang ke kanan. **Transisi keluar (`1:12.2–1:13.0`):** garis skala `125 mL` di mangkuk membesar vertikal dan menyapu layar menjadi Color-block Deep Teal `s04`.
-- **Cue Musik & SFX:** Marimba ritmis masuk; `sfx_spoon_drop`; 4× `sfx_wood_tick`; `sfx_soft_whoosh` ke `s04`.
+  - Saat VO: *"lakukan Uji Sendok Miring. Ambil sesendok bubur lalu miringkan; bubur yang tepat tidak langsung tumpah mengalir seperti sup encer"* → Kedua sendok miring `45°`; versi encer menetes lalu dicoret tegas.
+  - Saat VO: *"Menjelang delapan bulan, kurangi saringan memakai metode campuran tujuh puluh lima banding dua puluh lima"* → Panel kanan menyala dengan angka besar `75 : 25`.
+  - Saat VO: *"tujuh puluh lima persen tekstur lama dicampur dua puluh lima persen tekstur baru agar transisi terasa mulus"* → Segmen `75%` dan `25%` meluncur menyatu.
+- **Detail Visual Pelengkap:** Tag mikro di kaki Panel Kanan `Mulai kenalkan finger food lembut menjelang akhir 8 bulan` menjaga kontinuitas menuju Tahap 2.
+- **Sitasi Mikro (`source_on_screen`):** `Sumber: Booklet UKK NPM IDAI (2018); panduan praktik transisi tekstur MPASI` (`Poppins 24px`, `#D5F1E8`, `y: 1018`).
+- **Gerak Kamera & Transisi Morfik:** Pan lembut kiri ke kanan. **Transisi keluar (`1:17.2–1:18.0`):** segmen `25% tekstur baru` meluas menyapu layar menjadi Dark Navy `s04`.
+- **Cue Musik & SFX:** `sfx_spoon_drop` pada sendok miring; `sfx_wood_tick` pada `75:25`; `sfx_soft_whoosh` ke `s04`.
 
 ---
 
-### Scene `s04` · Tahap 2 (9–11 Bulan): Cincang, Penyelarasan Ritme & Klarifikasi `125 mL` IDAI
-- **Timing & Act:** `1:13–1:45` (`32s` · frame `2190–3150`) · Act 2: Bedah Rinci Tahap 2 + Penyelarasan Ritme & Kalibrasi `125 mL`
+### Scene `s04` · Tangga 2 (9–11 Bulan): 300 Kalori & Fakta Volume Tetap 125 mL
+- **Timing & Act:** `1:18–1:49` (`31s` · frame `2340–3270`) · Act 2: Tiga Anak Tangga Usia (Tahap 2)
 - **Stage & Layer Permukaan:**
-  - Lapis 1: Color-block **Deep Teal** `#0E7C64`.
-  - Lapis 2: Pola garis tangga halus `#12977A` (`opacity 0.35`) + dua panel putih kontras tinggi.
+  - Lapis 1: **Dark Navy** `#1A2744`.
+  - Lapis 2: Radial glow **Star Yellow** `#FCBF10` (`opacity 0.16`) kanan + **Teal** `#12977A` (`opacity 0.15`) kiri + garis grid `#45557A` (`opacity 0.20`).
 - **Komposisi Layar (`1920×1080`):**
   - Teks hantu latar: `125 mL` (`Fredoka 700 tabular-nums`, `260px`, `#FFFFFF`, `opacity 0.06`).
-  - Header pill miring `-2deg` Star Yellow `#FCBF10` teks `#1A2744`: **`Tahap 2 · Usia 9–11 bulan (300 kkal/hari · 50:50)`**.
-  - `stage2-125ml-clarify-rhythm.svg`: 2 panel sejajar (`780×680px`, fill `#FFFFFF`, `rx: 24px`, border keliling `2px`, nol left-border stripe):
-    - **Panel Kiri (Border `#FCBF10`) · `Tekstur, frekuensi & penyelarasan ritme`:**
-      - Tekstur: **`Cincang halus (minced) · Cincang kasar (chopped) · Finger food lunak`**.
-      - Frekuensi & Rasio: **`3–4× utama + 1–2× selingan`** · **`50% ASI : 50% MPASI`** (`300 kkal/hari`).
-      - **Kartu Penyelarasan Lintas Modul (`#D5F1E8` border `#12977A`, `rx: 16px`):** **`Ritme 3× utama + 2× selingan`** (Modul 2 & 4) berada tepat di dalam rentang anjuran IDAI **`3–4× utama + 1–2× selingan`**.
-    - **Panel Kanan (Border `#1A2744`) · `Klarifikasi volume resmi IDAI (125 mL)`:**
-      - Mangkuk ukur berhenti tepat di **`125 mL (½ mangkuk 250 mL)`**: *"Tabel resmi IDAI 2018 & 2020 = 125 mL (bukan 125–200 mL)"*.
-      - Penjelasan padat: *Energi naik ke 300 kkal/hari berkat frekuensi 3–4× & tekstur padat; bertahap menuju ¾ mangkuk (~187,5 mL) menjelang 12 bulan*.
-- **Visual Hero:** `stage2-125ml-clarify-rhythm.svg` dengan penanda ritme `3× + 2×` mengunci di dalam rentang `3–4× + 1–2×` dan jarum ukur mangkuk mengunci tepat di `125 mL`.
+  - Header pill miring `-2deg` Star Yellow `#FCBF10` teks `#1A2744`: **`Tangga 2 · Usia 9 sampai 11 bulan (300 kkal/hari)`**.
+  - **Sisi Kiri (`760px`) · 3 Kartu Spesifikasi (`#0F1A30`, border keliling `1.8px` `#FCBF10`, `rx: 20px`):**
+    1. **Target kalori:** **`300 kkal/hari`** *(naik dari 200 kkal)*.
+    2. **Frekuensi:** **`3–4× makan utama + 1–2× selingan`** *(ritme praktis 3× + 2× berada di dalamnya)*.
+    3. **Tekstur:** **`Cincang halus hingga kasar dan finger food lembut`**.
+  - **Sisi Kanan (`820px`) · `stage2-125ml-density.svg` (Kartu Sorotan Putih `#FFFFFF`, `rx: 24px`, border keliling `2px` `#12977A`):**
+    - Mangkuk ukur terkunci tetap di **`125 mL (½ mangkuk 250 mL)`** dengan lencana **`Fakta penting tabel IDAI (2018 & 2020)`**.
+    - Formula visual besar: **`Kalori naik = Kepadatan bahan + Frekuensi`** · stempel Coral dicoret ~~`Memaksa mangkuk penuh`~~.
+- **Visual Hero:** `stage2-125ml-density.svg` dengan garis mangkuk tetap di `125 mL` sementara bar kalori melonjak `200 → 300 kkal`.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"cincang halus, cincang kasar, dan finger food lunak"* → Baris tekstur kiri (`Minced · Chopped · Finger Food`) + badge `300 kkal · 50:50` menyala.
-  - Saat VO: *"Ritme praktis tiga kali utama plus dua selingan... tepat di dalam rentang anjuran i-de-a-i di layar"* → Kartu penyelarasan Teal kiri memantul masuk mengunci `3×+2×` di dalam pita rentang `3–4× + 1–2×`.
-  - Saat VO: *"patokan resmi i-de-a-i tetap di sekitar setengah mangkuk dulu ya, lalu pelan-pelan naik jelang setahun; kalorinya bertambah lewat frekuensi makan dan tekstur yang makin padat"* → Panel kanan menyala tegas pada garis ukur **`125 mL`** lalu panah halus bergeser naik ke `~¾ mangkuk (~187,5 mL) jelang 12 bln`.
-- **Detail Visual di Luar VO (Balanced Presentation):** Saat VO menjelaskan klarifikasi dengan santai (*"tetap di sekitar setengah mangkuk dulu ya"*), panel kanan menampilkan detail presisi yang meluruskan kebingungan infografik internet: **`IDAI (2018 & 2020): 125 mL (½ mangkuk 250 mL), bukan 125–200 mL`**, formula kenaikan energi **`200 → 300 kkal/hari = Frekuensi 3–4× + Tekstur lebih padat`**, serta kutipan mikro Booklet IDAI 2018 hal. 9 & 11 (`"3 hingga 4 kali makan dan 1 sampai 2 kali selingan"`).
+  - Saat VO: *"Target kalori naik menjadi tiga ratus kalori per hari, lewat tiga sampai empat kali makan utama ditambah satu sampai dua selingan"* → Kartu 1 & 2 kiri menyala.
+  - Saat VO: *"cincang halus hingga kasar dan finger food lembut"* → Kartu 3 kiri pop-in (`Minced · Chopped · Finger food`).
+  - Saat VO: *"volume per porsi tetap di kisaran seratus dua puluh lima mililiter"* → Kartu kanan bersinar terang, jarum mangkuk mengunci di `125 mL`.
+  - Saat VO: *"kenaikan kalori datang dari kepadatan bahan dan frekuensi, bukan memaksa mangkuk penuh"* → Formula Teal menyala, stempel paksa mangkuk penuh dicoret.
+- **Detail Visual Pelengkap:** Catatan mikro di kaki kartu kanan `Tabel resmi IDAI 2018 & 2020 = 125 mL (bukan 125–200 mL); naik perlahan jelang 12 bln mengikuti sinyal lapar`.
 - **Sitasi Mikro (`source_on_screen`):** `Sumber: Booklet UKK NPM IDAI (2018, hal. 9 & 11); IDAI (2020, Tabel 1 = 125 mL)` (`Poppins 24px`, `#D5F1E8`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Pan lembut dari kiri (ritme) ke kanan (klarifikasi `125 mL`). **Transisi keluar (`1:44.2–1:45.0`):** garis panah kanan `menjelang 12 bulan` menyapu layar membuka kanvas terang Off-white `s05`.
-- **Cue Musik & SFX:** `sfx_info_chime` saat kartu penyelarasan & kotak `125 mL` muncul; `sfx_soft_whoosh` ke `s05`.
+- **Gerak Kamera & Transisi Morfik:** Pan lembut kiri ke kanan. **Transisi keluar (`1:48.2–1:49.0`):** meteran `300 kkal` meluncur naik menjadi `550 kkal` membuka kanvas terang Off-white `s05`.
+- **Cue Musik & SFX:** `sfx_step_ascend`; `sfx_info_chime` pada fakta `125 mL` tetap; `sfx_soft_whoosh` ke `s05`.
 
 ---
 
-### Scene `s05` · Tahap 3 (12–23 Bulan): Meja Makan Keluarga & Keamanan Potongan
-- **Timing & Act:** `1:45–2:11` (`26s` · frame `3150–3930`) · Act 2: Bedah Rinci Tahap 3
+### Scene `s05` · Tangga 3 (12–23 Bulan): 550 Kalori & Makanan Keluarga
+- **Timing & Act:** `1:49–2:15` (`26s` · frame `3270–4050`) · Act 2: Tiga Anak Tangga Usia (Tahap 3)
 - **Stage & Layer Permukaan:**
   - Lapis 1: **Off-white** `#F6F7F4`.
-  - Lapis 2: Dot-grid lembut **Slate Tint** `#E8EBF2` + pita peringatan bawah **Coral Tint** `#FFE4E0`.
+  - Lapis 2: Dot-grid lembut **Slate Tint** `#E8EBF2` + halo **Teal Tint** `#D5F1E8` (`opacity 0.55`).
 - **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `12–23 BLN` (`Fredoka 700 tabular-nums`, `220px`, `#1A2744`, `opacity 0.06`).
-  - Header pill miring `-2deg` Teal `#12977A` teks putih: **`Tahap 3 · Usia 12–23 bulan (550 kkal/hari)`**.
-  - **Baris Atas (`y: 230–560`) · 3 Kartu Target Harian (`#FFFFFF`, `rx: 20px`, border keliling `2px` `#12977A`, nol left-border stripe):**
-    1. **Tekstur:** **`Makanan keluarga`**: *Dimasak empuk & dipotong seperlunya (tidak perlu bubur terpisah)*.
-    2. **Frekuensi:** **`3–4× utama + 1–2× selingan`** *(IDAI 2018 & PAHO/WHO 2003)*.
-    3. **Volume & Energi:** **`150–250 mL`** *(¾–1 mangkuk 250 mL)* · **`550 kkal/hari`**.
-  - **Baris Bawah (`y: 595–895`) · `family-table-safe-cuts.svg` (`#FFFFFF`, border keliling `2px` `#D93B3B`, `rx: 22px`):**
-    - Label `Keamanan bentuk potongan anti-tersedak`:
-      - Ikon `Scissors` + diagram buah bulat (anggur/tomat ceri/bakso/sosis) **dibelah empat memanjang**.
-      - Ikon kubus sayur keras (wortel) dimasak **empuk**.
-      - Stempel Crimson: **`Nol kacang utuh < 5 tahun`**.
-- **Visual Hero:** `family-table-safe-cuts.svg`: animasi garis potong vertikal membelah empat bentuk bulat licin.
+  - Teks hantu latar: `550 KKAL` (`Fredoka 700 tabular-nums`, `220px`, `#1A2744`, `opacity 0.06`).
+  - Header pill miring `-2deg` Teal `#12977A` teks putih: **`Tangga 3 · Usia 12 sampai 23 bulan`**.
+  - `stage3-family-bowl.svg`: 3 kartu target berdampingan (`520×555px`, `#FFFFFF`, `rx: 22px`, border keliling `2px` `#12977A`, nol left-border stripe):
+    1. **Target energi:** **`550 kkal/hari`** + sub-label `Makanan padat sumber utama`.
+    2. **Frekuensi:** **`3–4× makan utama + 1–2× selingan`** (`IDAI 2018 & PAHO/WHO 2003`).
+    3. **Tekstur & volume:** **`Makanan keluarga dicincang seperlunya`** + mangkuk ukur **`¾ sampai 1 mangkuk (150–250 mL)`**.
+- **Visual Hero:** `stage3-family-bowl.svg` dengan piring keluarga dan skala mangkuk naik menuju `¾–1 mangkuk`.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"makanan keluarga yang dimasak empuk... porsi naik menuju tiga perempat hingga satu mangkuk penuh sesuai detail di layar"* → 3 kartu atas pop-in berurutan menyoroti angka `3–4× + 1–2×`, `150–250 mL`, dan `550 kkal/hari`.
-  - Saat VO: *"belah empat memanjang anggur, tomat ceri, bakso, atau sosis, masak sayur keras empuk, dan nol kacang utuh di bawah lima tahun"* → 3 ikon keamanan bawah menyala dengan stempel Crimson.
-- **Detail Visual di Luar VO (Balanced Presentation):** Baris atas memaparkan angka presisi **`150–250 mL (¾–1 mangkuk 250 mL)`** dan **`550 kkal/hari`** (`3–4× utama + 1–2× selingan`) saat VO cukup memandu *"tiga perempat hingga satu mangkuk penuh sesuai detail di layar"*; baris bawah menampilkan diagram potongan geometris `Belah 4 memanjang (nol bulat utuh)` dan label rujukan keamanan `< 5 thn` (`NIAID 2017`), kontras bersih dan mudah dipindai seketika.
-- **Sitasi Mikro (`source_on_screen`):** `Sumber: IDAI (2018 Leaflet ¾–1 mangkuk; 2020 = 150–250 mL · 550 kkal); NIAID (2017, nol kacang utuh < 5 thn)` (`Poppins 24px`, `#45557A`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Drift tenang ke bawah. **Transisi keluar (`2:10.2–2:11.0`):** angka `550 kkal/hari` memanjang horizontal membentuk 3 batang rasio energi bertumpuk di atas panggung gelap Navy `s06`.
-- **Cue Musik & SFX:** 3× `sfx_wood_tick`; `sfx_stamp_clear` pada `Nol kacang utuh < 5 thn`; `sfx_soft_whoosh` ke `s06`.
+  - Saat VO: *"target energi MPASI mencapai lima ratus lima puluh kalori per hari"* → Kartu 1 memantul dengan counter `550 kkal/hari`.
+  - Saat VO: *"tiga sampai empat kali makan utama plus satu sampai dua selingan"* → Kartu 2 menyala.
+  - Saat VO: *"makanan keluarga yang dicincang sesuai kemampuannya, dengan volume sekitar seratus tujuh puluh lima sampai dua ratus lima puluh mililiter"* → Kartu 3 & indikator mangkuk `¾–1 mangkuk` (`150–250 mL`) menyala penuh.
+- **Detail Visual Pelengkap:** Sub-note mikro pada Kartu 3 menampilkan rentang verifikasi tabel `IDAI 2020: 150–250 mL · Leaflet IDAI 2018: ¾–1 mangkuk 250 mL`.
+- **Sitasi Mikro (`source_on_screen`):** `Sumber: Booklet & Leaflet UKK NPM IDAI (2018); IDAI (2020); PAHO/WHO (2003)` (`Poppins 24px`, `#45557A`, `y: 1018`).
+- **Gerak Kamera & Transisi Morfik:** Drift tenang ke kanan. **Transisi keluar (`2:14.2–2:15.0`):** ikon potongan piring keluarga membesar berubah menjadi panggung keamanan Deep Slate `s06`.
+- **Cue Musik & SFX:** `sfx_step_ascend`; 3× `sfx_wood_tick`; `sfx_soft_whoosh` ke `s06`.
 
 ---
 
-### Scene `s06` · Pergeseran Rasio Energi 70:30: Jangan Sampai Terbalik!
-- **Timing & Act:** `2:11–2:42` (`31s` · frame `3930–4860`) · Act 3: Kunci Anti-GTM Usia 1 Tahun
+### Scene `s06` · Keamanan Bentuk Potongan Makanan Keluarga
+- **Timing & Act:** `2:15–2:34` (`19s` · frame `4050–4620`) · Act 3: Keselamatan Potongan Anti-Tersedak
 - **Stage & Layer Permukaan:**
-  - Lapis 1: **Deep Navy** `#0F1A30`.
-  - Lapis 2: Glow kontras **Slate** `#5B6B8F` (`opacity 0.16`) di kiri + **Teal** `#12977A` (`opacity 0.22`) di kanan.
-- **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `70 : 30` (`Fredoka 700 tabular-nums`, `290px`, `#FFFFFF`, `opacity 0.06`).
-  - Header pill miring `-2deg` Star Yellow `#FCBF10` teks `#1A2744`: **`Pergeseran rasio energi harian (IDAI 2020)`**.
-  - Tengah (`y: 230–650`): `energy-ratio-flip-bars.svg`: 3 batang horizontal besar (`rx: 14px`, angka `tabular-nums`):
-    1. **`6–8 bln`:** `70% ASI/susu` (Slate `#5B6B8F`) | `30% MPASI` (Teal `#12977A`) · `200 kkal`.
-    2. **`9–11 bln`:** `50% ASI/susu` | `50% MPASI` · `300 kkal`.
-    3. **`12–23 bln`:** `30% ASI/susu` | **`70% MPASI / makanan keluarga`** (Teal bersinar) · `550 kkal`.
-  - **Kartu Kutipan & Batas Susu di Bawah (`y: 685–925`, 2 kotak sejajar `#1A2744`, border keliling `2px`, nol left-border stripe):**
-    - Kiri (border Star Yellow `#FCBF10`): *"Pada usia 12–23 bulan komposisinya 70% MPASI dan 30% ASI/susu, **jangan sampai terbalik**"* (`dr. Maria Galuh K. Sari, Sp.A, IDAI 2020`).
-    - Kanan (border Coral `#FF5757`): **`Batas susu batita ≥ 12 bln (selaras Lesson 2.3):`** `500–600 mL/hari (IDAI 2015)` · batas konservatif **`< 500 mL/hari (ESPGHAN 2017)`** → cegah *overfeeding* susu & ADB.
-- **Visual Hero:** `energy-ratio-flip-bars.svg`: transisi halus batang Teal meluas dari 30% ke 50% hingga mendominasi 70% penuh.
-- **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"dari dominan ASI, seimbang di sembilan bulan, hingga di usia setahun tujuh puluh persen energi datang dari makanan padat dan tiga puluh persen dari susu"* → Ketiga batang meluncur terisi berurutan (`70:30` → `50:50` → `30:70`) diikuti counter `200`, `300`, `550 kkal`.
-  - Saat VO: *"Panduan i-de-a-i mengingatkan tegas, jangan sampai terbalik"* → Kotak kutipan kiri berkilau kuning.
-  - Saat VO: *"Selaras Lesson dua titik tiga, jaga susu batita di batas aman pada layar agar tak memicu kenyang susu dan anemia"* → Kotak batas susu kanan menyala tegas menyorot **`500–600 mL/hari (IDAI)`** dan **`< 500 mL/hari (ESPGHAN)`**.
-- **Detail Visual di Luar VO (Balanced Presentation):** Saat VO menghindari tumpukan akronim & angka ganda, kotak kanan menyajikan angka komparatif presisi lintas pedoman: **`IDAI (2015): 500–600 mL/hari`** berdampingan dengan **`ESPGHAN (2017): < 500 mL/hari`**, disertai sub-catatan mekanisme `Susu berlebih → lambung penuh cairan (overfeeding) → nafsu makan padat turun + risiko ADB`, seimbang, jernih, dan langsung mengikat Lesson `2.3`.
-- **Sitasi Mikro (`source_on_screen`):** `Sumber: IDAI (2020, rasio 70:30); batas susu batita selaras Lesson 2.3 (IDAI 2015; ESPGHAN 2017)` (`Poppins 24px`, `#D5F1E8`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Subtle zoom-in ke batang `70% MPASI`. **Transisi keluar (`2:41.2–2:42.0`):** batang `70% MPASI` membelah di tengah dan menyibak Color-block Slate `s07`.
-- **Cue Musik & SFX:** 3× `sfx_bar_slide`; `sfx_info_chime` pada kutipan IDAI; `sfx_soft_whoosh` ke `s07`.
-
----
-
-### Scene `s07` · Pengingat Singkat Lesson 2.1: Gusi Kuat & *Gagging* vs *Choking*
-- **Timing & Act:** `2:42–3:02` (`20s` · frame `4860–5460`) · Act 3: Percaya Diri & Aman Saat Naik Tekstur
-- **Stage & Layer Permukaan:**
-  - Lapis 1: Color-block **Deep Slate** `#45557A`.
-  - Lapis 2: Pola garis diagonal halus `#5B6B8F` (`opacity 0.25`) + 2 kartu putih kontras tinggi.
+  - Lapis 1: **Deep Slate** `#45557A`.
+  - Lapis 2: Pola garis diagonal tipis `#5B6B8F` (`opacity 0.25`) + pita bawah Alert Crimson `#B82B2B`.
 - **Komposisi Layar (`1920×1080`):**
   - Teks hantu latar: `AMAN` (`Fredoka 700`, `260px`, `#FFFFFF`, `opacity 0.06`).
-  - Header pill miring `-2deg` Teal `#12977A` teks putih: **`Naik tekstur aman tanpa tunggu geraham (ingat Lesson 2.1)`**.
-  - `gums-and-gagging-panel.svg`: 2 kartu berdampingan (`770×610px`, fill `#FFFFFF`, `rx: 24px`, border keliling `2px`, nol left-border stripe):
-    - **Kartu Kiri (Border `#12977A`) · `Gusi kuat melumat + gagging (wajar)`:**
-      - Skema geometris dua lengkung gusi menekan kubus lunak hingga lumat (`Tidak perlu tunggu geraham`).
-      - Chip `Volume2` Teal + gelombang suara aktif: **`Gagging (hoek / batuk terdengar)`**: *Adaptasi wajar 2–3 hari awal saat lidah belajar mendorong makanan*.
-    - **Kartu Kanan (Border `#D93B3B`) · `Choking (tersedak · darurat)`:**
-      - Chip `VolumeX` Crimson + garis gelombang datar: **`Senyap / napas tercekik · Tanpa batuk efektif`**.
-      - Banner Crimson solid `#B82B2B` teks putih: **`Kondisi darurat · Pertolongan pertama segera`**.
-- **Visual Hero:** `gums-and-gagging-panel.svg` dengan kontras gelombang akustik hidup vs datar.
+  - Header pill miring `-2deg` Star Yellow `#FCBF10` teks `#1A2744`: **`Keamanan bentuk potongan makanan keluarga`**.
+  - `safe-cuts-anatomy.svg`: 2 kartu putih atas sejajar (`770×430px`, `#FFFFFF`, `rx: 22px`, border keliling `2px`, nol left-border stripe):
+    1. **Kartu Kiri (chip `#D5F1E8`, ikon `Scissors`):** **`Belah empat memanjang`**: Diagram vektor anggur, tomat ceri, & bakso terbelah 4 garis vertikal memanjang (*nol bentuk bulat licin utuh*).
+    2. **Kartu Kanan (chip `#FFF2C7`, ikon `Utensils`):** **`Masak sayuran keras hingga empuk`**: Diagram kubus wortel kukus lunak.
+  - **Banner Tegas Bawah (`y: 740`, fill `#B82B2B`, `rx: 20px`, border keliling `#FDECEC`):** **`Aturan tegas: nol kacang utuh di bawah usia 5 tahun`** *(keamanan jalan napas · NIAID 2017)*.
+- **Visual Hero:** Animasi garis potong membelah 4 bentuk bulat licin + stempel tegas `Nol kacang utuh < 5 tahun`.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"Seperti dibahas di Lesson dua titik satu... gusi bayi kuat melumat makanan lunak matang"* → Animasi lengkung gusi melumat kubus lunak di kiri.
-  - Saat VO: *"refleks hoek atau gagging yang masih bersuara atau batuk itu wajar"* → Gelombang akustik Teal berdenyut aktif.
-  - Saat VO: *"tersedak atau choking yang senyap dan darurat"* → Kartu kanan + banner Crimson memantul tegas.
-- **Detail Visual di Luar VO (Balanced Presentation):** Di kaki Kartu Kiri muncul *progressive micro-tip* dapur: `Jembatan transisi 2–3 hari pertama: padukan nasi tim lembek + lauk cincang berkuah kental agar mudah meluncur` (sesuai Tab 9–11 bln MDX), sedangkan Kartu Kanan menandai 2 indikator akustik visual cepat (`Suara/batuk = Gagging → Tetap tenang` vs `Senyap/tidak bisa batuk = Choking → Tindak darurat`), tetap sangat lapang dan langsung aplikatif.
-- **Sitasi Mikro (`source_on_screen`):** `Edukasi keselamatan transisi tekstur selaras Lesson 2.1 & IDAI (2018, 2020)` (`Poppins 24px`, `#E8EBF2`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Pan lembut kiri ke kanan. **Transisi keluar (`3:01.2–3:02.0`):** ikon kubus lunak di kartu kiri melayang membesar menjadi sasaran Uji Penyet Dua Jari di atas kanvas terang Off-white `s08`.
-- **Cue Musik & SFX:** `sfx_caution_pulse` singkat pada kata *choking*; `sfx_soft_whoosh` ke `s08`.
+  - Saat VO: *"anggur, tomat ceri, dan bakso wajib dibelah empat memanjang"* → Garis potong animasi membelah 4 bentuk bulat pada Kartu Kiri.
+  - Saat VO: *"Masak sayuran keras hingga empuk"* → Kartu Kanan menyala.
+  - Saat VO: *"nol kacang utuh untuk anak di bawah usia lima tahun"* → Banner Crimson bawah mengunci tegas.
+- **Detail Visual Pelengkap:** Tag mikro `Berlaku juga untuk sosis & buah bulat licin lainnya` melengkapi Kartu Kiri secara ringkas.
+- **Sitasi Mikro (`source_on_screen`):** `Sumber: Panduan keamanan potongan MPASI IDAI (2018) & NIAID (2017, nol kacang utuh < 5 tahun)` (`Poppins 24px`, `#E8EBF2`, `y: 1018`).
+- **Gerak Kamera & Transisi Morfik:** Drift fokus ke bawah. **Transisi keluar (`2:33.2–2:34.0`):** banner bawah meluncur menyibak panggung Dark Navy `s07`.
+- **Cue Musik & SFX:** Perkusi menipis; `sfx_stamp_clear` tegas pada `Nol kacang utuh < 5 tahun`; `sfx_soft_whoosh` ke `s07`.
 
 ---
 
-### Scene `s08` · Coba di Rumah: Uji Penyet Dua Jari & Kalkulator Energi
-- **Timing & Act:** `3:02–3:19` (`17s` · frame `5460–5970`) · Act 3: Aksi Praktis di Dapur
+### Scene `s07` · Pergeseran Rasio Energi 70% MPASI : 30% Susu di Usia Batita
+- **Timing & Act:** `2:34–2:58` (`24s` · frame `4620–5340`) · Act 3: Komposisi Energi Usia 1 Tahun
+- **Stage & Layer Permukaan:**
+  - Lapis 1: **Dark Navy** `#0F1A30`.
+  - Lapis 2: Glow kontras **Slate** `#5B6B8F` (`opacity 0.16`) kiri + **Teal** `#12977A` (`opacity 0.22`) kanan.
+- **Komposisi Layar (`1920×1080`):**
+  - Teks hantu latar: `70 : 30` (`Fredoka 700 tabular-nums`, `290px`, `#FFFFFF`, `opacity 0.06`).
+  - Header pill miring `-2deg` Star Yellow `#FCBF10` teks `#1A2744`: **`Pergeseran rasio energi usia 6 sampai 23 bulan`**.
+  - Tengah (`y: 235–665`): `energy-ratio-flip-bars.svg`: 3 batang horizontal besar (`rx: 14px`, angka `tabular-nums`):
+    1. **`6–8 bln`**: `70% ASI` (Slate `#5B6B8F`) | `30% MPASI` (Teal `#12977A`).
+    2. **`9–11 bln`**: `50% ASI` | `50% MPASI`.
+    3. **`12–23 bln`**: `30% Susu` | **`70% MPASI (makanan padat)`** (Teal bersinar).
+  - **Kartu Kutipan Resmi IDAI Bawah (`y: 715–900`, `#1A2744`, border keliling `2px` `#FCBF10`, `rx: 22px`):**
+    - *"Pada usia 12–23 bulan komposisinya 70% MPASI dan 30% ASI/susu, **jangan sampai terbalik**."* (`IDAI, 2020`).
+- **Visual Hero:** `energy-ratio-flip-bars.svg` dengan batang Teal meluas dari `30% → 50% → 70%`.
+- **Teks On-Screen & Kinetic Word-Sync:**
+  - Saat VO: *"Sejalan dengan lonjakan kebutuhan energi di Lesson tiga titik satu, memasuki usia satu tahun komposisinya bergeser menjadi tujuh puluh persen MPASI dan tiga puluh persen susu"* → Ketiga batang meluncur terisi berurutan hingga batang bawah berkilau `70% MPASI`.
+  - Saat VO: *"Panduan i-de-a-i mengingatkan agar rasio ini tidak terbalik"* → Kartu kutipan IDAI (2020) menyala kuning hangat.
+- **Detail Visual Pelengkap:** Penanda halus di samping batang bawah `Pengaturan batas volume susu harian dibahas lengkap di Lesson 2.3`, menjaga materi bebas pengulangan.
+- **Sitasi Mikro (`source_on_screen`):** `Sumber: dr. Maria Galuh K. Sari, Sp.A, M.Kes. (IDAI, 2020)` (`Poppins 24px`, `#D5F1E8`, `y: 1018`).
+- **Gerak Kamera & Transisi Morfik:** Subtle zoom-in ke batang `70% MPASI`. **Transisi keluar (`2:57.2–2:58.0`):** batang `70% MPASI` membelah membuka kanvas terang Off-white `s08`.
+- **Cue Musik & SFX:** 3× `sfx_bar_slide`; `sfx_info_chime` pada kutipan IDAI; `sfx_soft_whoosh` ke `s08`.
+
+---
+
+### Scene `s08` · Sinyal Evaluasi Spesifik & Akses Tangga Tekstur + Kalkulator Energi
+- **Timing & Act:** `2:58–3:22` (`24s` · frame `5340–6060`) · Act 4: Evaluasi Spesifik & Alat Interaktif
 - **Stage & Layer Permukaan:**
   - Lapis 1: **Off-white** `#F6F7F4`.
-  - Lapis 2: Halo hangat **Star Yellow Tint** `#FFF2C7` (`opacity 0.55`) di kiri + **Teal Tint** `#D5F1E8` (`opacity 0.5`) di kanan.
+  - Lapis 2: Halo lembut **Teal Tint** `#D5F1E8` (`opacity 0.50`) kiri + **Star Yellow Tint** `#FFF2C7` (`opacity 0.50`) kanan.
 - **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `PRAKTIK` (`Fredoka 700`, `230px`, `#1A2744`, `opacity 0.06`).
-  - Header pill miring `-2deg` Navy `#1A2744` teks `#FCBF10`: **`Coba di rumah minggu ini`**.
-  - `squish-test-calculator.svg`: 2 kartu interaktif sejajar (`770×540px`, fill `#FFFFFF`, `rx: 24px`, border keliling `2px`, nol left-border stripe):
-    - **Kartu Kiri (Border `#FCBF10`) · `01 · Uji Penyet Dua Jari (9–11 bln)`:** Animasi 2 kapsul jari geometris menekan kubus lauk/sayur kukus hingga pipih lembut → badge Teal **`Langsung penyet lumat = aman untuk gusi!`**.
-    - **Kartu Kanan (Border `#12977A`) · `02 · Kalkulator energi interaktif`:** Miniatur UI `<Calculator mode="mpasi-energy" />` menampilkan tombol usia (`6–8` · `9–11` · `12–23` · `≥24`) + `illo-abacus.svg` → badge Navy **`Cek target kkal, frekuensi & mL hari ini`**.
-- **Visual Hero:** Animasi kubus memipih lembut sinkron dengan tombol kalkulator usia berganti.
+  - Teks hantu latar: `ALAT` (`Fredoka 700`, `250px`, `#1A2744`, `opacity 0.06`).
+  - Header pill miring `-2deg` Navy `#1A2744` teks `#FCBF10`: **`Catatan adaptasi dan alat bantu praktik`**.
+  - **Pita Catatan Spesifik Atas (`y: 225–360`, `#FFF2C7`, border keliling `2px` `#E5483F`, `rx: 20px`):** chip `Stethoscope` Crimson + teks Navy: **`Lewat 10 bulan selalu muntah menyentuh tekstur sedikit berbutir?`** *Catat polanya agar dievaluasi dokter*.
+  - **Bawah (`y: 410–895`) · `texture-tools-bridge.svg` (2 kartu putih sejajar `775×460px`, `rx: 24px`, border keliling `2px`, nol left-border stripe):**
+    - **Kartu Kiri (Border `#12977A`, ikon `Layers`):** **`Tangga Tekstur interaktif`** · lokasi pill Teal: `Tepat di bawah bacaan Lesson 3.2` · miniatur 3 tab usia (`6–8` · `9–11` · `12–23`).
+    - **Kartu Kanan (Border `#FCBF10`, `illo-abacus.svg`):** **`Kalkulator Energi MPASI`** · lokasi pill Navy: `Buka di menu Alat Praktik` · miniatur input usia & target `200 / 300 / 550 kkal`.
+- **Visual Hero:** Dua kartu alat interaktif beranimasi klik tab usia yang menunjukkan lokasi akurat di platform kursus.
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"Uji Penyet Dua Jari... langsung penyet lumat ditekan ibu jari dan telunjuk"* → Animasi tekanan lembut pada kubus kiri memipih.
-  - Saat VO: *"kalkulator energi di halaman kursus"* → Miniatur kalkulator kanan menyala dan *scrubber* mengklik tab usia `6–8` → `9–11` → `12–23`.
-- **Detail Visual di Luar VO (Balanced Presentation):** Kartu kiri menampilkan badge penanda gagal uji (`Masih keras / membal = kukus lebih lama sebelum disajikan`), sementara miniatur kalkulator di Kartu Kanan mensimulasikan perubahan otomatis angka `200 / 300 / 550 kkal` + chip kecil `Tersedia juga di menu Alat Praktik (termasuk ≥ 24 bln)`, memperkaya utilitas visual tanpa perlu dibacakan panjang di VO.
-- **Sitasi Mikro (`source_on_screen`):** `Tersedia Kalkulator MPASI Interaktif di halaman Lesson 3.2 & menu Alat Praktik (tabel IDAI 2018 & 2020)` (`Poppins 24px`, `#45557A`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Drift tenang ke kanan. **Transisi keluar (`3:18.2–3:19.0`):** bingkai kalkulator membesar dan terbelah menjadi 3 kartu peringatan putih di atas panggung Alert Crimson `s09`.
-- **Cue Musik & SFX:** `sfx_squish_soft` pada animasi tekanan; `sfx_wood_tick` pada kalkulator; perkusi berhenti masuk `s09`.
+  - Saat VO: *"lewat sepuluh bulan si kecil selalu muntah setiap menyentuh tekstur sedikit berbutir, catat agar dievaluasi dokter"* → Pita catatan atas menyala tenang.
+  - Saat VO: *"buka Tangga Tekstur interaktif di bawah bacaan ini"* → Kartu Kiri menyala & tab usia berganti `6–8 → 9–11 → 12–23`.
+  - Saat VO: *"hitung target harian lewat Kalkulator Energi MPASI di menu Alat Praktik"* → Kartu Kanan menyala bersama badge lokasi `Menu Alat Praktik`.
+- **Detail Visual Pelengkap:** Kartu kanan mencantumkan catatan mikro `Termasuk patokan usia ≥ 24 bulan di menu Alat Praktik`.
+- **Sitasi Mikro (`source_on_screen`):** `Alat interaktif disusun dari tabel IDAI (2018 & 2020) dan PAHO/WHO (2003)` (`Poppins 24px`, `#45557A`, `y: 1018`).
+- **Gerak Kamera & Transisi Morfik:** Drift tenang ke kanan. **Transisi keluar (`3:21.2–3:22.0`):** mangkuk `125 mL` dari kalkulator kanan melayang ke tengah membuka Deep Navy `s09`.
+- **Cue Musik & SFX:** `sfx_info_chime`; 2× `sfx_wood_tick` pada kartu alat; `sfx_soft_whoosh` ke `s09`.
 
 ---
 
-### Scene `s09` · Kapan Harus ke Sp.A Saat Kesulitan Naik Tekstur? (Blok Alert Crimson)
-- **Timing & Act:** `3:19–3:37` (`18s` · frame `5970–6510`) · Act 4: Keselamatan Klinis
+### Scene `s09` · Penutup & Jembatan ke Lesson 3.3
+- **Timing & Act:** `3:22–3:40` (`18s` · frame `6060–6600`) · Act 4: Penutup & Jembatan Lesson 3.3
 - **Stage & Layer Permukaan:**
-  - Lapis 1: **Alert Crimson Deep** `#B82B2B`.
-  - Lapis 2: Grid geometris halus `#D93B3B` (`opacity 0.35`) + 3 kartu putih kontras tinggi.
-- **Komposisi Layar (`1920×1080`):**
-  - Teks hantu latar: `Sp.A` (`Fredoka 700`, `290px`, `#FFFFFF`, `opacity 0.06`).
-  - Header pill miring `-2deg` `#FFFFFF` teks `#B82B2B` + chip `AlertTriangle`: **`Kapan harus ke Sp.A saat kesulitan naik tekstur?`**.
-  - 3 kartu vertikal sejajar (`510×490px`, fill `#FFFFFF`, `rx: 22px`, border keliling `2px` `#FDECEC`, nol left-border stripe):
-    1. **Kartu 1 (`AlertTriangle`):** **`Batuk hebat / suara basah / tersedak berulang`**: *"Setiap kali mencoba makanan padat lembut; napas tampak terengah"*.
-    2. **Kartu 2 (`Clock`):** **`Muntah terus / tolak total tekstur > 10–12 bln`**: *"Butuh evaluasi keterampilan oromotor dan menelan"*.
-    3. **Kartu 3 (`Scale`):** **`Berat badan melambat / turun`**: *"Karena anak hanya mau cairan atau bubur sangat encer"*.
-- **Visual Hero:** 3 kartu klinis bersih dengan ikon Lucide 2px Crimson.
-- **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"batuk hebat, suara basah, atau tersedak berulang"* → Kartu 1 pop-in.
-  - Saat VO: *"muntah terus-menerus atau tolak total tekstur lewat sepuluh sampai dua belas bulan"* → Kartu 2 pop-in, **`> 10–12 bln`** bold.
-  - Saat VO: *"berat badan melambat karena hanya mau cairan"* → Kartu 3 pop-in.
-- **Detail Visual di Luar VO (Balanced Presentation):** Di bawah header muncul pita penenang tipis `#FDECEC` teks `#B82B2B`: `Adaptasi normal butuh beberapa hari hingga 1–2 minggu, namun segera periksa bila muncul 1 dari 3 tanda berikut`, plus sub-tag tindakan evaluasi di kaki tiap kartu (`Cek jalur napas & menelan` · `Evaluasi oromotor Sp.A` · `Audit grafik kurva BB`), seimbang dan menenangkan.
-- **Sitasi Mikro (`source_on_screen`):** `Rujukan evaluasi klinis oromotor & menelan · Konsultasi Dokter Spesialis Anak (Sp.A)` (`Poppins 24px`, `#FDECEC`, `y: 1018`).
-- **Gerak Kamera & Transisi Morfik:** Kamera stabil (`scale 1.00→1.015`). **Transisi keluar (`3:36.2–3:37.0`):** 3 kartu melakukan **3D flip** (`rotateY 0→180deg`) membuka mangkuk ukur `125 mL` di atas panggung Dark Navy `s10`.
-- **Cue Musik & SFX:** *Calm low strings pad*; 3 ketukan lembut; *warm D-Major swell* menyambut `s10`.
-
----
-
-### Scene `s10` · Ringkasan & Jembatan ke Lesson 3.3
-- **Timing & Act:** `3:37–3:54` (`17s` · frame `6510–7020`) · Act 4: Penutup & Jembatan Lesson 3.3
-- **Stage & Layer Permukaan:**
-  - Lapis 1: **Navy** `#1A2744`.
+  - Lapis 1: **Deep Navy** `#1A2744`.
   - Lapis 2: Tri-tone warm glow lembut (**Teal** `#12977A` 20%, **Star Yellow** `#FCBF10` 15%, **Coral** `#FF5757` 10%).
 - **Komposisi Layar (`1920×1080`):**
   - Teks hantu latar: `03.3` (`Fredoka 700 tabular-nums`, `280px`, `#FFFFFF`, `opacity 0.06`).
   - Pojok kanan-atas: `logo-mark.svg` Kidomido (`56×56px`).
-  - Tengah-atas (`y: 175`): 3 badge angka presisi sejajar (`6–8 bln · 200 kkal` → `9–11 bln · 300 kkal` → `12–23 bln · 550 kkal`) + pill Star Yellow **`70% padat : 30% susu (12–23 bln)`**.
-  - Tengah-bawah (`y: 540`): `next-lesson-density-bridge.svg`: dua kartu langkah berikutnya (`rx: 22px`):
-    - Kiri (`#0E7C64`): **`Kerjakan Kuis Lesson 3.2`** (`4 pertanyaan cek pemahaman`).
-    - Kanan (`#0F1A30`, border keliling `2px` `#FCBF10`): **`Lanjut Lesson 3.3 →`**: *Kepadatan Energi & Komposisi Menu (Isi Mangkuk 125 mL)*.
-- **Visual Hero:** Mangkuk `125 mL` di kartu kanan terpecah manis menjadi 3 cincin warna makronutrien (Karbo, Lemak, Protein).
+  - Tengah-atas (`y: 175`): 3 badge angka sejajar (`6–8 bln · 200 kkal` → `9–11 bln · 300 kkal` → `12–23 bln · 550 kkal`) + pill Star Yellow **`70% MPASI : 30% susu`**.
+  - Tengah-bawah (`y: 520`): `next-lesson-density-bridge.svg`: kartu fokus besar `#0F1A30` (`border 2px solid #FCBF10`, `rx: 26px`) menampilkan mangkuk `125 mL` yang membuka 3 cincin warna makronutrien bertajuk **`Berikutnya · Lesson 3.3: Memadatkan gizi di dalam mangkuk 125 mL`**.
+- **Visual Hero:** Mangkuk `125 mL` terpecah manis menjadi 3 cincin makronutrien (Karbohidrat, Protein, Lemak).
 - **Teks On-Screen & Kinetic Word-Sync:**
-  - Saat VO: *"panduan tiga tangga tekstur, takaran mangkuk, dan rasio tujuh puluh persen makanan padat"* → 3 badge angka (`200 · 300 · 550 kkal` + `125 mL / 150–250 mL`) & pill `70:30` menyala serempak.
-  - Saat VO: *"Kerjakan kuis di bawah, lalu lanjut ke Lesson tiga titik tiga tentang kepadatan energi"* → Kartu kiri lalu kartu kanan `Lesson 3.3` menyala terang.
-- **Detail Visual di Luar VO (Balanced Presentation):** Tiga badge rangkuman atas menyematkan angka eksak (`200 kkal · 125 mL`, `300 kkal · 125 mL`, `550 kkal · 150–250 mL`) sebagai *cheat-sheet* cepat di layar saat VO menutup secara hangat tanpa mengulang angka, diikuti pratinjau 3 cincin makronutrien (`Karbo · Protein · Lemak + Panduan gula/garam`) di kartu `Lesson 3.3`.
-- **Sitasi Mikro (`source_on_screen`):** Tidak ada (ringkasan & jembatan ke Lesson 3.3).
-- **Gerak Kamera & Transisi Morfik:** Hold bersih dengan *ambient glow breathing* hingga `3:54`.
-- **Cue Musik & SFX:** *Warm D-Major resolve* berakhir bersih di `3:54`.
+  - Saat VO: *"ukuran mangkuk dan anak tangga tekstur yang jelas"* → 3 badge tangga usia menyala serempak.
+  - Saat VO: *"memadatkan gizi di dalam porsi seratus dua puluh lima mililiter yang kecil itu? Kita bahas racikannya di Lesson tiga titik tiga"* → Mangkuk `125 mL` di kartu `Lesson 3.3` membuka 3 cincin warna terang.
+- **Detail Visual Pelengkap:** Chip kecil `Karbohidrat · Protein · Lemak · Panduan gula dan garam` memberi pratinjau jelas topik Lesson `3.3`.
+- **Sitasi Mikro (`source_on_screen`):** Tidak ada (penutup & jembatan ke Lesson 3.3).
+- **Gerak Kamera & Transisi Morfik:** Hold bersih dengan *ambient glow breathing* hingga `3:40`.
+- **Cue Musik & SFX:** *Warm D-Major resolve* berakhir bersih di `3:40`.
 
 ---
 
@@ -394,20 +357,18 @@
 
 | Angka / Klaim di Video | Cocok dengan MDX? | Sumber Primer & Kekuatan Bukti | Catatan Kalibrasi |
 | :--- | :--- | :--- | :--- |
-| Target energi MPASI harian: **`200 kkal/hari` (6–8 bln)**, **`300 kkal/hari` (9–11 bln)**, **`550 kkal/hari` (12–23 bln)** | Ya | `idai-2018-mpasi-booklet` (`pedoman`), `idai-2020-nutrisi-batita`, `dewey-brown-2003-cf-energy` (`edukasi_klinis`) | Harmonisasi PAHO/WHO 2003 & WHO 2023 tampil eksak di layar (nol kontradiksi), VO memandu natural |
-| Rasio energi harian: **`70% ASI : 30% MPASI` (6–8 bln)** → **`50:50` (9–11 bln)** → **`70% MPASI : 30% ASI/susu` (12–23 bln)** | Ya | `idai-2020-nutrisi-batita` (`edukasi_klinis`) | Kutipan resmi IDAI 2020: *"jangan sampai terbalik"* |
-| **Porsi 9–11 bulan tabel resmi IDAI = `~125 mL` (½ mangkuk 250 mL)**, bukan `125–200 mL` | Ya | `idai-2018-mpasi-booklet` (`pedoman`), `idai-2020-nutrisi-batita` (`edukasi_klinis`) | **Wajib:** Jangan mengatribusikan `125–200 mL` ke tabel resmi IDAI; VO menjelaskan santai *"tetap di sekitar setengah mangkuk dulu ya"* dan layar menampilkan klarifikasi eksak `125 mL (bukan 125–200 mL)` |
-| Frekuensi makan: **`2–3×` utama (6–8 bln)**, **`3–4×` utama (9–11 & 12–23 bln)** + **`1–2×` selingan** (selaras ritme praktis `3× utama + 2× selingan` di Modul 2 & 4) | Ya | `idai-2018-mpasi-booklet` (`pedoman`), `idai-2020-nutrisi-batita` (`edukasi_klinis`), PAHO/WHO (2003) | `1–2× selingan` wajib dikutip bersama Booklet IDAI 2018 & PAHO/WHO 2003 (tidak tercetak di Tabel 1 IDAI 2020) |
-| Volume 6–8 bln **`2–3 sdm → 125 mL`**; volume 12–23 bln **`150–250 mL` (¾–1 mangkuk 250 mL)** | Ya | `idai-2018-mpasi-booklet` (Leaflet: ¾–1 mangkuk), `idai-2020-nutrisi-batita` (`150–250 mL`) | Eksak sesuai kedua sumber primer |
-| Batas susu batita ≥ 12 bln: **`500–600 mL/hari` (IDAI 2015)** atau batas konservatif **`< 500 mL/hari` (ESPGHAN)** | Ya | Konsistensi Lesson `2.3` (`idai-2015-gtm`, `espghan-2017-cf`) | **Wajib:** Rujuk Lesson `2.3`, dan abaikan contoh pelengkap `2–3 gelas × 250 mL` (= 750 mL) di paragraf IDAI 2020 |
+| Target energi MPASI harian: **`200 kkal` (6–8 bln)**, **`300 kkal` (9–11 bln)**, **`550 kkal` (12–23 bln)** | Ya | `idai-2018-mpasi-booklet`, `idai-2020-nutrisi-batita`, `dewey-brown-2003-cf-energy` | Seluruh angka diucapkan langsung di VO dan tampil pada 3 anak tangga |
+| Frekuensi: **`2–3× utama + 1–2× selingan`** (6–8 bln); **`3–4× utama + 1–2× selingan`** (9–11 & 12–23 bln) | Ya | `idai-2018-mpasi-booklet`, `idai-2020-nutrisi-batita`, PAHO/WHO (2003) | Selaras ritme praktis `3× utama + 2× selingan` |
+| Volume: `2–3 sdm → 125 mL` (6–8 bln); **tetap `125 mL` tabel IDAI** (9–11 bln); `¾–1 mangkuk / 150–250 mL` (12–23 bln) | Ya | `idai-2018-mpasi-booklet` (Leaflet ¾–1 mangkuk), `idai-2020-nutrisi-batita` (`125 mL`; `150–250 mL`) | Fakta `125 mL` tetap di 9–11 bulan disorot tegas di VO & visual; VO menyebut kisaran `~175–250 mL` untuk 12–23 bulan sementara label layar menampilkan rentang resmi `150–250 mL (¾–1 mangkuk)` |
+| Teknik transisi dapur khas 3.2: **`Uji Sendok Miring`** & **`campuran 75:25`**; keamanan potongan belah empat memanjang & **nol kacang utuh `< 5 tahun`** | Ya | `idai-2018-mpasi-booklet`, NIAID (2017) | Bebas pengulangan `Uji Penyet Dua Jari` & *gagging* vs *choking* (milik Lesson `2.1`) |
+| Pergeseran rasio energi **`70% MPASI : 30% susu`** di usia 12–23 bulan | Ya | `idai-2020-nutrisi-batita` | Bebas pengulangan batas susu `500–600 mL` & anemia (milik Lesson `2.3`) |
 
 ### Daftar Larangan (Do Not Say / Do Not Show · Kepatuhan Wajib 100%)
-1. **Dilarang** menyebut rentang `125–200 mL` sebagai angka tabel resmi IDAI untuk usia 9–11 bulan tanpa klarifikasi. Angka terverifikasi Tabel IDAI (2018 & 2020) adalah **`125 mL` (½ mangkuk 250 mL)**.
-2. **Dilarang** mengutip *"2–3 gelas susu (500–750 mL)"* dari paragraf contoh IDAI (2020). Pertahankan batas susu batita selaras Lesson `2.3` (**`500–600 mL/hari` IDAI 2015** atau **`< 500 mL/hari` ESPGHAN**).
-3. **Dilarang** menyisipkan studi kohort jendela tekstur yang tidak ada di MDX `3.2` (cukup rujuk ringkas ke Lesson `2.1`) atau memakai nama tes tekstur lama. Selalu gunakan **`Uji Penyet Dua Jari`**.
-4. **Dilarang** menampilkan anggur/tomat ceri/bakso utuh atau kacang utuh sebagai contoh *finger food* aman bagi batita (`< 5 tahun` nol kacang utuh).
-5. **Dilarang** menyebut merek komersial (merek mangkuk, *food maker*, biskuit bayi, keju, atau susu).
-6. **Dilarang** menampilkan maskot, wajah/karakter manusia, emoji, atau garis tepi kiri (*left-border stripe*).
+1. **Dilarang** mengulang penjelasan *jangan tunggu gigi geraham*, *gusi kuat*, *gagging vs choking*, maupun *Uji Penyet Dua Jari* (milik Lesson `2.1`).
+2. **Dilarang** mengulang kuliah anemia/zat besi atau batas susu `500–600 mL` (milik Lesson `2.3`).
+3. **Dilarang** salah menyebut lokasi Kalkulator Energi MPASI (lokasi benar: **menu Alat Praktik**; lokasi Tangga Tekstur interaktif: **di bawah bacaan**).
+4. **Dilarang** menempel blok 3 tanda umum rujukan dokter anak; cukup 1 kalimat organik khas muntah tekstur berbutir lewat 10 bulan di `s08`.
+5. **Dilarang** menampilkan buah bulat licin atau kacang utuh sebagai contoh aman, menyebut merek komersial, atau menampilkan maskot, wajah manusia, emoji, generative raster image, maupun *left-border stripe*.
 
 ---
 
@@ -417,21 +378,21 @@
 - **Latar & Kontras:** Deep Navy `#0F1A30` dengan radial glow Teal `#12977A` di kanan dan Star Yellow `#FCBF10` di tengah-bawah, plus angka hantu `70:30` (`opacity 0.08`).
 - **Zona Kiri (`x: 110–990`):**
   - Pill atas: `MODUL 3 · 3.2` (Teal `#12977A` teks putih).
-  - Judul utama (`Fredoka 700`, `94px`, 3 baris sentence-case):
+  - Judul utama (`Fredoka 700`, `94px`, 3 baris, *sentence case*):
     - Baris 1: **`Tangga tekstur`** (`#FCBF10`)
-    - Baris 2: **`& takaran porsi`** (`#FFFFFF`)
-    - Baris 3: **`6–23 bulan`** (`#D5F1E8`)
-  - Sub-pill bawah miring `-2deg` (`#FFF2C7` fill, `#1A2744` teks): `200 → 300 → 550 kkal · Porsi 125 mL · Rasio 70:30`.
-- **Zona Kanan (`x: 1020–1810`):** Visual hero `three-step-texture-ladder.svg` (3 anak tangga bercahaya + mangkuk ukur `125 mL` dan pita `70% MPASI`).
+    - Baris 2: **`dan takaran porsi`** (`#FFFFFF`)
+    - Baris 3: **`6 sampai 23 bulan`** (`#D5F1E8`)
+  - Sub-pill bawah miring `-2deg` (`#FFF2C7` fill, `#1A2744` teks): `200 → 300 → 550 kkal · 125 mL · Rasio 70:30`.
+- **Zona Kanan (`x: 1020–1810`):** Visual hero 3 anak tangga bercahaya + mangkuk ukur `125 mL` dan pita `70% MPASI`.
 - **Branding:** `logo-mark.svg` Kidomido di pojok kanan-atas (`64×64px`). **Nol wajah manusia, nol maskot, nol emoji.**
 
 ### Peta Saran `<Timestamp>` untuk `content/modul-03/03-02-tangga-tekstur-porsi.mdx`
 
 | Bagian / Heading MDX | Saran Tag `<Timestamp />` | Konteks Sinkronisasi |
 | :--- | :--- | :--- |
-| `## Peta Lengkap 3 Tahap Usia: 6–8, 9–11, dan 12–23 Bulan` | `<Timestamp t="0:22" label="Peta 3 Anak Tangga 200/300/550 kkal & Harmonisasi WHO 2023" />` | Sebelum `<TextureLadder />` dan tabel rangkuman |
-| `<Callout type="info" title="Catatan Akurasi Angka: Porsi 9–11 Bulan...">` | `<Timestamp t="1:13" label="Penyelarasan Ritme 3×+2× & Klarifikasi Porsi 125 mL IDAI (9–11 Bln)" />` | Penjelasan presisi `125 mL` IDAI & penyelarasan ritme makan |
-| `## Pergeseran Rasio Energi 6–23 Bulan: Jangan Sampai Terbalik di Usia 1 Tahun!` | `<Timestamp t="2:11" label="Rasio 70:30 → 50:50 → 30:70 & Batas Susu Batita (Selaras Lesson 2.3)" />` | Sebelum rincian pergeseran rasio energi & batas susu |
-| `## Panduan Praktis Naik Tekstur Tanpa Drama di Dapur` | `<Timestamp t="0:45" label="Teknik Dapur 6–8, 9–11 & 12–23 Bln (Sendok Miring, 75:25, Potongan Aman)" />` | Sebelum `<Tabs>` tahapan tekstur |
-| `<Callout type="tip" title="Coba di Rumah: Uji Penyet Dua Jari Sebelum Menyajikan">` | `<Timestamp t="3:02" label="Uji Penyet Dua Jari & Cara Pakai Kalkulator Energi" />` | Sebelum `<Callout type="tip">` dan tautan kalkulator energi |
-| `<Callout type="doctor" title="Kapan Harus ke Dokter Saat Kesulitan Naik Tekstur?">` | `<Timestamp t="3:19" label="3 Tanda Evaluasi Sp.A Saat Kesulitan Naik Tekstur" />` | Blok Alert Crimson keselamatan oromotor |
+| `## Panduan 3 Tahap Usia: 6–8, 9–11, dan 12–23 Bulan` | `<Timestamp t="0:21" label="Tangga 1 (6–8 Bln): 200 kkal, 2–3× Utama & Mangkuk 125 mL" />` | Sebelum `<TextureLadder />` dan tabel rangkuman |
+| Tab `6–8 Bulan: Uji Sendok Miring & Campuran 75:25` | `<Timestamp t="0:49" label="Teknik Dapur: Uji Sendok Miring dan Campuran 75:25" />` | Sebelum `<Tabs>` tahapan tekstur |
+| `<Callout type="info" title="Catatan Akurasi Angka: Porsi 9–11 Bulan...">` | `<Timestamp t="1:18" label="Tangga 2 (9–11 Bln): 300 kkal & Fakta Volume Tetap 125 mL IDAI" />` | Penjelasan presisi `125 mL` & kepadatan bahan |
+| Tab `12–23 Bulan: Makanan Keluarga & Potongan Aman` | `<Timestamp t="1:49" label="Tangga 3 (12–23 Bln): 550 kkal, Makanan Keluarga & Potongan Aman" />` | Volume `¾–1 mangkuk`, belah empat & nol kacang utuh |
+| `## Pergeseran Rasio Energi Susu dan MPASI di Usia 6–23 Bulan` | `<Timestamp t="2:34" label="Pergeseran Rasio 70% MPASI : 30% Susu di Usia Batita" />` | Sebelum kutipan IDAI (2020) |
+| Tautan Kalkulator Energi & `<Callout type="doctor">` | `<Timestamp t="2:58" label="Catatan Evaluasi Muntah Tekstur, Tangga Tekstur & Kalkulator Energi" />` | Akses alat interaktif & evaluasi spesifik |

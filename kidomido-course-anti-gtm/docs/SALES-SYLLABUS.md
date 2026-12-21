@@ -85,7 +85,7 @@ Memahami apa itu GTM secara objektif, mengenali tiga jebakan pengasuhan terserin
 
 - **Lesson 1.1: Apa itu GTM? Normal vs Bermasalah** *(Video 3:35 · Baca 7 menit · Preview Gratis)*
   Definisi operasional GTM menurut artikel resmi IDAI (2015) yang merinci 5 perilaku tertulis (menutup mulut, memalingkan kepala, menyembur, melepeh, dan menangis), dilengkapi observasi klinis mengemut (*pocketing*) di luar 5 butir teks IDAI, serta perbedaannya dengan fase *food neophobia* normal.
-- **Lesson 1.2: Tiga Jebakan Pengasuhan** *(Video 3:19 · Baca 8 menit)*
+- **Lesson 1.2: Tiga Jebakan Pengasuhan** *(Video 3:19 · Baca 7 menit)*
   Bukti ilmiah di balik suap paksa (*pressuring feeding*), makan sambil distraksi/berkeliling, dan jebakan kompensasi susu yang memicu kenyang semu (*early satiety*) serta menekan asupan zat besi (rincian batas susu harian dan kalkulatornya dibahas tuntas di Modul 2).
 - **Lesson 1.3: Kenapa GTM Perlu Ditangani Serius** *(Panduan Interaktif · Baca 8 menit)*
   Membaca data gizi dan masalah makan secara kritis dengan memisahkan data survei nasional resmi Kemenkes (SKI 2023: `21,5%` stunting, `15,9%` underweight, `8,5%` wasting), meta-analisis global masalah makan anak ≤30 bulan (`~22%`), dan studi lokal terbatas, serta memahami mengapa usia **6–23 bulan** adalah masa penting pertumbuhan dan perkembangan kognitif.
@@ -118,9 +118,9 @@ Menyusun teknik pemberian MPASI yang tepat waktu, adekuat, aman, dan responsif s
   - **6–8 bulan:** `200 kkal/hari`, 2–3× makan utama + 1–2× selingan, `2–3 sdm → ~125 mL`, tekstur bubur kental/lumat.
   - **9–11 bulan:** `300 kkal/hari`, 3–4× makan utama + 1–2× selingan, `~125 mL` (½ mangkuk 250 mL, tabel IDAI), tekstur cincang halus/kasar & *finger food*.
   - **12–23 bulan:** `550 kkal/hari`, 3–4× makan utama + 1–2× selingan, `~150–250 mL`, makanan keluarga, rasio **70% MPASI : 30% ASI/susu**.
-- **Lesson 3.3: Kepadatan Energi & Komposisi Menu** *(Panduan Interaktif · Baca 8 menit)*
+- **Lesson 3.3: Kepadatan Energi & Komposisi Menu** *(Panduan Interaktif · Baca 9 menit)*
   Proporsi makronutrien IDAI (2020) meliputi **Karbohidrat 35–60%, Protein 10–15% (utamakan protein hewani kaya zat besi heme), dan Lemak 30–45%**, penjelasan bahaya tren *double protein* ekstrem, serta **panduan praktis gula & garam di dapur MPASI (`< 1 tahun` vs `1–2 tahun`, termasuk larangan madu `< 1 tahun`)**.
-- **Lesson 3.4: Pengenalan Alergen Dini** *(Panduan Interaktif · Baca 9 menit)*
+- **Lesson 3.4: Pengenalan Alergen Dini** *(Panduan Interaktif · Baca 8 menit)*
   Perubahan anjuran sesuai uji klinis terbaru (LEAP, LEAP-On, EAT, serta panduan AAP/APAPARI/NIAID): tidak menunda pengenalan alergen melewati usia 1 tahun, skrining bayi berisiko tinggi (eksim berat/alergi telur), dan aturan mutlak anti-tersedak (tanpa kacang utuh `<5 tahun`, tanpa selai kacang kental langsung dari sendok `<4 tahun`).
 - **Hasil konkret Modul 3:** Bunda dan Ayah mampu merancang porsi, tekstur, kepadatan kalori, bumbu dapur, dan pengenalan alergen yang tepat sesuai usia tanpa bingung oleh informasi simpang siur di media sosial.
 
@@ -131,7 +131,7 @@ Panduan operasional harian di meja makan agar teori langsung berubah menjadi rut
 
 - **Lesson 4.1: Tiga Pilar Feeding Rules & Ergonomi Duduk** *(Video 3:49 · Baca 9 menit)*
   Penerapan penuh 3 Pilar IDAI (**Jadwal, Lingkungan, Prosedur**), durasi sesi **maksimal 30 menit** (konsensus PFD Goday 2019), aturan berhenti tenang pada **10–15 menit** bila tetap menolak, urutan *solid first, fluid last*, serta postur duduk stabil `90–90–90` dengan penopang kaki (*footrest*).
-- **Lesson 4.2: Pembagian Peran Makan (sDOR) & 7 Langkah Saat Anak Menolak** *(Video 4:05 · Baca 10 menit)*
+- **Lesson 4.2: Pembagian Peran Makan (sDOR) & 7 Langkah Saat Anak Menolak** *(Video 4:05 · Baca 9 menit)*
   Pembagian peran Ellyn Satter (**sDOR**: orang tua mengatur *apa, kapan, di mana*; anak mengatur *mau atau tidak* dan *seberapa banyak*), nuansa bertahap per usia (`0–6 bln` → `6–12 bln` → `1–3 thn+`), validasi *extinction burst*, serta alur tenang 7 langkah saat menghadapi penolakan di meja makan.
 - **Lesson 4.3: Food Journaling & Skala BAB mBSFS-C** *(Panduan Interaktif · Baca 8 menit)*
   Cara mencatat 3 lapis data objektif (asupan & susu, reaksi fisik `48–72 jam`, serta konsistensi BAB memakai **rumah utama skala anak 5 tipe mBSFS-C** Lane et al. 2011 yang diamati orang tua untuk `< 6 tahun`) berdampingan dengan `<FoodJournal>` digital sebagai evaluasi mandiri sekaligus bekal ke dokter.

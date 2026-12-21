@@ -88,7 +88,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Trailer & Cara Belajar",
         subtitle: "Alur 5 modul, batas edukasi vs konsultasi dokter, dan pre-test awal",
         durationRead: "5 menit",
-        durationVideo: "3:03",
+        durationVideo: "2:51",
         video: {
           html: "/videos/l-0-0/index.html",
           mp4: "/videos/l-0-0.mp4",
@@ -117,7 +117,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Apa itu GTM? Normal vs Bermasalah",
         subtitle: "Batasan GTM dan bedanya dengan fase wajar food neophobia",
         durationRead: "7 menit",
-        durationVideo: "3:35",
+        durationVideo: "3:22",
         video: {
           html: "/videos/l-1-1/index.html",
           mp4: "/videos/l-1-1.mp4",
@@ -134,7 +134,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Tiga Jebakan Pengasuhan",
         subtitle: "Suap paksa, makan sambil distraksi, dan pemberian susu berlebih",
         durationRead: "8 menit",
-        durationVideo: "3:19",
+        durationVideo: "3:02",
         video: {
           html: "/videos/l-1-2/index.html",
           mp4: "/videos/l-1-2.mp4",
@@ -173,7 +173,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Rasa, Tekstur, Oromotor & Tumbuh Gigi",
         subtitle: "Kenapa si kecil bosan, mengemut, kesulitan mengunyah, atau menolak makan saat tumbuh gigi",
         durationRead: "7 menit",
-        durationVideo: "4:17",
+        durationVideo: "3:41",
         isMedical: false,
         video: {
           html: "/videos/l-2-1/index.html",
@@ -191,7 +191,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Suasana Meja Makan, Screen Time & Pola Pengasuh",
         subtitle: "Dampak layar dan tekanan emosi saat makan, serta menyamakan aturan serumah",
         durationRead: "8 menit",
-        durationVideo: "4:36",
+        durationVideo: "4:03",
         isMedical: false,
         video: {
           html: "/videos/l-2-2/index.html",
@@ -209,7 +209,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Sinyal Lapar, Batas Susu & Pilih-Pilih Makan",
         subtitle: "Efek ngemil sela dan susu berlebih pada lapar, batas susu harian, serta bedanya picky eater dan problem feeder",
         durationRead: "8 menit",
-        durationVideo: "4:30",
+        durationVideo: "3:58",
         isMedical: false,
         video: {
           html: "/videos/l-2-3/index.html",
@@ -250,7 +250,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Empat Pilar MPASI WHO & IDAI",
         subtitle: "Timely, Adequate, Safe, Properly Fed & tanda kesiapan oromotor 6 bulan",
         durationRead: "8 menit",
-        durationVideo: "3:53",
+        durationVideo: "3:24",
         video: {
           html: "/videos/l-3-1/index.html",
           mp4: "/videos/l-3-1.mp4",
@@ -267,7 +267,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Tangga Tekstur, Frekuensi & Porsi per Usia",
         subtitle: "Panduan praktis 6–8 bulan, 9–11 bulan, dan 12–23 bulan",
         durationRead: "9 menit",
-        durationVideo: "3:54",
+        durationVideo: "3:40",
         video: {
           html: "/videos/l-3-2/index.html",
           mp4: "/videos/l-3-2.mp4",
@@ -316,7 +316,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Tiga Pilar Feeding Rules & Ergonomi Duduk",
         subtitle: "Jadwal, lingkungan, prosedur 30 menit, dan postur high chair stabil",
         durationRead: "9 menit",
-        durationVideo: "3:49",
+        durationVideo: "3:35",
         video: {
           html: "/videos/l-4-1/index.html",
           mp4: "/videos/l-4-1.mp4",
@@ -333,7 +333,7 @@ export const COURSE_MODULES: ModuleMeta[] = [
         title: "Pembagian Peran Makan (sDOR) & 7 Langkah Saat Anak Menolak",
         subtitle: "Membagi peran orang tua dan anak tanpa konflik saat sesi makan",
         durationRead: "10 menit",
-        durationVideo: "4:05",
+        durationVideo: "3:32",
         video: {
           html: "/videos/l-4-2/index.html",
           mp4: "/videos/l-4-2.mp4",

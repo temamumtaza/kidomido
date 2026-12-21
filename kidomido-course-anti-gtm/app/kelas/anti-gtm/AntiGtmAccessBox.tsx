@@ -769,7 +769,7 @@ export function AntiGtmCourseDetailClient({
                         1.2 Tiga Jebakan Pengasuhan
                       </div>
                       <div className="text-[10px] text-[#D5F1E8]">
-                        Video Inti 3:19 · Kuis + Checklist
+                        Video Inti 3:02 · Kuis + Checklist
                       </div>
                     </div>
                   </div>

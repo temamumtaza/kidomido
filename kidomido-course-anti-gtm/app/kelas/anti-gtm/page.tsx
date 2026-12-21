@@ -59,7 +59,7 @@ export default async function AntiGtmSalesLandingPage() {
         offers: [
           {
             "@type": "Offer",
-            name: "Paket Belajar — Kursus Anti-GTM",
+            name: "Paket Belajar: Kursus Anti-GTM",
             price: livePricing.basic.amount,
             priceCurrency: "IDR",
             availability: "https://schema.org/InStock",
@@ -68,7 +68,7 @@ export default async function AntiGtmSalesLandingPage() {
           },
           {
             "@type": "Offer",
-            name: "Paket Lengkap + Ekstra Tools — Kursus Anti-GTM",
+            name: "Paket Lengkap + Ekstra Tools: Kursus Anti-GTM",
             price: livePricing.extra.amount,
             priceCurrency: "IDR",
             availability: "https://schema.org/InStock",
