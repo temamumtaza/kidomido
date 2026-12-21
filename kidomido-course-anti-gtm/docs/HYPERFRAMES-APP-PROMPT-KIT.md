@@ -12,22 +12,50 @@ Dokumen ini menyediakan **11 prompt siap copy-paste per lesson** langsung ke **H
 
 | ID | Folder Konteks (Baca) | Folder Proyek HyperFrames (Output HTML) | Output Render Final (`public/videos/`) | Scene · Kata · Durasi |
 | :---: | :--- | :--- | :--- | :---: |
-| **`l-0-0`** | `videos/l-0-0/` | `public/videos/l-0-0/` (`index.html`) | `l-0-0.mp4` · `l-0-0.jpg` · `l-0-0.vtt` | 9 · 399 · `3:03` |
-| **`l-1-1`** | `videos/l-1-1/` | `public/videos/l-1-1/` *(sudah ada, acuan visual)* | `l-1-1.mp4` · `l-1-1.jpg` · `l-1-1.vtt` | 9 · 471 · `3:35` |
-| **`l-1-2`** | `videos/l-1-2/` | `public/videos/l-1-2/` (`index.html`) | `l-1-2.mp4` · `l-1-2.jpg` · `l-1-2.vtt` | 8 · 438 · `3:19` |
-| **`l-2-1`** | `videos/l-2-1/` | `public/videos/l-2-1/` (`index.html`) | `l-2-1.mp4` · `l-2-1.jpg` · `l-2-1.vtt` | 10 · 564 · `4:17` |
-| **`l-2-2`** | `videos/l-2-2/` | `public/videos/l-2-2/` (`index.html`) | `l-2-2.mp4` · `l-2-2.jpg` · `l-2-2.vtt` | 10 · 604 · `4:36` |
-| **`l-2-3`** | `videos/l-2-3/` | `public/videos/l-2-3/` (`index.html`) | `l-2-3.mp4` · `l-2-3.jpg` · `l-2-3.vtt` | 10 · 587 · `4:30` |
-| **`l-3-1`** | `videos/l-3-1/` | `public/videos/l-3-1/` (`index.html`) | `l-3-1.mp4` · `l-3-1.jpg` · `l-3-1.vtt` | 10 · 510 · `3:53` |
-| **`l-3-2`** | `videos/l-3-2/` | `public/videos/l-3-2/` (`index.html`) | `l-3-2.mp4` · `l-3-2.jpg` · `l-3-2.vtt` | 10 · 513 · `3:54` |
-| **`l-4-1`** | `videos/l-4-1/` | `public/videos/l-4-1/` (`index.html`) | `l-4-1.mp4` · `l-4-1.jpg` · `l-4-1.vtt` | 10 · 502 · `3:49` |
-| **`l-4-2`** | `videos/l-4-2/` | `public/videos/l-4-2/` (`index.html`) | `l-4-2.mp4` · `l-4-2.jpg` · `l-4-2.vtt` | 11 · 532 · `4:05` |
-| **`l-5-1`** | `videos/l-5-1/` | `public/videos/l-5-1/` (`index.html`) | `l-5-1.mp4` · `l-5-1.jpg` · `l-5-1.vtt` | 10 · 538 · `4:07` |
+| **`l-0-0`** | `videos/l-0-0/` | `public/videos/l-0-0/` (`index.html`) | `l-0-0.mp4` · `l-0-0.jpg` · `l-0-0.vtt` | 8 · 370 · `2:51` |
+| **`l-1-1`** | `videos/l-1-1/` | `public/videos/l-1-1/` *(sudah ada, acuan visual)* | `l-1-1.mp4` · `l-1-1.jpg` · `l-1-1.vtt` | 8 · 438 · `3:22` |
+| **`l-1-2`** | `videos/l-1-2/` | `public/videos/l-1-2/` (`index.html`) | `l-1-2.mp4` · `l-1-2.jpg` · `l-1-2.vtt` | 8 · 392 · `3:02` |
+| **`l-2-1`** | `videos/l-2-1/` | `public/videos/l-2-1/` (`index.html`) | `l-2-1.mp4` · `l-2-1.jpg` · `l-2-1.vtt` | 9 · 480 · `3:41` |
+| **`l-2-2`** | `videos/l-2-2/` | `public/videos/l-2-2/` (`index.html`) | `l-2-2.mp4` · `l-2-2.jpg` · `l-2-2.vtt` | 10 · 529 · `4:03` |
+| **`l-2-3`** | `videos/l-2-3/` | `public/videos/l-2-3/` (`index.html`) | `l-2-3.mp4` · `l-2-3.jpg` · `l-2-3.vtt` | 10 · 523 · `3:58` |
+| **`l-3-1`** | `videos/l-3-1/` | `public/videos/l-3-1/` (`index.html`) | `l-3-1.mp4` · `l-3-1.jpg` · `l-3-1.vtt` | 9 · 453 · `3:24` |
+| **`l-3-2`** | `videos/l-3-2/` | `public/videos/l-3-2/` (`index.html`) | `l-3-2.mp4` · `l-3-2.jpg` · `l-3-2.vtt` | 9 · 483 · `3:40` |
+| **`l-4-1`** | `videos/l-4-1/` | `public/videos/l-4-1/` (`index.html`) | `l-4-1.mp4` · `l-4-1.jpg` · `l-4-1.vtt` | 9 · 476 · `3:35` |
+| **`l-4-2`** | `videos/l-4-2/` | `public/videos/l-4-2/` (`index.html`) | `l-4-2.mp4` · `l-4-2.jpg` · `l-4-2.vtt` | 9 · 474 · `3:32` |
+| **`l-5-1`** | `videos/l-5-1/` | `public/videos/l-5-1/` (`index.html`) | `l-5-1.mp4` · `l-5-1.jpg` · `l-5-1.vtt` | 10 · 549 · `4:07` |
 
 > **Cara Pakai Manual di HyperFrames.app (Alur Terkunci: VO & Storyboard dulu):**
 > 1. Buat atau buka folder output lesson di `/Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/public/videos/<lesson-id>/` via HyperFrames.app (`File → Open`).
 > 2. Salin langsung blok **Prompt Lesson `<lesson-id>`** di Bagian 2 ke chat Framey / HyperFrames.app. Framey wajib bekerja **berurutan**: **(a) generate VO dulu** memakai **HeyGen TTS bawaan HyperFrames (`hf-media`, engine `Orca`, Bahasa Indonesia, suara `Putri – Soft & Friendly`)** + word timestamps `vo-sXX.transcript.json` → **(b) susun Storyboard & Word-Level Beat Sheet** (hampir tiap kata ada visualnya) → **(c) bangun komposisi Hyper-Editing / Fast-Paced Rapid Cuts** yang sudah tersinkron dengan audio VO aktual → **berhenti di preview 0-defect** (belum render MP4).
 > 3. Setelah preview ber-VO disetujui (atau sesudah revisi cepat pakai **Prompt C**), jalankan **Prompt D** di Bagian 3 untuk mengekspor final `.mp4`, `.jpg`, dan `.vtt` ke `public/videos/`.
+
+---
+
+## Bagian 0: 1 Prompt Universal Update Sesi Aktif (Copy-Paste Sama Persis ke Semua Sesi!)
+
+> Untuk semua sesi HyperFrames yang **sudah berjalan** di folder `public/videos/l-X-Y/` (`l-0-0`, `l-1-1`, `l-1-2`, `l-2-1`, `l-2-2`, `l-3-1`, `l-3-2`, `l-4-1`, `l-4-2`, `l-5-1`), kirim **1 prompt persis sama di bawah ini** tanpa perlu mengubah apa pun. Framey otomatis membaca nama folder proyek aktif (`l-X-Y`), mengambil `vo-script.txt` dan `PRODUCTION-BRIEF.md` terbaru, lalu memperbarui VO, storyboard, komposisi, dan timeline secara menyeluruh. *(Untuk `l-2-3` yang belum pernah dibuat, buka folder `public/videos/l-2-3/` lalu kirim Prompt Lesson 2.3 di Bagian 2.)*
+
+```text
+Naskah VO dan Production Brief untuk lesson video di folder aktif ini sudah dirombak total (Revisi v2: anti-slop, anti-redundansi, dan nol disclaimer medis).
+
+Tolong identifikasi Lesson ID dari nama folder proyek aktif ini (misalnya l-0-0, l-1-1, ..., l-5-1), lalu baca ulang sumber terbaru berikut langsung dari repo:
+1. Naskah VO terbaru: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/<lesson-id>/vo-script.txt
+2. Brief & Shot Sheet terbaru: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/<lesson-id>/PRODUCTION-BRIEF.md
+3. Standar Visual, Anti-Slop, & Zero-Defect: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/docs/HYPERFRAMES-APP-PROMPT-KIT.md (Bagian 1)
+
+Kerjakan pembaruan menyeluruh secara BERURUTAN (jangan lompati langkah):
+1. Generate ulang seluruh audio VO per scene (1 paragraf di vo-script.txt = 1 scene s01..sNN) memakai HeyGen TTS bawaan HyperFrames (hf-media, engine Orca, Bahasa Indonesia, suara "Putri - Soft & Friendly") beserta word timestamps vo-sXX.transcript.json. Hapus file audio VO, transcript, dan compositions/sXX.html lama yang nomor scenenya sudah tidak dipakai bila jumlah scene berkurang. Ukur durasi aktual tiap clip memakai ffprobe.
+2. Perbarui STORYBOARD-BEATS.md berdasarkan teks VO baru, timestamp kata aktual, dan Shot Sheet terbaru di PRODUCTION-BRIEF.md (hampir setiap 1-3 kata / 0.3-1.2 detik memicu kejadian visual bold kinetic / rapid cuts).
+3. Sesuaikan keseluruhan index.html (Track 1 graphics, Track 2 voiceover, Track 3-4 SFX rapat, Track 5-6 BGM auto-ducking sesuai durasi aktual baru) dan seluruh compositions/s01.html..sNN.html agar 100% sinkron dengan VO dan Brief baru. Pertahankan aset vektor SVG / Three.js yang sudah bagus, dan perbarui atau tambahkan aset vektor SVG baru sesuai perubahan di Brief.
+4. Pastikan 100% guardrail berikut terpenuhi:
+   - NOL disclaimer medis di narasi VO maupun teks layar (hapus total kartu/banner disclaimer medis lama jika sebelumnya ada).
+   - NOL em dash, NOL "KidoMido" (wajib "Kidomido"), NOL "Kelas Parenting" (wajib "Teman Parenting"), NOL "Bunda/Ayah" (wajib "Bunda dan Ayah"), NOL kata "detektif" (khusus l-0-0 gunakan root-cause-lens-orbit.svg).
+   - Judul dan slab pill 4 kata atau lebih wajib Fredoka sentence case (ALL-CAPS hanya akronim dan micro-tag maksimal 3 kata).
+   - 100% visual dari kode (vektor SVG / Three.js seek-safe / Canvas), NOL gambar raster AI atau PNG generatif, tetap anti-website dan anti-slide.
+5. Jalankan npx -y hyperframes check --strict --json sampai 0 error dan 0 warning, lalu cek snapshot visual tiap scene.
+
+Berhenti di preview 0-defect (belum perlu render MP4 dulu sampai saya cek hasilnya).
+```
 
 ---
 
@@ -123,7 +151,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi Kidomido (Course Anti
 ### Target Lesson
 - Lesson ID: l-0-0
 - Judul: Trailer & Cara Belajar
-- Spesifikasi Target: 9 scene (s01..s09) · 399 kata VO · Estimasi durasi 3:03
+- Spesifikasi Target: 8 scene (s01..s08) · 370 kata VO · Estimasi durasi 2:51
 
 ### Baca Konteks Langsung dari Project (Tidak Perlu Minta Paste Ulang)
 1. Brief & Shot Sheet Lengkap: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-0-0/PRODUCTION-BRIEF.md
@@ -177,7 +205,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi Kidomido (Course Anti
 ### Target Lesson
 - Lesson ID: l-1-1
 - Judul: Apa itu GTM? Normal vs Bermasalah
-- Spesifikasi Target: 9 scene (s01..s09) · 471 kata VO · Estimasi durasi 3:35
+- Spesifikasi Target: 8 scene (s01..s08) · 438 kata VO · Estimasi durasi 3:22
 - Status Folder: public/videos/l-1-1/ sudah ada sebagai acuan standar visual. Audit & sinkronkan komposisi serta timing terhadap PRODUCTION-BRIEF.md dan vo-script.txt terbaru tanpa menurunkan kualitas ilustrasionalnya.
 
 ### Baca Konteks Langsung dari Project (Tidak Perlu Minta Paste Ulang)
@@ -225,7 +253,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi Kidomido (Course Anti
 ### Target Lesson
 - Lesson ID: l-1-2
 - Judul: Tiga Jebakan Pengasuhan
-- Spesifikasi Target: 8 scene (s01..s08) · 438 kata VO · Estimasi durasi 3:19
+- Spesifikasi Target: 8 scene (s01..s08) · 392 kata VO · Estimasi durasi 3:02
 
 ### Baca Konteks Langsung dari Project (Tidak Perlu Minta Paste Ulang)
 1. Brief & Shot Sheet Lengkap: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-1-2/PRODUCTION-BRIEF.md
@@ -277,7 +305,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi Kidomido (Course Anti
 ### Target Lesson
 - Lesson ID: l-2-1
 - Judul: Rasa, Tekstur, Oromotor & Tumbuh Gigi
-- Spesifikasi Target: 10 scene (s01..s10) · 564 kata VO · Estimasi durasi 4:17
+- Spesifikasi Target: 9 scene (s01..s09) · 480 kata VO · Estimasi durasi 3:41
 
 ### Baca Konteks Langsung dari Project (Tidak Perlu Minta Paste Ulang)
 1. Brief & Shot Sheet Lengkap: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-2-1/PRODUCTION-BRIEF.md
@@ -329,7 +357,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi Kidomido (Course Anti
 ### Target Lesson
 - Lesson ID: l-2-2
 - Judul: Suasana Meja Makan, Screen Time & Pola Pengasuh
-- Spesifikasi Target: 10 scene (s01..s10) · 604 kata VO · Estimasi durasi 4:36
+- Spesifikasi Target: 10 scene (s01..s10) · 529 kata VO · Estimasi durasi 4:03
 
 ### Baca Konteks Langsung dari Project (Tidak Perlu Minta Paste Ulang)
 1. Brief & Shot Sheet Lengkap: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-2-2/PRODUCTION-BRIEF.md
@@ -381,7 +409,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi Kidomido (Course Anti
 ### Target Lesson
 - Lesson ID: l-2-3
 - Judul: Sinyal Lapar, Batas Susu & Pilih-Pilih Makan
-- Spesifikasi Target: 10 scene (s01..s10) · 587 kata VO · Estimasi durasi 4:30
+- Spesifikasi Target: 10 scene (s01..s10) · 523 kata VO · Estimasi durasi 3:58
 
 ### Baca Konteks Langsung dari Project (Tidak Perlu Minta Paste Ulang)
 1. Brief & Shot Sheet Lengkap: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-2-3/PRODUCTION-BRIEF.md
@@ -433,7 +461,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi Kidomido (Course Anti
 ### Target Lesson
 - Lesson ID: l-3-1
 - Judul: Empat Pilar MPASI WHO & IDAI
-- Spesifikasi Target: 10 scene (s01..s10) · 510 kata VO · Estimasi durasi 3:53
+- Spesifikasi Target: 9 scene (s01..s09) · 453 kata VO · Estimasi durasi 3:24
 
 ### Baca Konteks Langsung dari Project (Tidak Perlu Minta Paste Ulang)
 1. Brief & Shot Sheet Lengkap: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-3-1/PRODUCTION-BRIEF.md
@@ -485,7 +513,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi Kidomido (Course Anti
 ### Target Lesson
 - Lesson ID: l-3-2
 - Judul: Tangga Tekstur, Frekuensi & Porsi per Usia
-- Spesifikasi Target: 10 scene (s01..s10) · 513 kata VO · Estimasi durasi 3:54
+- Spesifikasi Target: 9 scene (s01..s09) · 483 kata VO · Estimasi durasi 3:40
 
 ### Baca Konteks Langsung dari Project (Tidak Perlu Minta Paste Ulang)
 1. Brief & Shot Sheet Lengkap: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-3-2/PRODUCTION-BRIEF.md
@@ -537,7 +565,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi Kidomido (Course Anti
 ### Target Lesson
 - Lesson ID: l-4-1
 - Judul: Tiga Pilar Feeding Rules & Ergonomi Duduk
-- Spesifikasi Target: 10 scene (s01..s10) · 502 kata VO · Estimasi durasi 3:49
+- Spesifikasi Target: 9 scene (s01..s09) · 476 kata VO · Estimasi durasi 3:35
 
 ### Baca Konteks Langsung dari Project (Tidak Perlu Minta Paste Ulang)
 1. Brief & Shot Sheet Lengkap: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-4-1/PRODUCTION-BRIEF.md
@@ -589,7 +617,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi Kidomido (Course Anti
 ### Target Lesson
 - Lesson ID: l-4-2
 - Judul: Pembagian Peran Makan (sDOR) & 7 Langkah Saat Anak Menolak
-- Spesifikasi Target: 11 scene (s01..s11) · 532 kata VO · Estimasi durasi 4:05
+- Spesifikasi Target: 9 scene (s01..s09) · 474 kata VO · Estimasi durasi 3:32
 
 ### Baca Konteks Langsung dari Project (Tidak Perlu Minta Paste Ulang)
 1. Brief & Shot Sheet Lengkap: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-4-2/PRODUCTION-BRIEF.md
@@ -641,7 +669,7 @@ Kamu adalah Director & Motion Designer untuk video edukasi Kidomido (Course Anti
 ### Target Lesson
 - Lesson ID: l-5-1
 - Judul: Red Flags Pertumbuhan & Klinis
-- Spesifikasi Target: 10 scene (s01..s10) · 538 kata VO · Estimasi durasi 4:07
+- Spesifikasi Target: 10 scene (s01..s10) · 549 kata VO · Estimasi durasi 4:07
 
 ### Baca Konteks Langsung dari Project (Tidak Perlu Minta Paste Ulang)
 1. Brief & Shot Sheet Lengkap: /Users/temamumtaza/Documents/kidomido-course/kidomido-course-anti-gtm/videos/l-5-1/PRODUCTION-BRIEF.md
