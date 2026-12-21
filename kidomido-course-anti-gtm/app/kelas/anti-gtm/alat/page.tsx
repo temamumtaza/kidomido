@@ -8,11 +8,13 @@ import { ScheduleBuilder } from "@/app/components/course/ScheduleBuilder";
 import { RedFlagChecker } from "@/app/components/course/RedFlagChecker";
 import { FoodChainBuilder } from "@/app/components/course/FoodChainBuilder";
 import { WorksheetDownloadsCard } from "@/app/components/course/WorksheetDownloadsCard";
+import { NOINDEX_ROBOTS } from "@/lib/seo";
 
 export const metadata = {
   title: "Alat Praktik Kursus Anti-GTM | Kidomido",
   description:
     "Kumpulan alat praktik interaktif khusus Kursus Anti-GTM: Food Journal digital, Kalkulator Susu & Energi MPASI, Penyusun Jadwal Makan, Food Chaining, Red Flag Checker, dan 4 Worksheet PDF siap cetak.",
+  robots: NOINDEX_ROBOTS,
 };
 
 export default function AntiGtmToolsPage() {

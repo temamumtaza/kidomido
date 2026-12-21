@@ -8,10 +8,14 @@ import {
   getSupportEmailHref,
   getWhatsAppSupportUrl,
 } from "@/lib/support";
+import { buildPublicMetadata } from "@/lib/seo";
 
-export const metadata = {
+export const metadata = buildPublicMetadata({
   title: "Kontak & Bantuan | Kidomido Teman Parenting",
-};
+  description:
+    "Hubungi tim dukungan Kidomido Teman Parenting melalui WhatsApp Admin atau email cs@kidomido.id untuk pertanyaan kelas, bantuan pembayaran, akses member, dan Garansi 7 Hari.",
+  path: "/kontak",
+});
 
 export default function KontakPage() {
   const waDisplay = formatWhatsAppDisplay();

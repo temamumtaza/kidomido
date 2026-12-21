@@ -1,0 +1,25 @@
+# Kidomido
+
+> Kidomido adalah platform kelas parenting Indonesia berbasis pedoman ilmiah (WHO, IDAI, AAP, NASPGHAN/ESPGHAN, AAPD, IAUI, CDC) yang dikelola oleh PT Infinity Grup Indonesia. Setiap kelas dibeli terpisah sesuai fase tumbuh kembang anak tanpa biaya langganan bulanan.
+
+## Kelas Utama
+
+- [Kursus Anti-GTM](https://kidomido.id/kelas/anti-gtm): Panduan praktis mengatasi Gerakan Tutup Mulut (GTM) untuk orang tua anak usia 6–36 bulan. Terdiri dari 5 modul dan 21 unit belajar (11 video inti + 10 panduan interaktif), merujuk 106 sumber ilmiah terverifikasi. Harga rilis perdana mulai Rp109.000 (Paket Belajar Rp109.000; Paket Lengkap + Ekstra Tools Rp129.000 dengan 6 alat praktik harian dan 4 worksheet PDF A4), akses selamanya, dan Garansi Kepuasan 7 Hari.
+
+## Halaman Publik
+
+- [Beranda & Katalog Kelas Kidomido](https://kidomido.id): Gambaran umum platform Kidomido dan katalog kelas parenting.
+- [Kursus Anti-GTM](https://kidomido.id/kelas/anti-gtm): Informasi lengkap kurikulum, paket harga, FAQ, dan pendaftaran Kursus Anti-GTM.
+- [Kontak & Bantuan](https://kidomido.id/kontak): Informasi kontak resmi dan jam layanan dukungan peserta.
+- [Kebijakan Pengembalian Dana](https://kidomido.id/kebijakan-pengembalian): Ketentuan Garansi Kepuasan 7 Hari (100% uang kembali).
+- [Syarat & Ketentuan](https://kidomido.id/syarat-ketentuan): Ketentuan layanan dan penggunaan platform Kidomido.
+- [Kebijakan Privasi](https://kidomido.id/kebijakan-privasi): Perlindungan data pribadi peserta dan pemrosesan pembayaran.
+
+## Kontak
+
+- Email: cs@kidomido.id
+- Situs utama: https://kidomido.id
+
+## Catatan Medis
+
+Seluruh materi di Kidomido disusun untuk tujuan edukasi orang tua dan bukan pengganti pemeriksaan, diagnosis, maupun tatalaksana medis langsung oleh Dokter Spesialis Anak (Sp.A).

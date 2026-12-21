@@ -2,10 +2,14 @@ import React from "react";
 import Link from "next/link";
 import { ArrowLeft, ShieldCheck } from "lucide-react";
 import { CourseHeader } from "@/app/components/course/CourseHeader";
+import { buildPublicMetadata } from "@/lib/seo";
 
-export const metadata = {
+export const metadata = buildPublicMetadata({
   title: "Kebijakan Privasi | Kidomido Teman Parenting",
-};
+  description:
+    "Kebijakan privasi dan perlindungan data pribadi peserta Kidomido Teman Parenting, termasuk keamanan akun dan pemrosesan pembayaran melalui Midtrans.",
+  path: "/kebijakan-privasi",
+});
 
 export default function KebijakanPrivasiPage() {
   return (

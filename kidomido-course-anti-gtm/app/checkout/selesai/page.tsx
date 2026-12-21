@@ -1,4 +1,5 @@
 import React from "react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
@@ -6,8 +7,14 @@ import { ArrowRight, Mail, ShieldCheck } from "lucide-react";
 import { CourseHeader } from "@/app/components/course/CourseHeader";
 import { ORDER_AUTH_COOKIE_NAME } from "@/lib/server/identity";
 import { getLmsHref, getMarketingHref } from "@/lib/domains";
+import { NOINDEX_ROBOTS } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
+
+export const metadata: Metadata = {
+  title: "Pembayaran Berhasil · Kidomido",
+  robots: NOINDEX_ROBOTS,
+};
 
 async function readCookieToken(orderId: string): Promise<string> {
   try {

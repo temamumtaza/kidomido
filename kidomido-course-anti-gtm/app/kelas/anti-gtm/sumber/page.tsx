@@ -5,11 +5,13 @@ import { CourseHeader } from "@/app/components/course/CourseHeader";
 import { LmsFooter } from "@/app/components/course/LmsFooter";
 import { getAllBibliographySources } from "@/lib/mdx";
 import { SourcesBrowser } from "./SourcesBrowser";
+import { NOINDEX_ROBOTS } from "@/lib/seo";
 
 export const metadata = {
   title: "Daftar Pustaka Ilmiah | Kursus Anti-GTM Kidomido",
   description:
     "Kumpulan seluruh pedoman resmi (WHO, IDAI, AAP, NASPGHAN/ESPGHAN, AAPD, IAUI, CDC) dan publikasi klinis terverifikasi yang dirujuk dalam Kursus Anti-GTM.",
+  robots: NOINDEX_ROBOTS,
 };
 
 export default function SourcesPage() {

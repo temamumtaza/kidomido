@@ -3,10 +3,14 @@ import Link from "next/link";
 import { ArrowLeft, ShieldCheck } from "lucide-react";
 import { CourseHeader } from "@/app/components/course/CourseHeader";
 import { WhatsAppHelpButton } from "@/app/components/course/LandingConversionKit";
+import { buildPublicMetadata } from "@/lib/seo";
 
-export const metadata = {
+export const metadata = buildPublicMetadata({
   title: "Kebijakan Pengembalian Dana (Garansi 7 Hari) | Kidomido Teman Parenting",
-};
+  description:
+    "Ketentuan Garansi Kepuasan 7 Hari (100% uang kembali) untuk pembelian kelas parenting di Kidomido serta cara pengajuan pengembalian dana.",
+  path: "/kebijakan-pengembalian",
+});
 
 export default function KebijakanPengembalianPage() {
   return (

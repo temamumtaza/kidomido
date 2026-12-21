@@ -8,6 +8,7 @@ import { loadLessonMdx } from "@/lib/mdx";
 import { isDatabaseConfigured } from "@/lib/server/db";
 import { getSessionUser } from "@/lib/server/auth";
 import { LessonShell } from "@/app/components/course/LessonShell";
+import { NOINDEX_ROBOTS } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
@@ -18,10 +19,11 @@ export async function generateMetadata({
 }) {
   const { modul, lesson } = await params;
   const meta = getLessonMeta(modul, lesson);
-  if (!meta) return { title: "Materi tidak ditemukan | Kidomido" };
+  if (!meta) return { title: "Materi tidak ditemukan | Kidomido", robots: NOINDEX_ROBOTS };
   return {
     title: `${meta.id} ${meta.title} | Kursus Anti-GTM Kidomido`,
     description: meta.subtitle,
+    robots: NOINDEX_ROBOTS,
   };
 }
 

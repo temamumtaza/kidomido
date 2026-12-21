@@ -15,6 +15,7 @@ import {
 } from "@/lib/catalog";
 import { CourseHeader } from "@/app/components/course/CourseHeader";
 import { ComingSoonWaitlistCard } from "./ComingSoonWaitlistCard";
+import { NOINDEX_ROBOTS, buildPublicMetadata } from "@/lib/seo";
 
 export function generateStaticParams() {
   return getComingSoonCourses().map((c) => ({ courseSlug: c.slug }));
@@ -28,12 +29,16 @@ export async function generateMetadata({
   const { courseSlug } = await params;
   const course = getCourseBySlug(courseSlug);
   if (!course) {
-    return { title: "Kelas Tidak Ditemukan | Kidomido" };
+    return {
+      title: "Kelas Tidak Ditemukan | Kidomido",
+      robots: NOINDEX_ROBOTS,
+    };
   }
-  return {
+  return buildPublicMetadata({
     title: `${course.shortTitle} (Segera Hadir) | Kidomido Teman Parenting`,
     description: course.description,
-  };
+    path: `/kelas/${course.slug}`,
+  });
 }
 
 export default async function ComingSoonCoursePage({

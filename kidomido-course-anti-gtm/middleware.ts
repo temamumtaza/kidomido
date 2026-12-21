@@ -31,19 +31,43 @@ const MARKETING_ONLY_PATHS = [
   "/kontak",
 ];
 
+const NOINDEX_HEADER_VALUE = "noindex, nofollow";
+
+function withNoIndex(res: NextResponse): NextResponse {
+  res.headers.set("X-Robots-Tag", NOINDEX_HEADER_VALUE);
+  return res;
+}
+
+function isPrivateOrNoIndexPath(pathname: string): boolean {
+  return (
+    pathname === "/checkout" ||
+    pathname.startsWith("/checkout/") ||
+    pathname === "/bayar" ||
+    pathname.startsWith("/bayar/") ||
+    pathname === "/hf-player" ||
+    pathname.startsWith("/hf-player/") ||
+    LMS_ONLY_PATHS.some((p) => pathname === p || pathname.startsWith(`${p}/`)) ||
+    pathname.startsWith("/kelas/anti-gtm/modul-") ||
+    pathname.startsWith("/kelas/anti-gtm/penutup")
+  );
+}
+
 export function middleware(req: NextRequest) {
   const host = (req.headers.get("x-forwarded-host") || req.headers.get("host") || "").toLowerCase();
   const hostNoPort = host.split(":")[0];
   const { pathname, search } = req.nextUrl;
 
-  // Never intercept API, Next internals, static assets, or healthz
+  // API & healthz should never be indexed
+  if (pathname.startsWith("/api/") || pathname === "/healthz") {
+    return withNoIndex(NextResponse.next());
+  }
+
+  // Never intercept Next internals or static assets
   if (
-    pathname.startsWith("/api/") ||
     pathname.startsWith("/_next/") ||
     pathname.startsWith("/brand/") ||
     pathname.startsWith("/fonts/") ||
     pathname.startsWith("/videos/") ||
-    pathname === "/healthz" ||
     pathname === "/favicon.ico"
   ) {
     return NextResponse.next();
@@ -74,18 +98,23 @@ export function middleware(req: NextRequest) {
       pathname.startsWith("/kelas/anti-gtm/modul-") ||
       pathname.startsWith("/kelas/anti-gtm/penutup")
     ) {
-      return NextResponse.redirect(`${LMS_BASE_URL}${pathname}${search}`, 307);
+      return withNoIndex(
+        NextResponse.redirect(`${LMS_BASE_URL}${pathname}${search}`, 307)
+      );
     }
 
     const res = NextResponse.next({ request: { headers: requestHeaders } });
-    // Checkout and persistent invoice pages must never be cached at the CDN edge
+    // Checkout, persistent invoice, and internal player pages must never be cached or indexed
     if (
       pathname === "/checkout" ||
       pathname.startsWith("/checkout/") ||
       pathname === "/bayar" ||
-      pathname.startsWith("/bayar/")
+      pathname.startsWith("/bayar/") ||
+      pathname === "/hf-player" ||
+      pathname.startsWith("/hf-player/")
     ) {
       res.headers.set("Cache-Control", "private, no-store");
+      res.headers.set("X-Robots-Tag", NOINDEX_HEADER_VALUE);
     } else if (
       pathname === "/" ||
       pathname === "/kelas/anti-gtm" ||
@@ -100,14 +129,16 @@ export function middleware(req: NextRequest) {
   if (isLmsHost(hostNoPort)) {
     requestHeaders.set("x-km-surface", "lms");
 
-    // Root of learn.kidomido.id -> /dashboard
+    // Root of learn.kidomido.id -> /dashboard (always noindex)
     if (pathname === "/") {
-      return NextResponse.redirect(new URL("/dashboard", req.url), 307);
+      return withNoIndex(NextResponse.redirect(new URL("/dashboard", req.url), 307));
     }
 
     // Legacy /kelas/anti-gtm on learn.kidomido.id -> /belajar/anti-gtm
     if (pathname === "/kelas/anti-gtm") {
-      return NextResponse.redirect(new URL("/belajar/anti-gtm", req.url), 307);
+      return withNoIndex(
+        NextResponse.redirect(new URL("/belajar/anti-gtm", req.url), 307)
+      );
     }
 
     // Other product landing pages (/kelas/mpasi-pertama, etc.) belong on kidomido.id
@@ -115,24 +146,33 @@ export function middleware(req: NextRequest) {
       pathname.startsWith("/kelas/") &&
       !pathname.startsWith("/kelas/anti-gtm/")
     ) {
-      return NextResponse.redirect(`${MARKETING_BASE_URL}${pathname}${search}`, 307);
+      return withNoIndex(
+        NextResponse.redirect(`${MARKETING_BASE_URL}${pathname}${search}`, 307)
+      );
     }
 
     // Redirect checkout/legal/coming-soon sales pages cleanly to kidomido.id
     if (
       MARKETING_ONLY_PATHS.some((p) => pathname === p || pathname.startsWith(`${p}/`))
     ) {
-      return NextResponse.redirect(`${MARKETING_BASE_URL}${pathname}${search}`, 307);
+      return withNoIndex(
+        NextResponse.redirect(`${MARKETING_BASE_URL}${pathname}${search}`, 307)
+      );
     }
 
     const res = NextResponse.next({ request: { headers: requestHeaders } });
     res.headers.set("Cache-Control", "private, no-store");
+    res.headers.set("X-Robots-Tag", NOINDEX_HEADER_VALUE);
     return res;
   }
 
   // Single-host mode (localhost, LAN IP, staging)
   requestHeaders.set("x-km-surface", "hybrid");
-  return NextResponse.next({ request: { headers: requestHeaders } });
+  const res = NextResponse.next({ request: { headers: requestHeaders } });
+  if (isPrivateOrNoIndexPath(pathname)) {
+    res.headers.set("X-Robots-Tag", NOINDEX_HEADER_VALUE);
+  }
+  return res;
 }
 
 export const config = {

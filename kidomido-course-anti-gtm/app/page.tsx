@@ -20,12 +20,20 @@ import {
   WhatsAppHelpButton,
 } from "./components/course/LandingConversionKit";
 import { SUPPORT_EMAIL, getSupportEmailHref } from "@/lib/support";
+import {
+  DEFAULT_OG_IMAGE,
+  SITE_NAME,
+  SITE_URL,
+  buildPublicMetadata,
+} from "@/lib/seo";
 
-export const metadata = {
+export const metadata = buildPublicMetadata({
   title: "Kidomido Teman Parenting | Katalog Kursus Parenting Ilmiah",
   description:
     "Teman parenting Bunda dan Ayah dengan kelas yang disusun dari pedoman resmi WHO, IDAI, AAP, dan AAPD. Beli terpisah per kelas sesuai fase tumbuh kembang si kecil, dimulai dari Kursus Anti-GTM.",
-};
+  path: "/",
+  ogImage: DEFAULT_OG_IMAGE,
+});
 
 const PLATFORM_PILLARS = [
   {
@@ -89,8 +97,60 @@ export default function HomePage() {
     (c) => c.status === "coming_soon"
   ).length;
 
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": `${SITE_URL}/#organization`,
+        name: SITE_NAME,
+        alternateName: "Kidomido Teman Parenting",
+        url: SITE_URL,
+        logo: {
+          "@type": "ImageObject",
+          url: `${SITE_URL}/brand/logo-512.png`,
+          width: 512,
+          height: 512,
+        },
+        email: SUPPORT_EMAIL,
+        contactPoint: {
+          "@type": "ContactPoint",
+          email: SUPPORT_EMAIL,
+          contactType: "customer support",
+          availableLanguage: ["id"],
+        },
+      },
+      {
+        "@type": "WebSite",
+        "@id": `${SITE_URL}/#website`,
+        name: SITE_NAME,
+        url: SITE_URL,
+        inLanguage: "id-ID",
+        publisher: {
+          "@id": `${SITE_URL}/#organization`,
+        },
+      },
+      {
+        "@type": "FAQPage",
+        "@id": `${SITE_URL}/#faq`,
+        mainEntity: PLATFORM_FAQS.map((item) => ({
+          "@type": "Question",
+          name: item.q,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.a,
+          },
+        })),
+      },
+    ],
+  };
+
   return (
     <div className="min-h-screen bg-[#F6F7F4]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <PromoAnnouncementBar
         href="/kelas/anti-gtm#paket"
         ctaLabel="Lihat Paket Anti-GTM"
@@ -119,7 +179,14 @@ export default function HomePage() {
             </h1>
 
             <p className="text-base sm:text-lg text-[#4A546B] leading-relaxed mb-7 max-w-xl">
-              Tenang, Bunda dan Ayah. Setiap fase tumbuh kembang ada panduannya. Pilih kelas yang paling dibutuhkan hari ini tanpa langganan bulanan, dimulai dari kelas perdana kami: <strong>Kursus Anti-GTM</strong>.
+              Tenang, Bunda dan Ayah. Setiap fase tumbuh kembang ada panduannya. Pilih kelas yang paling dibutuhkan hari ini tanpa langganan bulanan, dimulai dari kelas perdana kami:{" "}
+              <Link
+                href="/kelas/anti-gtm"
+                className="font-semibold text-[#0E7C64] underline decoration-[#12977A]/40 underline-offset-4 hover:text-[#1A2744]"
+              >
+                Kursus Anti-GTM
+              </Link>
+              .
             </p>
 
             <div className="flex flex-wrap items-center gap-3.5 mb-7">
@@ -319,6 +386,23 @@ export default function HomePage() {
             </div>
           ))}
         </div>
+        <p className="mt-6 text-center text-sm text-[#4A546B]">
+          Ingin melihat rincian kurikulum? Baca halaman{" "}
+          <Link
+            href="/kelas/anti-gtm"
+            className="font-semibold text-[#0E7C64] hover:underline"
+          >
+            Kursus Anti-GTM untuk anak 6–36 bulan
+          </Link>{" "}
+          atau kunjungi halaman{" "}
+          <Link
+            href="/kontak"
+            className="font-semibold text-[#0E7C64] hover:underline"
+          >
+            Kontak &amp; Bantuan Kidomido
+          </Link>
+          .
+        </p>
       </section>
 
       {/* FINAL NAVY CTA BAND */}

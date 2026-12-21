@@ -2,10 +2,14 @@ import React from "react";
 import Link from "next/link";
 import { ArrowLeft, FileText } from "lucide-react";
 import { CourseHeader } from "@/app/components/course/CourseHeader";
+import { buildPublicMetadata } from "@/lib/seo";
 
-export const metadata = {
+export const metadata = buildPublicMetadata({
   title: "Syarat & Ketentuan | Kidomido Teman Parenting",
-};
+  description:
+    "Syarat dan ketentuan layanan platform kelas parenting Kidomido yang dikelola PT Infinity Grup Indonesia, termasuk disclaimer medis, hak akses, dan kekayaan intelektual.",
+  path: "/syarat-ketentuan",
+});
 
 export default function SyaratKetentuanPage() {
   return (
